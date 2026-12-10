@@ -116,6 +116,7 @@ function renderHome() {
       <p class="eyebrow">Western Australia</p>
       <h1>Historical Hindsights</h1>
       <p class="deck">Settlement from Deep Time to Quick Time. A companion to the public art and memorials, region by region.</p>
+      <p class="deck arty-facts-line">Arty Facts are the statues, murals, museums and buildings that hold each story.</p>
     </header>
     <div class="map-block">
       <div class="map-tools">
@@ -191,6 +192,7 @@ function renderRegion(id) {
       <h1>${esc(region.name)}</h1>
       <p class="deck">${esc(region.blurb || "")}</p>
     </header>
+    <p class="eyebrow list-label">Arty Facts</p>
     ${sections}
     <p><a href="#/ending">Ending</a></p>
   </div>
@@ -202,7 +204,7 @@ function timelineButton(region, point) {
     <span class="when">${esc(point.dateLabel)}</span>
     <span class="what">${esc(point.title)}</span>
     <span class="where">${esc(point.place || "")}</span>
-    ${point.evidence ? `<span class="tag">Evidence</span>` : ""}
+    ${point.evidence ? `<span class="tag">Evidence</span>` : `<span class="tag">Arty Facts</span>`}
   </button></li>`;
 }
 
@@ -233,7 +235,7 @@ function renderStory(regionId, pointId) {
     </div>
     ${image}
     <div class="story-body">
-      ${point.evidence ? `<p class="eyebrow">Evidence</p>` : `<p class="eyebrow">${esc(region.shortName)}</p>`}
+      ${point.evidence ? `<p class="eyebrow">Evidence</p>` : `<p class="eyebrow">Arty Facts</p>`}
       <h1>${esc(point.title)}</h1>
       <p class="when">${esc(point.dateLabel)}${point.place ? ` · ${esc(point.place)}` : ""}</p>
       <p class="hook">${esc(point.hook)}</p>

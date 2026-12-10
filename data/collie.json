@@ -1,0 +1,25 @@
+{
+  "id": "collie",
+  "number": 9,
+  "name": "Collie",
+  "shortName": "Collie",
+  "status": "coming-soon",
+  "blurb": "",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": []
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": []
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": []
+    }
+  ]
+}

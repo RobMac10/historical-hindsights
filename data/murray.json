@@ -1,0 +1,25 @@
+{
+  "id": "murray",
+  "number": 3,
+  "name": "Pinjarra and the Murray",
+  "shortName": "Murray",
+  "status": "coming-soon",
+  "blurb": "",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": []
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": []
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": []
+    }
+  ]
+}

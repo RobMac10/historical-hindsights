@@ -1,0 +1,25 @@
+{
+  "id": "great-southern",
+  "number": 1,
+  "name": "Albany and the Great Southern",
+  "shortName": "Great Southern",
+  "status": "coming-soon",
+  "blurb": "",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": []
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": []
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": []
+    }
+  ]
+}

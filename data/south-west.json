@@ -1,0 +1,25 @@
+{
+  "id": "south-west",
+  "number": 4,
+  "name": "Bunbury, Busselton and the South West",
+  "shortName": "South West",
+  "status": "coming-soon",
+  "blurb": "",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": []
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": []
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": []
+    }
+  ]
+}

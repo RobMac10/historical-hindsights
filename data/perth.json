@@ -1,0 +1,25 @@
+{
+  "id": "perth",
+  "number": 2,
+  "name": "Perth and Fremantle",
+  "shortName": "Perth and Fremantle",
+  "status": "coming-soon",
+  "blurb": "",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": []
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": []
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": []
+    }
+  ]
+}

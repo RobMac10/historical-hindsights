@@ -1,0 +1,25 @@
+{
+  "id": "wheatbelt",
+  "number": 10,
+  "name": "The Wheatbelt",
+  "shortName": "Wheatbelt",
+  "status": "coming-soon",
+  "blurb": "",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": []
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": []
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": []
+    }
+  ]
+}

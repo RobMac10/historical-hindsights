@@ -1,0 +1,25 @@
+{
+  "id": "pilbara",
+  "number": 6,
+  "name": "The Pilbara",
+  "shortName": "Pilbara",
+  "status": "coming-soon",
+  "blurb": "",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": []
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": []
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": []
+    }
+  ]
+}

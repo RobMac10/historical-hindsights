@@ -204,7 +204,7 @@ function timelineButton(region, point) {
     <span class="when">${esc(point.dateLabel)}</span>
     <span class="what">${esc(point.title)}</span>
     <span class="where">${esc(point.place || "")}</span>
-    ${point.evidence ? `<span class="tag">Evidence</span>` : `<span class="tag">Arty Facts</span>`}
+    <span class="tag">Arty Facts</span>
   </button></li>`;
 }
 
@@ -235,7 +235,7 @@ function renderStory(regionId, pointId) {
     </div>
     ${image}
     <div class="story-body">
-      ${point.evidence ? `<p class="eyebrow">Evidence</p>` : `<p class="eyebrow">Arty Facts</p>`}
+      <p class="eyebrow">Arty Facts</p>
       <h1>${esc(point.title)}</h1>
       <p class="when">${esc(point.dateLabel)}${point.place ? ` · ${esc(point.place)}` : ""}</p>
       <p class="hook">${esc(point.hook)}</p>

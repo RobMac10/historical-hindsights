@@ -1,10 +1,10 @@
 {
   "id": "perth",
   "number": 2,
-  "name": "Perth and Fremantle",
-  "shortName": "Perth and Fremantle",
+  "name": "Perth",
+  "shortName": "Perth",
   "status": "ready",
-  "blurb": "The capital on the river, and its port at the river's mouth. Each point sits at the date of the story, not the date the artwork was made.",
+  "blurb": "The capital on the river. Each point sits at the date of the story, not the date the artwork was made.",
   "sections": [
     {
       "id": "deep",
@@ -37,26 +37,6 @@
       "title": "Quick Time",
       "points": [
         {
-          "id": "round-house",
-          "sort": "1829-05-02",
-          "dateLabel": "2 May 1829",
-          "title": "Fremantle raises the flag",
-          "place": "Arthur Head, Fremantle",
-          "hook": "Captain Charles Fremantle raised the Union Jack on the south head of the river mouth, claiming \"the whole of the West Coast of New Holland\". The Act that authorised it got royal assent twelve days later.",
-          "more": [
-            "There is no marker for the 1829 camp. The Round House on Arthur Head dates from 1831."
-          ],
-          "image": {
-            "src": "images/round-house-23447909183.jpg",
-            "alt": "A small round limestone building on a rise",
-            "caption": "The Round House on Arthur Head, Fremantle, built in 1831.",
-            "credit": "Photograph: David Stanley from Nanaimo, Canada, 6 June 2015.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Round_House_(23447909183).jpg",
-            "licence": "CC BY 2.0"
-          },
-          "links": []
-        },
-        {
           "id": "stirling",
           "sort": "1829-08-12",
           "dateLabel": "12 August 1829",
@@ -71,49 +51,6 @@
             "credit": "Photograph: Moondyne, 17 February 2011.",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art-_James_Stirling,_Perth.jpg",
             "licence": "CC BY-SA 3.0"
-          },
-          "links": []
-        },
-        {
-          "id": "prison",
-          "sort": "1850-06-01",
-          "dateLabel": "1850 to 1868",
-          "title": "The prison the convicts built",
-          "place": "Fremantle",
-          "hook": "Nearly ten thousand convicts were sent to the Swan River Colony. Their great work is Fremantle Prison, built of local limestone. It first held its own builders.",
-          "more": [
-            "Peter Cameron, an Aboriginal man born in Geraldton in 1960, designed and painted the mural in the 4 Division yard with two other prisoners."
-          ],
-          "image": {
-            "src": "images/fremantle-prison-gatehouse-july-2023-01.jpg",
-            "alt": "A limestone gatehouse with a clock above the arch",
-            "caption": "The gatehouse of Fremantle Prison.",
-            "credit": "Photograph: Calistemon, 5 July 2023.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Prison_Gatehouse,_July_2023_01.jpg",
-            "licence": "CC BY-SA 4.0"
-          },
-          "links": [
-            {
-              "label": "Fremantle Prison — Cartogramme",
-              "url": "https://www.cartogramme.com/explore/fremantle-prison-western-australia/"
-            }
-          ]
-        },
-        {
-          "id": "asylum",
-          "sort": "1861-01-01",
-          "dateLabel": "1861 to 1868",
-          "title": "The asylum that became an arts centre",
-          "place": "Finnerty Street, Fremantle",
-          "hook": "Convicts built the colony's lunatic asylum, with Gothic stone wards behind high walls. It is now the Fremantle Arts Centre. In 1994 about twenty women artists answered its wards in the exhibition Absence of Evidence.",
-          "more": [],
-          "image": {
-            "src": "images/fremantle-arts-centre.jpg",
-            "alt": "A Gothic limestone building with steep gables",
-            "caption": "The Fremantle Arts Centre, built as the colony's asylum.",
-            "credit": "Photograph: Moondyne.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Arts_Centre.jpg",
-            "licence": "Public domain"
           },
           "links": []
         },
@@ -136,31 +73,6 @@
             "licence": "CC BY-SA 4.0"
           },
           "links": []
-        },
-        {
-          "id": "oconnor",
-          "sort": "1897-05-04",
-          "dateLabel": "1897",
-          "title": "C. Y. O'Connor builds the port",
-          "place": "Victoria Quay, Fremantle",
-          "hook": "The Inner Harbour was blasted and dredged from the river mouth, though many said it could not be done. It opened in 1897 and still handles trade for the whole state.",
-          "more": [
-            "Pietro Porcelli's bronze of O'Connor stands in front of the Port Authority building."
-          ],
-          "image": {
-            "src": "images/c-y-o-connor-statue.jpg",
-            "alt": "A bronze statue of an engineer on a stone plinth",
-            "caption": "The C. Y. O'Connor memorial on Victoria Quay, Fremantle.",
-            "credit": "Photograph: Sam Wilson.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:C.Y._O%27Connor_statue.jpg",
-            "licence": "CC BY-SA 4.0"
-          },
-          "links": [
-            {
-              "label": "C. Y. O'Connor Memorial — WA Public Art Inventory",
-              "url": "https://www.wapublicartinventory.com/inventory/cyoconnormemorial"
-            }
-          ]
         },
         {
           "id": "mosque",
@@ -259,31 +171,6 @@
           ]
         },
         {
-          "id": "submarines",
-          "sort": "1942-03-01",
-          "dateLabel": "1942 to 1945",
-          "title": "The secret submarine base",
-          "place": "Fremantle",
-          "hook": "Fremantle became the largest submarine base in the southern hemisphere, home to more than 170 Allied submarines. It was meant to be secret. Many locals knew.",
-          "more": [
-            "HMAS Ovens, an Oberon-class submarine, now sits beside the Maritime Museum."
-          ],
-          "image": {
-            "src": "images/hmas-ovens-fremantle-november-2022-01.jpg",
-            "alt": "A black submarine on a slipway",
-            "caption": "HMAS Ovens on display at Fremantle.",
-            "credit": "Photograph: Calistemon, 21 November 2022.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMAS_Ovens,_Fremantle,_November_2022_01.jpg",
-            "licence": "CC BY-SA 4.0"
-          },
-          "links": [
-            {
-              "label": "HMAS Ovens — Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/HMAS_Ovens"
-            }
-          ]
-        },
-        {
           "id": "ore-obelisk",
           "sort": "1971-07-23",
           "dateLabel": "23 July 1971",
@@ -373,5 +260,6 @@
         }
       ]
     }
-  ]
+  ],
+  "numberLabel": "2b"
 }

@@ -808,3 +808,150 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: Calistemon, 20 April 2022.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Lucinda_Tanks_on_Horsepower_Highway,_April_2022_03.jpg
+
+## Bathers Beach, with the Western Australian Maritime Museum beyond.
+
+- File: `images/bathers-beach-and-western-australian-maritime-museum-septemb.jpg`
+- Credit: Photograph: Calistemon, 30 September 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Bathers_Beach_and_Western_Australian_Maritime_Museum,_September_2020.jpg
+
+## Arthur Head, with the Round House on the rise above the tunnel entrance.
+
+- File: `images/aus-perth-fremantle-round-house-001.jpg`
+- Credit: Photograph: -wuppertaler, 4 February 2023.
+- Licence: CC BY 4.0
+- Source: https://commons.wikimedia.org/wiki/File:AUS_Perth,_Fremantle,_Round_House_001.jpg
+
+## Koora-Yeye-Boordawan-Kalyakoorl, by Sharyn Egan and Jahne Rees, at the Wadjemup entry.
+
+- File: `images/koora-yeye-boordawan-kalyakoorl-sculpture-rottnest-island-ap.jpg`
+- Credit: Photograph: Calistemon, 21 April 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Koora-Yeye-Boordawan-Kalyakoorl_sculpture,_Rottnest_Island,_April_2026_01.jpg
+
+## The escape of the Fenian convicts, engraved for the Australasian Sketcher, 1876.
+
+- File: `images/fenians-escape-fremantle.jpg`
+- Credit: Photograph: Unknown author.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Fenians_escape_Fremantle.jpg
+
+## Tom Edwards, from The Fremantle Wharf Crisis of 1919, a pamphlet of 1920.
+
+- File: `images/the-fremantle-wharf-crisis-of-1919-tom-edwards.jpg`
+- Credit: Photograph: Australian Labor Federation.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:The_Fremantle_Wharf_Crisis_of_1919%E2%80%94Tom_Edwards.png
+
+## The H1 gun at Oliver Hill Battery, Wadjemup.
+
+- File: `images/h1-gun-at-oliver-hill-battery-april-2026-03.jpg`
+- Credit: Photograph: Calistemon, 20 April 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:H1_gun_at_Oliver_Hill_Battery,_April_2026_03.jpg
+
+## The United States Submariners Memorial on Monument Hill, Fremantle.
+
+- File: `images/united-states-submariners-memorial-at-fremantle-war-memorial.jpg`
+- Credit: Photograph: Calistemon, 3 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:United_States_Submariners_Memorial_at_Fremantle_War_Memorial,_April_2021_01.jpg
+
+## The Submarine Periscope Memorial at the Fremantle War Memorial.
+
+- File: `images/submarine-periscope-memorial-at-fremantle-war-memorial-april.jpg`
+- Credit: Photograph: Calistemon, 3 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Submarine_Periscope_Memorial_at_Fremantle_War_Memorial,_April_2021_01.jpg
+
+## The stern of the Batavia and the replica gateway, in the Shipwreck Galleries.
+
+- File: `images/shipwreck-galleries-fremantle-wa.jpg`
+- Credit: Photograph: Vunz, 18 November 2014.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Shipwreck_Galleries,_Fremantle,_WA.JPG
+
+## Australia II hanging in the Western Australian Maritime Museum.
+
+- File: `images/australia-ii.jpg`
+- Credit: Photograph: kenhodge13, 30 October 2007.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Australia-II.jpg
+
+## Southern Crossing, at E Shed on Victoria Quay.
+
+- File: `images/southern-crossing-statue-fremantle.jpg`
+- Credit: Photograph: Pascal Subtil, 18 July 2008.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Southern_Crossing_statue_Fremantle.jpg
+
+## A bronze fisherman hauling a pot, part of To the Fishermen.
+
+- File: `images/fisherman-statue-fremantle.jpg`
+- Credit: Photograph: BPUltimate98, 26 August 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Fisherman_Statue_Fremantle.jpg
+
+## The Welcome Walls in front of the Western Australian Maritime Museum.
+
+- File: `images/fremantle-welcome-walls-01.jpg`
+- Credit: Photograph: Sam Wilson, 30 June 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Fremantle_Welcome_Walls_01.jpg
+
+## The Child Migrant Memorial on Victoria Quay.
+
+- File: `images/child-migrant-statue-fremantle.jpg`
+- Credit: Photograph: Moondyne, 19 August 2012.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Child_Migrant_statue,_Fremantle.JPG
+
+## ROA's numbat on Henderson Street, Fremantle, in 2013.
+
+- File: `images/freopedia-piccolo-gnangarra-103.jpg`
+- Credit: Photograph: Gnangarra, 24 October 2013.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Freopedia_piccolo_gnangarra_-103.jpg
+
+## Vhils's portrait of Dorothy Tangney, carved into the Norfolk Hotel wall.
+
+- File: `images/norfolk-hotel-artwork-in-fremantle.jpg`
+- Credit: Photograph: mel, 30 March 2013.
+- Licence: CC BY-SA 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Norfolk_Hotel_Artwork_in_Fremantle.jpg
+
+## Marcus Canning's Rainbow, the Containbow, at Fremantle.
+
+- File: `images/rainbow-sculpture-01.jpg`
+- Credit: Photograph: Sam Wilson.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Rainbow_sculpture_01.jpg
+
+## The plaque of the USS Bullhead memorial, Fremantle.
+
+- File: `images/uss-bullhead-memorial-fremantle-november-2022-03.jpg`
+- Credit: Photograph: Calistemon, 21 November 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:USS_Bullhead_memorial,_Fremantle,_November_2022_03.jpg
+
+## Street art in a Fremantle lane.
+
+- File: `images/fremantle-street-art.jpg`
+- Credit: Photograph: Gruyere, 30 December 2012.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Fremantle_street_art.JPG
+
+## A brick of the old shoreline path set in a Fremantle footpath.
+
+- File: `images/old-shorline-heritage-trail-fremantle-01.jpg`
+- Credit: Photograph: Sam Wilson.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Old_Shorline_Heritage_Trail,_Fremantle_01.jpg
+
+## A Writers Walk marker set in the pavement of High Street.
+
+- File: `images/fremantle-writers-walk-02.jpg`
+- Credit: Photograph: Sam Wilson, 10 July 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Fremantle_Writers_Walk_02.jpg

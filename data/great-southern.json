@@ -34,7 +34,8 @@
               "label": "Kodja Place",
               "url": "https://www.kodjaplace.com.au/"
             }
-          ]
+          ],
+          "mapsQuery": "Kodja Place, Kojonup WA"
         },
         {
           "id": "seasons",
@@ -54,7 +55,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:ViewfromVancouversCairn.JPG",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "Albany Library, York Street, Albany WA"
         },
         {
           "id": "ravensthorpe",
@@ -74,7 +76,8 @@
               "label": "PUBLIC Silo Trail: Ravensthorpe",
               "url": "https://www.publicsilotrail.com/ravensthorpe/"
             }
-          ]
+          ],
+          "mapsQuery": "Ravensthorpe silos mural, Ravensthorpe WA"
         },
         {
           "id": "kodja-mural",
@@ -92,7 +95,8 @@
               "label": "Kodja Place",
               "url": "https://www.kodjaplace.com.au/"
             }
-          ]
+          ],
+          "mapsQuery": "Kodja Place, Kojonup WA"
         },
         {
           "id": "tiles",
@@ -105,7 +109,8 @@
             "They are part of the same precinct as Kiya Watt's six-seasons paving, beside the public library on York Street."
           ],
           "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
-          "links": []
+          "links": [],
+          "mapsQuery": "Alison Hartman Gardens, Albany WA"
         },
         {
           "id": "dog-rock-panel",
@@ -116,7 +121,8 @@
           "hook": "Michael Cummings made this panel of Dog Rock and the Heart of the Emu in 2019, one of the works the trail record names at the library precinct.",
           "more": [],
           "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
-          "links": []
+          "links": [],
+          "mapsQuery": "Albany Library, York Street, Albany WA"
         },
         {
           "id": "bush-garden",
@@ -127,7 +133,8 @@
           "hook": "Shandelle Cummings's Bush Garden, made in 2019, is the fourth work the trail record names at the library precinct, beside the paving, the tiles and the panel.",
           "more": [],
           "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
-          "links": []
+          "links": [],
+          "mapsQuery": "Albany Library, York Street, Albany WA"
         }
       ]
     },
@@ -154,7 +161,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:VancouversCairn.JPG",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "Point Possession, Albany WA"
         },
         {
           "id": "two-peoples",
@@ -174,7 +182,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Baudin.JPG",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "Two Peoples Bay Nature Reserve, WA"
         },
         {
           "id": "sealers",
@@ -190,10 +199,15 @@
           "noPhoto": "No open-licensed photograph of the Sealers' Oven could be found. The silence is part of this story.",
           "links": [
             {
-              "label": "Wikipedia: Sealers' Oven",
-              "url": "https://en.wikipedia.org/wiki/Sealers%27_Oven"
+              "label": "Heritage Council of WA (inHerit): Sealers' Oven, Waychinicup Inlet",
+              "url": "https://inherit.dplh.wa.gov.au/public/inventory/details/31fe7b82-101b-4494-bc0b-f026fe36dba1"
+            },
+            {
+              "label": "City of Albany: Local Heritage Survey, 2020",
+              "url": "https://www.albany.wa.gov.au/documents/1699/city-of-albany-local-heritage-survey-(adopted-october-2020)"
             }
-          ]
+          ],
+          "mapsQuery": "Sealers Oven, Waychinicup National Park, WA"
         },
         {
           "id": "first-portraits",
@@ -207,7 +221,8 @@
             "In Albany there is no plaque or memorial to d'Urville, the Astrolabe or de Sainson. No picture is shown here, out of respect for the people drawn."
           ],
           "noPhoto": "The portraits show people who have passed away, so no picture is shown here, out of respect.",
-          "links": []
+          "links": [],
+          "noMap": true
         },
         {
           "id": "amity",
@@ -227,7 +242,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_of_the_Brig_Amity,_Albany,_2022_12.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "Brig Amity replica, Princess Royal Harbour, Albany WA"
         },
         {
           "id": "sealers-rescue",
@@ -242,7 +258,8 @@
             "The islands have no marker for any of this: not for the men left behind, not for the women taken, not for the rescues."
           ],
           "noPhoto": "There is no marker on either island, so there is nothing to photograph.",
-          "links": []
+          "links": [],
+          "noMap": true
         },
         {
           "id": "lockyer",
@@ -262,7 +279,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Major_Lockyer_Memorial,_Albany,_April_2022_01.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "Residency Point, Albany WA"
         },
         {
           "id": "mokare",
@@ -275,7 +293,8 @@
             "In 2019 the statue was moved to the centre of a circular garden designed by Aboriginal artists, with Donna Williams's tiles in the seats and Kiya Watt's seasons paving around it."
           ],
           "noPhoto": "This app shows no image of Mokare. His story is told in words.",
-          "links": []
+          "links": [],
+          "mapsQuery": "Mokare statue, Alison Hartman Gardens, Albany WA"
         },
         {
           "id": "convoy",
@@ -296,7 +315,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_George_Sound_Panoramic_04.jpg",
             "licence": "Public domain"
           },
-          "links": []
+          "links": [],
+          "noMap": true
         },
         {
           "id": "piesse",
@@ -314,7 +334,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_-_GH_Piesse,_Katanning.jpg",
             "licence": "CC BY-SA 3.0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "Frederick Piesse statue, Katanning WA"
         },
         {
           "id": "town-hall-tablet",
@@ -339,7 +360,8 @@
               "label": "Trove: Albany's centenary, 29 January 1927",
               "url": "https://trove.nla.gov.au/newspaper/article/165626534"
             }
-          ]
+          ],
+          "mapsQuery": "Albany Town Hall, York Street, Albany WA"
         },
         {
           "id": "dawn",
@@ -357,7 +379,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padre_White_Lookout,_Albany,_January_2025_01.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "Desert Mounted Corps Memorial, Mount Clarence, Albany WA"
         },
         {
           "id": "desert-mounted",
@@ -377,7 +400,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_Mounted_Corps_Memorial,_Albany,_April_2022_01.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "Desert Mounted Corps Memorial, Mount Clarence, Albany WA"
         },
         {
           "id": "cheynes",
@@ -397,7 +421,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheynes_IV,_Whaling_Station,_2018_(02).jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "Albany Historic Whaling Station, Frenchman Bay Road, Albany WA"
         },
         {
           "id": "uredale-trail",
@@ -420,7 +445,8 @@
               "label": "City of Albany: Point Possession Heritage Trail guide",
               "url": "https://www.amazingalbany.com.au/documents/2312/10-great-walks-6-point-possession-heritage-trail"
             }
-          ]
+          ],
+          "mapsQuery": "Point Possession Heritage Trail, Albany WA"
         },
         {
           "id": "nac",
@@ -440,7 +466,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Anzac_Centre,_Albany,_April_2022_01.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "National Anzac Centre, Albany WA"
         },
         {
           "id": "laneways",
@@ -462,7 +489,8 @@
               "label": "ABC News: Albany urban art project, 2016",
               "url": "https://www.abc.net.au/news/2016-04-17/albany-urban-art-project-adds-colour-to-city-streets/7333096"
             }
-          ]
+          ],
+          "mapsQuery": "York Street, Albany WA"
         },
         {
           "id": "marwick",
@@ -484,7 +512,8 @@
               "label": "WA Public Art Inventory: From Cheynes to Mutton Bird",
               "url": "https://www.wapublicartinventory.com/inventory/art-inventory-chad-marwick-mutton-bird"
             }
-          ]
+          ],
+          "mapsQuery": "From Cheynes to Mutton Bird mural, Stirling Terrace, Albany WA"
         },
         {
           "id": "lions-park-flags",
@@ -503,7 +532,8 @@
               "label": "Shire of Katanning: Fly Your Flag",
               "url": "https://www.katanning.wa.gov.au/services/rate-payers-residents/fly-your-flag-project.aspx"
             }
-          ]
+          ],
+          "mapsQuery": "Lions Park, Katanning WA"
         },
         {
           "id": "silo-trail",
@@ -534,7 +564,8 @@
               "label": "PUBLIC Silo Trail: Albany",
               "url": "https://www.publicsilotrail.com/albany/"
             }
-          ]
+          ],
+          "mapsQuery": "PUBLIC Silo Trail, Ravensthorpe WA"
         },
         {
           "id": "katanning-2017",
@@ -557,7 +588,8 @@
               "label": "PUBLIC Silo Trail: the Katanning artists",
               "url": "https://www.publicsilotrail.com/katanning/the-artists/"
             }
-          ]
+          ],
+          "mapsQuery": "Katanning Art Trail, Katanning WA"
         },
         {
           "id": "katanning-art-trail",
@@ -579,7 +611,8 @@
               "label": "Shire of Katanning: PUBLIC in Katanning",
               "url": "https://www.katanning.wa.gov.au/explore/things-to-see-and-do/public-in-katanning.aspx"
             }
-          ]
+          ],
+          "mapsQuery": "Katanning Art Trail, Katanning WA"
         },
         {
           "id": "field-of-light",
@@ -598,7 +631,8 @@
               "label": "FORM: Field of Light, Avenue of Honour",
               "url": "https://form.net.au/work/field-of-light"
             }
-          ]
+          ],
+          "noMap": true
         },
         {
           "id": "esperance-welcome",
@@ -622,7 +656,8 @@
               "label": "Esperance Tide: Esperance's mural trail",
               "url": "https://esperancetide.com/tide-guide-esperances-mural-trail.html"
             }
-          ]
+          ],
+          "mapsQuery": "Welcome to Country mural, The Esplanade, Esperance WA"
         },
         {
           "id": "mount-barker",
@@ -646,7 +681,8 @@
               "label": "Mount Barker: the murals trail",
               "url": "https://mountbarkerwa.com.au/attractions/mountains-and-murals/"
             }
-          ]
+          ],
+          "mapsQuery": "Mount Barker Visitor Centre, Mount Barker WA"
         },
         {
           "id": "tank-portraits",
@@ -676,7 +712,8 @@
               "label": "ABC News: Gnowangerup women on the Horsepower Highway",
               "url": "https://www.abc.net.au/news/2021-09-09/rural-woman-featured-in-horsepower-highway/100444002"
             }
-          ]
+          ],
+          "mapsQuery": "Lucinda the pink tractor, Gnowangerup WA"
         },
         {
           "id": "genestreaming",
@@ -698,7 +735,8 @@
               "label": "SciArt: Bremer Bay Genestreaming sculpture",
               "url": "https://sciart.com.au/bremer-bay-genestreaming-journey-sculpture/"
             }
-          ]
+          ],
+          "mapsQuery": "Genestreaming sculpture, Denmark WA"
         },
         {
           "id": "innes-mural",
@@ -716,7 +754,8 @@
               "label": "Shire of Katanning: art trail",
               "url": "https://www.katanning.wa.gov.au/documents/10954/visit-katanning-art-trail-brochure"
             }
-          ]
+          ],
+          "mapsQuery": "Katanning Railway Station, Katanning WA"
         },
         {
           "id": "lighting-the-sound",
@@ -734,7 +773,8 @@
               "label": "FORM: Lighting the Sound",
               "url": "https://form.net.au/work/lighting-the-sound"
             }
-          ]
+          ],
+          "noMap": true
         },
         {
           "id": "binalup",
@@ -752,7 +792,8 @@
               "label": "Sculpture at Binalup",
               "url": "https://www.sculptureatbinalup.com.au/"
             }
-          ]
+          ],
+          "mapsQuery": "Middleton Beach, Albany WA"
         },
         {
           "id": "noongar-time-walk",
@@ -770,7 +811,8 @@
               "label": "Katanning Hub: the rose garden and Noongar Time Walk",
               "url": "https://www.katanning.com.au/visit-katanning/things-to-do/town-clock-heritage-wall-rose-garden-noongar-time-walk-malay-mosaic-and-the-beeck-family-gazebo/"
             }
-          ]
+          ],
+          "mapsQuery": "Katanning Rose Garden, Katanning WA"
         }
       ]
     },
@@ -789,14 +831,19 @@
           "noPhoto": "No open-licensed photograph of the Esperance Stonehenge could be found.",
           "links": [
             {
-              "label": "Wikipedia: Esperance Stonehenge",
-              "url": "https://en.wikipedia.org/wiki/Esperance_Stonehenge"
+              "label": "Esperance Stone Henge: the official site",
+              "url": "https://esperancestonehenge.com.au/"
+            },
+            {
+              "label": "Visit Esperance: Esperance Stonehenge",
+              "url": "https://www.visitesperance.com/esperance-stonehenge"
             },
             {
               "label": "ABC News, January 2011: the stone is cut and the replica is planned",
               "url": "https://www.abc.net.au/news/2011-01-04/the-stone-is-cut-and-the-replica-is-fully-planned/1893470"
             }
-          ]
+          ],
+          "mapsQuery": "Esperance Stonehenge, Esperance WA"
         },
         {
           "id": "seadragon",
@@ -816,7 +863,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany_Silo_Art.jpg",
             "licence": "CC0"
           },
-          "links": []
+          "links": [],
+          "mapsQuery": "Albany Grain Terminal silos, Albany WA"
         },
         {
           "id": "horsepower",
@@ -845,7 +893,8 @@
               "label": "The Horsepower Highway: Lucinda",
               "url": "https://thehorsepowerhighway.com.au/lucinda"
             }
-          ]
+          ],
+          "mapsQuery": "The Horsepower Highway, Broomehill WA"
         },
         {
           "id": "denmark-walks",
@@ -871,7 +920,8 @@
               "label": "Trails WA: Denmark waterways trails",
               "url": "https://trailswa.com.au/news-events/article/look-listen-feel-denmark-waterways-trails"
             }
-          ]
+          ],
+          "mapsQuery": "Kwoorabup River Walk, Denmark WA"
         },
         {
           "id": "albany-art-trail",
@@ -890,7 +940,8 @@
               "label": "City of Albany: Public Art Trail map (PDF)",
               "url": "https://artsandculture.albany.wa.gov.au/Profiles/arts/Assets/ClientData/A4_Public_Art_Trail_Map.pdf"
             }
-          ]
+          ],
+          "mapsQuery": "Albany Visitor Centre, Albany WA"
         },
         {
           "id": "katanning-heritage-trail",
@@ -909,7 +960,8 @@
               "label": "Shire of Katanning: heritage trail guide",
               "url": "https://www.katanning.wa.gov.au/documents/10952/visit-katanning-heritage-trail-brochure"
             }
-          ]
+          ],
+          "mapsQuery": "Katanning Heritage Trail, Katanning WA"
         },
         {
           "id": "bicentenary",
@@ -927,7 +979,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_of_the_Brig_Amity,_Albany,_2022_13.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [],
+          "noMap": true
         }
       ]
     }

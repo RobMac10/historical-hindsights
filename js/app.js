@@ -1,5 +1,6 @@
 const REGION_ORDER = [
   "great-southern",
+  "fremantle",
   "perth",
   "murray",
   "south-west",
@@ -13,6 +14,7 @@ const REGION_ORDER = [
 
 const COLOURS = {
   "great-southern": "#7d8f6a",
+  fremantle: "#a8512f",
   perth: "#c47b4a",
   murray: "#5f7f80",
   "south-west": "#3f6b4e",
@@ -44,11 +46,22 @@ let lineState = { shown: 0, total: 0 };
 // On the full state map the south-west numbers sit on top of each other.
 // These are percentage-point nudges so each number can be tapped.
 const FULL_NUDGE = {
-  perth: { dx: 0.2, dy: -2.4 },
+  perth: { dx: 1.2, dy: -2.8 },
+  fremantle: { dx: -1.8, dy: 2.2 },
   murray: { dx: 2.6, dy: 0.2 },
   collie: { dx: 3.2, dy: 1.4 },
   "south-west": { dx: -0.6, dy: 2.4 }
 };
+
+// Same idea on the zoomed south map, where Perth and Fremantle are close together.
+const SOUTH_NUDGE = {
+  perth: { dx: 1.4, dy: -3.2 },
+  fremantle: { dx: -5.5, dy: -1.2 }
+};
+
+function numLabel(region) {
+  return region.numberLabel || String(region.number);
+}
 
 const app = document.getElementById("app");
 
@@ -92,7 +105,7 @@ function render() {
   const parts = (location.hash || "#/").replace(/^#/, "").split("/").filter(Boolean);
   const [head, a, b] = parts;
   if (!location.hash || head === "cover") return renderCover();
-  if (!head || head === "south") return renderHome();
+  if (!head || head === "south" || head === "metro") return renderHome();
   if (head === "region" && a && b === "gallery") return renderGallery(a);
   if (head === "region" && a && b) return renderStory(a, b);
   if (head === "region" && a) return renderRegion(a);
@@ -103,13 +116,14 @@ function render() {
 }
 
 function renderHome() {
-  const zoomed = location.hash === "#/south";
+  const view = location.hash === "#/metro" ? "metro" : location.hash === "#/south" ? "south" : "all";
+  const zoomed = view !== "all";
   document.title = "Historical Hindsights";
   const list = REGION_ORDER.map((id) => {
     const region = regions[id];
     const ready = region.status === "ready";
     return `<li><a class="${ready ? "ready" : ""}" href="#/region/${esc(id)}${ready ? "/gallery" : ""}">
-      <span class="num">${region.number}</span>
+      <span class="num">${esc(numLabel(region))}</span>
       <span class="region-copy"><strong>${esc(region.name)}</strong><small>${ready ? `${regionCount(region).total} Arty Facts` : "Coming soon"}</small></span>
     </a></li>`;
   }).join("");
@@ -123,7 +137,9 @@ function renderHome() {
     </header>
     <div class="map-block">
       <div class="map-tools">
-        <button type="button" id="zoomToggle" aria-pressed="${zoomed ? "true" : "false"}">${zoomed ? "Show all of Western Australia" : "Show the south"}</button>
+        <button type="button" data-view="all" aria-pressed="${view === "all"}">All of WA</button>
+        <button type="button" data-view="south" aria-pressed="${view === "south"}">The south</button>
+        <button type="button" data-view="metro" aria-pressed="${view === "metro"}">Perth and Fremantle</button>
       </div>
       <div class="map-frame" id="mapFrame"></div>
       <div class="region-panel" id="regionPanel" aria-live="polite"></div>
@@ -138,42 +154,119 @@ function renderHome() {
     <a class="ghost" href="#/ending">Ending</a>
   </div>`;
 
-  drawMap(zoomed);
+  drawMap(view);
   bindMapPick();
   showRegionPanel();
   bindSlider(zoomed);
-  document.getElementById("zoomToggle").addEventListener("click", () => {
-    location.hash = zoomed ? "#/" : "#/south";
+  document.querySelectorAll(".map-tools button[data-view]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const v = btn.dataset.view;
+      location.hash = v === "all" ? "#/" : "#/" + v;
+    });
   });
 }
 
-function drawMap(zoomed) {
+function drawMap(view) {
+  const zoomed = view !== "all";
   const frame = document.getElementById("mapFrame");
-  const box = zoomed ? mapData.southViewBox : mapData.viewBox;
+  const box = view === "metro" ? mapData.metroViewBox : zoomed ? mapData.southViewBox : mapData.viewBox;
   const [x, y, w, h] = box;
   const paths = mapData.regions.map((region) => {
     const ready = regions[region.id] && regions[region.id].status === "ready";
     const name = regions[region.id] ? regions[region.id].name : region.id;
     const delay = `${(region.number - 1) * 0.08}s`;
-    return `<a href="#/region/${esc(region.id)}/gallery" data-pick="${esc(region.id)}" aria-label="${region.number}. ${esc(name)}">
-      <path class="map-region${ready ? " ready" : ""}" data-region="${esc(region.id)}" d="${region.d}" fill="${COLOURS[region.id] || "#c4b39a"}" fill-opacity="${ready ? "0.95" : "0.55"}" stroke="#241c16" stroke-width="${ready ? "0.055" : "0.03"}" style="animation-delay:${delay}"></path>
+    return `<a href="#/region/${esc(region.id)}/gallery" data-pick="${esc(region.id)}" aria-label="${esc(numLabel(regions[region.id] || region))}. ${esc(name)}">
+      <path class="map-region${ready ? " ready" : ""}" data-region="${esc(region.id)}" d="${region.d}" fill="${COLOURS[region.id] || "#c4b39a"}" fill-opacity="${ready ? "0.95" : "0.55"}" stroke="#241c16" stroke-width="${view === "metro" ? "0.014" : ready ? "0.055" : "0.03"}" style="animation-delay:${delay}"></path>
     </a>`;
   }).join("");
   const badges = mapData.regions.map((region) => {
     const ready = regions[region.id] && regions[region.id].status === "ready";
     const name = regions[region.id] ? regions[region.id].name : region.id;
-    const nudge = zoomed ? null : FULL_NUDGE[region.id];
+    const nudge = view === "metro" ? null : zoomed ? SOUTH_NUDGE[region.id] : FULL_NUDGE[region.id];
     const left = ((region.label.x - x) / w) * 100 + (nudge ? nudge.dx : 0);
     const top = ((region.label.y - y) / h) * 100 + (nudge ? nudge.dy : 0);
     if (left < -2 || left > 102 || top < -2 || top > 102) return "";
     const delay = `${(region.number - 1) * 0.08}s`;
-    return `<a class="badge${ready ? " ready" : ""}" data-region="${esc(region.id)}" style="left:${left}%;top:${top}%;animation-delay:${delay}" href="#/region/${esc(region.id)}/gallery" data-pick="${esc(region.id)}" aria-label="${region.number}. ${esc(name)}">${region.number}</a>`;
+    return `<a class="badge${ready ? " ready" : ""}" data-region="${esc(region.id)}" style="left:${left}%;top:${top}%;animation-delay:${delay}" href="#/region/${esc(region.id)}/gallery" data-pick="${esc(region.id)}" aria-label="${esc(numLabel(regions[region.id] || region))}. ${esc(name)}">${esc(numLabel(regions[region.id] || region))}</a>`;
   }).join("");
-  frame.innerHTML = `<svg viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="Map of Western Australia divided into ten regions">
+  frame.innerHTML = `<svg viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="Map of Western Australia divided into eleven regions">
     <rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#f7f1e6"></rect>
     ${paths}
   </svg>${badges}`;
+  placeBadges(frame, view);
+  if (!placeBadges.bound) {
+    placeBadges.bound = true;
+    window.addEventListener("resize", () => {
+      const f = document.getElementById("mapFrame");
+      if (f && f.dataset.view) placeBadges(f, f.dataset.view);
+    });
+  }
 }
+
+// Put each number exactly over its region, whatever shape the map frame is.
+function placeBadges(frame, view) {
+  frame.dataset.view = view;
+  const svg = frame.querySelector("svg");
+  if (!svg || !svg.getScreenCTM) return;
+  const ctm = svg.getScreenCTM();
+  const fr = frame.getBoundingClientRect();
+  if (!ctm || !fr.width) return;
+  const zoomed = view !== "all";
+  mapData.regions.forEach((region) => {
+    const badge = frame.querySelector(`.badge[data-region="${region.id}"]`);
+    if (!badge) return;
+    const pt = svg.createSVGPoint();
+    pt.x = region.label.x;
+    pt.y = region.label.y;
+    const px = pt.matrixTransform(ctm);
+    const nudge = view === "metro" ? null : zoomed ? SOUTH_NUDGE[region.id] : FULL_NUDGE[region.id];
+    const left = ((px.x - fr.left) / fr.width) * 100 + (nudge ? nudge.dx : 0);
+    const top = ((px.y - fr.top) / fr.height) * 100 + (nudge ? nudge.dy : 0);
+    const out = left < -2 || left > 102 || top < -2 || top > 102;
+    badge.style.display = out ? "none" : "";
+    badge.style.left = left + "%";
+    badge.style.top = top + "%";
+  });
+}
+
+function mapsButton(point) {
+  if (!point || point.noMap || !point.mapsQuery) return "";
+  const q = encodeURIComponent(point.mapsQuery);
+  const url = "https://www.google.com/maps/search/?api=1&query=" + q;
+  return `<div class="place-map" data-map-query="${esc(point.mapsQuery)}" data-map-title="${esc(point.title)}">
+    <div class="place-map-row">
+      <button type="button" class="place-map-toggle" aria-expanded="false">Show on map</button>
+      <a class="place-map-link" href="${esc(url)}" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+    <div class="place-map-frame" hidden></div>
+  </div>`;
+}
+
+document.addEventListener("click", (event) => {
+  const toggle = event.target.closest && event.target.closest(".place-map-toggle");
+  if (!toggle) return;
+  const block = toggle.closest(".place-map");
+  const frame = block.querySelector(".place-map-frame");
+  const open = toggle.getAttribute("aria-expanded") === "true";
+  if (open) {
+    frame.hidden = true;
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.textContent = "Show on map";
+    return;
+  }
+  if (!frame.firstChild) {
+    const iframe = document.createElement("iframe");
+    iframe.src = "https://maps.google.com/maps?q=" + encodeURIComponent(block.dataset.mapQuery) + "&z=16&output=embed";
+    iframe.loading = "lazy";
+    iframe.referrerPolicy = "no-referrer-when-downgrade";
+    iframe.title = "Map: " + block.dataset.mapTitle;
+    iframe.setAttribute("allowfullscreen", "");
+    frame.appendChild(iframe);
+  }
+  frame.hidden = false;
+  toggle.setAttribute("aria-expanded", "true");
+  toggle.textContent = "Hide map";
+});
 
 function renderRegion(id) {
   const region = regions[id];
@@ -196,7 +289,7 @@ function renderRegion(id) {
   app.innerHTML = `<div class="shell">
     <a class="back" href="#/">Map</a>
     <header class="page-head">
-      <p class="eyebrow">${region.number}. ${esc(region.shortName)}</p>
+      <p class="eyebrow">${esc(numLabel(region))}. ${esc(region.shortName)}</p>
       <h1>${esc(region.name)}</h1>
       <p class="deck">${esc(region.blurb || "")}</p>
     </header>
@@ -254,6 +347,7 @@ function renderStory(regionId, pointId) {
       <p class="hook">${esc(point.hook)}</p>
       ${doc}
       ${more ? `<div class="more"><h2>More</h2>${more}</div>` : ""}
+      ${mapsButton(point)}
       ${links ? `<h2>Sources</h2><ul class="sources">${links}</ul>` : ""}
     </div>
   </article>`;
@@ -597,11 +691,11 @@ function showRegionPanel() {
     return;
   }
   if (region.status !== "ready") {
-    panel.innerHTML = `<p class="panel-name">${region.number}. ${esc(region.name)}</p><p class="panel-hint">Coming soon.</p>`;
+    panel.innerHTML = `<p class="panel-name">${esc(numLabel(region))}. ${esc(region.name)}</p><p class="panel-hint">Coming soon.</p>`;
     return;
   }
   const c = regionCount(region);
-  panel.innerHTML = `<p class="panel-name">${region.number}. ${esc(region.name)}</p>
+  panel.innerHTML = `<p class="panel-name">${esc(numLabel(region))}. ${esc(region.name)}</p>
     <p class="panel-hint">${c.total} Arty Facts, ${c.photos} with photographs.</p>
     <a class="primary region-go" href="#/region/${esc(region.id)}/gallery">See the ${esc(region.shortName)} pictures</a>
     <a class="text-link" href="#/region/${esc(region.id)}">Or read the timeline list</a>`;
@@ -659,6 +753,7 @@ function renderGallery(id) {
         <h3>${esc(point.title)}</h3>
         <p class="hook">${esc(point.hook)}</p>
         ${(point.more || []).map((para) => `<p class="more-line">${esc(para)}</p>`).join("")}
+        ${mapsButton(point)}
         ${(point.links || []).length ? `<p class="card-links"><span>Sources:</span> ${point.links.map((link) => `<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>`).join(" · ")}</p>` : ""}
         <p class="tag-row"><span class="tag">Arty Facts</span> <a class="text-link" href="${href}">Open this story on its own page</a></p>
       </div>
@@ -670,7 +765,7 @@ function renderGallery(id) {
   app.innerHTML = `<div class="shell wide">
     <a class="back" href="#/">Map</a>
     <header class="page-head">
-      <p class="eyebrow">${region.number}. ${esc(region.shortName)} · Arty Facts, in time order</p>
+      <p class="eyebrow">${esc(numLabel(region))}. ${esc(region.shortName)} · Arty Facts, in time order</p>
       <h1>${esc(region.name)}</h1>
       <p class="deck">${c.total} Arty Facts from the earliest to the latest, ${c.photos} with photographs. Tap any picture to see it full screen and zoom in.</p>
       <p><a class="text-link" href="#/region/${esc(region.id)}">Timeline list instead</a></p>

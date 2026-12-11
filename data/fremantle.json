@@ -1,0 +1,1155 @@
+{
+  "id": "fremantle",
+  "number": 2,
+  "numberLabel": "2a",
+  "name": "Fremantle",
+  "shortName": "Fremantle",
+  "status": "ready",
+  "blurb": "The port at the mouth of the Swan River, Walyalup. Each point sits at the date of the story, not the date the artwork was made.",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": [
+        {
+          "id": "walyalup",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "Walyalup, and the bay called Manjaree",
+          "place": "Bathers Beach, Fremantle",
+          "hook": "Fremantle is Walyalup in Noongar, on the land of the local Aboriginal people. The bay now called Bathers Beach was known to them as Manjaree.",
+          "more": [
+            "The City of Fremantle uses the name Walyalup today, in the names of its Aboriginal Cultural Centre, its civic square and the Arts Centre.",
+            "In 1829 Captain Fremantle's men camped at this bay. There is no marker for that camp."
+          ],
+          "image": {
+            "src": "images/bathers-beach-and-western-australian-maritime-museum-septemb.jpg",
+            "alt": "A curve of beach and calm sea with a low museum building behind",
+            "caption": "Bathers Beach, with the Western Australian Maritime Museum beyond.",
+            "credit": "Photograph: Calistemon, 30 September 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bathers_Beach_and_Western_Australian_Maritime_Museum,_September_2020.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "City of Fremantle: Walyalup Aboriginal Cultural Centre",
+              "url": "https://www.fremantle.wa.gov.au/services-and-support/community-support/aboriginal-engagement/walyalup-aboriginal-cultural-centre/"
+            }
+          ],
+          "mapsQuery": "Bathers Beach, Fremantle WA"
+        }
+      ]
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": [
+        {
+          "id": "round-house",
+          "sort": "1829-05-02",
+          "dateLabel": "2 May 1829",
+          "title": "Fremantle raises the flag",
+          "place": "Arthur Head, Fremantle",
+          "hook": "Captain Charles Howe Fremantle of HMS Challenger anchored in Cockburn Sound in late April 1829 and landed on Garden Island. On 2 May he raised the Union Jack on the south head of the Swan River's mouth at Arthur Head, claiming \"the whole of the West Coast of New Holland\" for George IV.",
+          "more": [
+            "His men camped at Manjaree, now Bathers Beach, planted vines from the Cape and built a flagstaff on Garden Island from local timber for the future colony.",
+            "The date is told more than one way. The National Museum and Fremantle histories give 2 May for the flag. Monument Australia has the Challenger anchoring on 2 May and the flag a week later. Ruth Marchant James gives the Challenger's arrival as 25 April, and the Swan River Papers guide's summary of Stirling's despatch as 27 April.",
+            "The Western Australia Act, which gave the new colony its legal framework, received royal assent on 14 May 1829, twelve days after the ceremony it authorised."
+          ],
+          "image": {
+            "src": "images/round-house-23447909183.jpg",
+            "alt": "A small round limestone building on a rise",
+            "caption": "The Round House on Arthur Head, Fremantle, built in 1831.",
+            "credit": "Photograph: David Stanley from Nanaimo, Canada, 6 June 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Round_House_(23447909183).jpg",
+            "licence": "CC BY 2.0"
+          },
+          "links": [
+            {
+              "label": "WA Government: Round House and Arthur Head Reserve",
+              "url": "https://www.wa.gov.au/government/document-collections/round-house-and-arthur-head-reserve"
+            },
+            {
+              "label": "WA Government: Swan River Papers guide (PDF)",
+              "url": "https://www.wa.gov.au/system/files/2023-04/Guide-SwanRiverPapers.pdf"
+            }
+          ],
+          "mapsQuery": "Arthur Head Reserve, Fremantle WA"
+        },
+        {
+          "id": "parmelia",
+          "sort": "1829-06-02",
+          "dateLabel": "31 May to 8 June 1829",
+          "title": "The Parmelia comes in",
+          "place": "Gage Roads, Garden Island and Cockburn Sound",
+          "hook": "The transport ship Parmelia, under J. H. Luscombe, brought Stirling, Surveyor-General Roe and the first civilian officials and settlers. She sighted land on 31 May 1829 and headed for Cockburn Sound, despite Captain Fremantle's advice, and ran aground on the sandbank now called Parmelia Bank, between Carnac Island and Woodman Point.",
+          "more": [
+            "She stayed stuck for over eighteen hours in winter weather while the crew of the Challenger worked to free her. HMS Sulphur, carrying troops of the 63rd Regiment, arrived on 8 June.",
+            "There are two dates for her arrival. Stirling marked the colony's foundation as 1 June, and Western Australia celebrated 1 June as Foundation Day for many years. Hitchcock's 1929 history of Fremantle and the Swan River Papers guide both have her entering Gage Roads on 2 June.",
+            "The settlers landed on Garden Island, Meeandip, where men from Fremantle had already prepared the ground. They camped at what became Sulphur Town, with huts, stores, a well and gardens. At its peak more than 400 people lived there.",
+            "Today the site is the Cliff Point Historic Site, inside the HMAS Stirling naval base, where public access is limited. The limestone foundations of a hut linked to Stirling and the hand-dug Stirling Well of 1829 remain.",
+            "The Cliff Head memorial sits on the point above the first camp: a circular concrete platform with two plaques on piers and an abstract map of the coast and islands. It was built for the sesquicentenary in 1979 and unveiled by Air Chief Marshal Sir Wallace Kyle. It stands behind the naval base fence.",
+            "There is no public memorial for the Parmelia herself. She is remembered in the name of a sandbank and a suburb."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "WA Government: Swan River Papers guide (PDF)",
+              "url": "https://www.wa.gov.au/system/files/2023-04/Guide-SwanRiverPapers.pdf"
+            },
+            {
+              "label": "Naval Historical Society of Australia: Garden Island WA",
+              "url": "https://navyhistory.au/naval-heritage-sites/garden-island-wa/"
+            }
+          ],
+          "noMap": true
+        },
+        {
+          "id": "rous-head",
+          "sort": "1829-06-18",
+          "dateLabel": "18 June 1829",
+          "title": "Two plaques at Rous Head",
+          "place": "Rous Head, North Fremantle",
+          "hook": "On 18 June 1829 Lieutenant-Governor Stirling landed on the mainland at Rous Head and formally proclaimed the Swan River Colony. The Museum of Australian Democracy's Documenting Democracy says the proclamation was published there and at Garden Island, where the settlers were camped.",
+          "more": [
+            "Hitchcock's 1929 history of Fremantle also places Stirling's landing at Rous Head on 18 June, with a detachment of the 63rd Regiment arriving the day before.",
+            "The City of Fremantle's memorial list records two bronze plaques at Rous Head: one for the Sesquicentennial Year, dated 2 May 1979, marking Captain Fremantle's landing 150 years earlier, and a Proclamation Plaque dedicated on 17 June 1980 that carries Stirling's proclamation."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            },
+            {
+              "label": "Documenting Democracy: Stirling's Proclamation of the Colony, 1829",
+              "url": "https://www.foundingdocs.gov.au/item-did-93.html"
+            }
+          ],
+          "mapsQuery": "Rous Head, North Fremantle WA"
+        },
+        {
+          "id": "round-house-1831",
+          "sort": "1831-01-18",
+          "dateLabel": "18 January 1831",
+          "title": "The Round House",
+          "place": "Arthur Head, Fremantle",
+          "hook": "The Round House was completed and opened on 18 January 1831 as the colony's first gaol. It is the oldest surviving public building in Western Australia.",
+          "more": [
+            "It stands on Arthur Head, near Bathers Beach, where Captain Fremantle's men came ashore in 1829. There is no marker for their camp at Manjaree.",
+            "A plaque in the Round House precinct, at Mrs Trivett Place, records the 150th anniversary of the first Methodist service in Western Australia, dedicated on 10 February 1980."
+          ],
+          "image": {
+            "src": "images/aus-perth-fremantle-round-house-001.jpg",
+            "alt": "A paved square below a limestone terrace with a small building on top",
+            "caption": "Arthur Head, with the Round House on the rise above the tunnel entrance.",
+            "credit": "Photograph: -wuppertaler, 4 February 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:AUS_Perth,_Fremantle,_Round_House_001.jpg",
+            "licence": "CC BY 4.0"
+          },
+          "links": [
+            {
+              "label": "Fremantle Round House: history",
+              "url": "https://www.fremantleroundhouse.com.au/aboutus/"
+            },
+            {
+              "label": "Freotopia: the Round House",
+              "url": "https://www.freotopia.org/buildings/roundhouse.html"
+            },
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            }
+          ],
+          "mapsQuery": "Round House, 15 Collie Street, Fremantle WA"
+        },
+        {
+          "id": "wadjemup",
+          "sort": "1838-01-01",
+          "dateLabel": "1838 to 1931",
+          "title": "Wadjemup, the island that was a prison",
+          "place": "Wadjemup (Rottnest Island)",
+          "hook": "From 1838 to 1931 Wadjemup was a prison for Aboriginal men and boys: about four thousand according to the island authority, or around 3,700 on another published summary of state records, with some prisoners as young as eight. The Quod was built by Aboriginal prisoner labour.",
+          "more": [
+            "The number of deaths is at least 373 by the authority's count, or about 364 in the other summary.",
+            "At the jetty where ferries arrive stands Koora-Yeye-Boordawan-Kalyakoorl, Past-Present-Future-Forever, a nine-metre shield by Sharyn Egan and Jahne Rees. It shows an Aboriginal warrior behind prison bars with a whale breaking through. It was installed in November 2021 and launched that December.",
+            "The island holds three histories: the prison, the guns that defended Fremantle, and the camp where people of German and Austrian origin were interned in the First World War. The island's authority keeps them separate, and so does this app."
+          ],
+          "image": {
+            "src": "images/koora-yeye-boordawan-kalyakoorl-sculpture-rottnest-island-ap.jpg",
+            "alt": "A tall shield-shaped sculpture beside a path and the sea",
+            "caption": "Koora-Yeye-Boordawan-Kalyakoorl, by Sharyn Egan and Jahne Rees, at the Wadjemup entry.",
+            "credit": "Photograph: Calistemon, 21 April 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koora-Yeye-Boordawan-Kalyakoorl_sculpture,_Rottnest_Island,_April_2026_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Rottnest Island Authority: the Island Gateway project",
+              "url": "https://www.ria.wa.gov.au/projects-and-developments/significant-projects/island-gateway"
+            },
+            {
+              "label": "Scape: Koora-Yeye-Boordawan-Kalyakoorl / Past-Present-Future-Forever",
+              "url": "https://scape-ism.com.au/projects/wadjemup-rottnest-island-welcome-statement"
+            }
+          ],
+          "mapsQuery": "Koora-Yeye-Boordawan-Kalyakoorl sculpture, Thomson Bay, Rottnest Island WA"
+        },
+        {
+          "id": "prison",
+          "sort": "1850-06-01",
+          "dateLabel": "1850 to 1868",
+          "title": "The prison the convicts built",
+          "place": "Fremantle Prison, The Terrace",
+          "hook": "From 1850 to 1868 nearly ten thousand men were sent to the Swan River Colony, and their major achievement is Fremantle Prison, built from local limestone by convict labour. It first held its own builders.",
+          "more": [
+            "Convicts built the port's first great monument, and Pensioner Guards watched and settled beside them. The prison is both artwork and evidence, with its walls, cells, chapel paintings and gallows inside one walled town.",
+            "Fremantle Prison also built Moondyne Joe a special cell after the Governor's famous challenge.",
+            "The prison closed in 1991. The art inside it is shown on the prison's art tour."
+          ],
+          "image": {
+            "src": "images/fremantle-prison-gatehouse-july-2023-01.jpg",
+            "alt": "A limestone gatehouse with a clock above the arch",
+            "caption": "The gatehouse of Fremantle Prison.",
+            "credit": "Photograph: Calistemon, 5 July 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Prison_Gatehouse,_July_2023_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Fremantle Prison: the prison collection",
+              "url": "https://fremantleprison.com.au/history-heritage/heritage/prison-collection"
+            },
+            {
+              "label": "Fremantle Prison",
+              "url": "https://fremantleprison.com.au/"
+            }
+          ],
+          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA"
+        },
+        {
+          "id": "walsh-e33",
+          "sort": "1859-01-01",
+          "dateLabel": "About 1859 to 1864",
+          "title": "The smallest artwork: James Walsh's cell, E33",
+          "place": "Fremantle Prison, cell E33",
+          "hook": "James Walsh, transported for forgery in 1852 and again in 1859, covered all four walls of cell E33 with drawings: a Madonna and child, horses and classical figures, drawn with lead from uniform buttons.",
+          "more": [
+            "The drawings were hidden under whitewash and uncovered in 1964. Walsh signed his work: \"J Walsh left this cell 9 Mar\".",
+            "The Art Gallery of Western Australia and New Norcia hold Walsh's original drawings. Fremantle Prison keeps photographs of E33, and the cell is on the prison's art tour."
+          ],
+          "noPhoto": "No photograph is shown here. The pictures held by the owner are not licensed for open use, so it is told in words.",
+          "links": [
+            {
+              "label": "Art Gallery of Western Australia: James Walsh",
+              "url": "https://collection.artgallery.wa.gov.au/persons/8335/james-walsh"
+            },
+            {
+              "label": "Fremantle Prison: the prison collection",
+              "url": "https://fremantleprison.com.au/history-heritage/heritage/prison-collection"
+            },
+            {
+              "label": "Visit Fremantle: Art Behind Bars, the prison art tour",
+              "url": "https://www.visitfremantle.com.au/heritage-festival/heritage-festival-2026-art-behind-bars-prison-art-tour"
+            }
+          ],
+          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA"
+        },
+        {
+          "id": "asylum",
+          "sort": "1861-01-01",
+          "dateLabel": "1861 to 1868",
+          "title": "The asylum that became an arts centre",
+          "place": "Finnerty Street, Fremantle",
+          "hook": "The Fremantle Arts Centre was built between 1861 and 1868 by convicts as the colony's lunatic asylum, with its first patients arriving in 1865, housed in Gothic stone wards behind high walls.",
+          "more": [
+            "It has served as an asylum, a home for homeless women, the state's first maternity training school, American headquarters in the war and a technical school annexe. It faced demolition in 1958 and was saved after a campaign led by Mayor Sir Frederick Samson, with help from people like writer George Seddon. It was restored and opened as an arts centre in 1973.",
+            "Sources disagree on whether it was the largest convict-built building before or after the prison, and on whether Henderson or Jewell designed it, so no claim is made here."
+          ],
+          "image": {
+            "src": "images/fremantle-arts-centre.jpg",
+            "alt": "A Gothic limestone building with steep gables",
+            "caption": "The Fremantle Arts Centre, built as the colony's asylum.",
+            "credit": "Photograph: Moondyne.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Arts_Centre.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Walyalup Fremantle Arts Centre: our history",
+              "url": "https://wfac.org.au/about-wfac/our-history/"
+            },
+            {
+              "label": "City of Fremantle Local History Centre: Fremantle Arts Centre",
+              "url": "https://history.fremantle.wa.gov.au/nodes/view/8909"
+            }
+          ],
+          "mapsQuery": "Walyalup Fremantle Arts Centre, 1 Finnerty Street, Fremantle WA"
+        },
+        {
+          "id": "catalpa",
+          "sort": "1876-04-17",
+          "dateLabel": "17 April 1876",
+          "title": "The Catalpa escape",
+          "place": "Fremantle Prison, Rockingham and the sea",
+          "hook": "In 1876 six Irish Fenian prisoners escaped from work parties outside Fremantle Prison, were driven to Rockingham and rowed out to the American whaling ship Catalpa.",
+          "more": [
+            "The six had arrived on Hougoumont, the last convict ship to Western Australia, which anchored off Fremantle on 10 January 1868 with 280 convicts aboard. On the voyage the Fenian prisoners published their own newspaper, The Wild Goose.",
+            "At Rockingham a monument of six geese in flight stands on the foreshore. The mural Escape Artist, in Fremantle, tells the same story."
+          ],
+          "image": {
+            "src": "images/fenians-escape-fremantle.jpg",
+            "alt": "An engraving of men in a rowing boat pulling away from a shore",
+            "caption": "The escape of the Fenian convicts, engraved for the Australasian Sketcher, 1876.",
+            "credit": "Photograph: Unknown author.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fenians_escape_Fremantle.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Visit Rockingham: the Catalpa Escape Memorial",
+              "url": "https://visitrockingham.com.au/attractions/catalpa-escape-memorial/"
+            },
+            {
+              "label": "Visit Rockingham: the Catalpa Rescue story",
+              "url": "https://visitrockingham.com.au/travel-diary/the-catalpa-rescue-rockinghams-daring-fenian-escape/"
+            },
+            {
+              "label": "WA Museum: Hougoumont",
+              "url": "https://visit.museum.wa.gov.au/hougoumont"
+            }
+          ],
+          "mapsQuery": "Catalpa Rescue Monument, Rockingham WA"
+        },
+        {
+          "id": "oconnor",
+          "sort": "1897-05-04",
+          "dateLabel": "1897",
+          "title": "C. Y. O'Connor builds the port",
+          "place": "Victoria Quay, Fremantle",
+          "hook": "In 1897 Charles Yelverton O'Connor's Inner Harbour was blasted and dredged from the river mouth, though many said it could not be done. It opened in 1897 and still handles trade for the whole state.",
+          "more": [
+            "Pietro Porcelli's bronze of O'Connor, with his plans, was unveiled at the harbour on 23 June 1911. The panels on its base show the harbour, the Mundaring Weir, the Goldfields pipeline and the Swan View tunnel.",
+            "In 2025 Fremantle Ports cleaned the bronze and granite, repaired the mortar and waxed it against salt spray. The statue was unveiled again on 2 December 2025."
+          ],
+          "image": {
+            "src": "images/c-y-o-connor-statue.jpg",
+            "alt": "A bronze statue of an engineer on a stone plinth",
+            "caption": "The C. Y. O'Connor memorial on Victoria Quay, Fremantle.",
+            "credit": "Photograph: Sam Wilson.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:C.Y._O%27Connor_statue.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: C. Y. O'Connor Memorial",
+              "url": "https://www.wapublicartinventory.com/inventory/cyoconnormemorial"
+            },
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            }
+          ],
+          "mapsQuery": "C. Y. O'Connor statue, 1 Cliff Street, Fremantle WA"
+        },
+        {
+          "id": "oconnor-sea",
+          "sort": "1902-03-10",
+          "dateLabel": "10 March 1902",
+          "title": "O'Connor in the sea",
+          "place": "C. Y. O'Connor Beach, North Coogee",
+          "hook": "After facing criticism over the water scheme that now bears his name, O'Connor rode into the sea south of Fremantle on 10 March 1902 and took his own life, a year before his pipeline reached Kalgoorlie.",
+          "more": [
+            "A second figure by Tony Jones, a horse and rider in bronze, stands in the sea near where he died, about thirty metres from shore. The City of Fremantle's list dates it to 1999."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            }
+          ],
+          "mapsQuery": "C.Y. O'Connor Beach, North Coogee WA"
+        },
+        {
+          "id": "bloody-sunday",
+          "sort": "1919-05-04",
+          "dateLabel": "4 May 1919",
+          "title": "Bloody Sunday, and the fountain for Tom Edwards",
+          "place": "Victoria Quay and Kings Square, Fremantle",
+          "hook": "On Bloody Sunday, 4 May 1919, wharf labourers clashed with police at the quarantine barricades on Victoria Quay. Tom Edwards, a lumper, went to help union president Bill Renton and was struck on the head. He died three days later, on 7 May.",
+          "more": [
+            "The official record says a police baton killed him, but other accounts say it was a rifle butt. This app keeps both, since the town has never agreed on the cause.",
+            "During his funeral work across the state stopped for three minutes, and Renton, still bandaged, led the procession on horseback.",
+            "The Lumpers Union asked Pietro Porcelli, the sculptor of the O'Connor statue, to make the Tom Edwards Memorial Fountain. It was dedicated on 7 December 1919 and unveiled by Renton. The City of Fremantle's list records it outside Trades Hall in Collie Street until April 1968, in store at the Waterside Workers Federation office in High Street until 1982, and in Kings Square since 4 May 1982. It was restored for the centenary of Edwards's death in 2019.",
+            "It is the only memorial the wharfies have. There is no plaque for Bloody Sunday at Victoria Quay where it happened.",
+            "His widow, Sarah Jane Edwards, was supported for years by the Tom Edwards Trust."
+          ],
+          "image": {
+            "src": "images/the-fremantle-wharf-crisis-of-1919-tom-edwards.jpg",
+            "alt": "A portrait of a man in an oval frame",
+            "caption": "Tom Edwards, from The Fremantle Wharf Crisis of 1919, a pamphlet of 1920.",
+            "credit": "Photograph: Australian Labor Federation.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Fremantle_Wharf_Crisis_of_1919%E2%80%94Tom_Edwards.png",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "The Fremantle Wharf Crisis of 1919 (1920 pamphlet, Wikisource)",
+              "url": "https://en.wikisource.org/wiki/The_Fremantle_Wharf_Crisis_of_1919"
+            },
+            {
+              "label": "Freotopia: Bloody Sunday",
+              "url": "https://freotopia.org/events/bloodysunday.html"
+            },
+            {
+              "label": "WA Public Art Inventory: Tom Edwards Memorial",
+              "url": "https://www.wapublicartinventory.com/inventory/cyoconnormemorial-jfm6b"
+            },
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            }
+          ],
+          "mapsQuery": "Tom Edwards Memorial Fountain, Kings Square, Fremantle WA"
+        },
+        {
+          "id": "oliver-hill",
+          "sort": "1937-01-01",
+          "dateLabel": "1937",
+          "title": "The guns on Oliver Hill",
+          "place": "Oliver Hill Battery, Wadjemup (Rottnest Island)",
+          "hook": "Oliver Hill Battery was built on Wadjemup in 1937 to defend Fremantle's port against enemy seaborne attack. It had two 9.2-inch naval guns with a range of about 28 to 29 kilometres, and they were never fired at an enemy vessel.",
+          "more": [
+            "During the First World War the island was also an internment camp, holding 989 people, mostly of German and Austrian origin."
+          ],
+          "image": {
+            "src": "images/h1-gun-at-oliver-hill-battery-april-2026-03.jpg",
+            "alt": "A grey naval gun and its shield on a concrete mounting under a blue sky",
+            "caption": "The H1 gun at Oliver Hill Battery, Wadjemup.",
+            "credit": "Photograph: Calistemon, 20 April 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:H1_gun_at_Oliver_Hill_Battery,_April_2026_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Rottnest Island: military and maritime history",
+              "url": "https://www.rottnestisland.com/learn/military-maritime-history"
+            },
+            {
+              "label": "Rottnest Island Authority: military and maritime heritage",
+              "url": "https://www.ria.wa.gov.au/managing-the-island/cultural-heritage/military-and-maritime-heritage"
+            }
+          ],
+          "mapsQuery": "Oliver Hill Battery, Rottnest Island WA"
+        },
+        {
+          "id": "submarines",
+          "sort": "1942-03-01",
+          "dateLabel": "1942 to 1945",
+          "title": "The secret submarine base",
+          "place": "Victoria Quay, Fremantle",
+          "hook": "During the Second World War Fremantle became the largest submarine base in the southern hemisphere, hosting more than 170 Allied submarines. The base was meant to be secret, but many locals knew about it.",
+          "more": [
+            "HMAS Ovens, an Oberon-class submarine launched in 1967 and later donated to the WA Museum, rests at the Maritime Museum as a reminder of the base. She sits on No. 1 slipway, completed in September 1942 for wartime service, and serves as a memorial to all submariners who served from Fremantle. After a major restoration she reopened to visitors in 2023."
+          ],
+          "image": {
+            "src": "images/hmas-ovens-fremantle-november-2022-01.jpg",
+            "alt": "A black submarine on a slipway",
+            "caption": "HMAS Ovens on display at Fremantle.",
+            "credit": "Photograph: Calistemon, 21 November 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMAS_Ovens,_Fremantle,_November_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Museum: HMAS Ovens",
+              "url": "https://visit.museum.wa.gov.au/maritime/hmas-ovens"
+            }
+          ],
+          "mapsQuery": "HMAS Ovens, Western Australian Maritime Museum, Victoria Quay, Fremantle WA"
+        },
+        {
+          "id": "blessing",
+          "sort": "1948-09-08",
+          "dateLabel": "8 September 1948",
+          "title": "The Blessing of the Fleet",
+          "place": "Fishing Boat Harbour, Fremantle",
+          "hook": "Fishermen from Molfetta, on Italy's Adriatic coast, settled in Fremantle and fished from its harbour. In their hometown they carried a statue of the Madonna dei Martiri, Our Lady of the Martyrs, to the sea to bless the boats.",
+          "more": [
+            "The first blessing in Fremantle was held on 8 September 1948, and the procession has taken place every year since. Francesco Raimondi called for the blessing. St Patrick's Basilica dates its beginnings to a small Mass and dance in 1944, and says the 1948 procession used an icon because the statue had not yet been acquired.",
+            "The Madonna dei Martiri statue, made by Con Samson of Subiaco, was first carried in 1950. A second statue, the Madonna di Capo d'Orlando, was a gift from Sicily in 1952 and joined the procession in 1954.",
+            "The fishing families who made To the Fishermen also made this tradition: a procession instead of a monument, renewed each year by walking it."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "St Patrick's Basilica, Fremantle: Blessing of the Fleet",
+              "url": "https://fremantlestpatricks.org.au/blessing-of-the-fleet/"
+            },
+            {
+              "label": "Visit Fremantle: Blessing of the Fleet",
+              "url": "https://www.visitfremantle.com.au/article/blessing-fleet-fremantle-maritime-tradition"
+            }
+          ],
+          "noMap": true
+        },
+        {
+          "id": "vlamingh-plate",
+          "sort": "1950-01-01",
+          "dateLabel": "1950",
+          "title": "The Vlamingh plate comes home",
+          "place": "Western Australian Maritime Museum, Fremantle",
+          "hook": "In 1818 Freycinet took Willem de Vlamingh's pewter plate from Cape Inscription to France. It ended up in Paris, was lost for over a century and was rediscovered in 1940. In May 1947 the French Ambassador returned it to Australia, and it came back to Western Australia in 1950.",
+          "more": [
+            "Today it hangs in the Shipwreck Galleries of the WA Maritime Museum in Fremantle, along with two posts from Cape Inscription. France held this famous relic for 129 years.",
+            "In October 2016, four hundred years after the landing, the King and Queen of the Netherlands unveiled Dirk Hartog's plate at the museum, on loan from the Rijksmuseum, displayed next to Vlamingh's."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "WA Museum: the de Vlamingh plate",
+              "url": "https://museum.wa.gov.au/research/collections/maritime-archaeology/maritime-archaeology/de-vlamingh-plate/index.html"
+            }
+          ],
+          "mapsQuery": "Western Australian Shipwrecks Museum, Cliff Street, Fremantle WA"
+        },
+        {
+          "id": "us-submariners",
+          "sort": "1967-09-16",
+          "dateLabel": "16 September 1967",
+          "title": "The US Submariners Memorial",
+          "place": "Monument Hill, Fremantle",
+          "hook": "The United States Navy's submariners are honoured at the US Submariners Memorial at the Fremantle War Memorial on Monument Hill.",
+          "more": [
+            "The City of Fremantle's list dedicates it on 16 September 1967; some sources say 18 September. No maker's name is recorded."
+          ],
+          "image": {
+            "src": "images/united-states-submariners-memorial-at-fremantle-war-memorial.jpg",
+            "alt": "A low stone memorial on a paved terrace with a view over the harbour",
+            "caption": "The United States Submariners Memorial on Monument Hill, Fremantle.",
+            "credit": "Photograph: Calistemon, 3 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_Submariners_Memorial_at_Fremantle_War_Memorial,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            }
+          ],
+          "mapsQuery": "Fremantle War Memorial, Monument Hill, Fremantle WA"
+        },
+        {
+          "id": "periscope",
+          "sort": "1972-10-21",
+          "dateLabel": "21 October 1972",
+          "title": "The Periscope Memorial",
+          "place": "Monument Hill, Fremantle",
+          "hook": "The Submarine Periscope Memorial honours the Allied submarines of the 4th and 8th Flotillas that sailed from Fremantle in the Second World War, and the men who served on them. It was set up by the Royal Navy submariners' association.",
+          "more": [
+            "The City of Fremantle's list dates it to 21 October 1972, Trafalgar Day, and places it at the Fremantle War Memorial on Monument Hill. The submariners still hold a Trafalgar Day service there.",
+            "The periscope is the attack periscope from HMS Tabard."
+          ],
+          "image": {
+            "src": "images/submarine-periscope-memorial-at-fremantle-war-memorial-april.jpg",
+            "alt": "A tall periscope mast on a grassed terrace under a blue sky",
+            "caption": "The Submarine Periscope Memorial at the Fremantle War Memorial.",
+            "credit": "Photograph: Calistemon, 3 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Submarine_Periscope_Memorial_at_Fremantle_War_Memorial,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            }
+          ],
+          "mapsQuery": "Fremantle War Memorial, Monument Hill, Fremantle WA"
+        },
+        {
+          "id": "batavia-hull",
+          "sort": "1981-01-01",
+          "dateLabel": "1972 to 1987",
+          "title": "The Batavia's hull, rebuilt",
+          "place": "WA Shipwrecks Museum, Fremantle",
+          "hook": "From 1972 to 1976 WA Museum divers led by Jeremy Green raised the Batavia's port stern timbers from the Abrolhos reef where she was wrecked in 1629. Each piece was cleaned, soaked to prevent drying and cracking, and recorded.",
+          "more": [
+            "Between 1981 and 1987 the timbers were reassembled on a steel frame. They now fill the Batavia Gallery at the WA Shipwrecks Museum in Fremantle, a gallery built around them.",
+            "The Batavia was carrying a stone gateway when she sank. The original is in the Museum of Geraldton, with a replica at Fremantle."
+          ],
+          "image": {
+            "src": "images/shipwreck-galleries-fremantle-wa.jpg",
+            "alt": "A long dark timber hull rising in a dim gallery beside a stone gateway",
+            "caption": "The stern of the Batavia and the replica gateway, in the Shipwreck Galleries.",
+            "credit": "Photograph: Vunz, 18 November 2014.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shipwreck_Galleries,_Fremantle,_WA.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Museum: Conservation and care of Batavia",
+              "url": "https://visit.museum.wa.gov.au/conservation-and-care-batavia"
+            },
+            {
+              "label": "WA Museum: Batavia expeditions, 1967 to 2018",
+              "url": "https://visit.museum.wa.gov.au/wa-museum-batavia-expeditions-1967-2018"
+            }
+          ],
+          "mapsQuery": "Western Australian Shipwrecks Museum, Cliff Street, Fremantle WA"
+        },
+        {
+          "id": "america-cup",
+          "sort": "1987-02-01",
+          "dateLabel": "1983 to 1987",
+          "title": "The America's Cup, and what it left behind",
+          "place": "Fremantle",
+          "hook": "Australia II's winged keel won the America's Cup at Newport in 1983, and Fremantle spent the next four years getting ready to defend it. Facades were restored, the west end was rejuvenated, and the working harbour became a festival ground.",
+          "more": [
+            "The defence ended in February 1987, four races to none, when Stars and Stripes took the Cup. There is no permanent street mural or sculpture marking the defence in any published record.",
+            "Its legacy is in the built form. Challenger Harbour was built for the twelve-metre syndicates, and the local history centre has it officially opened on 27 January 1986. Fishing Boat Harbour was expanded.",
+            "Australia II is displayed in the WA Maritime Museum on Victoria Quay, in a gallery built for her hundred-foot mast. The museum's records list the win as 26 September 1983 in one place and 28 September in another.",
+            "Kookaburra III, the defender, was sold in 1993 and now races on the French Riviera in green and gold."
+          ],
+          "image": {
+            "src": "images/australia-ii.jpg",
+            "alt": "A white racing yacht hung high in a gallery, seen from below",
+            "caption": "Australia II hanging in the Western Australian Maritime Museum.",
+            "credit": "Photograph: kenhodge13, 30 October 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australia-II.jpg",
+            "licence": "CC BY 2.0"
+          },
+          "links": [
+            {
+              "label": "WA Museum: Australia II, 1983 winner of the America's Cup",
+              "url": "https://museum.wa.gov.au/research/collections/australia-ii/maritime-history-boats-and-watercraft/australia-ii-1983-winner-ame/index.html"
+            },
+            {
+              "label": "WA Museum: Tin Canoe to Australia II Gallery",
+              "url": "https://visit.museum.wa.gov.au/maritime/tin-canoe-australia-ii-gallery"
+            }
+          ],
+          "mapsQuery": "Australia II, Western Australian Maritime Museum, Victoria Quay, Fremantle WA"
+        },
+        {
+          "id": "cell-art",
+          "sort": "1989-06-01",
+          "dateLabel": "1989 to 1991",
+          "title": "The dragon and the butterflies",
+          "place": "Fremantle Prison cells",
+          "hook": "Art continued in the cells until the prison closed in 1991: prisoner murals, Bobby Thornton's blue dragon signed in 1989, and Papillon's butterflies in Cell 5, Division 1.",
+          "more": [
+            "Bobby Thornton, also a tattoo artist, painted a phoenix and a dragon. Staff call the cell work The Phoenix and the Dragon. He painted it, he said, as a way of reclaiming some sense of power as an individual, starting in the corner of his cell, out of view of the peephole.",
+            "The prisoner Papillon took his name from the famous French escapee whose story became a book and film.",
+            "When the prison closed the artwork was preserved, and it is now part of the prison's art tour, alongside Walsh's drawings from over a century earlier."
+          ],
+          "noPhoto": "No photograph is shown here. The pictures held by the owner are not licensed for open use, so it is told in words.",
+          "links": [
+            {
+              "label": "Freotopia: From the Inside, the art of Fremantle Prison",
+              "url": "https://freotopia.org/fhs/fs/8/Menzies.html"
+            },
+            {
+              "label": "Visit Fremantle: Art Behind Bars, the prison art tour",
+              "url": "https://www.visitfremantle.com.au/heritage-festival/heritage-festival-2026-art-behind-bars-prison-art-tour"
+            }
+          ],
+          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA"
+        },
+        {
+          "id": "prison-yard-mural",
+          "sort": "1990-11-01",
+          "dateLabel": "Late 1990",
+          "title": "The 4 Division yard mural",
+          "place": "Fremantle Prison",
+          "hook": "Peter Cameron, an Aboriginal man born in Geraldton in 1960, designed and painted the mural in the 4 Division yard with two other prisoners. It is a tribute to the many Aboriginal cultures represented inside the prison.",
+          "more": [
+            "The published record did not name the two men who painted with him. Fremantle Prison's director later identified them. Three men made the work, but only one name was kept for thirty years.",
+            "In 2023 conservators started a project to restore the prison's art so the yard paintings could survive after decades of sun and weather."
+          ],
+          "noPhoto": "No photograph is shown here. The pictures held by the owner are not licensed for open use, so it is told in words.",
+          "links": [
+            {
+              "label": "Collections WA: print by Peter Cameron",
+              "url": "https://collectionswa.net.au/items/9c9d9d54-a917-42cf-a250-8c7f81987744"
+            },
+            {
+              "label": "Fremantle Prison: the prison collection",
+              "url": "https://fremantleprison.com.au/history-heritage/heritage/prison-collection"
+            }
+          ],
+          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA"
+        }
+      ]
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": [
+        {
+          "id": "baudin-bust",
+          "sort": "2001-07-05",
+          "dateLabel": "5 July 2001",
+          "title": "Baudin's bust at the Maritime Museum",
+          "place": "WA Maritime Museum, Fremantle",
+          "hook": "A bronze bust of Nicolas Baudin was dedicated at the WA Maritime Museum in Fremantle on 5 July 2001, one of the Baudin Expedition memorials funded for the coastal towns he charted.",
+          "more": [
+            "The City of Fremantle's list records it as a bronze bust commissioned by Terra Australis 2001 WA Association and the French government."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            }
+          ],
+          "mapsQuery": "Western Australian Maritime Museum, Victoria Quay, Fremantle WA"
+        },
+        {
+          "id": "southern-crossing",
+          "sort": "2002-04-16",
+          "dateLabel": "16 April 2002",
+          "title": "Southern Crossing",
+          "place": "E Shed, Victoria Quay, Fremantle",
+          "hook": "Tony Jones and Ben Jones's bronze shows a migrant with a suitcase standing before a ship. The ship carries the names of vessels that arrived over one hundred and five years, and a dingo for the Dingo Flour sign that many arrivals saw when they first reached Fremantle.",
+          "more": [
+            "It stands at E Shed, where thousands of migrants first set foot after weeks at sea. It is not the same work as the Monument to Migrants at Ozone Reserve in East Perth, which is a different monument in a different town."
+          ],
+          "image": {
+            "src": "images/southern-crossing-statue-fremantle.jpg",
+            "alt": "A bronze man in a coat carrying a suitcase, seen from behind on a brick path",
+            "caption": "Southern Crossing, at E Shed on Victoria Quay.",
+            "credit": "Photograph: Pascal Subtil, 18 July 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Crossing_statue_Fremantle.jpg",
+            "licence": "CC BY 2.0"
+          },
+          "links": [
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            }
+          ],
+          "mapsQuery": "Southern Crossing statue, E Shed, Victoria Quay, Fremantle WA"
+        },
+        {
+          "id": "fishermen",
+          "sort": "2004-10-29",
+          "dateLabel": "29 October 2004",
+          "title": "To the Fishermen, the jetty that leads nowhere",
+          "place": "Fishing Boat Harbour, Fremantle",
+          "hook": "To the Fishermen stands on the Fishing Boat Harbour pavement: twelve jarrah posts like jetty piles, and steel honour boards naming 608 fishermen who pioneered the industry. Two life-size bronze fishermen haul at either end.",
+          "more": [
+            "Of the names, 373 came from licence records before 1947 and the rest were sponsored by their families, according to the Fremantle Local History Centre. Seventeen of the named men died at sea.",
+            "Three friends from pioneering fishing families, Claude Basile, Ross Merlino and Guido Micalizzi, planned it from 2002. It was dedicated in 2004 and funded by public subscription, the Fishermen's Monument Trust, the Portuguese Government and the city. Portugal's support showed how many Fremantle fishing families came from overseas.",
+            "The City of Fremantle's list credits the sculptors as Greg James and John Tarry. Fremantle sculptor Roberto Balsamo has published his own account claiming the two fishermen as his work, and the claims remain unresolved.",
+            "In 2022 the daughters of Salvador Antunes unveiled a smaller plaque at the harbour for their father and two crewmates, Marian Rybak and Marek Konash, who were lost when their vessel Arga-J was destroyed in a cyclone off Samoa in 1991. The three men had sold their homes to buy the boat. The plaque reads: their thirst for life and adventure lives on within us."
+          ],
+          "image": {
+            "src": "images/fisherman-statue-fremantle.jpg",
+            "alt": "A bronze fisherman leaning over a wooden cray pot on a jetty beside moored boats",
+            "caption": "A bronze fisherman hauling a pot, part of To the Fishermen.",
+            "credit": "Photograph: BPUltimate98, 26 August 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fisherman_Statue_Fremantle.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            },
+            {
+              "label": "WA Public Art Inventory: Fremantle",
+              "url": "https://www.wapublicartinventory.com/fremantle"
+            }
+          ],
+          "mapsQuery": "To the Fishermen memorial, Fishing Boat Harbour, Fremantle WA"
+        },
+        {
+          "id": "welcome-walls",
+          "sort": "2004-12-19",
+          "dateLabel": "19 December 2004",
+          "title": "The Welcome Walls",
+          "place": "WA Maritime Museum, Victoria Quay, Fremantle",
+          "hook": "The Welcome Walls honour migrants who arrived by sea and made their home in Western Australia. Their names are the artwork, and families can stand outside the museum and find them.",
+          "more": [
+            "The City of Fremantle's list dates the walls to 19 December 2004, unveiled as part of the state's 175th anniversary. The walls now run to more than 400 panels with the details of migrants who entered through the port, in steel and later in glass.",
+            "From 2004 to 2010 Western Australians could submit the names of migrant ancestors. The project has closed and there are no plans to extend the walls, but the online database can still be searched.",
+            "Albany has a similar wall beside Princess Royal Harbour, unveiled on 12 December 2010."
+          ],
+          "image": {
+            "src": "images/fremantle-welcome-walls-01.jpg",
+            "alt": "Rows of panels carrying names, beside the museum entrance",
+            "caption": "The Welcome Walls in front of the Western Australian Maritime Museum.",
+            "credit": "Photograph: Sam Wilson, 30 June 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Welcome_Walls_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Museum: Welcome Walls",
+              "url": "https://visit.museum.wa.gov.au/maritime/welcome-walls"
+            },
+            {
+              "label": "WA Museum: Welcome Walls database",
+              "url": "https://museum.wa.gov.au/welcomewalls/"
+            }
+          ],
+          "mapsQuery": "Welcome Walls, Western Australian Maritime Museum, Victoria Quay, Fremantle WA"
+        },
+        {
+          "id": "child-migrants",
+          "sort": "2005-12-10",
+          "dateLabel": "December 2004 to 2006",
+          "title": "The Child Migrant Memorial",
+          "place": "Victoria Quay, Fremantle",
+          "hook": "At Victoria Quay the Child Migrant Memorial, by Smith Sculptors, honours the children sent to institutions like Fairbridge. The bronze boy and girl each carry a small suitcase, for the thousands of children who arrived at Fremantle from Britain and Malta without their parents.",
+          "more": [
+            "The Commonwealth and Western Australian governments funded the memorial together.",
+            "The date of its unveiling is told three ways. Its creators date it to 10 December 2005, the City of Fremantle's records are given as 2006, and the City's current memorial list shows 10 December 2004."
+          ],
+          "image": {
+            "src": "images/child-migrant-statue-fremantle.jpg",
+            "alt": "Two bronze children with suitcases standing together beside a path",
+            "caption": "The Child Migrant Memorial on Victoria Quay.",
+            "credit": "Photograph: Moondyne, 19 August 2012.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Child_Migrant_statue,_Fremantle.JPG",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            }
+          ],
+          "mapsQuery": "Child Migrant Memorial, Victoria Quay, Fremantle WA"
+        },
+        {
+          "id": "roa-numbat",
+          "sort": "2012-01-01",
+          "dateLabel": "2012",
+          "title": "ROA's numbat",
+          "place": "Henderson Street, Fremantle",
+          "hook": "In 2012 the Belgian artist ROA painted a giant numbat on a wall in Fremantle, commissioned by the City. ROA often paints animals that live near his murals, and he chose the numbat, Western Australia's animal emblem, because it is endangered.",
+          "more": [
+            "The City of Fremantle's street art trail dates it to 2012. The WA Public Art Inventory dates it to 2011 and says it was painted in one night. It became a Fremantle favourite.",
+            "The inventory lists the mural as decommissioned: the limestone wall that held it was due to be demolished for a hotel development, and the building has since been removed."
+          ],
+          "image": {
+            "src": "images/freopedia-piccolo-gnangarra-103.jpg",
+            "alt": "A large black and white numbat painted across a curved wall",
+            "caption": "ROA's numbat on Henderson Street, Fremantle, in 2013.",
+            "credit": "Photograph: Gnangarra, 24 October 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freopedia_piccolo_gnangarra_-103.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: the numbat mural",
+              "url": "https://www.wapublicartinventory.com/inventory/roa-numbat"
+            },
+            {
+              "label": "City of Fremantle: Street art trail (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/04/Street-Art-Trail-DL.pdf"
+            }
+          ],
+          "noMap": true
+        },
+        {
+          "id": "vhils-tangney",
+          "sort": "2013-03-30",
+          "dateLabel": "2013",
+          "title": "Dorothy Tangney, carved into a wall",
+          "place": "Norfolk Hotel, Norfolk Street, Fremantle",
+          "hook": "In 2013 the Portuguese artist Vhils carved Dame Dorothy Tangney's face into the wall of the Norfolk Hotel. Instead of adding to the wall, he made her portrait by chipping and drilling away plaster and brick.",
+          "more": [
+            "Tangney grew up in Fremantle. She had been a Perth teacher before becoming the first woman elected to the Australian Senate, in 1943."
+          ],
+          "image": {
+            "src": "images/norfolk-hotel-artwork-in-fremantle.jpg",
+            "alt": "A face carved into brick and plaster beside a window",
+            "caption": "Vhils's portrait of Dorothy Tangney, carved into the Norfolk Hotel wall.",
+            "credit": "Photograph: mel, 30 March 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norfolk_Hotel_Artwork_in_Fremantle.jpg",
+            "licence": "CC BY-SA 2.0"
+          },
+          "links": [
+            {
+              "label": "Visit Fremantle: Fremantle street art trail",
+              "url": "https://www.visitfremantle.com.au/article/fremantle-street-art-trail"
+            }
+          ],
+          "mapsQuery": "Dame Dorothy Tangney mural by Vhils, Norfolk Street, Fremantle WA"
+        },
+        {
+          "id": "rainbow",
+          "sort": "2016-08-01",
+          "dateLabel": "August 2016",
+          "title": "The Containbow",
+          "place": "Beach Reserve, beside Canning Highway, Fremantle",
+          "hook": "Marcus Canning's Rainbow is built from nine recycled sea containers arched into a rainbow, a welcome made from the boxes the harbour moves. Locals quickly started calling it the Containbow.",
+          "more": [
+            "It is nine metres high, 19 metres long and weighs 66 tonnes. It was installed in 2016 at the Beach Reserve overlooking the port, and welcomes visitors whether they arrive by train, car or boat.",
+            "It stands near the road and rail bridges beside the Swan River and the container port that inspired it."
+          ],
+          "image": {
+            "src": "images/rainbow-sculpture-01.jpg",
+            "alt": "Nine coloured containers arched together like a rainbow against the sky",
+            "caption": "Marcus Canning's Rainbow, the Containbow, at Fremantle.",
+            "credit": "Photograph: Sam Wilson.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_sculpture_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Rainbow (the Containbow)",
+              "url": "https://www.wapublicartinventory.com/inventory/rainbow-containbow-frebow"
+            },
+            {
+              "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
+            }
+          ],
+          "mapsQuery": "Rainbow container sculpture, Canning Highway, Fremantle WA"
+        },
+        {
+          "id": "varini",
+          "sort": "2017-06-01",
+          "dateLabel": "2017 to 2018",
+          "title": "Felice Varini's yellow arcs",
+          "place": "High Street, Fremantle",
+          "hook": "In 2017 Felice Varini's Arcs d'Ellipses spread yellow ellipses across the buildings of High Street, the centrepiece of the first High Tide Fremantle Biennale.",
+          "more": [
+            "It was meant to stay for a few months. It proved so popular that it stayed until 2018.",
+            "The yellow was painted foil, and it stuck to the paintwork. The City budgeted $15,000 to remove it, but initial quotes came back above $150,000. The City later approved $211,000 to remove it and restore 23 heritage facades, and a former mayor who owned one of the buildings took the City to court over the damage. In 2021 the City said the installation cost $143,000 and the removal and restoration about $169,000.",
+            "The work was removed in 2018."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "PerthNow, August 2018: removal costs blow out tenfold",
+              "url": "https://www.perthnow.com.au/wa/perth/south/fremantle/fremantle-artwork-removal-costs-blow-out-tenfold-ng-b88931008z"
+            },
+            {
+              "label": "The West Australian, January 2019: the legal battle",
+              "url": "https://thewest.com.au/news/fremantle/fremantles-arc-dellipses-yellow-art-removal-descends-into-legal-battle-with-high-street-owner-ng-b881079799z"
+            },
+            {
+              "label": "City of Fremantle council agenda, September 2021 (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/04/Agenda-Ordinary-Meeting-of-Council-22-September-2021.pdf"
+            }
+          ],
+          "noMap": true
+        },
+        {
+          "id": "escape-artist",
+          "sort": "2020-01-29",
+          "dateLabel": "2020",
+          "title": "Escape Artist",
+          "place": "Hougoumont Hotel, Bannister Street, Fremantle",
+          "hook": "Fintan Magee's mural shows a man floating with six geese, one for each of the six Irish Fenian prisoners who escaped from Fremantle Prison in 1876 and were rowed out to the whaling ship Catalpa.",
+          "more": [
+            "The Irish called men who fled their country wild geese, and the Fenian prisoners on the convict ship Hougoumont published their own newspaper, The Wild Goose. The mural covers a wall of the Hougoumont Hotel, and the hotel foyer shows the crimes and sentences of some of the ship's convicts."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "WA Museum: Hougoumont",
+              "url": "https://visit.museum.wa.gov.au/hougoumont"
+            },
+            {
+              "label": "Visit Fremantle: Fremantle street art trail",
+              "url": "https://www.visitfremantle.com.au/article/fremantle-street-art-trail"
+            }
+          ],
+          "mapsQuery": "Escape Artist mural, Hougoumont Hotel, Bannister Street, Fremantle WA"
+        },
+        {
+          "id": "wadjemup-museum",
+          "sort": "2020-12-22",
+          "dateLabel": "22 December 2020",
+          "title": "The Wadjemup Museum",
+          "place": "Wadjemup (Rottnest Island)",
+          "hook": "The Wadjemup Museum was officially opened on 22 December 2020. Its Truth Telling Space tells the story of the prison through its buildings.",
+          "more": [
+            "The old millstone, restored and made from 1857, is displayed as evidence, not decoration: Aboriginal men and boys imprisoned on the island used it to grind wheat into flour."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "Rottnest Island Authority: New Wadjemup Museum opens",
+              "url": "https://www.ria.wa.gov.au/news-and-media/new-wadjemup-museum-opens"
+            },
+            {
+              "label": "Rottnest Island: Wadjemup Museum",
+              "url": "https://www.rottnestisland.com/see-do/culture-history/wadjemup-museum"
+            }
+          ],
+          "mapsQuery": "Wadjemup Museum, Rottnest Island WA"
+        },
+        {
+          "id": "sam-kerr",
+          "sort": "2021-05-05",
+          "dateLabel": "May 2021",
+          "title": "Sam Kerr on the wall",
+          "place": "Norfolk Street, Fremantle",
+          "hook": "In 2021 the artist Fieldey painted Sam Kerr, captain of the Matildas, on a wall in her hometown. It was painted in three days for the Optus Sport documentary Football Belongs, when Kerr was starring for Chelsea in England.",
+          "more": [
+            "Fieldey describes it as seven metres high, and her press page gives 8.6 metres. She wanted to show Kerr as strong, not decorative."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "Fieldey: Sam Kerr mural",
+              "url": "https://www.fieldey.com/news-1/464j38y0gt2p20ws1pb9g8g591smlc"
+            },
+            {
+              "label": "City of Fremantle: Murals in Walyalup",
+              "url": "https://www.fremantle.wa.gov.au/arts-and-culture/arts-in-fremantle/art-collection-and-public-art/murals-in-walyalup/"
+            }
+          ],
+          "mapsQuery": "Sam Kerr mural, 18 Norfolk Street, Fremantle WA"
+        },
+        {
+          "id": "bullhead",
+          "sort": "2021-08-06",
+          "dateLabel": "6 August 2021",
+          "title": "The USS Bullhead memorial",
+          "place": "Fremantle",
+          "hook": "The memorial to USS Bullhead, the last American submarine lost in the war, was unveiled on 6 August 2021. She left Fremantle in July 1945 and was sunk in the Java Sea on 6 August 1945, the same day the atomic bomb was dropped on Hiroshima, with all 84 men aboard lost.",
+          "more": [
+            "Tim Baldock, a local author who wrote Fortress Fremantle: Its Lost Sub, created the memorial. He designed it, Peter O'Donoghue helped with the wording, and the Baldock family funded it themselves."
+          ],
+          "image": {
+            "src": "images/uss-bullhead-memorial-fremantle-november-2022-03.jpg",
+            "alt": "A bronze plaque with a list of names set in a stone base",
+            "caption": "The plaque of the USS Bullhead memorial, Fremantle.",
+            "credit": "Photograph: Calistemon, 21 November 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:USS_Bullhead_memorial,_Fremantle,_November_2022_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Fremantle Shipping News: Fremantle's memorial to USS Bullhead",
+              "url": "https://fremantleshippingnews.com.au/2021/10/10/places-i-love-fremantles-memorial-to-uss-bullhead/"
+            }
+          ],
+          "mapsQuery": "USS Bullhead memorial, Fremantle WA"
+        },
+        {
+          "id": "aero-batavia",
+          "sort": "2026-04-12",
+          "dateLabel": "April 2026",
+          "title": "A Story of the Batavia",
+          "place": "The Piazza, Fremantle",
+          "hook": "French artist AERO painted A Story of the Batavia at the Piazza in April 2026. The mural uses Delft-china blues, the colours of Dutch pottery, and its detailed montage shows the Batavia's wreck on the Abrolhos Islands in 1629.",
+          "more": [
+            "The Batavia story is usually told through artefacts recovered from the sea. The Western Australian Shipwrecks Museum, with its galleries built around the ship's timbers, is a few streets away."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "Piazza Fremantle: A Story of the Batavia by AERO",
+              "url": "https://piazzafremantle.com/browse-our-art/aero/"
+            }
+          ],
+          "mapsQuery": "Piazza Fremantle, Paddy Troy Mall, Fremantle WA"
+        },
+        {
+          "id": "fremantle-street-art-trail",
+          "sort": "2026-06-01",
+          "dateLabel": "Walk it today",
+          "title": "The Fremantle Street Art Trail",
+          "place": "Fremantle West End and the Piazza",
+          "hook": "The City of Fremantle publishes a street art trail map of the town's best-loved murals, from Fintan Magee's Escape Artist and the Vhils portrait of Dorothy Tangney to Fieldey's Sam Kerr and the walls of the Piazza.",
+          "more": [
+            "The City says its map includes only a sample of what can be found, and a printed copy is available from the Visitor Centre at 155 High Street. The City's public art trail map shows sculptures and other works as well as murals."
+          ],
+          "image": {
+            "src": "images/fremantle-street-art.jpg",
+            "alt": "Layers of painted lettering and figures on a brick wall",
+            "caption": "Street art in a Fremantle lane.",
+            "credit": "Photograph: Gruyere, 30 December 2012.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_street_art.JPG",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "City of Fremantle: Murals in Walyalup",
+              "url": "https://www.fremantle.wa.gov.au/arts-and-culture/arts-in-fremantle/art-collection-and-public-art/murals-in-walyalup/"
+            },
+            {
+              "label": "City of Fremantle: Street Art Trail (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/04/Street-Art-Trail-DL.pdf"
+            },
+            {
+              "label": "City of Fremantle: Public Art Trail map (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2026/08/CoF-ED-Art-Trail-A3-Map-Flyer-DIGITAL-260813.pdf"
+            },
+            {
+              "label": "Visit Fremantle: Fremantle street art trail",
+              "url": "https://www.visitfremantle.com.au/article/fremantle-street-art-trail"
+            }
+          ],
+          "mapsQuery": "Fremantle Visitor Centre, 155 High Street, Fremantle WA"
+        },
+        {
+          "id": "fremantle-shoreline-trail",
+          "sort": "2026-06-02",
+          "dateLabel": "Walk it today",
+          "title": "Joan Campbell's old shoreline path",
+          "place": "West End, Fremantle",
+          "hook": "A brick path through the streets, pathways and parks of the West End follows the line of Fremantle's original shoreline, before the land was reclaimed. Look for bricks imprinted with blue images of marine life.",
+          "more": [
+            "The City of Fremantle's art trail lists it as Joan Campbell's 1833 Shoreline, 1988, with bollards at the railway station, at Cliff and Croke Streets, and at Marine Terrace and Essex Street outside the Esplanade Hotel. It is also called the Old Shorline Heritage Trail."
+          ],
+          "image": {
+            "src": "images/old-shorline-heritage-trail-fremantle-01.jpg",
+            "alt": "Brick paving with a patterned marker set in it",
+            "caption": "A brick of the old shoreline path set in a Fremantle footpath.",
+            "credit": "Photograph: Sam Wilson.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Shorline_Heritage_Trail,_Fremantle_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "City of Fremantle: Public Art Trail map (PDF)",
+              "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2026/08/CoF-ED-Art-Trail-A3-Map-Flyer-DIGITAL-260813.pdf"
+            }
+          ],
+          "mapsQuery": "Fremantle Railway Station, Phillimore Street, Fremantle WA"
+        },
+        {
+          "id": "fremantle-trails",
+          "sort": "2026-06-03",
+          "dateLabel": "Walk it today",
+          "title": "Fremantle's heritage and harbour trails",
+          "place": "Fremantle",
+          "hook": "The City of Fremantle has a set of themed trails, including a Convict trail, a C. Y. O'Connor trail, a Discovery trail, a Fishing Boat Harbour trail, a Waterfront trail and the Writers Walk, whose totems stand along High Street.",
+          "more": [
+            "In April 2022 the state Department of Transport created three walking trails around the Fishing Boat Harbour: Boardwalks and Brewery Loop, Capo d'Orlando Marine Trail and the Challenger Cray Trail.",
+            "The America's Cup Walk is a trail of plaques around the harbour marking where the 1987 competitors were based."
+          ],
+          "image": {
+            "src": "images/fremantle-writers-walk-02.jpg",
+            "alt": "A round bronze marker set in a paved footpath",
+            "caption": "A Writers Walk marker set in the pavement of High Street.",
+            "credit": "Photograph: Sam Wilson, 10 July 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Writers_Walk_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Visit Fremantle: Discovery Trail (PDF)",
+              "url": "https://visitfremantle.com.au/sites/default/files/2021-10/Discovery_Trail_.pdf"
+            },
+            {
+              "label": "Department of Transport: Fishing Boat Harbour walking trails (PDF)",
+              "url": "https://transport.wa.gov.au/getmedia/28f51f43-2b45-42eb-9123-a4e176de709d/mac_m_fremantle_boat_harbour_walking_map.pdf"
+            }
+          ],
+          "mapsQuery": "Fremantle Writers Walk, High Street, Fremantle WA"
+        }
+      ]
+    }
+  ]
+}

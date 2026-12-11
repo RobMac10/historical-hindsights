@@ -780,3 +780,31 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: JarrahTree, 18 April 2023.
 - Licence: CC BY 2.5 au
 - Source: https://commons.wikimedia.org/wiki/File:Northam_Silo_Art_,_Northam,_Western_Australia,_coloured_eastern_side.jpg
+
+## Albany and the Great Southern: King George Sound, Albany.
+
+- File: `images/king-george-sound-panoramic-04.jpg`
+- Credit: Photograph: Hughesdarren.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:King_George_Sound_Panoramic_04.jpg
+
+## Albany and the Great Southern: Albany Town Hall on York Street. The 1927 tablet is on the front of the building and is too small to see in this photograph.
+
+- File: `images/albany-town-hall-2019-01.jpg`
+- Credit: Photograph: Bahnfrend, 1 February 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Albany_Town_Hall,_2019_(01).jpg
+
+## Albany and the Great Southern: The National Anzac Centre on Mount Adelaide, Albany.
+
+- File: `images/national-anzac-centre-albany-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 23 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:National_Anzac_Centre,_Albany,_April_2022_01.jpg
+
+## Albany and the Great Southern: The painted Lucinda tanks and the pink tractor, Gnowangerup.
+
+- File: `images/lucinda-tanks-on-horsepower-highway-april-2022-03.jpg`
+- Credit: Photograph: Calistemon, 20 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Lucinda_Tanks_on_Horsepower_Highway,_April_2022_03.jpg

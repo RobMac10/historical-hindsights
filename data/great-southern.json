@@ -55,6 +55,79 @@
             "licence": "CC BY-SA 4.0"
           },
           "links": []
+        },
+        {
+          "id": "ravensthorpe",
+          "sort": "-998",
+          "dateLabel": "Deep Time",
+          "title": "Six stages of a banksia, Ravensthorpe",
+          "place": "Ravensthorpe",
+          "hook": "In 2016 Amok Island painted the six stages of Banksia baxteri across three grain silos, twenty-five metres high: bud, bloom, seedpod, the pod drying and opening, with the honey possum and the honeyeater that pollinate it worked into the design.",
+          "more": [
+            "The banksia grows only between Esperance and Albany, in country that holds a fifth of the state's plant species.",
+            "The farming town behind the silos has a history of gold and nickel, and the silos say nothing about either. They chose the flower, and the flower's year is older than any mine.",
+            "In 2018 the artwork appeared on an Australian stamp."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail: Ravensthorpe",
+              "url": "https://www.publicsilotrail.com/ravensthorpe/"
+            }
+          ]
+        },
+        {
+          "id": "kodja-mural",
+          "sort": "-997",
+          "dateLabel": "Deep Time",
+          "title": "The mural inside Kodja Place",
+          "place": "Kodja Place, Kojonup",
+          "hook": "Craig McVee, a director of the Kojonup Aboriginal Corporation, painted the centre's mural, so the artist is also a custodian of the place.",
+          "more": [
+            "The mural is inside the same building as the double kodj of dolerite, the stone axe at the heart of the centre."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "Kodja Place",
+              "url": "https://www.kodjaplace.com.au/"
+            }
+          ]
+        },
+        {
+          "id": "tiles",
+          "sort": "-996",
+          "dateLabel": "Deep Time, made 2019",
+          "title": "Donna Williams's Community Tiles",
+          "place": "Alison Hartman Gardens, Albany",
+          "hook": "Fired tiles by Donna Williams, made in 2019, are set into the bench seats of the circular garden where Mokare's statue now stands.",
+          "more": [
+            "They are part of the same precinct as Kiya Watt's six-seasons paving, beside the public library on York Street."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": []
+        },
+        {
+          "id": "dog-rock-panel",
+          "sort": "-995",
+          "dateLabel": "Deep Time, made 2019",
+          "title": "The Dog Rock and Heart of the Emu panel",
+          "place": "York Street library precinct, Albany",
+          "hook": "Michael Cummings made this panel of Dog Rock and the Heart of the Emu in 2019, one of the works the trail record names at the library precinct.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": []
+        },
+        {
+          "id": "bush-garden",
+          "sort": "-994",
+          "dateLabel": "Deep Time, made 2019",
+          "title": "Shandelle Cummings's Bush Garden",
+          "place": "York Street library precinct, Albany",
+          "hook": "Shandelle Cummings's Bush Garden, made in 2019, is the fourth work the trail record names at the library precinct, beside the paving, the tiles and the panel.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": []
         }
       ]
     },
@@ -111,9 +184,29 @@
           "place": "Waychinicup",
           "hook": "Before any flag went up at the Sound, sealing gangs worked these islands. The only building left from that time is a stone oven at Waychinicup, now on the State Register.",
           "more": [
-            "There is no statue, mural or memorial for the sealers' story or the people they harmed. All that remains is one stone oven."
+            "There is no statue, mural or memorial for the sealers' story or the people they harmed. All that remains is one stone oven.",
+            "Lockyer's reports, and the Albany histories based on them, record what else the gangs did: sealers killed Aboriginal men, took women to their island camps and left men who resisted stranded on offshore islands. In October 1826 French officers anchored off Breaksea Island saw sealers with Aboriginal women and a small girl in their boat."
           ],
           "noPhoto": "No open-licensed photograph of the Sealers' Oven could be found. The silence is part of this story.",
+          "links": [
+            {
+              "label": "Wikipedia: Sealers' Oven",
+              "url": "https://en.wikipedia.org/wiki/Sealers%27_Oven"
+            }
+          ]
+        },
+        {
+          "id": "first-portraits",
+          "sort": "1826-10-01",
+          "dateLabel": "October 1826",
+          "title": "The first portraits, kept far away",
+          "place": "Albany, and the Australian National Maritime Museum, Sydney",
+          "hook": "Dumont d'Urville stayed eighteen days in the Sound in October 1826. His artist, Louis Auguste de Sainson, drew the local Aboriginal people who visited the ship, including Mokare, his father and his youngest brother.",
+          "more": [
+            "The drawings were published as lithographs in the voyage account and are now held by the Australian National Maritime Museum in Sydney. They are the earliest known portraits of Aboriginal people from the south-west. One lithograph, Nouvelle Hollande (Port du Roi Georges), names Mokare among those shown.",
+            "In Albany there is no plaque or memorial to d'Urville, the Astrolabe or de Sainson. No picture is shown here, out of respect for the people drawn."
+          ],
+          "noPhoto": "The portraits show people who have passed away, so no picture is shown here, out of respect.",
           "links": []
         },
         {
@@ -134,6 +227,21 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_of_the_Brig_Amity,_Albany,_2022_12.jpg",
             "licence": "CC BY-SA 4.0"
           },
+          "links": []
+        },
+        {
+          "id": "sealers-rescue",
+          "sort": "1827-01-13",
+          "dateLabel": "13 January 1827",
+          "title": "The islands with no marker",
+          "place": "Michaelmas and Eclipse Islands, King George Sound",
+          "hook": "Within weeks of landing, the garrison learned what the sealing gangs had done. Four Aboriginal men had been taken and left on Michaelmas Island, and Captain Joseph Wakefield went and brought them back.",
+          "more": [
+            "On 13 January 1827, according to historian Sarah Drummond's reading of Lockyer's report, a garrison boat brought a woman and a small girl, Fanny, back from Eclipse Island and arrested the sealer Samuel Bailey, who had been holding them. The local Aboriginal people gathered at the camp on shore to wait for the boat, and Albany's histories note that they held a corroboree in Lockyer's honour.",
+            "The French had drawn Fanny's portrait the previous October, in her mother's country. Records from both empires document her captivity and rescue. No memorial remembers her.",
+            "The islands have no marker for any of this: not for the men left behind, not for the women taken, not for the rescues."
+          ],
+          "noPhoto": "There is no marker on either island, so there is nothing to photograph.",
           "links": []
         },
         {
@@ -177,15 +285,16 @@
           "place": "King George Sound",
           "hook": "About 28,500 Australian and New Zealand troops sailed from the Sound. For many, Albany's two hills were the last sight of home.",
           "more": [
-            "The National Anzac Centre opened on Mount Adelaide on 1 November 2014. In 2018 the Avenue of Honour glowed with sixteen thousand small lights for the centenary of the Armistice."
+            "The National Anzac Centre opened on Mount Adelaide on 1 November 2014. In 2018 the Avenue of Honour glowed with sixteen thousand small lights for the centenary of the Armistice.",
+            "The road up Mount Clarence is now the Avenue of Honour, with a tree for each lost soldier."
           ],
           "image": {
-            "src": "images/national-anzac-centre-2018-01.jpg",
-            "alt": "A modern building on a hillside above a wide blue sound",
-            "caption": "The National Anzac Centre above King George Sound, opened in 2014.",
-            "credit": "Photograph: Bahnfrend, 6 March 2018.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Anzac_Centre,_2018_(01).jpg",
-            "licence": "CC BY-SA 4.0"
+            "src": "images/king-george-sound-panoramic-04.jpg",
+            "alt": "A wide bay of blue water with hills and a beach",
+            "caption": "King George Sound, Albany.",
+            "credit": "Photograph: Hughesdarren.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_George_Sound_Panoramic_04.jpg",
+            "licence": "Public domain"
           },
           "links": []
         },
@@ -206,6 +315,31 @@
             "licence": "CC BY-SA 3.0"
           },
           "links": []
+        },
+        {
+          "id": "town-hall-tablet",
+          "sort": "1927-01-21",
+          "dateLabel": "21 January 1927",
+          "title": "The marble tablet on Albany Town Hall",
+          "place": "Albany Town Hall, York Street",
+          "hook": "For the centenary, Albany citizens fixed a marble tablet to the front of the Town Hall, recording Lockyer's hoisting of the flag at Residency Point on 21 January 1827.",
+          "more": [
+            "It is the first of three memories of the landing the town has made: marble in 1927, granite in 1936 and a ship in 1976."
+          ],
+          "image": {
+            "src": "images/albany-town-hall-2019-01.jpg",
+            "alt": "The stone Albany Town Hall with its clock tower on a sunny day",
+            "caption": "Albany Town Hall on York Street. The 1927 tablet is on the front of the building and is too small to see in this photograph.",
+            "credit": "Photograph: Bahnfrend, 1 February 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany_Town_Hall,_2019_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Trove: Albany's centenary, 29 January 1927",
+              "url": "https://trove.nla.gov.au/newspaper/article/165626534"
+            }
+          ]
         },
         {
           "id": "dawn",
@@ -264,6 +398,379 @@
             "licence": "CC BY-SA 4.0"
           },
           "links": []
+        },
+        {
+          "id": "uredale-trail",
+          "sort": "1988-01-01",
+          "dateLabel": "1988",
+          "title": "The Point Possession Heritage Trail",
+          "place": "Whalers Cove to Point Possession, Albany",
+          "hook": "The walk out to Vancouver's Cairn is part of the Point Possession Heritage Trail, now also called the Uredale Point Heritage Trail. It was built in 1988 as one of the heritage trails made to mark Australia's Bicentennial.",
+          "more": [
+            "It is a loop of about five kilometres from the Whalers Cove car park on Quaranup Road, with beach walking and steps up granite to the cairn. The 1972 cairn and its 1991 Vancouver bicentenary plaque are on the route.",
+            "Check the tide and take care on wet granite."
+          ],
+          "noPhoto": "A trail is a route to walk or drive, so there is no single photograph for it. Use the guide linked below.",
+          "links": [
+            {
+              "label": "Trails WA: Uredale Point Heritage Trail",
+              "url": "https://trailswa.com.au/trails/trail/uredale-point-heritage-trail"
+            },
+            {
+              "label": "City of Albany: Point Possession Heritage Trail guide",
+              "url": "https://www.amazingalbany.com.au/documents/2312/10-great-walks-6-point-possession-heritage-trail"
+            }
+          ]
+        },
+        {
+          "id": "nac",
+          "sort": "2014-11-01",
+          "dateLabel": "1 November 2014",
+          "title": "The National Anzac Centre",
+          "place": "Mount Adelaide, Albany",
+          "hook": "The National Anzac Centre opened on Mount Adelaide on 1 November 2014, a hundred years to the day after the first convoy sailed, overlooking the Sound where the ships gathered.",
+          "more": [
+            "It was the first of several events between 2014 and 2018 that marked the centenary of the first convoy."
+          ],
+          "image": {
+            "src": "images/national-anzac-centre-albany-april-2022-01.jpg",
+            "alt": "A low dark and pale concrete museum building on a hill with flags flying",
+            "caption": "The National Anzac Centre on Mount Adelaide, Albany.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Anzac_Centre,_Albany,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "laneways",
+          "sort": "2016-01-01",
+          "dateLabel": "2016",
+          "title": "The York Street laneways, PUBLIC 2016",
+          "place": "York Street laneways, Albany",
+          "hook": "At the 2016 Great Southern festival, FORM's PUBLIC brought art to Albany's laneways: Stormie Mills, Andrew Fraser (Returning Home), Darren Hutchens (Sleeping Giant), Gonzalo Borondo (Fearless) and the Portuguese stencil artist Add Fuel.",
+          "more": [
+            "Most of these laneway works reflect the spirit of the place rather than depict specific events. This book uses them as a modern lens on the working port and garrison town as the bicentenary approached."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail: Albany",
+              "url": "https://www.publicsilotrail.com/albany/"
+            },
+            {
+              "label": "ABC News: Albany urban art project, 2016",
+              "url": "https://www.abc.net.au/news/2016-04-17/albany-urban-art-project-adds-colour-to-city-streets/7333096"
+            }
+          ]
+        },
+        {
+          "id": "marwick",
+          "sort": "2016-01-02",
+          "dateLabel": "2016",
+          "title": "From Cheynes to Mutton Bird",
+          "place": "Stirling Terrace, Albany",
+          "hook": "Chad Marwick's mural captures the whaling story from the station to the island. Its title, From Cheynes to Mutton Bird, names the two ends of it.",
+          "more": [
+            "It was made for PUBLIC in 2016, the same festival that filled the laneways with art, and it carries the story of the last whale of 1978 onto a wall."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "City of Albany: Public Art Trail map (PDF)",
+              "url": "https://artsandculture.albany.wa.gov.au/Profiles/arts/Assets/ClientData/A4_Public_Art_Trail_Map.pdf"
+            },
+            {
+              "label": "WA Public Art Inventory: From Cheynes to Mutton Bird",
+              "url": "https://www.wapublicartinventory.com/inventory/art-inventory-chad-marwick-mutton-bird"
+            }
+          ]
+        },
+        {
+          "id": "lions-park-flags",
+          "sort": "2016-03-18",
+          "dateLabel": "18 March 2016",
+          "title": "Twenty flags in Lions Park",
+          "place": "Lions Park, Katanning",
+          "hook": "Twenty flagpoles were unfurled in Katanning's Lions Park on 18 March 2016, to show the many nationalities who live in town. More than forty are counted.",
+          "more": [
+            "The Australian flag and the Aboriginal flag fly permanently. The others are rotated several times a year, and families can sponsor the flag of their own country.",
+            "Malay, Afghan and Chinese families are among the oldest in the district, and a Harmony Festival is held every year."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "Shire of Katanning: Fly Your Flag",
+              "url": "https://www.katanning.wa.gov.au/services/rate-payers-residents/fly-your-flag-project.aspx"
+            }
+          ]
+        },
+        {
+          "id": "silo-trail",
+          "sort": "2016-08-01",
+          "dateLabel": "2016 to 2018",
+          "title": "The PUBLIC Silo Trail's Great Southern stops",
+          "place": "Ravensthorpe, Katanning and Albany",
+          "hook": "FORM's PUBLIC Silo Trail, made with the CBH Group, turns working grain silos across regional Western Australia into a self-drive trail of murals. In the Great Southern it stops at Ravensthorpe in 2016, Katanning in 2017 and the Albany port silos in 2018.",
+          "more": [
+            "Ravensthorpe has the six stages of a banksia on three silos. Katanning had no silos, so it painted five walls and seven transformer boxes. Albany has the seadragon over the port.",
+            "In 2021 Gnowangerup answered the silo trail with tractors: the Horsepower Highway."
+          ],
+          "noPhoto": "A trail is a route to walk or drive, so there is no single photograph for it. Use the guide linked below.",
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail",
+              "url": "https://www.publicsilotrail.com/"
+            },
+            {
+              "label": "PUBLIC Silo Trail: Ravensthorpe",
+              "url": "https://www.publicsilotrail.com/ravensthorpe/"
+            },
+            {
+              "label": "PUBLIC Silo Trail: Katanning",
+              "url": "https://www.publicsilotrail.com/katanning/the-artists/"
+            },
+            {
+              "label": "PUBLIC Silo Trail: Albany",
+              "url": "https://www.publicsilotrail.com/albany/"
+            }
+          ]
+        },
+        {
+          "id": "katanning-2017",
+          "sort": "2017-11-02",
+          "dateLabel": "November 2017",
+          "title": "Katanning paints without silos",
+          "place": "Katanning",
+          "hook": "When the silo trail reached Katanning in November 2017, the town had no silos to paint. In seven days it got five murals and seven painted transformer boxes, by Brenton See, Chris Nixon, Darren Hutchens, Mel McVee and Dipesh Prasad.",
+          "more": [
+            "Tunisian calligrapher Karim Jabbari held workshops in Arabic light script with local students, building a link with the town's Muslim community. Many of those families came from the Cocos and Christmas Islands in the 1970s to work at the halal abattoir.",
+            "His mural on the old Shire building hides the message 'Katanning, the heart of the Great Southern' inside a matrix of Arabic letters."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "Shire of Katanning: PUBLIC in Katanning",
+              "url": "https://www.katanning.wa.gov.au/explore/things-to-see-and-do/public-in-katanning.aspx"
+            },
+            {
+              "label": "PUBLIC Silo Trail: the Katanning artists",
+              "url": "https://www.publicsilotrail.com/katanning/the-artists/"
+            }
+          ]
+        },
+        {
+          "id": "katanning-art-trail",
+          "sort": "2017-11-07",
+          "dateLabel": "November 2017",
+          "title": "The Katanning Art Trail",
+          "place": "Katanning",
+          "hook": "Seven days, five murals and seven transformer boxes later, the November 2017 work became a walking and driving art trail of twenty-one stops around Katanning.",
+          "more": [
+            "The trail guide lists the PUBLIC murals and boxes, then local art by Margaret Innes, David Papenfus and others, then other art around town, including the Aquatic Centre, a laneway coffee shop and a painted water tank."
+          ],
+          "noPhoto": "A trail is a route to walk or drive, so there is no single photograph for it. Use the guide linked below.",
+          "links": [
+            {
+              "label": "Shire of Katanning: art trail guide",
+              "url": "https://www.katanning.wa.gov.au/documents/10954/visit-katanning-art-trail-brochure"
+            },
+            {
+              "label": "Shire of Katanning: PUBLIC in Katanning",
+              "url": "https://www.katanning.wa.gov.au/explore/things-to-see-and-do/public-in-katanning.aspx"
+            }
+          ]
+        },
+        {
+          "id": "field-of-light",
+          "sort": "2018-10-05",
+          "dateLabel": "October 2018 to April 2019",
+          "title": "Field of Light on the Avenue of Honour",
+          "place": "Mount Clarence, Albany",
+          "hook": "From October 2018 to Anzac Day 2019, Bruce Munro's Field of Light lit the Avenue of Honour with 16,000 glass spheres on thin stems, glowing in the colours of the wattle and the kowhai, the national flowers of Australia and New Zealand.",
+          "more": [
+            "It honoured the 41,000 troops who sailed from Albany for the Great War. The road up Mount Clarence is the Avenue of Honour, with a tree for each lost soldier.",
+            "More than 186,000 people visited before it closed in April 2019."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "FORM: Field of Light, Avenue of Honour",
+              "url": "https://form.net.au/work/field-of-light"
+            }
+          ]
+        },
+        {
+          "id": "esperance-welcome",
+          "sort": "2019-01-01",
+          "dateLabel": "2019",
+          "title": "Welcome to Country, Esperance",
+          "place": "The Esplanade, Esperance",
+          "hook": "The six Aboriginal families who are the Traditional Owners, working through their native title corporation, agreed that the town's Welcome to Country mural should be a portrait of the late Mr Tom Bullen, a respected Elder and the lead applicant on the local claim.",
+          "more": [
+            "Matt Adnate painted the portrait on the Esplanade in 2019, with end designs by Jennell Reynolds based on a painting by Julie Dabb. More than a hundred local children learned mural painting in workshops held beside it.",
+            "On the nearby Red Cross shop wall, two Aboriginal families, Atheleen Thomas's and Valma Schultz's, painted their own journeys at the same time, the two murals flowing into each other across the shared wall.",
+            "A second, larger Esperance trail of up to twenty-one sculptures is being prepared with FORM, under the themes Edge, Future and Resilience. No artists have been announced yet."
+          ],
+          "noPhoto": "The mural shows an Elder who has passed away, so no photograph is shown here, out of respect for him and his family.",
+          "links": [
+            {
+              "label": "Regional Arts WA: A permanent welcome to Esperance",
+              "url": "https://regionalartswa.org.au/a-permanent-welcome-to-esperance/"
+            },
+            {
+              "label": "Esperance Tide: Esperance's mural trail",
+              "url": "https://esperancetide.com/tide-guide-esperances-mural-trail.html"
+            }
+          ]
+        },
+        {
+          "id": "mount-barker",
+          "sort": "2019-12-06",
+          "dateLabel": "December 2019",
+          "title": "Mount Barker paints its history",
+          "place": "Mount Barker",
+          "hook": "Sergeant David Johnson, who leads the town's police and is also a part-time Walldog sign painter, brought fellow Walldogs from overseas to paint the town over a December long weekend. Seven murals went up, on walls prepared by inmates from Pardelup Prison Farm.",
+          "more": [
+            "The subjects were chosen after much local discussion: the co-operative, the town's founding, its first aeroplane and the old District Hall. Sergeant Johnson designed two himself, including the Co-op, saying, 'it started with apples, and so does my mural.'",
+            "On the Post Shop wall, Texas painter Anat Ronen painted Mount Barker's own Bella Kelly, the internationally known Aboriginal artist, with Bella Kelly's daughter, Caroline, painting her mother alongside.",
+            "The murals were placed to bring visitors into town to explore. Some are in alleyways and hard to find, so the walk between them is a trail of its own."
+          ],
+          "noPhoto": "No open-licensed photograph of these murals could be found. One shows Bella Kelly, who has passed away, so none is shown here, out of respect.",
+          "links": [
+            {
+              "label": "Shire of Plantagenet: Mountains and Murals",
+              "url": "https://www.plantagenet.wa.gov.au/community/community-information/mountains-and-murals.aspx"
+            },
+            {
+              "label": "Mount Barker: the murals trail",
+              "url": "https://mountbarkerwa.com.au/attractions/mountains-and-murals/"
+            }
+          ]
+        },
+        {
+          "id": "tank-portraits",
+          "sort": "2021-01-01",
+          "dateLabel": "2021",
+          "title": "Lucinda and the tank portraits",
+          "place": "Gnowangerup",
+          "hook": "In 2021 Jerome Davenport painted portraits of local women on the town's two emergency water tanks, beside a pink tractor called Lucinda: paramedics, firefighters, farmers and long-time community helpers.",
+          "more": [
+            "Among them are an agronomist, a school worker with thirty-one years of service, a bushfire brigade volunteer, fifth- and sixth-generation farmers and a shearing-shed veteran. Blair Hinkley, known as the chook lady, grew up on a family farm in the area.",
+            "The portraits watch over the town's bushfire water, and the tanks still store water for livestock and firefighting."
+          ],
+          "image": {
+            "src": "images/lucinda-tanks-on-horsepower-highway-april-2022-03.jpg",
+            "alt": "A round water tank painted with portraits of women, with a pink tractor beside it",
+            "caption": "The painted Lucinda tanks and the pink tractor, Gnowangerup.",
+            "credit": "Photograph: Calistemon, 20 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucinda_Tanks_on_Horsepower_Highway,_April_2022_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "The Horsepower Highway: Lucinda",
+              "url": "https://thehorsepowerhighway.com.au/lucinda"
+            },
+            {
+              "label": "ABC News: Gnowangerup women on the Horsepower Highway",
+              "url": "https://www.abc.net.au/news/2021-09-09/rural-woman-featured-in-horsepower-highway/100444002"
+            }
+          ]
+        },
+        {
+          "id": "genestreaming",
+          "sort": "2021-01-02",
+          "dateLabel": "2021 to March 2025",
+          "title": "The Genestreaming sculptures",
+          "place": "Twin Creeks, Denmark and Bremer Bay",
+          "hook": "Aboriginal Elder Aunty Carol Pettersen started the Genestreaming sculptures, which are evolutionary trees designed by Ben Beeton. They were installed at Twin Creeks in 2021, then at Denmark, and at Bremer Bay in March 2025.",
+          "more": [
+            "In Albany's bicentenary year Aunty Carol led school outreach for Sculpture at Binalup."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "SciArt: Twin Creeks Genestreaming sculpture",
+              "url": "https://sciart.com.au/twin-creeks-genestreaming-journey-sculpture/"
+            },
+            {
+              "label": "SciArt: Bremer Bay Genestreaming sculpture",
+              "url": "https://sciart.com.au/bremer-bay-genestreaming-journey-sculpture/"
+            }
+          ]
+        },
+        {
+          "id": "innes-mural",
+          "sort": "2025-04-01",
+          "dateLabel": "April 2025",
+          "title": "Margaret Innes's railway mural",
+          "place": "Katanning",
+          "hook": "Margaret Innes painted a large brick-wall mural of a steam locomotive and three railway workers. In April 2025 the town's oldest muralist was still adding her name to the railway wall, in her nineties.",
+          "more": [
+            "Older murals by the local artists Margaret Innes and David Papenfus can be found on the co-op, the town hall and the schools."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "Shire of Katanning: art trail",
+              "url": "https://www.katanning.wa.gov.au/documents/10954/visit-katanning-art-trail-brochure"
+            }
+          ]
+        },
+        {
+          "id": "lighting-the-sound",
+          "sort": "2026-03-13",
+          "dateLabel": "March 2026",
+          "title": "Lighting the Sound",
+          "place": "King George Sound, Albany",
+          "hook": "Finnish artist Kari Kola, working with FORM and local Aboriginal Elders, lit King George Sound for nine nights in March 2026.",
+          "more": [
+            "The work was co-designed and led by Menang Elders and the Albany community, and opened the bicentenary celebrations."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "FORM: Lighting the Sound",
+              "url": "https://form.net.au/work/lighting-the-sound"
+            }
+          ]
+        },
+        {
+          "id": "binalup",
+          "sort": "2026-04-10",
+          "dateLabel": "April 2026",
+          "title": "Sculpture at Binalup",
+          "place": "Middleton Beach, Albany",
+          "hook": "Sixteen works created with local Aboriginal leaders and the community stood at Middleton Beach in April 2026, before being permanently installed.",
+          "more": [
+            "The centrepiece was a community installation led by Aboriginal people and built through school workshops on Country."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "Sculpture at Binalup",
+              "url": "https://www.sculptureatbinalup.com.au/"
+            }
+          ]
+        },
+        {
+          "id": "noongar-time-walk",
+          "sort": "2026-06-01",
+          "dateLabel": "Today",
+          "title": "The Noongar Time Walk and the Malay mosaic",
+          "place": "Rose garden, Katanning",
+          "hook": "In Katanning's rose garden a path called the Noongar Time Walk takes visitors through history, beside a heritage wall and a Malay mosaic, which are reminders of the town's many communities.",
+          "more": [
+            "The town clock here was built in 1956 to honour the pioneering women of Katanning, and the roses are heritage roses from the early days of settlement."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "Katanning Hub: the rose garden and Noongar Time Walk",
+              "url": "https://www.katanning.com.au/visit-katanning/things-to-do/town-clock-heritage-wall-rose-garden-noongar-time-walk-malay-mosaic-and-the-beeck-family-gazebo/"
+            }
+          ]
         }
       ]
     },
@@ -280,7 +787,16 @@
           "hook": "The Beale family finished a full-size Stonehenge on their farm, aligned to the solstices. The stones were cut for someone else's plan, left at the quarry when it failed, and bought by Kim and Jillian Beale.",
           "more": [],
           "noPhoto": "No open-licensed photograph of the Esperance Stonehenge could be found.",
-          "links": []
+          "links": [
+            {
+              "label": "Wikipedia: Esperance Stonehenge",
+              "url": "https://en.wikipedia.org/wiki/Esperance_Stonehenge"
+            },
+            {
+              "label": "ABC News, January 2011: the stone is cut and the replica is planned",
+              "url": "https://www.abc.net.au/news/2011-01-04/the-stone-is-cut-and-the-replica-is-fully-planned/1893470"
+            }
+          ]
         },
         {
           "id": "seadragon",
@@ -289,7 +805,9 @@
           "title": "The seadragon on the port silos",
           "place": "Albany",
           "hook": "The silo trail reached the port in 2018. A seadragon now swims across the grain terminal above the harbour.",
-          "more": [],
+          "more": [
+            "The Yok and Sheryo painted it in seventeen days. The ruby seadragon, named by science only in 2015, winds thirty-five metres around the silos."
+          ],
           "image": {
             "src": "images/albany-silo-art.jpg",
             "alt": "A huge mural of a leafy seadragon painted across grain silos",
@@ -318,7 +836,80 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22DIESEL,_a_%22country_cow%22_on_Horsepower_Highway,_April_2022_01.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "The Horsepower Highway",
+              "url": "https://thehorsepowerhighway.com.au/"
+            },
+            {
+              "label": "The Horsepower Highway: Lucinda",
+              "url": "https://thehorsepowerhighway.com.au/lucinda"
+            }
+          ]
+        },
+        {
+          "id": "denmark-walks",
+          "sort": "2026-06-02",
+          "dateLabel": "Today",
+          "title": "Listening to the river, Denmark",
+          "place": "Denmark",
+          "hook": "Along the Kwoorabup River Walk and the Pooryungup Water Walk, small plaques with codes let a local voice explain what each bend of the Wilson Inlet meant.",
+          "more": [
+            "There is no single monument for the town's timber or group settlement history. Most of the art is hidden until someone stops to notice it."
+          ],
+          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "links": [
+            {
+              "label": "Trails WA: Kwoorabup Water Walk",
+              "url": "https://trailswa.com.au/trails/trail/Kwoorabup-water-walk"
+            },
+            {
+              "label": "Trails WA: Pooryungup Water Walk",
+              "url": "https://trailswa.com.au/trails/trail/Pooryungup-water-walk"
+            },
+            {
+              "label": "Trails WA: Denmark waterways trails",
+              "url": "https://trailswa.com.au/news-events/article/look-listen-feel-denmark-waterways-trails"
+            }
+          ]
+        },
+        {
+          "id": "albany-art-trail",
+          "sort": "2026-06-03",
+          "dateLabel": "Walk it today",
+          "title": "The Albany Public Art Trail",
+          "place": "Albany",
+          "hook": "The City of Albany's public art trail map links seven stops, from the Mokare statue and the six-seasons paving at the library, through the York Street laneways and Stirling Terrace, to the seadragon on the port silos.",
+          "more": [
+            "The map lists works by name, artist and year: Mokare (1997), the Community Tiles, Six Noongar Seasons, Dog Rock and Heart of the Emu and Bush Garden (all 2019), then the 2016 laneway works made for PUBLIC in the Great Southern, two 2003 percent-for-art works on Stirling Terrace, and the 2018 silo mural at the port.",
+            "The City says the map shows only a small handful of the public works to discover in Albany."
+          ],
+          "noPhoto": "A trail is a route to walk or drive, so there is no single photograph for it. Use the guide linked below.",
+          "links": [
+            {
+              "label": "City of Albany: Public Art Trail map (PDF)",
+              "url": "https://artsandculture.albany.wa.gov.au/Profiles/arts/Assets/ClientData/A4_Public_Art_Trail_Map.pdf"
+            }
+          ]
+        },
+        {
+          "id": "katanning-heritage-trail",
+          "sort": "2026-06-04",
+          "dateLabel": "Walk it today",
+          "title": "The Katanning Heritage Trail",
+          "place": "Katanning",
+          "hook": "A trail of about two kilometres and twenty-one stops through the early federation buildings Katanning grew when the railway arrived, from the 1889 railway station and the 1891 Premier Mill to the Town Hall of 1897 and the Piesse statue in front of the station.",
+          "more": [
+            "The trail also takes in the town clock of 1956, built to honour pioneering women, with its Noongar Time Walk and Malay mosaic, and Wake's Garage of 1938, which the guide calls the last dirt-floor garage in Western Australia.",
+            "Long before settlement the area was called Kaat-nyiny, a Noongar word meaning the head sits here. It was the meeting place of three Aboriginal groups at Kaatanup Springs, an important trading place. The guide counts more than 109 heritage-listed buildings and places in the town."
+          ],
+          "noPhoto": "A trail is a route to walk or drive, so there is no single photograph for it. Use the guide linked below.",
+          "links": [
+            {
+              "label": "Shire of Katanning: heritage trail guide",
+              "url": "https://www.katanning.wa.gov.au/documents/10952/visit-katanning-heritage-trail-brochure"
+            }
+          ]
         },
         {
           "id": "bicentenary",

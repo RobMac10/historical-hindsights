@@ -74,9 +74,10 @@ async function boot() {
     });
     window.addEventListener("hashchange", render);
     document.addEventListener("keydown", (event) => {
+      if (document.getElementById("lightbox")) return;
       if (event.key === "Escape" && location.hash.includes("/")) {
         const parts = location.hash.split("/");
-        if (parts.length > 3) {
+        if (parts.length > 3 && parts[3] !== "gallery") {
           location.hash = `#/region/${parts[2]}`;
         }
       }
@@ -92,6 +93,7 @@ function render() {
   const [head, a, b] = parts;
   if (!location.hash || head === "cover") return renderCover();
   if (!head || head === "south") return renderHome();
+  if (head === "region" && a && b === "gallery") return renderGallery(a);
   if (head === "region" && a && b) return renderStory(a, b);
   if (head === "region" && a) return renderRegion(a);
   if (head === "whole") return renderWhole();
@@ -106,9 +108,9 @@ function renderHome() {
   const list = REGION_ORDER.map((id) => {
     const region = regions[id];
     const ready = region.status === "ready";
-    return `<li><a class="${ready ? "ready" : ""}" href="#/region/${esc(id)}">
+    return `<li><a class="${ready ? "ready" : ""}" href="#/region/${esc(id)}${ready ? "/gallery" : ""}">
       <span class="num">${region.number}</span>
-      <span class="region-copy"><strong>${esc(region.name)}</strong><small>${ready ? "Open the timeline" : "Coming soon"}</small></span>
+      <span class="region-copy"><strong>${esc(region.name)}</strong><small>${ready ? `${regionCount(region).total} Arty Facts` : "Coming soon"}</small></span>
     </a></li>`;
   }).join("");
 
@@ -124,6 +126,7 @@ function renderHome() {
         <button type="button" id="zoomToggle" aria-pressed="${zoomed ? "true" : "false"}">${zoomed ? "Show all of Western Australia" : "Show the south"}</button>
       </div>
       <div class="map-frame" id="mapFrame"></div>
+      <div class="region-panel" id="regionPanel" aria-live="polite"></div>
       ${sliderHTML()}
       <p class="map-note">Numbers follow the order of settlement. Region areas are approximate. Slide through time to light up the regions with stories up to that era.</p>
     </div>
@@ -136,6 +139,8 @@ function renderHome() {
   </div>`;
 
   drawMap(zoomed);
+  bindMapPick();
+  showRegionPanel();
   bindSlider(zoomed);
   document.getElementById("zoomToggle").addEventListener("click", () => {
     location.hash = zoomed ? "#/" : "#/south";
@@ -150,7 +155,7 @@ function drawMap(zoomed) {
     const ready = regions[region.id] && regions[region.id].status === "ready";
     const name = regions[region.id] ? regions[region.id].name : region.id;
     const delay = `${(region.number - 1) * 0.08}s`;
-    return `<a href="#/region/${esc(region.id)}" aria-label="${region.number}. ${esc(name)}">
+    return `<a href="#/region/${esc(region.id)}/gallery" data-pick="${esc(region.id)}" aria-label="${region.number}. ${esc(name)}">
       <path class="map-region${ready ? " ready" : ""}" data-region="${esc(region.id)}" d="${region.d}" fill="${COLOURS[region.id] || "#c4b39a"}" fill-opacity="${ready ? "0.95" : "0.55"}" stroke="#241c16" stroke-width="${ready ? "0.055" : "0.03"}" style="animation-delay:${delay}"></path>
     </a>`;
   }).join("");
@@ -162,7 +167,7 @@ function drawMap(zoomed) {
     const top = ((region.label.y - y) / h) * 100 + (nudge ? nudge.dy : 0);
     if (left < -2 || left > 102 || top < -2 || top > 102) return "";
     const delay = `${(region.number - 1) * 0.08}s`;
-    return `<a class="badge${ready ? " ready" : ""}" data-region="${esc(region.id)}" style="left:${left}%;top:${top}%;animation-delay:${delay}" href="#/region/${esc(region.id)}" aria-label="${region.number}. ${esc(name)}">${region.number}</a>`;
+    return `<a class="badge${ready ? " ready" : ""}" data-region="${esc(region.id)}" style="left:${left}%;top:${top}%;animation-delay:${delay}" href="#/region/${esc(region.id)}/gallery" data-pick="${esc(region.id)}" aria-label="${region.number}. ${esc(name)}">${region.number}</a>`;
   }).join("");
   frame.innerHTML = `<svg viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="Map of Western Australia divided into ten regions">
     <rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#f7f1e6"></rect>
@@ -195,6 +200,7 @@ function renderRegion(id) {
       <h1>${esc(region.name)}</h1>
       <p class="deck">${esc(region.blurb || "")}</p>
     </header>
+    <a class="primary region-go" href="#/region/${esc(id)}/gallery">See the ${esc(region.shortName)} pictures</a>
     <p class="eyebrow list-label">Arty Facts</p>
     ${sections}
     <p><a href="#/ending">Ending</a></p>
@@ -269,7 +275,10 @@ function findPoint(region, pointId) {
 function figureHTML(image) {
   if (!image) return "";
   return `<figure class="figure">
-    <img src="${esc(image.src)}" alt="${esc(image.alt)}">
+    <button type="button" class="zoom-hit" data-zoom="${esc(image.src)}" aria-label="View full screen and zoom: ${esc(image.alt)}">
+      <img src="${esc(image.src)}" alt="${esc(image.alt)}">
+      <span class="zoom-cue" aria-hidden="true">Zoom</span>
+    </button>
     <figcaption>
       <span>${esc(image.caption)}</span>
       <span class="credit">${esc(image.credit)}${image.licence ? ` ${esc(image.licence)}.` : ""} <a href="${esc(image.sourceUrl)}" target="_blank" rel="noopener noreferrer">Source</a></span>
@@ -543,3 +552,368 @@ function renderCover() {
 }
 
 boot();
+
+
+/* ---------- Region gallery: one region's Arty Facts as pictures ---------- */
+let pickedRegion = null;
+
+function regionPoints(region) {
+  const rows = [];
+  region.sections.forEach((section) => {
+    section.points.forEach((point) => rows.push({ section, point }));
+  });
+  return rows;
+}
+
+function regionCount(region) {
+  const rows = regionPoints(region);
+  return { total: rows.length, photos: rows.filter((r) => r.point.image).length };
+}
+
+function bindMapPick() {
+  document.querySelectorAll("#mapFrame [data-pick]").forEach((el) => {
+    el.addEventListener("click", (event) => {
+      event.preventDefault();
+      pickedRegion = el.getAttribute("data-pick");
+      showRegionPanel();
+      const panel = document.getElementById("regionPanel");
+      if (panel) panel.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  });
+}
+
+function showRegionPanel() {
+  const panel = document.getElementById("regionPanel");
+  if (!panel) return;
+  document.querySelectorAll("#mapFrame path.map-region").forEach((path) => {
+    path.classList.toggle("picked", path.dataset.region === pickedRegion);
+  });
+  document.querySelectorAll("#mapFrame .badge").forEach((badge) => {
+    badge.classList.toggle("picked", badge.dataset.region === pickedRegion);
+  });
+  const region = pickedRegion && regions[pickedRegion];
+  if (!region) {
+    panel.innerHTML = `<p class="panel-hint">Tap a region on the map to see its Arty Facts.</p>`;
+    return;
+  }
+  if (region.status !== "ready") {
+    panel.innerHTML = `<p class="panel-name">${region.number}. ${esc(region.name)}</p><p class="panel-hint">Coming soon.</p>`;
+    return;
+  }
+  const c = regionCount(region);
+  panel.innerHTML = `<p class="panel-name">${region.number}. ${esc(region.name)}</p>
+    <p class="panel-hint">${c.total} Arty Facts, ${c.photos} with photographs.</p>
+    <a class="primary region-go" href="#/region/${esc(region.id)}/gallery">See the ${esc(region.shortName)} pictures</a>
+    <a class="text-link" href="#/region/${esc(region.id)}">Or read the timeline list</a>`;
+}
+
+function sortKey(point) {
+  const text = String(point.sort || "0");
+  const year = parseInt(text, 10) || 0;
+  const m = text.match(/^-?\d+-(\d\d)-(\d\d)/);
+  return year * 10000 + (m ? Number(m[1]) * 100 + Number(m[2]) : 0);
+}
+
+function chronological(region) {
+  return regionPoints(region)
+    .map((row, order) => ({ ...row, order }))
+    .sort((x, y) => (sortKey(x.point) - sortKey(y.point)) || (x.order - y.order));
+}
+
+function renderGallery(id) {
+  const region = regions[id];
+  if (!region || region.status !== "ready") return renderRegion(id);
+  document.title = `${region.shortName}, in pictures — Historical Hindsights`;
+  const c = regionCount(region);
+  const rows = chronological(region);
+  const items = [];
+  const eraSeen = [];
+  let last = -1;
+  const cards = rows.map((row, i) => {
+    const point = row.point;
+    const href = `#/region/${esc(region.id)}/${esc(point.id)}`;
+    const era = eraOf(point, row.section.id);
+    let divider = "";
+    if (era !== last) {
+      last = era;
+      eraSeen.push({ era, id: `era-${era}` });
+      divider = `<h2 class="era-divider" id="era-${era}">${esc(ERAS[era].label)}<small>${esc(ERAS[era].range)}</small></h2>`;
+    }
+    let media;
+    if (point.image) {
+      const index = items.length;
+      items.push({ ...point.image, title: point.title, href });
+      media = `<button type="button" class="story-photo" data-gallery-index="${index}" aria-label="Full screen and zoom: ${esc(point.title)}">
+        <img src="${esc(point.image.src)}" alt="${esc(point.image.alt)}" loading="lazy">
+        <span class="zoom-cue" aria-hidden="true">Zoom</span>
+      </button>
+      <p class="story-caption">${esc(point.image.caption)}</p>`;
+    } else {
+      media = `<div class="story-photo story-empty"><p>${esc(point.noPhoto || "No open-licensed photograph of this one could be found, so it is told in words.")}</p></div>`;
+    }
+    return `${divider}<article class="story-card">
+      <p class="step">${i + 1} of ${rows.length}</p>
+      ${media}
+      <div class="story-card-text">
+        <p class="when">${esc(point.dateLabel)}${point.place ? ` · ${esc(point.place)}` : ""}</p>
+        <h3>${esc(point.title)}</h3>
+        <p class="hook">${esc(point.hook)}</p>
+        ${(point.more || []).map((para) => `<p class="more-line">${esc(para)}</p>`).join("")}
+        ${(point.links || []).length ? `<p class="card-links"><span>Sources:</span> ${point.links.map((link) => `<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>`).join(" · ")}</p>` : ""}
+        <p class="tag-row"><span class="tag">Arty Facts</span> <a class="text-link" href="${href}">Open this story on its own page</a></p>
+      </div>
+    </article>`;
+  }).join("");
+  const jump = eraSeen.length > 1
+    ? `<nav class="era-jump" aria-label="Jump to a time">${eraSeen.map((e) => `<a href="#/region/${esc(region.id)}/gallery" data-jump="${e.id}">${esc(ERAS[e.era].label)}</a>`).join("")}</nav>`
+    : "";
+  app.innerHTML = `<div class="shell wide">
+    <a class="back" href="#/">Map</a>
+    <header class="page-head">
+      <p class="eyebrow">${region.number}. ${esc(region.shortName)} · Arty Facts, in time order</p>
+      <h1>${esc(region.name)}</h1>
+      <p class="deck">${c.total} Arty Facts from the earliest to the latest, ${c.photos} with photographs. Tap any picture to see it full screen and zoom in.</p>
+      <p><a class="text-link" href="#/region/${esc(region.id)}">Timeline list instead</a></p>
+    </header>
+    ${jump}
+    <div class="story-stream">${cards}</div>
+  </div>
+  <div class="dock"><a class="ghost" href="#/">Back to the map</a><a class="primary" href="#/whole">Whole State timeline</a></div>`;
+  app.querySelectorAll("[data-gallery-index]").forEach((button) => {
+    button.addEventListener("click", () => openLightbox(items, Number(button.dataset.galleryIndex), button));
+  });
+  app.querySelectorAll("[data-jump]").forEach((link) => {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      const target = document.getElementById(link.dataset.jump);
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+  window.scrollTo(0, 0);
+}
+
+/* ---------- Full-screen picture viewer ---------- */
+let lightboxState = null;
+
+function openLightbox(items, index, opener) {
+  closeLightbox(true);
+  const state = { items, index, scale: 1, x: 0, y: 0, opener, pointers: new Map(), pinch: 0, drag: null, moved: false, lastTap: 0, showCaption: true };
+  lightboxState = state;
+  const box = document.createElement("div");
+  box.id = "lightbox";
+  box.className = "lightbox";
+  box.setAttribute("role", "dialog");
+  box.setAttribute("aria-modal", "true");
+  box.setAttribute("aria-label", "Picture viewer");
+  box.innerHTML = `<div class="lb-bar">
+      <span class="lb-count" id="lbCount"></span>
+      <span class="lb-tools">
+        <button type="button" id="lbOut" aria-label="Zoom out">−</button>
+        <button type="button" id="lbIn" aria-label="Zoom in">+</button>
+        <button type="button" id="lbFit" aria-label="Back to full picture">Fit</button>
+        <button type="button" id="lbInfo" aria-pressed="true">Caption</button>
+        <button type="button" id="lbClose" aria-label="Close picture viewer">Close</button>
+      </span>
+    </div>
+    <div class="lb-stage" id="lbStage"><img id="lbImg" alt="" draggable="false"></div>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous picture">‹</button>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next picture">›</button>
+    <div class="lb-caption" id="lbCaption"></div>`;
+  document.body.appendChild(box);
+  document.body.classList.add("lb-open");
+  state.box = box;
+  state.stage = box.querySelector("#lbStage");
+  state.img = box.querySelector("#lbImg");
+
+  box.querySelector("#lbClose").addEventListener("click", () => closeLightbox());
+  box.querySelector("#lbIn").addEventListener("click", () => lbZoom(1.6));
+  box.querySelector("#lbOut").addEventListener("click", () => lbZoom(1 / 1.6));
+  box.querySelector("#lbFit").addEventListener("click", () => lbReset());
+  box.querySelector("#lbPrev").addEventListener("click", () => lbGo(-1));
+  box.querySelector("#lbNext").addEventListener("click", () => lbGo(1));
+  box.querySelector("#lbInfo").addEventListener("click", (event) => {
+    state.showCaption = !state.showCaption;
+    event.currentTarget.setAttribute("aria-pressed", String(state.showCaption));
+    box.classList.toggle("no-caption", !state.showCaption);
+  });
+  state.stage.addEventListener("wheel", (event) => {
+    event.preventDefault();
+    lbZoom(event.deltaY < 0 ? 1.2 : 1 / 1.2, event.clientX, event.clientY);
+  }, { passive: false });
+  state.stage.addEventListener("pointerdown", lbPointerDown);
+  state.stage.addEventListener("pointermove", lbPointerMove);
+  state.stage.addEventListener("pointerup", lbPointerUp);
+  state.stage.addEventListener("pointercancel", lbPointerUp);
+  box.addEventListener("keydown", lbKey);
+  state.hashHandler = () => closeLightbox(true);
+  window.addEventListener("hashchange", state.hashHandler);
+  lbShow(index);
+  box.querySelector("#lbClose").focus();
+}
+
+function lbShow(index) {
+  const state = lightboxState;
+  if (!state) return;
+  const n = state.items.length;
+  state.index = (index + n) % n;
+  const item = state.items[state.index];
+  state.img.src = item.src;
+  state.img.alt = item.alt || "";
+  lbReset();
+  const link = item.href ? `<a class="lb-story" href="${esc(item.href)}">Read the story</a>` : "";
+  document.getElementById("lbCaption").innerHTML = `${item.title ? `<strong>${esc(item.title)}</strong>` : ""}
+    <span>${esc(item.caption)}</span>
+    <span class="lb-credit">${esc(item.credit)}${item.licence ? ` ${esc(item.licence)}.` : ""} <a href="${esc(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">Source</a></span>
+    ${link}`;
+  document.getElementById("lbCount").textContent = n > 1 ? `${state.index + 1} of ${n}` : "";
+  state.box.classList.toggle("single", n < 2);
+}
+
+function lbGo(step) {
+  if (lightboxState) lbShow(lightboxState.index + step);
+}
+
+function lbApply() {
+  const s = lightboxState;
+  if (!s) return;
+  s.img.style.transform = `translate(${s.x}px, ${s.y}px) scale(${s.scale})`;
+  s.stage.classList.toggle("zoomed", s.scale > 1.01);
+  document.getElementById("lbFit").disabled = s.scale <= 1.01 && !s.x && !s.y;
+}
+
+function lbReset() {
+  const s = lightboxState;
+  if (!s) return;
+  s.scale = 1; s.x = 0; s.y = 0;
+  lbApply();
+}
+
+function lbClamp() {
+  const s = lightboxState;
+  const w = s.stage.clientWidth;
+  const h = s.stage.clientHeight;
+  const maxX = Math.max(0, (s.img.clientWidth * s.scale - w) / 2);
+  const maxY = Math.max(0, (s.img.clientHeight * s.scale - h) / 2);
+  s.x = Math.min(maxX, Math.max(-maxX, s.x));
+  s.y = Math.min(maxY, Math.max(-maxY, s.y));
+}
+
+function lbZoom(factor, cx, cy) {
+  const s = lightboxState;
+  if (!s) return;
+  const next = Math.min(6, Math.max(1, s.scale * factor));
+  const rect = s.stage.getBoundingClientRect();
+  const px = (cx ?? rect.left + rect.width / 2) - (rect.left + rect.width / 2);
+  const py = (cy ?? rect.top + rect.height / 2) - (rect.top + rect.height / 2);
+  const ratio = next / s.scale;
+  s.x = px - (px - s.x) * ratio;
+  s.y = py - (py - s.y) * ratio;
+  s.scale = next;
+  if (next === 1) { s.x = 0; s.y = 0; }
+  lbClamp();
+  lbApply();
+}
+
+function lbPointerDown(event) {
+  const s = lightboxState;
+  s.stage.setPointerCapture(event.pointerId);
+  s.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+  s.moved = false;
+  if (s.pointers.size === 2) {
+    const [a, b] = [...s.pointers.values()];
+    s.pinch = Math.hypot(a.x - b.x, a.y - b.y);
+    s.drag = null;
+  } else {
+    s.drag = { x: event.clientX, y: event.clientY, sx: s.x, sy: s.y, t: Date.now() };
+  }
+}
+
+function lbPointerMove(event) {
+  const s = lightboxState;
+  if (!s || !s.pointers.has(event.pointerId)) return;
+  s.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+  if (s.pointers.size === 2) {
+    const [a, b] = [...s.pointers.values()];
+    const dist = Math.hypot(a.x - b.x, a.y - b.y);
+    if (s.pinch) lbZoom(dist / s.pinch, (a.x + b.x) / 2, (a.y + b.y) / 2);
+    s.pinch = dist;
+    s.moved = true;
+  } else if (s.drag) {
+    const dx = event.clientX - s.drag.x;
+    const dy = event.clientY - s.drag.y;
+    if (Math.abs(dx) + Math.abs(dy) > 6) s.moved = true;
+    if (s.scale > 1.01) {
+      s.x = s.drag.sx + dx;
+      s.y = s.drag.sy + dy;
+      lbClamp();
+      lbApply();
+    }
+  }
+}
+
+function lbPointerUp(event) {
+  const s = lightboxState;
+  if (!s) return;
+  const wasDrag = s.drag;
+  s.pointers.delete(event.pointerId);
+  if (s.pointers.size < 2) s.pinch = 0;
+  if (s.pointers.size === 0 && wasDrag) {
+    const dx = event.clientX - wasDrag.x;
+    if (!s.moved) {
+      const now = Date.now();
+      if (event.target === s.stage) { closeLightbox(); return; }
+      if (now - s.lastTap < 320) {
+        if (s.scale > 1.01) lbReset(); else lbZoom(2.5, event.clientX, event.clientY);
+        s.lastTap = 0;
+      } else {
+        s.lastTap = now;
+      }
+    } else if (s.scale <= 1.01 && Math.abs(dx) > 70 && s.items.length > 1) {
+      lbGo(dx < 0 ? 1 : -1);
+    }
+    s.drag = null;
+  } else if (s.pointers.size === 1) {
+    const [p] = [...s.pointers.values()];
+    s.drag = { x: p.x, y: p.y, sx: s.x, sy: s.y, t: Date.now() };
+  }
+}
+
+function lbKey(event) {
+  const s = lightboxState;
+  if (!s) return;
+  if (event.key === "Escape") { event.preventDefault(); event.stopPropagation(); closeLightbox(); return; }
+  if (event.key === "ArrowRight") { event.preventDefault(); lbGo(1); return; }
+  if (event.key === "ArrowLeft") { event.preventDefault(); lbGo(-1); return; }
+  if (event.key === "+" || event.key === "=") { event.preventDefault(); lbZoom(1.6); return; }
+  if (event.key === "-") { event.preventDefault(); lbZoom(1 / 1.6); return; }
+  if (event.key === "0") { event.preventDefault(); lbReset(); return; }
+  if (event.key === "Tab") {
+    const focusable = [...s.box.querySelectorAll("button:not([disabled]), a[href]")];
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+  }
+}
+
+function closeLightbox(quiet) {
+  const s = lightboxState;
+  if (!s) return;
+  window.removeEventListener("hashchange", s.hashHandler);
+  s.box.remove();
+  document.body.classList.remove("lb-open");
+  lightboxState = null;
+  if (!quiet && s.opener && document.contains(s.opener)) s.opener.focus();
+}
+
+document.addEventListener("click", (event) => {
+  const hit = event.target.closest && event.target.closest(".zoom-hit");
+  if (!hit) return;
+  const figure = hit.closest(".figure");
+  const img = hit.querySelector("img");
+  const caption = figure ? figure.querySelectorAll("figcaption > span") : [];
+  const link = figure ? figure.querySelector("figcaption a") : null;
+  const credit = caption[1] ? caption[1].childNodes[0].textContent.trim() : "";
+  openLightbox([{ src: img.getAttribute("src"), alt: img.getAttribute("alt"), caption: caption[0] ? caption[0].textContent : "", credit, licence: "", sourceUrl: link ? link.href : "" }], 0, hit);
+});

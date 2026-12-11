@@ -457,3 +457,129 @@ h2 { font-size: 1.35rem; margin: 0 0 0.6rem; }
   font-style: italic;
 }
 .no-photo p { margin: 0 auto; max-width: 30rem; }
+
+/* ---------- Region picker panel under the map ---------- */
+.region-panel {
+  margin: 0.8rem 0 0.4rem;
+  padding: 0.9rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  text-align: center;
+  min-height: 4.2rem;
+}
+.panel-name { margin: 0; font-family: var(--serif); font-size: 1.25rem; }
+.panel-hint { margin: 0.15rem 0 0.6rem; color: var(--muted); font-size: 0.95rem; }
+.region-panel .panel-hint:only-child { margin: 0.6rem 0; }
+.region-go { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; text-decoration: none; padding: 0.55rem 1.3rem; }
+.page-head + .region-go { margin: 0 0 1.2rem; }
+.text-link { color: var(--accent-dark); font-size: 0.95rem; display: inline-block; margin: 0.5rem 0.4rem 0; min-height: 32px; }
+.map-region.picked { stroke-width: 0.11; stroke: var(--accent-dark); }
+.badge.picked { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
+
+/* ---------- Zoom cue on photos ---------- */
+.zoom-hit, .story-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #1c1612;
+  cursor: zoom-in;
+}
+.zoom-cue {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.6rem;
+  background: rgba(28, 22, 18, 0.78);
+  color: #fff;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  padding: 0.3rem 0.7rem 0.3rem 0.6rem;
+  border-radius: 999px;
+  pointer-events: none;
+}
+.zoom-cue::before { content: "\2922"; margin-right: 0.35rem; }
+.zoom-hit:focus-visible, .story-photo:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
+
+/* ---------- Region story: one region, in time order, pictures first ---------- */
+.shell.wide { width: min(100%, 46rem); }
+.era-jump { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; }
+.era-jump a {
+  text-decoration: none; color: var(--accent-dark); background: var(--card);
+  border: 1px solid var(--line); border-radius: 999px; padding: 0.35rem 0.8rem; font-size: 0.88rem; min-height: 36px; display: inline-flex; align-items: center;
+}
+.era-divider {
+  margin: 2rem 0 0.8rem; font-family: var(--serif); font-size: 1.5rem; color: var(--accent-dark);
+  border-top: 2px solid var(--line); padding-top: 0.8rem; scroll-margin-top: 1rem;
+}
+.era-divider small { display: block; font-family: var(--sans); font-size: 0.82rem; color: var(--muted); font-weight: 400; }
+.story-card {
+  margin: 0 0 1.6rem; background: var(--card); border: 1px solid var(--line);
+  border-radius: 14px; overflow: hidden; box-shadow: var(--shadow);
+}
+.story-card .step { margin: 0; padding: 0.5rem 1rem 0.4rem; font-size: 0.78rem; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+.story-photo { aspect-ratio: 3 / 2; overflow: hidden; }
+.story-photo img { width: 100%; height: 100%; object-fit: cover; }
+.story-empty {
+  cursor: default; display: flex; align-items: center; justify-content: center; text-align: center;
+  background: var(--paper-deep); color: var(--muted); padding: 1.2rem; aspect-ratio: auto; min-height: 7rem;
+}
+.story-empty p { margin: 0; max-width: 28rem; font-size: 0.95rem; }
+.story-caption { margin: 0; padding: 0.5rem 1rem 0; font-size: 0.82rem; color: var(--muted); }
+.story-card-text { padding: 0.6rem 1rem 1rem; }
+.story-card-text .when { margin: 0; color: var(--gold); font-size: 0.85rem; }
+.story-card-text h3 { margin: 0.1rem 0 0.4rem; font-family: var(--serif); font-size: 1.35rem; line-height: 1.2; }
+.story-card-text .hook { margin: 0 0 0.5rem; font-size: 1rem; }
+.tag-row { margin: 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem; }
+@media (min-width: 760px) {
+  .story-photo { aspect-ratio: 16 / 9; }
+}
+
+/* ---------- Full-screen viewer ---------- */
+body.lb-open { overflow: hidden; }
+.lightbox {
+  position: fixed; inset: 0; z-index: 100; background: rgba(16, 12, 9, 0.97); color: #f3ecdf;
+  display: flex; flex-direction: column;
+}
+.lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.5rem 0.7rem; padding-top: max(0.5rem, env(safe-area-inset-top)); }
+.lb-count { font-size: 0.85rem; color: #cdbfa9; }
+.lb-tools { display: flex; gap: 0.35rem; flex-wrap: wrap; justify-content: flex-end; }
+.lb-tools button, .lb-nav {
+  background: rgba(243, 236, 223, 0.12); color: #f3ecdf; border: 1px solid rgba(243, 236, 223, 0.35);
+  border-radius: 999px; min-width: 44px; min-height: 44px; padding: 0 0.9rem; font-size: 0.95rem;
+}
+.lb-tools button:hover, .lb-nav:hover { background: rgba(243, 236, 223, 0.25); }
+.lb-tools button:disabled { opacity: 0.4; cursor: default; }
+.lb-tools button[aria-pressed="false"] { opacity: 0.6; }
+.lb-tools button:focus-visible, .lb-nav:focus-visible, .lb-caption a:focus-visible { outline: 3px solid #e0b872; outline-offset: 2px; }
+.lb-stage {
+  flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  overflow: hidden; touch-action: none; cursor: zoom-in; user-select: none;
+}
+.lb-stage.zoomed { cursor: grab; }
+.lb-stage img {
+  max-width: 100%; max-height: 100%; object-fit: contain; transform-origin: center center;
+  will-change: transform; pointer-events: none;
+}
+.lb-nav { position: absolute; top: 50%; transform: translateY(-50%); font-size: 1.6rem; line-height: 1; padding: 0 0.7rem; }
+.lb-prev { left: 0.5rem; }
+.lb-next { right: 0.5rem; }
+.lightbox.single .lb-nav { display: none; }
+.lb-caption {
+  padding: 0.7rem 1rem calc(0.9rem + env(safe-area-inset-bottom)); max-height: 34vh; overflow: auto;
+  background: rgba(36, 28, 22, 0.92); font-size: 0.92rem; display: flex; flex-direction: column; gap: 0.2rem;
+}
+.lb-caption strong { font-family: var(--serif); font-size: 1.05rem; }
+.lb-credit { color: #cdbfa9; font-size: 0.82rem; }
+.lb-caption a { color: #e8c98a; }
+.lb-story { margin-top: 0.3rem; min-height: 36px; display: inline-flex; align-items: center; }
+.lightbox.no-caption .lb-caption { display: none; }
+@media (max-width: 520px) {
+  .lb-nav { top: auto; bottom: 8rem; transform: none; }
+  .lightbox.no-caption .lb-nav { bottom: 1rem; }
+}
+
+.story-card-text .more-line { margin: 0 0 0.55rem; font-size: 0.97rem; }
+.card-links { margin: 0 0 0.5rem; font-size: 0.88rem; color: var(--muted); }
+.card-links a { color: var(--accent-dark); }

@@ -110,7 +110,8 @@
             "The figures were gathered with Aboriginal representatives, retired miners and local families."
           ],
           "noPhoto": "This app does not show the dam mural, because its figures include Aboriginal people painted from old photographs.",
-          "links": []
+          "links": [],
+          "culturalNote": true
         }
       ]
     },

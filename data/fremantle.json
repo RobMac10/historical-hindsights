@@ -91,7 +91,6 @@
             "The Cliff Head memorial sits on the point above the first camp: a circular concrete platform with two plaques on piers and an abstract map of the coast and islands. It was built for the sesquicentenary in 1979 and unveiled by Air Chief Marshal Sir Wallace Kyle. It stands behind the naval base fence.",
             "There is no public memorial for the Parmelia herself. She is remembered in the name of a sandbank and a suburb."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
           "links": [
             {
               "label": "WA Government: Swan River Papers guide (PDF)",
@@ -115,7 +114,6 @@
             "Hitchcock's 1929 history of Fremantle also places Stirling's landing at Rous Head on 18 June, with a detachment of the 63rd Regiment arriving the day before.",
             "The City of Fremantle's memorial list records two bronze plaques at Rous Head: one for the Sesquicentennial Year, dated 2 May 1979, marking Captain Fremantle's landing 150 years earlier, and a Proclamation Plaque dedicated on 17 June 1980 that carries Stirling's proclamation."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
           "links": [
             {
               "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
@@ -162,6 +160,34 @@
             }
           ],
           "mapsQuery": "Round House, 15 Collie Street, Fremantle WA"
+        },
+        {
+          "id": "whalers-tunnel",
+          "sort": "1837-08-01",
+          "dateLabel": "August 1837 to January 1838",
+          "title": "Whalers Tunnel",
+          "place": "Arthur Head, Fremantle",
+          "hook": "Work on Whalers Tunnel began in August 1837 under the colony's civil engineer, Henry Reveley, and finished in January 1838. It runs through Arthur Head, under the Round House, and links the beach and jetty with High Street.",
+          "more": [
+            "In June 1837 the Fremantle Whaling Company asked the Government for a tunnel from the jetty through the rock under the gaol to High Street, in return for building a breakwater. The Governor agreed and offered prisoner labour. The prisoners were men held in the Round House gaol, not transported convicts, who did not arrive until 1850.",
+            "The tunnel was about 3.6 metres wide and 4.3 metres high. Quarrying of the headland later shortened it to its present length of 46 metres.",
+            "In 1905 cables for the town's trams and electric lighting were laid through it, and in 1916 water and sewerage pipes. By 1930 both ends were barricaded. It was restored and reopened to the public in 1988."
+          ],
+          "image": {
+            "src": "images/whalers-tunnel-from-west-end-12.jpg",
+            "alt": "An arched tunnel entrance in a limestone cliff, with open iron gates and light at the far end",
+            "caption": "The western entrance of Whalers Tunnel, cut through the limestone of Arthur Head.",
+            "credit": "Photograph: JarrahTree, 28 June 2012.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Whalers_tunnel_from_west_end_12.JPG",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "Freotopia: Whalers Tunnel",
+              "url": "https://www.freotopia.org/buildings/whalerstunnel.html"
+            }
+          ],
+          "mapsQuery": "Whalers Tunnel, Arthur Head, Fremantle WA"
         },
         {
           "id": "wadjemup",
@@ -238,7 +264,6 @@
             "The drawings were hidden under whitewash and uncovered in 1964. Walsh signed his work: \"J Walsh left this cell 9 Mar\".",
             "The Art Gallery of Western Australia and New Norcia hold Walsh's original drawings. Fremantle Prison keeps photographs of E33, and the cell is on the prison's art tour."
           ],
-          "noPhoto": "No photograph is shown here. The pictures held by the owner are not licensed for open use, so it is told in words.",
           "links": [
             {
               "label": "Art Gallery of Western Australia: James Walsh",
@@ -247,10 +272,6 @@
             {
               "label": "Fremantle Prison: the prison collection",
               "url": "https://fremantleprison.com.au/history-heritage/heritage/prison-collection"
-            },
-            {
-              "label": "Visit Fremantle: Art Behind Bars, the prison art tour",
-              "url": "https://www.visitfremantle.com.au/heritage-festival/heritage-festival-2026-art-behind-bars-prison-art-tour"
             }
           ],
           "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA"
@@ -362,7 +383,6 @@
           "more": [
             "A second figure by Tony Jones, a horse and rider in bronze, stands in the sea near where he died, about thirty metres from shore. The City of Fremantle's list dates it to 1999."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
           "links": [
             {
               "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
@@ -481,7 +501,6 @@
             "The Madonna dei Martiri statue, made by Con Samson of Subiaco, was first carried in 1950. A second statue, the Madonna di Capo d'Orlando, was a gift from Sicily in 1952 and joined the procession in 1954.",
             "The fishing families who made To the Fishermen also made this tradition: a procession instead of a monument, renewed each year by walking it."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
           "links": [
             {
               "label": "St Patrick's Basilica, Fremantle: Blessing of the Fleet",
@@ -505,7 +524,6 @@
             "Today it hangs in the Shipwreck Galleries of the WA Maritime Museum in Fremantle, along with two posts from Cape Inscription. France held this famous relic for 129 years.",
             "In October 2016, four hundred years after the landing, the King and Queen of the Netherlands unveiled Dirk Hartog's plate at the museum, on loan from the Rijksmuseum, displayed next to Vlamingh's."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
           "links": [
             {
               "label": "WA Museum: the de Vlamingh plate",
@@ -643,15 +661,14 @@
             "The prisoner Papillon took his name from the famous French escapee whose story became a book and film.",
             "When the prison closed the artwork was preserved, and it is now part of the prison's art tour, alongside Walsh's drawings from over a century earlier."
           ],
-          "noPhoto": "No photograph is shown here. The pictures held by the owner are not licensed for open use, so it is told in words.",
           "links": [
             {
               "label": "Freotopia: From the Inside, the art of Fremantle Prison",
               "url": "https://freotopia.org/fhs/fs/8/Menzies.html"
             },
             {
-              "label": "Visit Fremantle: Art Behind Bars, the prison art tour",
-              "url": "https://www.visitfremantle.com.au/heritage-festival/heritage-festival-2026-art-behind-bars-prison-art-tour"
+              "label": "Fremantle Prison: the prison collection",
+              "url": "https://fremantleprison.com.au/history-heritage/heritage/prison-collection/"
             }
           ],
           "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA"
@@ -667,7 +684,7 @@
             "The published record did not name the two men who painted with him. Fremantle Prison's director later identified them. Three men made the work, but only one name was kept for thirty years.",
             "In 2023 conservators started a project to restore the prison's art so the yard paintings could survive after decades of sun and weather."
           ],
-          "noPhoto": "No photograph is shown here. The pictures held by the owner are not licensed for open use, so it is told in words.",
+          "noPhoto": "No picture is shown here. The mural belongs to Fremantle Prison, and its story is told in words.",
           "links": [
             {
               "label": "Collections WA: print by Peter Cameron",
@@ -678,7 +695,8 @@
               "url": "https://fremantleprison.com.au/history-heritage/heritage/prison-collection"
             }
           ],
-          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA"
+          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA",
+          "culturalNote": true
         }
       ]
     },
@@ -696,7 +714,6 @@
           "more": [
             "The City of Fremantle's list records it as a bronze bust commissioned by Terra Australis 2001 WA Association and the French government."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
           "links": [
             {
               "label": "City of Fremantle: memorials, plaques, sculptures and statues (PDF)",
@@ -923,7 +940,6 @@
             "The yellow was painted foil, and it stuck to the paintwork. The City budgeted $15,000 to remove it, but initial quotes came back above $150,000. The City later approved $211,000 to remove it and restore 23 heritage facades, and a former mayor who owned one of the buildings took the City to court over the damage. In 2021 the City said the installation cost $143,000 and the removal and restoration about $169,000.",
             "The work was removed in 2018."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
           "links": [
             {
               "label": "PerthNow, August 2018: removal costs blow out tenfold",
@@ -950,7 +966,6 @@
           "more": [
             "The Irish called men who fled their country wild geese, and the Fenian prisoners on the convict ship Hougoumont published their own newspaper, The Wild Goose. The mural covers a wall of the Hougoumont Hotel, and the hotel foyer shows the crimes and sentences of some of the ship's convicts."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
           "links": [
             {
               "label": "WA Museum: Hougoumont",
@@ -973,7 +988,7 @@
           "more": [
             "The old millstone, restored and made from 1857, is displayed as evidence, not decoration: Aboriginal men and boys imprisoned on the island used it to grind wheat into flour."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
+          "noPhoto": "No picture is shown here. The museum tells this history in its own exhibits, and the links below lead to it.",
           "links": [
             {
               "label": "Rottnest Island Authority: New Wadjemup Museum opens",
@@ -984,7 +999,8 @@
               "url": "https://www.rottnestisland.com/see-do/culture-history/wadjemup-museum"
             }
           ],
-          "mapsQuery": "Wadjemup Museum, Rottnest Island WA"
+          "mapsQuery": "Wadjemup Museum, Rottnest Island WA",
+          "culturalNote": true
         },
         {
           "id": "sam-kerr",
@@ -996,7 +1012,6 @@
           "more": [
             "Fieldey describes it as seven metres high, and her press page gives 8.6 metres. She wanted to show Kerr as strong, not decorative."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
           "links": [
             {
               "label": "Fieldey: Sam Kerr mural",
@@ -1045,7 +1060,6 @@
           "more": [
             "The Batavia story is usually told through artefacts recovered from the sea. The Western Australian Shipwrecks Museum, with its galleries built around the ship's timbers, is a few streets away."
           ],
-          "noPhoto": "No open-licensed photograph of this one could be found on Wikimedia Commons, so it is told in words.",
           "links": [
             {
               "label": "Piazza Fremantle: A Story of the Batavia by AERO",
@@ -1145,6 +1159,10 @@
             {
               "label": "Department of Transport: Fishing Boat Harbour walking trails (PDF)",
               "url": "https://transport.wa.gov.au/getmedia/28f51f43-2b45-42eb-9123-a4e176de709d/mac_m_fremantle_boat_harbour_walking_map.pdf"
+            },
+            {
+              "label": "Freotopia: Fremantle Walks, the online edition of David Hutchison's walks",
+              "url": "https://www.freotopia.org/fremantlewalks/index.html"
             }
           ],
           "mapsQuery": "Fremantle Writers Walk, High Street, Fremantle WA"

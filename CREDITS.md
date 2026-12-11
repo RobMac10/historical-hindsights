@@ -955,3 +955,10 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: Sam Wilson, 10 July 2022.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Fremantle_Writers_Walk_02.jpg
+
+## The western entrance of Whalers Tunnel, cut through the limestone of Arthur Head.
+
+- File: `images/whalers-tunnel-from-west-end-12.jpg`
+- Credit: Photograph: JarrahTree, 28 June 2012.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Whalers_tunnel_from_west_end_12.JPG

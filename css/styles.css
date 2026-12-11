@@ -600,3 +600,21 @@ body.lb-open { overflow: hidden; }
 
 @media (max-width: 600px) { .map-tools { justify-content: center; } .map-tools button { font-size: 0.85rem; padding: 0.4rem 0.65rem; } }
 #mapFrame[data-view="metro"] .map-region, #mapFrame[data-view="metro"] .map-region.ready { stroke-width: 0.014; }
+
+/* Stereograph link card for cards with no photograph */
+.stereo-wrap { margin: 0 0 1rem; }
+.stereo-wrap.in-card { margin: 0; }
+.stereo { display: block; text-decoration: none; color: #3b2a17; background: linear-gradient(180deg, #f1e4c6 0%, #e6d3a9 100%); border: 1px solid #b79b6a; border-radius: 14px 14px 8px 8px; padding: 0.8rem 0.8rem 0.9rem; box-shadow: 0 1px 0 #fff6de inset, 0 0 0 4px #f6ecd3 inset, 0 2px 8px rgba(70, 48, 20, 0.18); text-align: center; box-sizing: border-box; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+a.stereo:hover, a.stereo:focus-visible { transform: translateY(-2px); box-shadow: 0 1px 0 #fff6de inset, 0 0 0 4px #f6ecd3 inset, 0 6px 14px rgba(70, 48, 20, 0.25); }
+a.stereo:focus-visible { outline: 3px solid var(--accent-dark, #8c3d2f); outline-offset: 2px; }
+.stereo-panels { display: flex; gap: 0.55rem; justify-content: center; margin: 0.35rem 0.35rem 0.7rem; }
+.stereo-panel { flex: 1 1 0; max-width: 11rem; aspect-ratio: 5 / 6; display: grid; place-items: center; border: 2px solid #8d7142; border-radius: 48% 48% 4px 4px / 26% 26% 4px 4px; background: radial-gradient(ellipse at 50% 42%, #d9bd88 0%, #b9955c 55%, #7d5d31 100%); box-shadow: 0 0 0 2px #f6ecd3, inset 0 0 18px rgba(55, 34, 10, 0.55); overflow: hidden; }
+.stereo-pin { width: 62%; height: auto; opacity: 0.95; }
+.stereo-pin .eye { fill: none; stroke: #f5ecd9; stroke-width: 7; stroke-linejoin: round; stroke-linecap: round; }
+.stereo-pin .pin-mark { fill: #f5ecd9; }
+.stereo-title { display: block; font-family: var(--serif, Georgia, serif); font-size: 1.1rem; line-height: 1.25; font-weight: 700; margin: 0 0.4rem; }
+.stereo-meta { display: block; font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; color: #6d5330; margin: 0.25rem 0.4rem 0; }
+.stereo-cta { display: block; margin: 0.65rem auto 0; max-width: 26rem; font-size: 0.92rem; font-weight: 600; color: var(--accent-dark, #8c3d2f); text-decoration: underline; text-underline-offset: 3px; line-height: 1.35; }
+.stereo.static { cursor: default; }
+.cultural-note { color: var(--muted, #6b5d4d); font-size: 0.95rem; }
+@media (min-width: 700px) { .stereo-title { font-size: 1.2rem; } .stereo-panel { max-width: 12rem; } }

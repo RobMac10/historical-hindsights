@@ -230,13 +230,13 @@ function placeBadges(frame, view) {
 }
 
 function mapsButton(point) {
-  if (!point || point.noMap || !point.mapsQuery) return "";
+  if (!point || point.noMap || point.culturalNote || !point.mapsQuery) return "";
   const q = encodeURIComponent(point.mapsQuery);
   const url = "https://www.google.com/maps/search/?api=1&query=" + q;
   return `<div class="place-map" data-map-query="${esc(point.mapsQuery)}" data-map-title="${esc(point.title)}">
     <div class="place-map-row">
       <button type="button" class="place-map-toggle" aria-expanded="false">Show on map</button>
-      <a class="place-map-link" href="${esc(url)}" target="_blank" rel="noopener">Open in Google Maps</a>
+      <a class="place-map-link" href="${esc(url)}" target="_blank" rel="noopener">See photos on Google Maps</a>
     </div>
     <div class="place-map-frame" hidden></div>
   </div>`;
@@ -322,6 +322,44 @@ function bindTimeline() {
   });
 }
 
+/* ---------- Cards with no photograph: a stereograph link card ---------- */
+function primaryLink(point) {
+  const links = point.links || [];
+  const isPdf = (l) => /\.pdf(\?|$)/i.test(l.url);
+  const isWiki = (l) => /wikipedia\.org|wikimedia\.org/i.test(l.url);
+  const page = links.find((l) => !isPdf(l) && !isWiki(l));
+  if (page) return { url: page.url, cta: `See photos and more: ${page.label}` };
+  if (point.mapsQuery && !point.noMap) {
+    return {
+      url: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(point.mapsQuery),
+      cta: "See photos and Street View on Google Maps"
+    };
+  }
+  const pdf = links.find((l) => !isWiki(l));
+  if (pdf) return { url: pdf.url, cta: `Open: ${pdf.label}` };
+  return null;
+}
+
+function placeholderHTML(point, kind) {
+  if (point.culturalNote) {
+    const note = point.noPhoto || "No picture is shown here, out of respect.";
+    return kind === "story"
+      ? `<div class="no-photo cultural-note"><p>${esc(note)}</p></div>`
+      : `<div class="story-photo story-empty cultural-note"><p>${esc(note)}</p></div>`;
+  }
+  const link = primaryLink(point);
+  const pin = `<svg class="stereo-pin" viewBox="0 0 100 64" aria-hidden="true" focusable="false"><path class="eye" d="M4 32C15 3 85 3 96 32C85 61 15 61 4 32Z"/><path class="pin-mark" fill-rule="evenodd" d="M50 52C48.6 49 38 40 38 29.5a12 12 0 0 1 24 0C62 40 51.4 49 50 52ZM50 34.3a4.9 4.9 0 1 0 0-9.8 4.9 4.9 0 0 0 0 9.8Z"/></svg>`;
+  const panels = `<span class="stereo-panels" aria-hidden="true"><span class="stereo-panel">${pin}</span><span class="stereo-panel">${pin}</span></span>`;
+  const body = `${panels}
+    <span class="stereo-title">${esc(point.title)}</span>
+    <span class="stereo-meta">${esc(point.dateLabel)}${point.place ? ` · ${esc(point.place)}` : ""}</span>
+    ${link ? `<span class="stereo-cta">${esc(link.cta)}<span aria-hidden="true"> →</span></span>` : ""}`;
+  const wrap = kind === "story" ? "stereo-wrap" : "stereo-wrap in-card";
+  return link
+    ? `<div class="${wrap}"><a class="stereo" href="${esc(link.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(link.cta)}: ${esc(point.title)}">${body}</a></div>`
+    : `<div class="${wrap}"><div class="stereo static">${body}</div></div>`;
+}
+
 function renderStory(regionId, pointId) {
   const region = regions[regionId];
   const point = region && findPoint(region, pointId);
@@ -330,7 +368,7 @@ function renderStory(regionId, pointId) {
     return;
   }
   document.title = `${point.title} — Historical Hindsights`;
-  const image = point.image ? figureHTML(point.image) : `<div class="no-photo"><p>${esc(point.noPhoto || "No open-licensed photograph of this one could be found, so it is told in words.")}</p></div>`;
+  const image = point.image ? figureHTML(point.image) : placeholderHTML(point, "story");
   const more = (point.more || []).map((para) => `<p>${esc(para)}</p>`).join("");
   const links = (point.links || []).map((link) => `<li><a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a></li>`).join("");
   const doc = point.document ? documentHTML(point.document) : "";
@@ -743,7 +781,7 @@ function renderGallery(id) {
       </button>
       <p class="story-caption">${esc(point.image.caption)}</p>`;
     } else {
-      media = `<div class="story-photo story-empty"><p>${esc(point.noPhoto || "No open-licensed photograph of this one could be found, so it is told in words.")}</p></div>`;
+      media = placeholderHTML(point, "card");
     }
     return `${divider}<article class="story-card">
       <p class="step">${i + 1} of ${rows.length}</p>

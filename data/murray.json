@@ -3,23 +3,215 @@
   "number": 3,
   "name": "Pinjarra and the Murray",
   "shortName": "Murray",
-  "status": "coming-soon",
-  "blurb": "",
+  "status": "ready",
+  "blurb": "The river first, then the bridge, the farms, the forests and the fires. Each point sits at the date of the story, not the date the artwork was made.",
   "sections": [
     {
       "id": "deep",
       "title": "Deep Time",
-      "points": []
+      "points": [
+        {
+          "id": "river",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "The river comes first",
+          "place": "The Murray River, Pinjarra",
+          "hook": "The local Aboriginal people have lived by the Murray for countless generations. They fished its pools, burned its banks in patterns and moved with the seasons. Pinjarra's largest mural traces those journey lines.",
+          "more": [
+            "The Junction mural, by Ketones6000 and JD Penangke, shows the Christmas tree, the red-tailed black cockatoo and the cowslip orchid of the river country."
+          ],
+          "image": {
+            "src": "images/murray-river-in-pinjarra-western-australia-2022-01.jpg",
+            "alt": "A still river reflecting gum trees, with a small jetty",
+            "caption": "The Murray River at Pinjarra.",
+            "credit": "Photograph: Kgbo, 22 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murray_River_in_Pinjarra,_Western_Australia,_2022,_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "quick",
       "title": "Quick Time",
-      "points": []
+      "points": [
+        {
+          "id": "memorial-1834",
+          "sort": "1834-10-28",
+          "dateLabel": "28 October 1834",
+          "title": "The memorial stone",
+          "place": "Pinjarra",
+          "hook": "The memorial stone was the local Aboriginal people's own long work. Families held the first Back to Pinjarra Day there in 1991, and Governor John Sanderson opened the monument on 28 October 2001.",
+          "more": [
+            "Each year on 28 October, families and townspeople come to lay flowers. On 28 October 2025, Governor Chris Dawson said: \"I say sorry to the Bindjareb people, who still feel the trauma of the punishment inflicted on their ancestors that day, when so many innocent lives were taken.\""
+          ],
+          "noPhoto": "This app shows no image of the memorial site. Its story is told in words.",
+          "links": []
+        },
+        {
+          "id": "bridge",
+          "sort": "1850-01-01",
+          "dateLabel": "1850",
+          "title": "A ford town becomes a bridge town",
+          "place": "Pinjarra",
+          "hook": "A bridge across the Murray turned the crossing into a town: an inn, then a church, then farms along the river flats. St John's Church was consecrated in 1863.",
+          "more": [],
+          "image": {
+            "src": "images/st-john-s-church-pinjarra-september-2019-01.jpg",
+            "alt": "A small old brick church among trees",
+            "caption": "St John's Church, Pinjarra.",
+            "credit": "Photograph: Calistemon, 15 September 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_John%27s_Church,_Pinjarra,_September_2019_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "james-service",
+          "sort": "1878-07-23",
+          "dateLabel": "23 July 1878",
+          "title": "The James Service",
+          "place": "Mandurah",
+          "hook": "The iron barque struck Murray Reef in the dark, and all twenty people on board were lost. For weeks the sea brought in their belongings, among them a troupe of actors' luggage.",
+          "more": [
+            "The anchor is kept at Christ's Church in Mandurah. At The Hook in the Ocean Marina, Gary Aitken's aluminium wreckage of 2009 is laid out as the sea brought it in."
+          ],
+          "image": {
+            "src": "images/james-service-anchor-gnangarra.jpg",
+            "alt": "A large old iron anchor on display",
+            "caption": "The anchor recovered from the wreck of the James Service.",
+            "credit": "Photograph: Gnangarra, 5 December 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_service_anchor_gnangarra.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": []
+        },
+        {
+          "id": "cannery",
+          "sort": "1880-09-01",
+          "dateLabel": "September 1880",
+          "title": "Five thousand cans a day",
+          "place": "Mandurah foreshore",
+          "hook": "Mandurah's first industry canned sea mullet for the goldfields. Mary Knott's bronze fisherman holds a mullet, with tin cans at his feet.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph of the bronze fisherman could be found.",
+          "links": []
+        },
+        {
+          "id": "edenvale",
+          "sort": "1888-01-01",
+          "dateLabel": "1888",
+          "title": "Edenvale",
+          "place": "Pinjarra",
+          "hook": "Edward McLarty built Edenvale for his wife and growing family. His son Ross became Premier from 1947 to 1953 and raised his own family there. The Pinjarra Art Trail now passes through it.",
+          "more": [],
+          "image": {
+            "src": "images/edenvale-pinjarra-september-2020-02.jpg",
+            "alt": "A brick homestead with a long verandah",
+            "caption": "Edenvale, Pinjarra.",
+            "credit": "Photograph: Calistemon, 26 September 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edenvale,_Pinjarra,_September_2020_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "fairbridge",
+          "sort": "1912-01-01",
+          "dateLabel": "1912",
+          "title": "Fairbridge",
+          "place": "Near Pinjarra",
+          "hook": "Fairbridge Farm School opened in the bush outside town, and thirteen child migrants from Britain arrived the next year. Their story runs through the district for the rest of the century, with both good and harm.",
+          "more": [
+            "The chapel, designed by Sir Herbert Baker in 1928, was dedicated in 1931."
+          ],
+          "image": {
+            "src": "images/fairbridge-church.jpg",
+            "alt": "A white chapel with a small bell tower",
+            "caption": "The chapel at Fairbridge, near Pinjarra.",
+            "credit": "Photograph: Gordon Stuart (www.fairbridgekids.com), 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fairbridge_church.jpg",
+            "licence": "CC BY 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "coolup",
+          "sort": "1924-03-08",
+          "dateLabel": "8 March 1924",
+          "title": "A plain stone cross",
+          "place": "Murray Street, Coolup",
+          "hook": "Coolup sent the three Baker brothers to the war, and one came home. In March 1924 the district raised a plain Celtic cross, for its strength and simplicity.",
+          "more": [
+            "The cross reads: their deeds will ne'er be forgotten, their names will be remembered. In 2023 Shakey told the story again in paint."
+          ],
+          "image": {
+            "src": "images/coolup-war-memorial-december-2023-01.jpg",
+            "alt": "A grey stone Celtic cross memorial",
+            "caption": "The Coolup War Memorial, unveiled in 1924.",
+            "credit": "Photograph: Calistemon, 20 December 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coolup_War_Memorial,_December_2023_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "dwellingup",
+          "sort": "1961-01-24",
+          "dateLabel": "24 January 1961",
+          "title": "The fire",
+          "place": "Dwellingup",
+          "hook": "Lightning-started fires reached Dwellingup at night. The hospital, the businesses and well over a hundred homes burned. No one died. The nearby mill towns were never rebuilt.",
+          "more": [
+            "The story is told at the Trails and Visitor Centre through photographs and one small object: a milk tin of coins fused together by the fire."
+          ],
+          "noPhoto": "No open-licensed photograph for this story could be found.",
+          "links": []
+        }
+      ]
     },
     {
       "id": "our",
       "title": "Our Time",
-      "points": []
+      "points": [
+        {
+          "id": "giants",
+          "sort": "2022-11-01",
+          "dateLabel": "November 2022",
+          "title": "The Giants",
+          "place": "Mandurah",
+          "hook": "Thomas Dambo built his Giants from recycled timber as protectors of the wetlands, each taking about 750 hours. Families follow a map to find them. A sixth Giant ended up in Subiaco.",
+          "more": [],
+          "image": {
+            "src": "images/billie-bob-giant-sculpture-subiaco.jpg",
+            "alt": "A huge wooden troll sculpture made of recycled timber",
+            "caption": "Billie Bob, the Giant that ended up in Subiaco.",
+            "credit": "Photograph: Mitch Ames, 28 June 2025.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Billie_Bob,_Giant_sculpture,_Subiaco.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "maar",
+          "sort": "2023-01-01",
+          "dateLabel": "2023",
+          "title": "Bindjareb Maar",
+          "place": "Pinjarra town square",
+          "hook": "Five interpretive poles went up in the town square, with images gathered by the local community for the past, present and future. A bush-tucker trail leads from the square to the suspension bridge.",
+          "more": [],
+          "image": {
+            "src": "images/pinjarra-suspension-bridge-december-2021-01.jpg",
+            "alt": "A footbridge across the river",
+            "caption": "The Pinjarra suspension bridge, at the end of the bush-tucker trail.",
+            "credit": "Photograph: Calistemon, 21 December 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinjarra_Suspension_Bridge,_December_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     }
   ]
 }

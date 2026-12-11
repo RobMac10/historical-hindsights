@@ -3,23 +3,180 @@
   "number": 6,
   "name": "The Pilbara",
   "shortName": "Pilbara",
-  "status": "coming-soon",
-  "blurb": "",
+  "status": "ready",
+  "blurb": "The oldest country in the book, the iron towns, and one small red dog. Each point sits at the date of the story, not the date the artwork was made.",
   "sections": [
     {
       "id": "deep",
       "title": "Deep Time",
-      "points": []
+      "points": [
+        {
+          "id": "murujuga",
+          "sort": "-50000",
+          "dateLabel": "Deep Time",
+          "title": "Murujuga",
+          "place": "The Burrup Peninsula",
+          "hook": "Murujuga holds one of the oldest records of human life on earth. In 2025 the world put it on the World Heritage List. This book names Murujuga and leaves its images and stories to their custodians.",
+          "more": [],
+          "noPhoto": "This app shows no images of Murujuga. They belong to its custodians.",
+          "links": []
+        }
+      ]
     },
     {
       "id": "quick",
       "title": "Quick Time",
-      "points": []
+      "points": [
+        {
+          "id": "cossack",
+          "sort": "1863-05-01",
+          "dateLabel": "May 1863",
+          "title": "Cossack, the first port",
+          "place": "Harding River mouth",
+          "hook": "Walter Padbury landed stock here in 1863. Pearling began in 1866 with Aboriginal labour, women and children among the divers. The fleet left for Broome in 1886 and the town emptied by degrees.",
+          "more": [
+            "Two signs stand side by side above Butchers Inlet: the Shire's Pearling Lay Up Camp, and the local Aboriginal community's answering sign, Pearling's Dark Past."
+          ],
+          "image": {
+            "src": "images/cossack-from-watertank-hill-2019-06-09.jpg",
+            "alt": "Old stone buildings by a tidal inlet in red country",
+            "caption": "Cossack from Watertank Hill.",
+            "credit": "Photograph: Sam Wilson, 9 June 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cossack_from_Watertank_Hill_2019-06-09.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "roebourne",
+          "sort": "1865-01-01",
+          "dateLabel": "1860s",
+          "title": "Roebourne's gaol, and its second life",
+          "place": "Roebourne",
+          "hook": "Roebourne is the oldest town in the North West. Its old lockup now holds the visitor centre and the town's art groups, its cells given over to paintings.",
+          "more": [
+            "From 2004, Yinjaa-Barni artists painted the Fortescue River country, from knowledge carried in the families."
+          ],
+          "image": {
+            "src": "images/former-roebourne-gaol-by-g-temple-poole.jpg",
+            "alt": "A stone building with a verandah",
+            "caption": "The former Roebourne Gaol.",
+            "credit": "Photograph: Michal Lewi, 5 August 2009.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Former_Roebourne_Gaol_by_G_Temple-Poole.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "onslow",
+          "sort": "1925-01-01",
+          "dateLabel": "1925",
+          "title": "The shed that moved by camel",
+          "place": "Onslow",
+          "hook": "Cyclones and a silting river ended Old Onslow. In 1925 the town moved eighteen kilometres, and the wooden Goods Shed of 1904 went with it by camel train. It is now the museum.",
+          "more": [],
+          "image": {
+            "src": "images/onslow-jetty-head-panoramio.jpg",
+            "alt": "A jetty end over blue water",
+            "caption": "The jetty head at Onslow.",
+            "credit": "Photograph: Rob McGregor.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onslow_Jetty_Head_-_panoramio.jpg",
+            "licence": "CC BY 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "strike",
+          "sort": "1946-05-01",
+          "dateLabel": "1 May 1946",
+          "title": "The strike with no monument",
+          "place": "Pilbara stations",
+          "hook": "Calendars copied onto food-tin labels were carried from station to station as workers counted down the days. On 1 May 1946 about eight hundred workers walked off more than twenty stations. There is no monument.",
+          "more": [],
+          "noPhoto": "There is no monument to photograph. The silence is part of this story.",
+          "links": []
+        },
+        {
+          "id": "iron",
+          "sort": "1966-06-01",
+          "dateLabel": "1966",
+          "title": "Iron to the world",
+          "place": "Port Hedland and Dampier",
+          "hook": "The first shipment from the Goldsworthy mine left Port Hedland for Japan in June 1966. Iron changed the Pilbara in nineteen months, and left no marker behind.",
+          "more": [],
+          "image": {
+            "src": "images/alpha-millennium-departs-port-hedland-2012-1.jpg",
+            "alt": "A large ship low in the water beyond a beach",
+            "caption": "A bulk carrier leaving Port Hedland, 2012.",
+            "credit": "Photograph: Bahnfrend, 29 April 2012.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpha_Millennium_departs_Port_Hedland,_2012_(1).JPG",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "red-dog",
+          "sort": "1979-11-21",
+          "dateLabel": "1979",
+          "title": "Red Dog",
+          "place": "Dampier",
+          "hook": "A red kelpie cross rode the coast in trucks and utes and made friends everywhere. When he died, the Pilbara raised a bronze. Meri Forrest made it for free.",
+          "more": [
+            "The plaque says it was put up by the many friends Red Dog made during his travels."
+          ],
+          "image": {
+            "src": "images/dampier-red-dog-western-australia.jpg",
+            "alt": "A bronze dog sitting on a stone plinth",
+            "caption": "The Red Dog statue at the entrance to Dampier.",
+            "credit": "Photograph: Nachoman-au, 31 July 2003.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dampier_Red_Dog,_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "our",
       "title": "Our Time",
-      "points": []
+      "points": [
+        {
+          "id": "dalgety",
+          "sort": "2000-03-06",
+          "dateLabel": "6 March 2000",
+          "title": "Dalgety House",
+          "place": "Port Hedland",
+          "hook": "A historical society that began by searching for the lost SS Koombana bought Dalgety House and opened it as a museum in 2000.",
+          "more": [],
+          "image": {
+            "src": "images/dalgety-house-museum-port-hedland-2012.jpg",
+            "alt": "A raised timber house with wide verandahs",
+            "caption": "Dalgety House Museum, Port Hedland.",
+            "credit": "Photograph: Bahnfrend, 28 April 2012.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalgety_House_Museum,_Port_Hedland,_2012.JPG",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "karijini",
+          "sort": "2001-06-22",
+          "dateLabel": "2001",
+          "title": "A building shaped like a goanna",
+          "place": "Karijini National Park",
+          "hook": "Karijini's visitor centre represents a goanna moving through country. It opened in 2001 after years in a marquee that a cyclone once blew down.",
+          "more": [],
+          "image": {
+            "src": "images/karijini-np-visitor-centre.jpg",
+            "alt": "A rusted steel building in red country",
+            "caption": "Karijini National Park Visitor Centre.",
+            "credit": "Photograph: Five Years, 2010.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karijini_NP_Visitor_Centre.JPG",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": []
+        }
+      ]
     }
   ]
 }

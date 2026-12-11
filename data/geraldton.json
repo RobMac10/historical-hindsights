@@ -3,23 +3,258 @@
   "number": 5,
   "name": "Geraldton and Carnarvon",
   "shortName": "Geraldton and Carnarvon",
-  "status": "coming-soon",
-  "blurb": "",
+  "status": "ready",
+  "blurb": "The coast that took the Dutch ships, and the town that waits for the Sydney. Each point sits at the date of the story, not the date the artwork was made.",
   "sections": [
     {
       "id": "deep",
       "title": "Deep Time",
-      "points": []
+      "points": [
+        {
+          "id": "gascoyne",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "Where five language groups meet",
+          "place": "Carnarvon",
+          "hook": "Carnarvon sits at the Gascoyne River's mouth, where the region's five language groups meet at Gwoonwardu Mia, the cultural centre built to hold their art and history together. South, the coast runs past the Murchison to Geraldton and the Abrolhos.",
+          "more": [],
+          "image": {
+            "src": "images/kalbarri-western-australia.jpg",
+            "alt": "A river mouth meeting the sea at dusk",
+            "caption": "The Murchison River mouth at Kalbarri at sunset.",
+            "credit": "Photograph: Nachoman-au, 22 July 2003.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalbarri,_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "quick",
       "title": "Quick Time",
-      "points": []
+      "points": [
+        {
+          "id": "hartog",
+          "sort": "1616-10-25",
+          "dateLabel": "25 October 1616",
+          "title": "The plate on the post",
+          "place": "Cape Inscription, Dirk Hartog Island",
+          "hook": "Dirk Hartog's crew landed at the island's northern tip. Before leaving, he inscribed a flattened pewter dish and nailed it to a post on the cliffs. It is the first surviving European object left on Australian soil.",
+          "more": [
+            "The plate is now in the Rijksmuseum, Amsterdam, in seventeen pieces. In October 2016 the King and Queen of the Netherlands unveiled it on loan at the WA Maritime Museum."
+          ],
+          "image": {
+            "src": "images/ac-dirkhartogplate.jpg",
+            "alt": "A battered round pewter plate with engraved Dutch text",
+            "caption": "The Hartog plate of 1616.",
+            "credit": "Photograph: Adam Carr.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ac_dirkhartogplate.jpg",
+            "licence": "Public domain"
+          },
+          "links": []
+        },
+        {
+          "id": "batavia",
+          "sort": "1629-06-04",
+          "dateLabel": "1629",
+          "title": "The Batavia",
+          "place": "Houtman Abrolhos",
+          "hook": "The new flagship of the Dutch East India Company's fleet ran onto Morning Reef at night. While the commander sailed for help, a mutiny turned to murder on the islands. The trials there were the first European legal proceedings in Australia.",
+          "more": [
+            "From 1972 to 1976 WA Museum divers raised the port stern timbers. They now fill the Batavia Gallery in Fremantle. In Geraldton are 137 sandstone blocks of the stone gateway she was carrying."
+          ],
+          "image": {
+            "src": "images/batavia-01-gnangarra.jpg",
+            "alt": "Dark old ship timbers rebuilt on a frame in a museum",
+            "caption": "The Batavia's recovered timbers in the Shipwreck Galleries, Fremantle.",
+            "credit": "Photograph: Gnangarra, 27 December 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batavia_01_gnangarra.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": []
+        },
+        {
+          "id": "zuytdorp",
+          "sort": "1712-06-01",
+          "dateLabel": "1712",
+          "title": "The Zuytdorp",
+          "place": "Kalbarri",
+          "hook": "The Zuytdorp sailed from the Cape with 286 people and was never seen again by Europeans. She is the only Dutch wreck on this coast whose survivors never told their story.",
+          "more": [
+            "The Zuytdorp Memorial at Chinaman's Beach, Kalbarri, was unveiled in June 2012 for the 300th anniversary. It names the Batavia and the Zeewijk too."
+          ],
+          "image": {
+            "src": "images/oic-kalbarri-murchison-river-mouth-and-zuytdorp.jpg",
+            "alt": "A river mouth and coast under a pale sky",
+            "caption": "The Murchison River mouth at Kalbarri, looking toward the Zuytdorp coast.",
+            "credit": "Photograph: Orderinchaos, 7 July 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_kalbarri_murchison_river_mouth_and_zuytdorp.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "lynton",
+          "sort": "1853-01-01",
+          "dateLabel": "1853",
+          "title": "The convict depot",
+          "place": "Lynton, near Port Gregory",
+          "hook": "The Mid West's first public works were the walls of a convict hiring depot, built to supply workers for the colony's first commercial mine. It closed in 1857.",
+          "more": [],
+          "image": {
+            "src": "images/lynton-convict-hiring-depot-yallabatharra.jpg",
+            "alt": "Old stone ruins in dry scrub",
+            "caption": "The ruins of the Lynton Convict Hiring Depot.",
+            "credit": "Photograph: wheresshelly, 30 August 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lynton_Convict_Hiring_Depot,_Yallabatharra.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "jetty",
+          "sort": "1897-01-01",
+          "dateLabel": "1897",
+          "title": "The One Mile Jetty",
+          "place": "Carnarvon",
+          "hook": "For sixty years the jetty was the town's only road to the world: wool, livestock, pearl shell, passengers, and schoolchildren on its tramway.",
+          "more": [
+            "Its record has a dark page: Aboriginal people were shipped from this jetty to the lock hospitals on Bernier and Dorre Islands. Smith Sculptors' memorial, Don't Look at the Islands, was unveiled beside it on 17 April 2019."
+          ],
+          "image": {
+            "src": "images/carnarvon-jetty-western-australia.jpg",
+            "alt": "A long timber jetty over shallow water",
+            "caption": "The One Mile Jetty, Carnarvon.",
+            "credit": "Photograph: Nachoman-au, 26 July 2003.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnarvon_Jetty,_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "hawes",
+          "sort": "1915-11-01",
+          "dateLabel": "1915 to 1938",
+          "title": "The priest who built a cathedral",
+          "place": "Geraldton",
+          "hook": "John Hawes, an architect turned priest, arrived in November 1915 to build St Francis Xavier Cathedral, often working on it himself. It opened in sections and was finished in 1938.",
+          "more": [],
+          "image": {
+            "src": "images/st-francis-xavier-cathedral-geraldton-october-2023-04.jpg",
+            "alt": "A large stone cathedral with twin towers",
+            "caption": "St Francis Xavier Cathedral, Geraldton.",
+            "credit": "Photograph: DaHuzyBru, 20 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Francis_Xavier_Cathedral,_Geraldton,_October_2023_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "sydney",
+          "sort": "1941-11-19",
+          "dateLabel": "19 November 1941",
+          "title": "HMAS Sydney II",
+          "place": "Mount Scott, Geraldton",
+          "hook": "HMAS Sydney met the raider Kormoran off this coast and sank with all 645 crew. At the memorial's dedication in 1998, as the Last Post played, a flock of silver gulls flew over the crowd. The sculptors put them in the dome.",
+          "more": [
+            "The wreck was found on 16 March 2008, and the memorial gained a Pool of Remembrance. The Waiting Woman still looks out to sea."
+          ],
+          "image": {
+            "src": "images/hmas-sydney-ii-memorial-geraldton-october-2023-05.jpg",
+            "alt": "A domed sculpture made of hundreds of metal gulls on a hill",
+            "caption": "The HMAS Sydney II Memorial and its Dome of Souls, Geraldton.",
+            "credit": "Photograph: DaHuzyBru, 20 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMAS_Sydney_II_Memorial,_Geraldton,_October_2023_05.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "kormoran",
+          "sort": "1941-11-20",
+          "dateLabel": "1941",
+          "title": "A lifeboat from the Kormoran",
+          "place": "Carnarvon",
+          "hook": "Carnarvon holds the other end of the 1941 story: a lifeboat from the Kormoran, the raider that sank the Sydney and was itself sunk in the same battle.",
+          "more": [],
+          "image": {
+            "src": "images/kormoran-lifeboat-carnarvon.jpg",
+            "alt": "An old wooden lifeboat on display",
+            "caption": "A Kormoran lifeboat on display at Carnarvon, photographed in 2003.",
+            "credit": "Photograph: Nachoman-au.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kormoran_lifeboat,_Carnarvon.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "exmouth",
+          "sort": "1967-01-01",
+          "dateLabel": "1967 to 1992",
+          "title": "Little America",
+          "place": "Exmouth",
+          "hook": "Exmouth was built for the naval communication station, its wires strung from thirteen towers on the cape. Tower Zero, at 387 metres, was the tallest structure in the southern hemisphere for years.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph for this story could be checked, so it is told in words.",
+          "links": []
+        },
+        {
+          "id": "tracking",
+          "sort": "1969-07-21",
+          "dateLabel": "21 July 1969",
+          "title": "The Moon comes through Carnarvon",
+          "place": "Carnarvon",
+          "hook": "The OTC Satellite Earth Station's small Sugar Scoop antenna relayed Neil Armstrong's first steps into Perth's televisions, the first live telecast Western Australia ever saw.",
+          "more": [
+            "The space museum exists because Phil Youd believed the town needed something positive."
+          ],
+          "image": {
+            "src": "images/otc-satellite-earth-station-carnarvon-july-2020.jpg",
+            "alt": "A large white satellite dish on a hill",
+            "caption": "The OTC Satellite Earth Station, Carnarvon, now a museum.",
+            "credit": "Photograph: Calistemon, 10 July 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OTC_Satellite_Earth_Station_Carnarvon,_July_2020.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "leaning-trees",
+          "sort": "1973-01-01",
+          "dateLabel": "Since 1973",
+          "title": "The trees that bend",
+          "place": "Greenough",
+          "hook": "The river gums on the Greenough Flats, called Kurlayhi in the local Aboriginal language, bend almost flat under the southerly winds and salt. Since 1973 the tree has appeared on the Shire's logo.",
+          "more": [],
+          "image": {
+            "src": "images/leaning-tree-greenough-october-2023-03.jpg",
+            "alt": "A gum tree bent sideways almost to the ground",
+            "caption": "A leaning tree on the Greenough Flats.",
+            "credit": "Photograph: DaHuzyBru, 21 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaning_Tree,_Greenough,_October_2023_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "our",
       "title": "Our Time",
-      "points": []
+      "points": [
+        {
+          "id": "mango-whale",
+          "sort": "2021-01-01",
+          "dateLabel": "2021",
+          "title": "The mango and the whale",
+          "place": "Carnarvon",
+          "hook": "Miranda Plum's mural shows a mango tree for the gifts of the earth beside a whale for the gifts of the sea, their roots joined together, in a town that feeds Perth from its plantations and boats.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph of this mural could be found.",
+          "links": []
+        }
+      ]
     }
   ]
 }

@@ -3,23 +3,212 @@
   "number": 7,
   "name": "The Kimberley",
   "shortName": "Kimberley",
-  "status": "coming-soon",
-  "blurb": "",
+  "status": "ready",
+  "blurb": "Shell in Broome, boab in Kununurra, and the cattle country between. Each point sits at the date of the story, not the date the artwork was made.",
   "sections": [
     {
       "id": "deep",
       "title": "Deep Time",
-      "points": []
+      "points": [
+        {
+          "id": "rubibi",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "Shell and boab",
+          "place": "Rubibi, Broome",
+          "hook": "Broome is on Rubibi, where pearlshell was valuable to the local Aboriginal people for thousands of years, carved and traded far inland. Around Kununurra, boab nut engraving is an old art.",
+          "more": [],
+          "image": {
+            "src": "images/town-beach-and-environs-at-high-tide-broome-wa-australia-02.jpg",
+            "alt": "A jetty and beach on Roebuck Bay at high tide",
+            "caption": "Town Beach, Broome, at high tide.",
+            "credit": "Photograph: Ridiculopathy.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Town_Beach_and_environs_at_high_tide,_Broome,_WA,_Australia_02.jpg",
+            "licence": "CC0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "quick",
       "title": "Quick Time",
-      "points": []
+      "points": [
+        {
+          "id": "pearling",
+          "sort": "1883-01-01",
+          "dateLabel": "1883",
+          "title": "The pearling town",
+          "place": "Broome",
+          "hook": "By the early 1900s Broome supplied about eighty per cent of the world's mother-of-pearl. The work was done in hard-hat diving suits by Aboriginal, Japanese, Malay, Chinese, Koepanger and European divers.",
+          "more": [
+            "The Memorial to the Hard-hat Divers, by Joan Walsh-Smith and Charles Smith, was unveiled on 27 August 1999."
+          ],
+          "image": {
+            "src": "images/ancel-lugger-fremantle-western-australia.jpg",
+            "alt": "A wooden sailing lugger",
+            "caption": "The Broome pearling lugger Ancel.",
+            "credit": "Photograph: Nachoman-au, 31 December 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancel_Lugger,_Fremantle,_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "halls-creek",
+          "sort": "1885-01-01",
+          "dateLabel": "1885",
+          "title": "The first gold",
+          "place": "Halls Creek",
+          "hook": "Charles Hall and Jack Slattery found payable gold at Halls Creek, the first in Western Australia. About ten thousand men came between 1885 and 1887 for a rush that ended quickly.",
+          "more": [],
+          "image": {
+            "src": "images/00-2128-halls-creek-western-australia.jpg",
+            "alt": "A small outback town under a wide sky",
+            "caption": "Halls Creek.",
+            "credit": "Photograph: W. Bulach, 5 April 2009.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_2128_Halls_Creek_-_Western_Australia.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "sun-pictures",
+          "sort": "1916-12-09",
+          "dateLabel": "December 1916",
+          "title": "Sun Pictures",
+          "place": "Carnarvon Street, Broome",
+          "hook": "Built for master pearler Ted Hunter on the site of the Yamasaki family's store and Noh theatre, Sun Pictures seats people under the stars. Seating was divided by nationality until 1967. It still shows films.",
+          "more": [],
+          "image": {
+            "src": "images/broome-sun-pictures-01.jpg",
+            "alt": "The front of an old corrugated-iron open-air cinema",
+            "caption": "Sun Pictures, Broome.",
+            "credit": "Photograph: Dan arndt, 30 September 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broome_-_Sun_Pictures_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "beagle-bay",
+          "sort": "1917-01-01",
+          "dateLabel": "1917",
+          "title": "The pearl-shell church",
+          "place": "Beagle Bay",
+          "hook": "The Sacred Heart Church was built during the First World War from bricks made by hand and fired on site, with mortar of burnt shell lime. Its altar is set with pearl shell.",
+          "more": [],
+          "image": {
+            "src": "images/beagle-bay-mother-of-pearl-church.jpg",
+            "alt": "A white church with a pointed gable",
+            "caption": "The Sacred Heart Church, Beagle Bay.",
+            "credit": "Photograph: Dr-ziego.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beagle_Bay_%E2%80%98Mother_of_Pearl%E2%80%99_church.jpg",
+            "licence": "CC0"
+          },
+          "links": []
+        },
+        {
+          "id": "raid",
+          "sort": "1942-03-03",
+          "dateLabel": "3 March 1942",
+          "title": "The raid on Roebuck Bay",
+          "place": "Broome",
+          "hook": "Japanese aircraft destroyed the flying boats on the bay, full of Dutch refugees from Java. At low tide six of the wrecks still appear.",
+          "more": [
+            "For the eightieth anniversary, Paula Hart and Chris Maher made 9 Zeros – 9 Stories at Town Beach: nine figures laser-cut with first-person stories."
+          ],
+          "image": {
+            "src": "images/town-beach-and-environs-at-high-tide-broome-wa-australia-07.jpg",
+            "alt": "A beach and turquoise water on Roebuck Bay",
+            "caption": "Town Beach, Broome, on Roebuck Bay.",
+            "credit": "Photograph: Ridiculopathy.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Town_Beach_and_environs_at_high_tide,_Broome,_WA,_Australia_07.jpg",
+            "licence": "CC0"
+          },
+          "links": []
+        },
+        {
+          "id": "ord",
+          "sort": "1963-01-01",
+          "dateLabel": "1963",
+          "title": "The Ord",
+          "place": "Kununurra",
+          "hook": "Kununurra was founded in 1961 for the Ord River Irrigation Scheme, to dam the river, tame its wet-season floods and farm the black plains. The Diversion Dam was built in 1963, and by the early 1970s Lake Argyle had formed, a freshwater sea in the ranges.",
+          "more": [],
+          "image": {
+            "src": "images/ord-div-ewd-1-restored.jpg",
+            "alt": "Construction machinery across a river",
+            "caption": "Building the Ord River Diversion Dam, 1960s.",
+            "credit": "Photograph: EW Digby.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ord_div_EWD_1_restored.jpg",
+            "licence": "CC BY-SA 2.5 au"
+          },
+          "links": []
+        },
+        {
+          "id": "argyle",
+          "sort": "1979-06-23",
+          "dateLabel": "23 June 1979",
+          "title": "A homestead numbered stone by stone",
+          "place": "Lake Argyle",
+          "hook": "Argyle Downs homestead stood in the path of the new lake. It was taken apart stone by stone, each one numbered, and rebuilt sixteen kilometres away.",
+          "more": [],
+          "image": {
+            "src": "images/00-2098-western-australia-lake-argyle.jpg",
+            "alt": "A wide lake among rocky ranges",
+            "caption": "Lake Argyle.",
+            "credit": "Photograph: W. Bulach, 21 May 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_2098_Western_Australia_-_Lake_Argyle.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "crocodile",
+          "sort": "1988-01-01",
+          "dateLabel": "1988",
+          "title": "The Big Crocodile",
+          "place": "Wyndham",
+          "hook": "Andrew Hickson built the Big Crocodile with TAFE students: twenty metres long by the visitor guide, eighteen by other accounts.",
+          "more": [
+            "Wyndham's meatworks ran from 1919 to 1985."
+          ],
+          "image": {
+            "src": "images/00-2150-wyndham-western-australia.jpg",
+            "alt": "A small port town by a wide tidal gulf",
+            "caption": "Wyndham.",
+            "credit": "Photograph: W. Bulach, 20 May 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_2150_Wyndham_-_Western_Australia.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "our",
       "title": "Our Time",
-      "points": []
+      "points": [
+        {
+          "id": "derby",
+          "sort": "2020-07-01",
+          "dateLabel": "1 July 2020",
+          "title": "The ranges get their names back",
+          "place": "Derby",
+          "hook": "The King Leopold Ranges were renamed the Wunaamin Miliwundi Ranges after consulting the Traditional Owners' corporations. The surrounding area followed in February 2026.",
+          "more": [],
+          "image": {
+            "src": "images/derby-jetty-king-sound.jpg",
+            "alt": "A wharf over brown tidal water",
+            "caption": "The wharf at Derby on King Sound.",
+            "credit": "Photograph: PeterWH.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Derby_jetty_King_Sound.JPG",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        }
+      ]
     }
   ]
 }

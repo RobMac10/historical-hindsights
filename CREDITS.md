@@ -156,3 +156,627 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Harvard Art Museums.
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:Denman_Waldo_Ross_-_George_Santayana_(1863-1952)_-_H361_-_Harvard_Art_Museums.jpg
+
+<!-- regions -->
+## Cover
+
+- File: `images/cover-web.jpg`
+- Stereoscope photograph: Dave Pape, public domain.
+- Memorial photograph: DaHuzyBru, CC BY-SA 4.0.
+- Map outline: Natural Earth, public domain.
+
+## Collie: The Collie River in Collie.
+
+- File: `images/collie-river-in-collie-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Collie_River_in_Collie,_April_2022_01.jpg
+
+## Collie: The Coal Mining Memorial, Collie.
+
+- File: `images/coal-mining-memorial-collie-april-2022.jpg`
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Coal_Mining_Memorial,_Collie,_April_2022.jpg
+
+## Collie: Philip Goatcher's mural in All Saints' Church, Collie.
+
+- File: `images/mural-at-all-saints-collie-1.jpg`
+- Credit: Photograph: Henry39, 5 March 1994.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Mural_at_All_Saints%27_Collie_1.jpg
+
+## Collie: The Wellington Dam pump station.
+
+- File: `images/wellington-dam-pump-station-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Wellington_Dam_Pump_Station,_April_2022_01.jpg
+
+## Collie: Muja Power Station, Collie.
+
+- File: `images/muja-power-station.jpg`
+- Credit: Photograph: Nachoman-au, 2001.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Muja_Power_Station.jpg
+
+## Geraldton and Carnarvon: The Murchison River mouth at Kalbarri at sunset.
+
+- File: `images/kalbarri-western-australia.jpg`
+- Credit: Photograph: Nachoman-au, 22 July 2003.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Kalbarri,_Western_Australia.jpg
+
+## Geraldton and Carnarvon: The Hartog plate of 1616.
+
+- File: `images/ac-dirkhartogplate.jpg`
+- Credit: Photograph: Adam Carr.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Ac_dirkhartogplate.jpg
+
+## Geraldton and Carnarvon: The Batavia's recovered timbers in the Shipwreck Galleries, Fremantle.
+
+- File: `images/batavia-01-gnangarra.jpg`
+- Credit: Photograph: Gnangarra, 27 December 2006.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Batavia_01_gnangarra.jpg
+
+## Geraldton and Carnarvon: The Murchison River mouth at Kalbarri, looking toward the Zuytdorp coast.
+
+- File: `images/oic-kalbarri-murchison-river-mouth-and-zuytdorp.jpg`
+- Credit: Photograph: Orderinchaos, 7 July 2007.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OIC_kalbarri_murchison_river_mouth_and_zuytdorp.jpg
+
+## Geraldton and Carnarvon: The ruins of the Lynton Convict Hiring Depot.
+
+- File: `images/lynton-convict-hiring-depot-yallabatharra.jpg`
+- Credit: Photograph: wheresshelly, 30 August 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Lynton_Convict_Hiring_Depot,_Yallabatharra.jpg
+
+## Geraldton and Carnarvon: The One Mile Jetty, Carnarvon.
+
+- File: `images/carnarvon-jetty-western-australia.jpg`
+- Credit: Photograph: Nachoman-au, 26 July 2003.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Carnarvon_Jetty,_Western_Australia.jpg
+
+## Geraldton and Carnarvon: St Francis Xavier Cathedral, Geraldton.
+
+- File: `images/st-francis-xavier-cathedral-geraldton-october-2023-04.jpg`
+- Credit: Photograph: DaHuzyBru, 20 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:St_Francis_Xavier_Cathedral,_Geraldton,_October_2023_04.jpg
+
+## Geraldton and Carnarvon: The HMAS Sydney II Memorial and its Dome of Souls, Geraldton.
+
+- File: `images/hmas-sydney-ii-memorial-geraldton-october-2023-05.jpg`
+- Credit: Photograph: DaHuzyBru, 20 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:HMAS_Sydney_II_Memorial,_Geraldton,_October_2023_05.jpg
+
+## Geraldton and Carnarvon: A Kormoran lifeboat on display at Carnarvon, photographed in 2003.
+
+- File: `images/kormoran-lifeboat-carnarvon.jpg`
+- Credit: Photograph: Nachoman-au.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Kormoran_lifeboat,_Carnarvon.jpg
+
+## Geraldton and Carnarvon: The OTC Satellite Earth Station, Carnarvon, now a museum.
+
+- File: `images/otc-satellite-earth-station-carnarvon-july-2020.jpg`
+- Credit: Photograph: Calistemon, 10 July 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:OTC_Satellite_Earth_Station_Carnarvon,_July_2020.jpg
+
+## Geraldton and Carnarvon: A leaning tree on the Greenough Flats.
+
+- File: `images/leaning-tree-greenough-october-2023-03.jpg`
+- Credit: Photograph: DaHuzyBru, 21 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Leaning_Tree,_Greenough,_October_2023_03.jpg
+
+## Albany and the Great Southern: The rose maze at Kodja Place, Kojonup.
+
+- File: `images/the-kodja-place-rose-maze-april-2021-01.jpg`
+- Credit: Photograph: Calistemon, 9 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:The_Kodja_Place_Rose_Maze,_April_2021_01.jpg
+
+## Albany and the Great Southern: Princess Royal Harbour and the port of Albany, seen from Point Possession.
+
+- File: `images/viewfromvancouverscairn.jpg`
+- Credit: Photograph: Hughesdarren, 22 June 2007.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:ViewfromVancouversCairn.JPG
+
+## Albany and the Great Southern: Vancouver's Cairn on Point Possession, built in 1972.
+
+- File: `images/vancouverscairn.jpg`
+- Credit: Photograph: Hughesdarren, 22 June 2007.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:VancouversCairn.JPG
+
+## Albany and the Great Southern: The bronze bust of Nicolas Baudin in Albany.
+
+- File: `images/bust-of-baudin.jpg`
+- Credit: Photograph: Hughesdarren, 31 January 2016.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Bust_of_Baudin.JPG
+
+## Albany and the Great Southern: The full-size replica of the brig Amity, Albany.
+
+- File: `images/replica-of-the-brig-amity-albany-2022-12.jpg`
+- Credit: Photograph: Calistemon, 23 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Replica_of_the_Brig_Amity,_Albany,_2022_12.jpg
+
+## Albany and the Great Southern: The Major Lockyer Memorial at Residency Point, unveiled in 1936.
+
+- File: `images/major-lockyer-memorial-albany-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 23 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Major_Lockyer_Memorial,_Albany,_April_2022_01.jpg
+
+## Albany and the Great Southern: The National Anzac Centre above King George Sound, opened in 2014.
+
+- File: `images/national-anzac-centre-2018-01.jpg`
+- Credit: Photograph: Bahnfrend, 6 March 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:National_Anzac_Centre,_2018_(01).jpg
+
+## Albany and the Great Southern: Pietro Porcelli's bronze of Frederick Henry Piesse, Katanning.
+
+- File: `images/public-art-gh-piesse-katanning.jpg`
+- Credit: Photograph: Moondyne, 24 February 2011.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art_-_GH_Piesse,_Katanning.jpg
+
+## Albany and the Great Southern: Padre White Lookout on Mount Clarence, Albany.
+
+- File: `images/padre-white-lookout-albany-january-2025-01.jpg`
+- Credit: Photograph: DaHuzyBru, 10 January 2025.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Padre_White_Lookout,_Albany,_January_2025_01.jpg
+
+## Albany and the Great Southern: The Desert Mounted Corps Memorial on Mount Clarence.
+
+- File: `images/desert-mounted-corps-memorial-albany-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 23 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Desert_Mounted_Corps_Memorial,_Albany,_April_2022_01.jpg
+
+## Albany and the Great Southern: The former whale chaser Cheynes IV at Albany's Historic Whaling Station.
+
+- File: `images/cheynes-iv-whaling-station-2018-02.jpg`
+- Credit: Photograph: Bahnfrend, 7 March 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Cheynes_IV,_Whaling_Station,_2018_(02).jpg
+
+## Albany and the Great Southern: The seadragon mural on the Albany grain terminal, painted by Yok and Sheryl for the PUBLIC Silo Trail.
+
+- File: `images/albany-silo-art.jpg`
+- Credit: Photograph: Dan arndt.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Albany_Silo_Art.jpg
+
+## Albany and the Great Southern: One of the roadside figures on the Horsepower Highway, Shire of Gnowangerup.
+
+- File: `images/diesel-a-country-cow-on-horsepower-highway-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 20 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:%22DIESEL,_a_%22country_cow%22_on_Horsepower_Highway,_April_2022_01.jpg
+
+## Albany and the Great Southern: The replica of the brig Amity, Albany.
+
+- File: `images/replica-of-the-brig-amity-albany-2022-13.jpg`
+- Credit: Photograph: Calistemon, 23 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Replica_of_the_Brig_Amity,_Albany,_2022_13.jpg
+
+## The Kimberley: Town Beach, Broome, at high tide.
+
+- File: `images/town-beach-and-environs-at-high-tide-broome-wa-australia-02.jpg`
+- Credit: Photograph: Ridiculopathy.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Town_Beach_and_environs_at_high_tide,_Broome,_WA,_Australia_02.jpg
+
+## The Kimberley: The Broome pearling lugger Ancel.
+
+- File: `images/ancel-lugger-fremantle-western-australia.jpg`
+- Credit: Photograph: Nachoman-au, 31 December 2005.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Ancel_Lugger,_Fremantle,_Western_Australia.jpg
+
+## The Kimberley: Halls Creek.
+
+- File: `images/00-2128-halls-creek-western-australia.jpg`
+- Credit: Photograph: W. Bulach, 5 April 2009.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:00_2128_Halls_Creek_-_Western_Australia.jpg
+
+## The Kimberley: Sun Pictures, Broome.
+
+- File: `images/broome-sun-pictures-01.jpg`
+- Credit: Photograph: Dan arndt, 30 September 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Broome_-_Sun_Pictures_01.jpg
+
+## The Kimberley: The Sacred Heart Church, Beagle Bay.
+
+- File: `images/beagle-bay-mother-of-pearl-church.jpg`
+- Credit: Photograph: Dr-ziego.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Beagle_Bay_%E2%80%98Mother_of_Pearl%E2%80%99_church.jpg
+
+## The Kimberley: Town Beach, Broome, on Roebuck Bay.
+
+- File: `images/town-beach-and-environs-at-high-tide-broome-wa-australia-07.jpg`
+- Credit: Photograph: Ridiculopathy.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Town_Beach_and_environs_at_high_tide,_Broome,_WA,_Australia_07.jpg
+
+## The Kimberley: Building the Ord River Diversion Dam, 1960s.
+
+- File: `images/ord-div-ewd-1-restored.jpg`
+- Credit: Photograph: EW Digby.
+- Licence: CC BY-SA 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Ord_div_EWD_1_restored.jpg
+
+## The Kimberley: Lake Argyle.
+
+- File: `images/00-2098-western-australia-lake-argyle.jpg`
+- Credit: Photograph: W. Bulach, 21 May 2007.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:00_2098_Western_Australia_-_Lake_Argyle.jpg
+
+## The Kimberley: Wyndham.
+
+- File: `images/00-2150-wyndham-western-australia.jpg`
+- Credit: Photograph: W. Bulach, 20 May 2007.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:00_2150_Wyndham_-_Western_Australia.jpg
+
+## The Kimberley: The wharf at Derby on King Sound.
+
+- File: `images/derby-jetty-king-sound.jpg`
+- Credit: Photograph: PeterWH.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Derby_jetty_King_Sound.JPG
+
+## Pinjarra and the Murray: The Murray River at Pinjarra.
+
+- File: `images/murray-river-in-pinjarra-western-australia-2022-01.jpg`
+- Credit: Photograph: Kgbo, 22 June 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Murray_River_in_Pinjarra,_Western_Australia,_2022,_01.jpg
+
+## Pinjarra and the Murray: St John's Church, Pinjarra.
+
+- File: `images/st-john-s-church-pinjarra-september-2019-01.jpg`
+- Credit: Photograph: Calistemon, 15 September 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:St_John%27s_Church,_Pinjarra,_September_2019_01.jpg
+
+## Pinjarra and the Murray: The anchor recovered from the wreck of the James Service.
+
+- File: `images/james-service-anchor-gnangarra.jpg`
+- Credit: Photograph: Gnangarra, 5 December 2008.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:James_service_anchor_gnangarra.jpg
+
+## Pinjarra and the Murray: Edenvale, Pinjarra.
+
+- File: `images/edenvale-pinjarra-september-2020-02.jpg`
+- Credit: Photograph: Calistemon, 26 September 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Edenvale,_Pinjarra,_September_2020_02.jpg
+
+## Pinjarra and the Murray: The chapel at Fairbridge, near Pinjarra.
+
+- File: `images/fairbridge-church.jpg`
+- Credit: Photograph: Gordon Stuart (www.fairbridgekids.com), 2007.
+- Licence: CC BY 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Fairbridge_church.jpg
+
+## Pinjarra and the Murray: The Coolup War Memorial, unveiled in 1924.
+
+- File: `images/coolup-war-memorial-december-2023-01.jpg`
+- Credit: Photograph: Calistemon, 20 December 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Coolup_War_Memorial,_December_2023_01.jpg
+
+## Pinjarra and the Murray: Billie Bob, the Giant that ended up in Subiaco.
+
+- File: `images/billie-bob-giant-sculpture-subiaco.jpg`
+- Credit: Photograph: Mitch Ames, 28 June 2025.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Billie_Bob,_Giant_sculpture,_Subiaco.jpg
+
+## Pinjarra and the Murray: The Pinjarra suspension bridge, at the end of the bush-tucker trail.
+
+- File: `images/pinjarra-suspension-bridge-december-2021-01.jpg`
+- Credit: Photograph: Calistemon, 21 December 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Pinjarra_Suspension_Bridge,_December_2021_01.jpg
+
+## Perth and Fremantle: The Matagarup Bridge over the Swan River, opened in 2018.
+
+- File: `images/matagarup-bridge-seen-from-the-north-east-march-2021.jpg`
+- Credit: Photograph: Calistemon, 7 March 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Matagarup_Bridge_seen_from_the_north-east,_March_2021.jpg
+
+## Perth and Fremantle: The Round House on Arthur Head, Fremantle, built in 1831.
+
+- File: `images/round-house-23447909183.jpg`
+- Credit: Photograph: David Stanley from Nanaimo, Canada, 6 June 2015.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Round_House_(23447909183).jpg
+
+## Perth and Fremantle: The bronze statue of James Stirling in Perth.
+
+- File: `images/public-art-james-stirling-perth.jpg`
+- Credit: Photograph: Moondyne, 17 February 2011.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art-_James_Stirling,_Perth.jpg
+
+## Perth and Fremantle: The gatehouse of Fremantle Prison.
+
+- File: `images/fremantle-prison-gatehouse-july-2023-01.jpg`
+- Credit: Photograph: Calistemon, 5 July 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Fremantle_Prison_Gatehouse,_July_2023_01.jpg
+
+## Perth and Fremantle: The Fremantle Arts Centre, built as the colony's asylum.
+
+- File: `images/fremantle-arts-centre.jpg`
+- Credit: Photograph: Moondyne.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Fremantle_Arts_Centre.jpg
+
+## Perth and Fremantle: The Strike, by Greg James, outside the Perth Mint.
+
+- File: `images/statue-the-strike-by-greg-james-near-perth-mint-imgp7557p1.jpg`
+- Credit: Photograph: Alexey V. Kurochkin, 29 October 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Statue_The_Strike_by_Greg_James_near_Perth_Mint_(IMGP7557p1).jpg
+
+## Perth and Fremantle: The C. Y. O'Connor memorial on Victoria Quay, Fremantle.
+
+- File: `images/c-y-o-connor-statue.jpg`
+- Credit: Photograph: Sam Wilson.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:C.Y._O%27Connor_statue.jpg
+
+## Perth and Fremantle: Perth Mosque, William Street.
+
+- File: `images/mosque-perth-20180108-3.jpg`
+- Credit: Photograph: Zenwort, 8 January 2018.
+- Licence: CC BY 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Mosque_Perth_20180108-3.jpg
+
+## Perth and Fremantle: ANZAC Cottage, Mount Hawthorn, built in 1916.
+
+- File: `images/anzac-cottage-front.jpg`
+- Credit: Photograph: Mitch Ames, 7 November 2015.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Anzac_Cottage,_front.jpg
+
+## Perth and Fremantle: The State War Memorial, Kings Park.
+
+- File: `images/kings-park-war-memorial-oblique-closeup.jpg`
+- Credit: Photograph: Dcoetzee.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Kings_Park_War_Memorial_oblique_closeup.jpg
+
+## Perth and Fremantle: The Edith Dircksey Cowan Memorial clock, Kings Park entrance.
+
+- File: `images/edith-dircksey-cowan-memorial1.jpg`
+- Credit: Photograph: Moondyne.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Edith_Dircksey_Cowan_Memorial1.jpg
+
+## Perth and Fremantle: HMAS Ovens on display at Fremantle.
+
+- File: `images/hmas-ovens-fremantle-november-2022-01.jpg`
+- Credit: Photograph: Calistemon, 21 November 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:HMAS_Ovens,_Fremantle,_November_2022_01.jpg
+
+## Perth and Fremantle: The Ore Obelisk on St Georges Terrace, photographed in 2011.
+
+- File: `images/public-art-ore-obelisk.jpg`
+- Credit: Photograph: Moondyne, 9 February 2011.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Ore_Obelisk.jpg
+
+## Perth and Fremantle: The Bell Tower, Barrack Square, Perth.
+
+- File: `images/perth-au-the-bell-tower-2019-0320-4.jpg`
+- Credit: Photograph: Dietmar Rabich.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Perth_(AU),_The_Bell_Tower_--_2019_--_0320-4.jpg
+
+## Perth and Fremantle: The statue of Bessie Rischbieth at Elizabeth Quay.
+
+- File: `images/bessie-rischbieth-statue-147358219.jpg`
+- Credit: Photograph: Wai Yin Chong.
+- Licence: CC BY 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Bessie_Rischbieth_Statue_(147358219).jpeg
+
+## Perth and Fremantle: Wirin, by Tjyllyungoo, at Yagan Square.
+
+- File: `images/yagan-square-wirin-march-2018-01.jpg`
+- Credit: Photograph: Samuel Wiki.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Yagan_Square_-_Wirin,_March_2018_01.jpg
+
+## The Pilbara: Cossack from Watertank Hill.
+
+- File: `images/cossack-from-watertank-hill-2019-06-09.jpg`
+- Credit: Photograph: Sam Wilson, 9 June 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Cossack_from_Watertank_Hill_2019-06-09.jpg
+
+## The Pilbara: The former Roebourne Gaol.
+
+- File: `images/former-roebourne-gaol-by-g-temple-poole.jpg`
+- Credit: Photograph: Michal Lewi, 5 August 2009.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Former_Roebourne_Gaol_by_G_Temple-Poole.jpg
+
+## The Pilbara: The jetty head at Onslow.
+
+- File: `images/onslow-jetty-head-panoramio.jpg`
+- Credit: Photograph: Rob McGregor.
+- Licence: CC BY 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Onslow_Jetty_Head_-_panoramio.jpg
+
+## The Pilbara: A bulk carrier leaving Port Hedland, 2012.
+
+- File: `images/alpha-millennium-departs-port-hedland-2012-1.jpg`
+- Credit: Photograph: Bahnfrend, 29 April 2012.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Alpha_Millennium_departs_Port_Hedland,_2012_(1).JPG
+
+## The Pilbara: The Red Dog statue at the entrance to Dampier.
+
+- File: `images/dampier-red-dog-western-australia.jpg`
+- Credit: Photograph: Nachoman-au, 31 July 2003.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Dampier_Red_Dog,_Western_Australia.jpg
+
+## The Pilbara: Dalgety House Museum, Port Hedland.
+
+- File: `images/dalgety-house-museum-port-hedland-2012.jpg`
+- Credit: Photograph: Bahnfrend, 28 April 2012.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Dalgety_House_Museum,_Port_Hedland,_2012.JPG
+
+## The Pilbara: Karijini National Park Visitor Centre.
+
+- File: `images/karijini-np-visitor-centre.jpg`
+- Credit: Photograph: Five Years, 2010.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Karijini_NP_Visitor_Centre.JPG
+
+## Bunbury, Busselton and the South West: Wardandi Boodja, by Nicole and Alex Mickle, on the Bunbury foreshore.
+
+- File: `images/wardandi-boodja.jpg`
+- Credit: Photograph: Jaydavey214, 18 November 2024.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Wardandi_Boodja.jpg
+
+## Bunbury, Busselton and the South West: The bronze bust of Nicolas Baudin on the Busselton foreshore.
+
+- File: `images/nicolas-baudin-bust-busselton-wa-2022-01.jpg`
+- Credit: Photograph: Kgbo, 27 June 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Nicolas_Baudin_Bust,_Busselton,_WA,_2022,_01.jpg
+
+## Bunbury, Busselton and the South West: The monument at the northern entrance to Augusta.
+
+- File: `images/oic-augusta-n-entrance-monument-1.jpg`
+- Credit: Photograph: Orderinchaos, 21 December 2005.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OIC_Augusta_N_entrance_monument_1.jpg
+
+## Bunbury, Busselton and the South West: The little train on Busselton Jetty, June 2022.
+
+- File: `images/busselton-jetty-busselton-wa-june-2022-07.jpg`
+- Credit: Photograph: Kgbo, 26 June 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Busselton_Jetty,_Busselton,_WA,_June_2022,_07.jpg
+
+## Bunbury, Busselton and the South West: The Cape Leeuwin water wheel, now coated in stone.
+
+- File: `images/cape-leeuwin-water-wheel-february-2021-01.jpg`
+- Credit: Photograph: Calistemon, 27 February 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Cape_Leeuwin_water_wheel,_February_2021_01.jpg
+
+## Bunbury, Busselton and the South West: The Gloucester Tree near Pemberton.
+
+- File: `images/gloucester-tree-western-australia.jpg`
+- Credit: Photograph: David La Rosa, 3 January 2016.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Gloucester_Tree,_Western_Australia.jpg
+
+## Bunbury, Busselton and the South West: The HMAS Nizam Memorial at Cape Leeuwin.
+
+- File: `images/hmas-nizam-memorial-february-2021-01.jpg`
+- Credit: Photograph: Calistemon, 27 February 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:HMAS_Nizam_Memorial,_February_2021_01.jpg
+
+## Bunbury, Busselton and the South West: Busselton Jetty from the shore.
+
+- File: `images/00-1701-busselton-jetty-western-australia.jpg`
+- Credit: Photograph: W. Bulach, 3 May 2007.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:00_1701_Busselton_Jetty_-_Western_Australia.jpg
+
+## The Wheatbelt: Wave Rock, Hyden.
+
+- File: `images/wave-rock-january-2025-01.jpg`
+- Credit: Photograph: DaHuzyBru, 6 January 2025.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Wave_Rock,_January_2025_01.jpg
+
+## The Wheatbelt: Bilya Koort Boodja, Northam.
+
+- File: `images/bilya-koort-boodja-northam-april-2026-01.jpg`
+- Credit: Photograph: Calistemon, 15 April 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Bilya_Koort_Boodja,_Northam,_April_2026_01.jpg
+
+## The Wheatbelt: The Residency Museum, York.
+
+- File: `images/2019-07-28-york-residency-museum-1.jpg`
+- Credit: Photograph: Sam Wilson, 28 July 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:2019-07-28_York_Residency_Museum_(1).JPG
+
+## The Wheatbelt: The Australian Inland Mission Hospital Museum, Lake Grace.
+
+- File: `images/australian-inland-mission-hospital-museum-lake-grace-hospita.jpg`
+- Credit: Photograph: Calistemon, 18 January 2024.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Australian_Inland_Mission_Hospital_Museum,_Lake_Grace_Hospital,_January_2024_01.jpg
+
+## The Wheatbelt: The Rabbit Proof Fence south of Yalgoo, further north. It is not the Burracoppin section.
+
+- File: `images/rabbit-proof-fence-south-of-yalgoo-september-2021-02.jpg`
+- Credit: Photograph: Calistemon, 13 September 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Rabbit_Proof_fence_south_of_Yalgoo,_September_2021_02.jpg
+
+## The Wheatbelt: The Corrigin Dog Cemetery.
+
+- File: `images/corrigin-dog-cemetery-2018-01.jpg`
+- Credit: Photograph: Bahnfrend, 31 March 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Corrigin_Dog_Cemetery,_2018_(01).jpg
+
+## The Wheatbelt: Horses on the Tin Horse Highway, Kulin.
+
+- File: `images/the-tin-horse-highway-october-2020-01.jpg`
+- Credit: Photograph: Calistemon, 5 October 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:The_Tin_Horse_Highway,_October_2020_01.jpg
+
+## The Wheatbelt: Rusty the Tin Dog, Dowerin.
+
+- File: `images/dowerin-rusty-tin-dog-1.jpg`
+- Credit: Photograph: Orderinchaos, 22 November 2013.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Dowerin_rusty_tin_dog_1.jpg
+
+## The Wheatbelt: The painted silos at Northam.
+
+- File: `images/northam-silo-art-northam-western-australia-coloured-eastern-.jpg`
+- Credit: Photograph: JarrahTree, 18 April 2023.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Northam_Silo_Art_,_Northam,_Western_Australia,_coloured_eastern_side.jpg

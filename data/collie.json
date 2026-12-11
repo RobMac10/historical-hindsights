@@ -3,23 +3,140 @@
   "number": 9,
   "name": "Collie",
   "shortName": "Collie",
-  "status": "coming-soon",
-  "blurb": "",
+  "status": "ready",
+  "blurb": "The town that painted itself, just as coal comes to an end. Each point sits at the date of the story, not the date the artwork was made.",
   "sections": [
     {
       "id": "deep",
       "title": "Deep Time",
-      "points": []
+      "points": [
+        {
+          "id": "river",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "Gnaala Karla Booja",
+          "place": "The Collie River",
+          "hook": "The local Aboriginal people live by the Collie River, fish in it and raise their children with its stories. The region is Gnaala Karla Booja, Our Home Land.",
+          "more": [],
+          "image": {
+            "src": "images/collie-river-in-collie-april-2022-01.jpg",
+            "alt": "A quiet river among trees",
+            "caption": "The Collie River in Collie.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collie_River_in_Collie,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "quick",
       "title": "Quick Time",
-      "points": []
+      "points": [
+        {
+          "id": "coal",
+          "sort": "1889-11-01",
+          "dateLabel": "1882 to 1889",
+          "title": "The black seam",
+          "place": "Collie",
+          "hook": "Coal was found in the valley in 1882 or 1883 and kept quiet until November 1889. The colony had been importing coal for its ships and engines.",
+          "more": [],
+          "image": {
+            "src": "images/coal-mining-memorial-collie-april-2022.jpg",
+            "alt": "A memorial with a mine skip and plaques",
+            "caption": "The Coal Mining Memorial, Collie.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coal_Mining_Memorial,_Collie,_April_2022.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "goatcher",
+          "sort": "1923-06-24",
+          "dateLabel": "24 June 1923",
+          "title": "The mural behind the altar",
+          "place": "All Saints' Church, Collie",
+          "hook": "Philip Goatcher painted \"Come unto me all ye who labour\" in oil on canvas, with thirty figures, and it was dedicated at All Saints' in 1923. He also painted the great curtain in Boulder Town Hall.",
+          "more": [],
+          "image": {
+            "src": "images/mural-at-all-saints-collie-1.jpg",
+            "alt": "A large painted mural behind a church altar",
+            "caption": "Philip Goatcher's mural in All Saints' Church, Collie.",
+            "credit": "Photograph: Henry39, 5 March 1994.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mural_at_All_Saints%27_Collie_1.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "wellington",
+          "sort": "1933-01-01",
+          "dateLabel": "1933",
+          "title": "Wellington Dam",
+          "place": "Collie River",
+          "hook": "The dam was built across the river during the Depression, giving work to men who needed it. The river below gives the town its weekends.",
+          "more": [],
+          "image": {
+            "src": "images/wellington-dam-pump-station-april-2022-01.jpg",
+            "alt": "A pump station building by a dam",
+            "caption": "The Wellington Dam pump station.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wellington_Dam_Pump_Station,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "pit-pony",
+          "sort": "1939-04-01",
+          "dateLabel": "April 1939",
+          "title": "The man and his pit pony",
+          "place": "Collie",
+          "hook": "Shakey's Coal Mining Through the Ages begins with a man leading his pit pony out after a shift, painted from a real photograph taken at the Bullfinch mine in April 1939.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph of this mural could be found.",
+          "links": []
+        },
+        {
+          "id": "reflections",
+          "sort": "2020-12-01",
+          "dateLabel": "2020 to 2021",
+          "title": "Reflections",
+          "place": "Wellington Dam wall",
+          "hook": "Guido van Helten painted Collie's own old photographs onto the dam wall: 8,000 square metres, the largest dam mural in the world.",
+          "more": [
+            "The figures were gathered with Aboriginal representatives, retired miners and local families."
+          ],
+          "noPhoto": "This app does not show the dam mural, because its figures include Aboriginal people painted from old photographs.",
+          "links": []
+        }
+      ]
     },
     {
       "id": "our",
       "title": "Our Time",
-      "points": []
+      "points": [
+        {
+          "id": "muja",
+          "sort": "2026-01-01",
+          "dateLabel": "Today",
+          "title": "The end date for coal",
+          "place": "Muja",
+          "hook": "Collie's coal powered the state for a century, much of it from Muja. The state plans to close its coal-fired power stations by the end of the decade. The town is making its record on its walls.",
+          "more": [],
+          "image": {
+            "src": "images/muja-power-station.jpg",
+            "alt": "A power station with chimneys",
+            "caption": "Muja Power Station, Collie.",
+            "credit": "Photograph: Nachoman-au, 2001.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muja_Power_Station.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        }
+      ]
     }
   ]
 }

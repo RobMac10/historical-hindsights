@@ -3,23 +3,225 @@
   "number": 10,
   "name": "The Wheatbelt",
   "shortName": "Wheatbelt",
-  "status": "coming-soon",
-  "blurb": "",
+  "status": "ready",
+  "blurb": "Granite, wheat, and the towers that hold the harvest. Each point sits at the date of the story, not the date the artwork was made.",
   "sections": [
     {
       "id": "deep",
       "title": "Deep Time",
-      "points": []
+      "points": [
+        {
+          "id": "wave-rock",
+          "sort": "-2700000000",
+          "dateLabel": "2.7 billion years",
+          "title": "Wave Rock",
+          "place": "Hyden",
+          "hook": "Wave Rock needs no artist. Its granite is some 2.7 billion years old, streaked by minerals and algae into a breaking wave, Katter Kich in the local Aboriginal language.",
+          "more": [
+            "A low stone wall built along its top in 1928 still channels rain into the town dam."
+          ],
+          "image": {
+            "src": "images/wave-rock-january-2025-01.jpg",
+            "alt": "A curved granite rock face shaped like a breaking wave",
+            "caption": "Wave Rock, Hyden.",
+            "credit": "Photograph: DaHuzyBru, 6 January 2025.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wave_Rock,_January_2025_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "bilya-koort",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "Bilya Koort Boodja",
+          "place": "Northam",
+          "hook": "Aboriginal families moved through this country by season and water for tens of thousands of years. In Northam, local Aboriginal people share their stories at Bilya Koort Boodja, the cultural centre on the Avon.",
+          "more": [],
+          "image": {
+            "src": "images/bilya-koort-boodja-northam-april-2026-01.jpg",
+            "alt": "A modern cultural centre building by the river",
+            "caption": "Bilya Koort Boodja, Northam.",
+            "credit": "Photograph: Calistemon, 15 April 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilya_Koort_Boodja,_Northam,_April_2026_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "quick",
       "title": "Quick Time",
-      "points": []
+      "points": [
+        {
+          "id": "york",
+          "sort": "1831-01-01",
+          "dateLabel": "1831",
+          "title": "The first inland town",
+          "place": "York",
+          "hook": "York was founded in 1831 as a sandalwood town. Its history is told in buildings rather than murals. The Residency Museum is the last piece of the convict depot.",
+          "more": [],
+          "image": {
+            "src": "images/2019-07-28-york-residency-museum-1.jpg",
+            "alt": "An old stone building with a verandah",
+            "caption": "The Residency Museum, York.",
+            "credit": "Photograph: Sam Wilson, 28 July 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-07-28_York_Residency_Museum_(1).JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "cunderdin",
+          "sort": "1903-01-01",
+          "dateLabel": "1903",
+          "title": "A pumping station like a cathedral",
+          "place": "Cunderdin",
+          "hook": "The No. 3 Steam Pumping Station pushed three million gallons of water a day toward Kalgoorlie. Volunteers built a museum around one of its great engines.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph of the pumping station could be found.",
+          "links": []
+        },
+        {
+          "id": "lake-grace",
+          "sort": "1926-01-01",
+          "dateLabel": "1926",
+          "title": "The inland mission hospital",
+          "place": "Lake Grace",
+          "hook": "Lake Grace has the only Australian Inland Mission hospital still standing in the west. In 2019 Tania Spencer crocheted eighty baby booties from wire, forty pairs for the forty babies born there each year.",
+          "more": [],
+          "image": {
+            "src": "images/australian-inland-mission-hospital-museum-lake-grace-hospita.jpg",
+            "alt": "An old weatherboard hospital building",
+            "caption": "The Australian Inland Mission Hospital Museum, Lake Grace.",
+            "credit": "Photograph: Calistemon, 18 January 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Inland_Mission_Hospital_Museum,_Lake_Grace_Hospital,_January_2024_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "fence",
+          "sort": "1931-01-01",
+          "dateLabel": "1931",
+          "title": "The fence with no artwork",
+          "place": "East of Burracoppin",
+          "hook": "The surviving No. 1 Rabbit-Proof Fence is the longest continuous fence in the world. In the Wheatbelt it is marked by posts, wire and roadside signs rather than sculptures.",
+          "more": [
+            "Its best-known story is a written one: Doris Pilkington Garimara's Follow the Rabbit-Proof Fence."
+          ],
+          "image": {
+            "src": "images/rabbit-proof-fence-south-of-yalgoo-september-2021-02.jpg",
+            "alt": "A wire fence running straight across flat scrub",
+            "caption": "The Rabbit Proof Fence south of Yalgoo, further north. It is not the Burracoppin section.",
+            "credit": "Photograph: Calistemon, 13 September 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rabbit_Proof_fence_south_of_Yalgoo,_September_2021_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "corrigin",
+          "sort": "1974-01-01",
+          "dateLabel": "1974",
+          "title": "The dog cemetery",
+          "place": "Corrigin",
+          "hook": "Paddy Wright buried his dog Strike west of town, and others followed until the Shire made it official. More than two hundred dogs now rest there.",
+          "more": [],
+          "image": {
+            "src": "images/corrigin-dog-cemetery-2018-01.jpg",
+            "alt": "Small painted headstones in red earth",
+            "caption": "The Corrigin Dog Cemetery.",
+            "credit": "Photograph: Bahnfrend, 31 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corrigin_Dog_Cemetery,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "tin-horses",
+          "sort": "1994-10-01",
+          "dateLabel": "The 1990s",
+          "title": "The Tin Horse Highway",
+          "place": "Kulin",
+          "hook": "More than seventy horses made of drums, corrugated iron and farm scrap stand along fifteen kilometres of road. No artist was hired, and there was no official opening.",
+          "more": [],
+          "image": {
+            "src": "images/the-tin-horse-highway-october-2020-01.jpg",
+            "alt": "Horse figures made of scrap metal beside a road",
+            "caption": "Horses on the Tin Horse Highway, Kulin.",
+            "credit": "Photograph: Calistemon, 5 October 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Tin_Horse_Highway,_October_2020_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "our",
       "title": "Our Time",
-      "points": []
+      "points": [
+        {
+          "id": "rusty",
+          "sort": "2004-01-01",
+          "dateLabel": "2004",
+          "title": "Rusty",
+          "place": "Dowerin",
+          "hook": "Students at Dowerin District High School wanted travellers to stop. They came up with Rusty, found the money and hired an artist. He is named after Tin Dog Creek.",
+          "more": [],
+          "image": {
+            "src": "images/dowerin-rusty-tin-dog-1.jpg",
+            "alt": "A big rusty tin dog sculpture",
+            "caption": "Rusty the Tin Dog, Dowerin.",
+            "credit": "Photograph: Orderinchaos, 22 November 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dowerin_rusty_tin_dog_1.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "northam",
+          "sort": "2015-03-01",
+          "dateLabel": "March 2015",
+          "title": "The first painted silos",
+          "place": "Northam",
+          "hook": "Hense and Phlegm painted eight working silos in sixteen days. It was the first painted silo in Australia, and no one knew it would start a national movement.",
+          "more": [],
+          "image": {
+            "src": "images/northam-silo-art-northam-western-australia-coloured-eastern-.jpg",
+            "alt": "Grain silos painted in bright shapes",
+            "caption": "The painted silos at Northam.",
+            "credit": "Photograph: JarrahTree, 18 April 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northam_Silo_Art_,_Northam,_Western_Australia,_coloured_eastern_side.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": []
+        },
+        {
+          "id": "merredin",
+          "sort": "2017-08-01",
+          "dateLabel": "August 2017",
+          "title": "Merredin's towers",
+          "place": "Merredin",
+          "hook": "Kyle Hughes-Odgers painted four silo cells, each thirty-five metres high. His man and woman are not portraits of locals: the patterns come from the town's buildings, salt lakes and granite.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph of the Merredin silo art could be found.",
+          "links": []
+        },
+        {
+          "id": "pingrup",
+          "sort": "2018-09-01",
+          "dateLabel": "September 2018",
+          "title": "The kelpie on the tractor",
+          "place": "Pingrup",
+          "hook": "Evoca1 finished the trail's last silos: a jockey for the races, a farmer with a lamb, and a kelpie on a tractor, copied from the town's own blue tractor on the main street.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph of the Pingrup silos could be found.",
+          "links": []
+        }
+      ]
     }
   ]
 }

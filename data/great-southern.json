@@ -3,23 +3,342 @@
   "number": 1,
   "name": "Albany and the Great Southern",
   "shortName": "Great Southern",
-  "status": "coming-soon",
-  "blurb": "",
+  "status": "ready",
+  "blurb": "The place of rain, where the first British garrison landed in 1826. Each point sits at the date of the story, not the date the artwork was made.",
   "sections": [
     {
       "id": "deep",
       "title": "Deep Time",
-      "points": []
+      "points": [
+        {
+          "id": "kodja",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "Kodja Place, two stories in one building",
+          "place": "Kojonup",
+          "hook": "Kodja Place, opened in 2002, is shaped like a kodja, the stone axe of the local Aboriginal people. The Elders chose to tell their story and the settler story side by side: one story, many voices.",
+          "more": [
+            "Outside, a rose maze of fourteen hundred roses follows three women through the district's history: Yoondi, Elizabeth and Maria. The centre says plainly that the three are composites, built from documented lives rather than portraits.",
+            "At the centre of the building sits the real thing: a double kodj of dolerite, no bigger than a hand."
+          ],
+          "image": {
+            "src": "images/the-kodja-place-rose-maze-april-2021-01.jpg",
+            "alt": "Rows of rose bushes in the maze garden at Kodja Place",
+            "caption": "The rose maze at Kodja Place, Kojonup.",
+            "credit": "Photograph: Calistemon, 9 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kodja_Place_Rose_Maze,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Kodja Place",
+              "url": "https://www.kodjaplace.com.au/"
+            }
+          ]
+        },
+        {
+          "id": "seasons",
+          "sort": "-999",
+          "dateLabel": "Deep Time",
+          "title": "Six seasons under York Street",
+          "place": "Albany, Kinjarling",
+          "hook": "Albany is Kinjarling, the place of rain. The local Aboriginal year turns in six seasons, and in 2019 the town set them into the paving outside its library, so the oldest calendar in the country lies under everyone's feet.",
+          "more": [
+            "The precinct's makers are named in the trail record: Kiya Watt's paving inlay, Donna Williams's fired Community Tiles, Michael Cummings's Dog Rock and Heart of the Emu panel, and Shandelle Cummings's Bush Garden, all of 2019."
+          ],
+          "image": {
+            "src": "images/viewfromvancouverscairn.jpg",
+            "alt": "View over the harbour water to the town and port of Albany",
+            "caption": "Princess Royal Harbour and the port of Albany, seen from Point Possession.",
+            "credit": "Photograph: Hughesdarren, 22 June 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ViewfromVancouversCairn.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "quick",
       "title": "Quick Time",
-      "points": []
+      "points": [
+        {
+          "id": "possession-1791",
+          "sort": "1791-09-29",
+          "dateLabel": "29 September 1791",
+          "title": "The toast at Point Possession",
+          "place": "Vancouver Peninsula, Albany",
+          "hook": "George Vancouver sailed into the Sound, flew the flag, drank toasts and took possession. The name he gave the region, New Cornwall, died quickly. The harbour names never did.",
+          "more": [
+            "Vancouver's Cairn, built by the Albany Historical Society in 1972, stands on the ceremony site. A bicentenary plaque was added on 29 September 1991, two hundred years to the day after the toasts.",
+            "The western third of the continent stayed officially unclaimed for another thirty-five years after Vancouver's flag was lowered."
+          ],
+          "image": {
+            "src": "images/vancouverscairn.jpg",
+            "alt": "A stacked stone cairn on a headland",
+            "caption": "Vancouver's Cairn on Point Possession, built in 1972.",
+            "credit": "Photograph: Hughesdarren, 22 June 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:VancouversCairn.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "two-peoples",
+          "sort": "1803-02-01",
+          "dateLabel": "February 1803",
+          "title": "Two Peoples Bay, and a Frenchman in bronze",
+          "place": "Albany",
+          "hook": "A French boat party met an American sealing brig in the bay east of the Sound, and named it for the meeting of two young republics: the Bay of Two Peoples. The local Aboriginal people had already named it long before.",
+          "more": [
+            "In 2001 the WA Government funded eight identical bronze busts of Nicolas Baudin, by Peter Gelencser, for the coastal towns he charted. One stands in Albany. Its unveiling year is given as 2003 in one record and 2005 in another."
+          ],
+          "image": {
+            "src": "images/bust-of-baudin.jpg",
+            "alt": "A bronze head-and-shoulders bust of a man on a plinth",
+            "caption": "The bronze bust of Nicolas Baudin in Albany.",
+            "credit": "Photograph: Hughesdarren, 31 January 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Baudin.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "sealers",
+          "sort": "1820-01-01",
+          "dateLabel": "Before 1826",
+          "title": "One stone oven",
+          "place": "Waychinicup",
+          "hook": "Before any flag went up at the Sound, sealing gangs worked these islands. The only building left from that time is a stone oven at Waychinicup, now on the State Register.",
+          "more": [
+            "There is no statue, mural or memorial for the sealers' story or the people they harmed. All that remains is one stone oven."
+          ],
+          "noPhoto": "No open-licensed photograph of the Sealers' Oven could be found. The silence is part of this story.",
+          "links": []
+        },
+        {
+          "id": "amity",
+          "sort": "1826-12-25",
+          "dateLabel": "25 December 1826",
+          "title": "The Amity anchors on Christmas Day",
+          "place": "Princess Royal Harbour",
+          "hook": "The brig Amity anchored at half past five on Christmas Day, seven weeks out of Sydney, with Major Edmund Lockyer, soldiers and convicts. Albany keeps 26 December 1826 as its foundation date.",
+          "more": [
+            "For the 150th anniversary the town built a full-size replica, dedicated on 26 December 1976. She now appears on the City of Albany's logo, so the town signs its letters with the ship that founded it."
+          ],
+          "image": {
+            "src": "images/replica-of-the-brig-amity-albany-2022-12.jpg",
+            "alt": "A wooden two-masted ship replica on land beside the harbour",
+            "caption": "The full-size replica of the brig Amity, Albany.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_of_the_Brig_Amity,_Albany,_2022_12.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "lockyer",
+          "sort": "1827-01-21",
+          "dateLabel": "21 January 1827",
+          "title": "Possession, on the commandant's birthday",
+          "place": "Residency Point, Albany",
+          "hook": "At daybreak the Union Jack went up at Point Frederick and a feu de joie was fired. It was Lockyer's forty-third birthday. The heritage record calls the flagstaff's spot \"approximate\".",
+          "more": [
+            "The Lockyer Memorial, a rough-hewn column of Mount Melville stone, was unveiled in March 1936. At the ceremony a letter from Lockyer's youngest daughter was read, correcting her father's regiment to the 57th."
+          ],
+          "image": {
+            "src": "images/major-lockyer-memorial-albany-april-2022-01.jpg",
+            "alt": "A rough granite column memorial on a grassy point",
+            "caption": "The Major Lockyer Memorial at Residency Point, unveiled in 1936.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Major_Lockyer_Memorial,_Albany,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "mokare",
+          "sort": "1831-06-26",
+          "dateLabel": "1826 to 1831",
+          "title": "Mokare",
+          "place": "Alison Hartman Gardens, Albany",
+          "hook": "Mokare, a local Aboriginal man, became the garrison's guide, interpreter and go-between. He died on 26 June 1831. In 1997 the local Aboriginal community and the City raised a bronze of him by Terry Humble as a reconciliation project.",
+          "more": [
+            "In 2019 the statue was moved to the centre of a circular garden designed by Aboriginal artists, with Donna Williams's tiles in the seats and Kiya Watt's seasons paving around it."
+          ],
+          "noPhoto": "This app shows no image of Mokare. His story is told in words.",
+          "links": []
+        },
+        {
+          "id": "convoy",
+          "sort": "1914-11-01",
+          "dateLabel": "1 November 1914",
+          "title": "The first convoy",
+          "place": "King George Sound",
+          "hook": "About 28,500 Australian and New Zealand troops sailed from the Sound. For many, Albany's two hills were the last sight of home.",
+          "more": [
+            "The National Anzac Centre opened on Mount Adelaide on 1 November 2014. In 2018 the Avenue of Honour glowed with sixteen thousand small lights for the centenary of the Armistice."
+          ],
+          "image": {
+            "src": "images/national-anzac-centre-2018-01.jpg",
+            "alt": "A modern building on a hillside above a wide blue sound",
+            "caption": "The National Anzac Centre above King George Sound, opened in 2014.",
+            "credit": "Photograph: Bahnfrend, 6 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Anzac_Centre,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "piesse",
+          "sort": "1916-01-01",
+          "dateLabel": "1916",
+          "title": "The founder stranded in Batavia",
+          "place": "Katanning",
+          "hook": "Katanning raised funds for Pietro Porcelli to cast its founder, Frederick Piesse, in Italy. When war broke out, the steamer carrying the statue was diverted to Batavia. Sir John Forrest finally unveiled it in 1916.",
+          "more": [],
+          "image": {
+            "src": "images/public-art-gh-piesse-katanning.jpg",
+            "alt": "A bronze statue of a man in a suit on a tall plinth",
+            "caption": "Pietro Porcelli's bronze of Frederick Henry Piesse, Katanning.",
+            "credit": "Photograph: Moondyne, 24 February 2011.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_-_GH_Piesse,_Katanning.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "dawn",
+          "sort": "1930-04-25",
+          "dateLabel": "25 April 1930",
+          "title": "The first dawn service",
+          "place": "Mount Clarence, Albany",
+          "hook": "Padre Arthur White led his congregation up Mount Clarence before dawn and cast a wreath into the Sound, from where the town had watched the convoy leave. Albany believes this was the first dawn service in Australia.",
+          "more": [],
+          "image": {
+            "src": "images/padre-white-lookout-albany-january-2025-01.jpg",
+            "alt": "A stone lookout on a hill above the water",
+            "caption": "Padre White Lookout on Mount Clarence, Albany.",
+            "credit": "Photograph: DaHuzyBru, 10 January 2025.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padre_White_Lookout,_Albany,_January_2025_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "desert-mounted",
+          "sort": "1964-10-11",
+          "dateLabel": "11 October 1964",
+          "title": "The statue that came back with bullet holes",
+          "place": "Mount Clarence, Albany",
+          "hook": "The Desert Mounted Corps memorial first stood at Port Said in 1932. Rioters wrecked it in 1956, but its granite, still punctured by bullets, was shipped to Albany. A new casting went up on the old stones in 1964.",
+          "more": [
+            "It faces east over the harbour the corps had sailed from fifty years earlier."
+          ],
+          "image": {
+            "src": "images/desert-mounted-corps-memorial-albany-april-2022-01.jpg",
+            "alt": "A bronze of two mounted soldiers on a tall granite base",
+            "caption": "The Desert Mounted Corps Memorial on Mount Clarence.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_Mounted_Corps_Memorial,_Albany,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "cheynes",
+          "sort": "1978-11-20",
+          "dateLabel": "20 November 1978",
+          "title": "The last whale",
+          "place": "Historic Whaling Station, Albany",
+          "hook": "The whale chaser Cheynes IV caught a female sperm whale off Albany, the last whale legally killed in Australian waters. The next day the station closed.",
+          "more": [
+            "The chaser now sits at the old station, which is Albany's whaling museum. Chad Marwick's mural on Stirling Terrace is called From Cheynes to Mutton Bird."
+          ],
+          "image": {
+            "src": "images/cheynes-iv-whaling-station-2018-02.jpg",
+            "alt": "A small steel ship with a harpoon gun on its bow, on display",
+            "caption": "The former whale chaser Cheynes IV at Albany's Historic Whaling Station.",
+            "credit": "Photograph: Bahnfrend, 7 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheynes_IV,_Whaling_Station,_2018_(02).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "our",
       "title": "Our Time",
-      "points": []
+      "points": [
+        {
+          "id": "stonehenge",
+          "sort": "2011-10-26",
+          "dateLabel": "26 October 2011",
+          "title": "A Stonehenge on a farm",
+          "place": "Esperance",
+          "hook": "The Beale family finished a full-size Stonehenge on their farm, aligned to the solstices. The stones were cut for someone else's plan, left at the quarry when it failed, and bought by Kim and Jillian Beale.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph of the Esperance Stonehenge could be found.",
+          "links": []
+        },
+        {
+          "id": "seadragon",
+          "sort": "2018-01-01",
+          "dateLabel": "2018",
+          "title": "The seadragon on the port silos",
+          "place": "Albany",
+          "hook": "The silo trail reached the port in 2018. A seadragon now swims across the grain terminal above the harbour.",
+          "more": [],
+          "image": {
+            "src": "images/albany-silo-art.jpg",
+            "alt": "A huge mural of a leafy seadragon painted across grain silos",
+            "caption": "The seadragon mural on the Albany grain terminal, painted by Yok and Sheryl for the PUBLIC Silo Trail.",
+            "credit": "Photograph: Dan arndt.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany_Silo_Art.jpg",
+            "licence": "CC0"
+          },
+          "links": []
+        },
+        {
+          "id": "horsepower",
+          "sort": "2021-01-01",
+          "dateLabel": "2021",
+          "title": "The Horsepower Highway",
+          "place": "Gnowangerup",
+          "hook": "Seventy-five kilometres of restored vintage tractors line the road from Broomehill to the Stirling Range, each one named. The project came from the local group GNP360, led by Cassy Beeck.",
+          "more": [
+            "In town, a pink tractor called Lucinda stands between two water tanks painted in 2021 by Jerome Davenport with portraits of local women."
+          ],
+          "image": {
+            "src": "images/diesel-a-country-cow-on-horsepower-highway-april-2022-01.jpg",
+            "alt": "A painted figure beside a gravel road in farm country",
+            "caption": "One of the roadside figures on the Horsepower Highway, Shire of Gnowangerup.",
+            "credit": "Photograph: Calistemon, 20 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22DIESEL,_a_%22country_cow%22_on_Horsepower_Highway,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "bicentenary",
+          "sort": "2026-12-26",
+          "dateLabel": "December 2026",
+          "title": "Albany turns two hundred",
+          "place": "Albany",
+          "hook": "Albany marks its bicentenary three years before Perth. In March 2026 Kari Kola lit King George Sound for nine nights with FORM and local Aboriginal Elders, and sixteen works for Sculpture at Binalup stood at Middleton Beach in April.",
+          "more": [],
+          "image": {
+            "src": "images/replica-of-the-brig-amity-albany-2022-13.jpg",
+            "alt": "The wooden replica ship beside the harbour",
+            "caption": "The replica of the brig Amity, Albany.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_of_the_Brig_Amity,_Albany,_2022_13.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     }
   ]
 }

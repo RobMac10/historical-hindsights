@@ -90,6 +90,7 @@ async function boot() {
 function render() {
   const parts = (location.hash || "#/").replace(/^#/, "").split("/").filter(Boolean);
   const [head, a, b] = parts;
+  if (!location.hash || head === "cover") return renderCover();
   if (!head || head === "south") return renderHome();
   if (head === "region" && a && b) return renderStory(a, b);
   if (head === "region" && a) return renderRegion(a);
@@ -123,10 +124,11 @@ function renderHome() {
         <button type="button" id="zoomToggle" aria-pressed="${zoomed ? "true" : "false"}">${zoomed ? "Show all of Western Australia" : "Show the south"}</button>
       </div>
       <div class="map-frame" id="mapFrame"></div>
-      <p class="map-note">Numbers follow the order of settlement. Region areas are approximate. The Goldfields timeline is ready. The other regions are still to come.</p>
+      ${sliderHTML()}
+      <p class="map-note">Numbers follow the order of settlement. Region areas are approximate. Slide through time to light up the regions with stories up to that era.</p>
     </div>
     <ol class="region-list">${list}</ol>
-    <p class="fine"><a href="#/credits">Image credits</a></p>
+    <p class="fine"><a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
   </div>
   <div class="dock">
     <a class="primary" href="#/whole">Whole State timeline</a>
@@ -134,6 +136,7 @@ function renderHome() {
   </div>`;
 
   drawMap(zoomed);
+  bindSlider(zoomed);
   document.getElementById("zoomToggle").addEventListener("click", () => {
     location.hash = zoomed ? "#/" : "#/south";
   });
@@ -148,7 +151,7 @@ function drawMap(zoomed) {
     const name = regions[region.id] ? regions[region.id].name : region.id;
     const delay = `${(region.number - 1) * 0.08}s`;
     return `<a href="#/region/${esc(region.id)}" aria-label="${region.number}. ${esc(name)}">
-      <path class="map-region${ready ? " ready" : ""}" d="${region.d}" fill="${COLOURS[region.id] || "#c4b39a"}" fill-opacity="${ready ? "0.95" : "0.55"}" stroke="#241c16" stroke-width="${ready ? "0.055" : "0.03"}" style="animation-delay:${delay}"></path>
+      <path class="map-region${ready ? " ready" : ""}" data-region="${esc(region.id)}" d="${region.d}" fill="${COLOURS[region.id] || "#c4b39a"}" fill-opacity="${ready ? "0.95" : "0.55"}" stroke="#241c16" stroke-width="${ready ? "0.055" : "0.03"}" style="animation-delay:${delay}"></path>
     </a>`;
   }).join("");
   const badges = mapData.regions.map((region) => {
@@ -159,7 +162,7 @@ function drawMap(zoomed) {
     const top = ((region.label.y - y) / h) * 100 + (nudge ? nudge.dy : 0);
     if (left < -2 || left > 102 || top < -2 || top > 102) return "";
     const delay = `${(region.number - 1) * 0.08}s`;
-    return `<a class="badge${ready ? " ready" : ""}" style="left:${left}%;top:${top}%;animation-delay:${delay}" href="#/region/${esc(region.id)}" aria-label="${region.number}. ${esc(name)}">${region.number}</a>`;
+    return `<a class="badge${ready ? " ready" : ""}" data-region="${esc(region.id)}" style="left:${left}%;top:${top}%;animation-delay:${delay}" href="#/region/${esc(region.id)}" aria-label="${region.number}. ${esc(name)}">${region.number}</a>`;
   }).join("");
   frame.innerHTML = `<svg viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="Map of Western Australia divided into ten regions">
     <rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#f7f1e6"></rect>
@@ -200,7 +203,11 @@ function renderRegion(id) {
 }
 
 function timelineButton(region, point) {
+  const thumb = point.image
+    ? `<span class="thumb"><img src="${esc(point.image.src)}" alt="" loading="lazy"></span>`
+    : `<span class="thumb thumb-empty" aria-hidden="true"><span>Arty Facts</span></span>`;
   return `<li><button type="button" data-href="#/region/${esc(region.id)}/${esc(point.id)}">
+    ${thumb}
     <span class="when">${esc(point.dateLabel)}</span>
     <span class="what">${esc(point.title)}</span>
     <span class="where">${esc(point.place || "")}</span>
@@ -224,7 +231,7 @@ function renderStory(regionId, pointId) {
     return;
   }
   document.title = `${point.title} — Historical Hindsights`;
-  const image = figureHTML(point.image);
+  const image = point.image ? figureHTML(point.image) : `<div class="no-photo"><p>${esc(point.noPhoto || "No open-licensed photograph of this one could be found, so it is told in words.")}</p></div>`;
   const more = (point.more || []).map((para) => `<p>${esc(para)}</p>`).join("");
   const links = (point.links || []).map((link) => `<li><a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a></li>`).join("");
   const doc = point.document ? documentHTML(point.document) : "";
@@ -364,7 +371,7 @@ function renderWhole() {
     <header class="page-head">
       <p class="eyebrow">All regions</p>
       <h1>Whole State timeline</h1>
-      <p class="deck">Stories from every region, in date order inside each section. Nine regions are still to come, so this timeline is the Goldfields for now.</p>
+      <p class="deck">Stories from every region, in date order inside each section.</p>
     </header>
     ${blocks}
     <p><a href="#/ending">Ending</a></p>
@@ -409,6 +416,13 @@ function renderCredits() {
     });
   });
   add(ENDING.image);
+  add({
+    src: "images/cover-web.jpg",
+    caption: "The cover. A Holmes stereoscope holds a twin card of the Waiting Woman at the HMAS Sydney II Memorial, Geraldton, by Smith Sculptors, over an outline of Western Australia.",
+    credit: "Stereoscope: Dave Pape, 2006, public domain. Memorial photograph: DaHuzyBru, 20 October 2023, CC BY-SA 4.0, cropped, toned sepia and shown twice. Outline: Natural Earth, public domain.",
+    licence: "",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:HMAS_Sydney_II_Memorial,_Geraldton,_October_2023_12.jpg"
+  });
   const items = [...seen.values()].map((image) => `<li>
     <img src="${esc(image.src)}" alt="">
     <strong>${esc(image.caption)}</strong>
@@ -429,5 +443,103 @@ renderRegion = (function (original) {
     bindTimeline();
   };
 })(renderRegion);
+
+const ERAS = [
+  { label: "Deep Time", range: "Before the ships", test: (p, s) => s === "deep" },
+  { label: "Out of Bounds", range: "Before 1829", test: (p, s) => s !== "deep" && yearOf(p) < 1829 },
+  { label: "1829 to 1899", range: "The colony", test: (p, s) => s !== "deep" && yearOf(p) >= 1829 && yearOf(p) < 1900 },
+  { label: "1900 to 1949", range: "Federation and the wars", test: (p, s) => s !== "deep" && yearOf(p) >= 1900 && yearOf(p) < 1950 },
+  { label: "1950 to 1999", range: "Booms and change", test: (p, s) => s !== "deep" && yearOf(p) >= 1950 && yearOf(p) < 2000 },
+  { label: "2000 to 2026", range: "Our time", test: (p, s) => s !== "deep" && yearOf(p) >= 2000 },
+  { label: "All", range: "Every story", test: () => true }
+];
+let eraIndex = ERAS.length - 1;
+
+function yearOf(point) {
+  const n = parseInt(String(point.sort || "0"), 10);
+  return Number.isNaN(n) ? 0 : n;
+}
+
+function eraOf(point, sectionId) {
+  for (let i = 0; i < ERAS.length - 1; i += 1) {
+    if (ERAS[i].test(point, sectionId)) return i;
+  }
+  return ERAS.length - 2;
+}
+
+function sliderHTML() {
+  const ticks = ERAS.map((era, i) => `<button type="button" class="era-tick" data-era="${i}">${esc(era.label)}</button>`).join("");
+  return `<div class="time-slider" id="timeSlider">
+    <div class="era-readout" aria-live="polite"><strong id="eraLabel"></strong><span id="eraRange"></span></div>
+    <input type="range" id="eraRange_" min="0" max="${ERAS.length - 1}" step="1" value="${eraIndex}" aria-label="Slide through time">
+    <div class="era-ticks">${ticks}</div>
+    <ul class="era-stops" id="eraStops"></ul>
+  </div>`;
+}
+
+function bindSlider(zoomed) {
+  const input = document.getElementById("eraRange_");
+  if (!input) return;
+  const rows = allPoints();
+  function update(index) {
+    eraIndex = index;
+    input.value = String(index);
+    input.style.setProperty("--fill", `${(index / (ERAS.length - 1)) * 100}%`);
+    const all = index === ERAS.length - 1;
+    const era = ERAS[index];
+    const upTo = rows.filter((row) => all || eraOf(row.point, row.section.id) <= index);
+    const inEra = rows.filter((row) => all || eraOf(row.point, row.section.id) === index);
+    document.getElementById("eraLabel").textContent = era.label;
+    document.getElementById("eraRange").textContent = all
+      ? `${era.range} · ${rows.length} stories`
+      : `${era.range} · ${inEra.length} new, ${upTo.length} so far`;
+    document.querySelectorAll(".era-tick").forEach((tick) => {
+      tick.classList.toggle("on", Number(tick.dataset.era) === index);
+    });
+    const counts = {};
+    const fresh = {};
+    upTo.forEach((row) => { counts[row.region.id] = (counts[row.region.id] || 0) + 1; });
+    inEra.forEach((row) => { fresh[row.region.id] = true; });
+    document.querySelectorAll("#mapFrame path.map-region").forEach((path) => {
+      const id = path.dataset.region;
+      const n = counts[id] || 0;
+      path.style.fillOpacity = n ? (fresh[id] ? "0.95" : "0.6") : "0.12";
+      path.classList.toggle("lit", !!fresh[id] && !all);
+    });
+    document.querySelectorAll("#mapFrame .badge").forEach((badge) => {
+      const id = badge.dataset.region;
+      const n = counts[id] || 0;
+      badge.classList.toggle("dim", !n);
+      badge.classList.toggle("fresh", !!fresh[id] && !all);
+      badge.setAttribute("data-count", n ? String(n) : "");
+    });
+    const list = document.getElementById("eraStops");
+    const shown = (all ? [] : inEra)
+      .slice()
+      .sort((a, b) => String(a.point.sort).localeCompare(String(b.point.sort)));
+    list.innerHTML = shown.map((row) => `<li><a href="#/region/${esc(row.region.id)}/${esc(row.point.id)}">
+        ${row.point.image ? `<img src="${esc(row.point.image.src)}" alt="" loading="lazy">` : `<span class="chip-blank"></span>`}
+        <span><small>${esc(row.point.dateLabel)} · ${esc(row.region.shortName)}</small>${esc(row.point.title)}</span>
+      </a></li>`).join("");
+    list.hidden = !shown.length;
+  }
+  input.addEventListener("input", () => update(Number(input.value)));
+  document.querySelectorAll(".era-tick").forEach((tick) => {
+    tick.addEventListener("click", () => update(Number(tick.dataset.era)));
+  });
+  update(eraIndex);
+}
+
+function renderCover() {
+  document.title = "Historical Hindsights";
+  app.innerHTML = `<div class="cover-screen">
+    <img class="cover-img" src="images/cover-web.jpg" alt="Historical Hindsights. Settlement from Deep Time to Quick Time. A stereoscope holds a card of the Waiting Woman at the HMAS Sydney II Memorial in Geraldton, in front of an outline of Western Australia.">
+    <div class="cover-actions">
+      <a class="primary cover-go" href="#/">Open the map</a>
+      <a class="ghost" href="#/whole">Whole State timeline</a>
+    </div>
+    <p class="fine cover-credit">Cover photographs: Holmes stereoscope by Dave Pape, public domain. HMAS Sydney II Memorial, Geraldton, by DaHuzyBru, CC BY-SA 4.0. <a href="#/credits">Image credits</a></p>
+  </div>`;
+}
 
 boot();

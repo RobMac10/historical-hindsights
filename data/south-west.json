@@ -3,23 +3,206 @@
   "number": 4,
   "name": "Bunbury, Busselton and the South West",
   "shortName": "South West",
-  "status": "coming-soon",
-  "blurb": "",
+  "status": "ready",
+  "blurb": "Two bays, a jetty the town refused to let die, and the forests. Each point sits at the date of the story, not the date the artwork was made.",
   "sections": [
     {
       "id": "deep",
       "title": "Deep Time",
-      "points": []
+      "points": [
+        {
+          "id": "wardandi-boodja",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "Wardandi Boodja",
+          "place": "Koombana Bay, Bunbury",
+          "hook": "The local Aboriginal people have fished Geographe Bay and the Leschenault Inlet for more generations than the towns can remember. A corten steel head, five and a half metres tall, looks out over the bay.",
+          "more": [
+            "Nicole and Alex Mickle made it with the district's Aboriginal families, unveiled in February 2019. It is not a single person. The community chose an older man, a wise custodian, as the figure."
+          ],
+          "image": {
+            "src": "images/wardandi-boodja.jpg",
+            "alt": "A tall rusted steel sculpture of a face made of curved strips",
+            "caption": "Wardandi Boodja, by Nicole and Alex Mickle, on the Bunbury foreshore.",
+            "credit": "Photograph: Jaydavey214, 18 November 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wardandi_Boodja.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "quick",
       "title": "Quick Time",
-      "points": []
+      "points": [
+        {
+          "id": "baudin-busselton",
+          "sort": "1801-06-01",
+          "dateLabel": "1801",
+          "title": "Geographe Bay, and a sailor never found",
+          "place": "Queen Street foreshore, Busselton",
+          "hook": "Baudin's expedition named Geographe Bay in 1801. A sailor, Thomas Timothée Vasse, was swept away in the surf and never found. The Vasse River carries his name.",
+          "more": [
+            "One of the eight identical Baudin busts faces the bay at Busselton, unveiled on 22 October 2005."
+          ],
+          "image": {
+            "src": "images/nicolas-baudin-bust-busselton-wa-2022-01.jpg",
+            "alt": "A bronze bust on a plinth by the sea",
+            "caption": "The bronze bust of Nicolas Baudin on the Busselton foreshore.",
+            "credit": "Photograph: Kgbo, 27 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Baudin_Bust,_Busselton,_WA,_2022,_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "augusta",
+          "sort": "1830-05-02",
+          "dateLabel": "2 May 1830",
+          "title": "The landing at Augusta",
+          "place": "Augusta",
+          "hook": "About forty-five settlers, the Molloy, Bussell and Turner families among them, came ashore where the Blackwood River meets the sea. A cairn built in 1980 marks the landing place.",
+          "more": [
+            "Georgiana Molloy was eight months pregnant when she landed."
+          ],
+          "image": {
+            "src": "images/oic-augusta-n-entrance-monument-1.jpg",
+            "alt": "A stone monument beside a road",
+            "caption": "The monument at the northern entrance to Augusta.",
+            "credit": "Photograph: Orderinchaos, 21 December 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_Augusta_N_entrance_monument_1.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "jetty",
+          "sort": "1865-01-01",
+          "dateLabel": "1865",
+          "title": "The jetty the town would not let die",
+          "place": "Busselton",
+          "hook": "The bay was so shallow the jetty kept growing until it reached 1.8 kilometres. Cyclone Alby damaged it in 1978 and fire took seventy metres in 1999. Both times the town raised the money and rebuilt.",
+          "more": [
+            "Under the jetty, the piles became a reef home to more than three hundred marine species."
+          ],
+          "image": {
+            "src": "images/busselton-jetty-busselton-wa-june-2022-07.jpg",
+            "alt": "A very long timber jetty running out over calm water",
+            "caption": "The little train on Busselton Jetty, June 2022.",
+            "credit": "Photograph: Kgbo, 26 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busselton_Jetty,_Busselton,_WA,_June_2022,_07.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "georgette",
+          "sort": "1876-12-01",
+          "dateLabel": "1 December 1876",
+          "title": "Sam Isaacs and Grace Bussell",
+          "place": "Calgardup Bay",
+          "hook": "The steamer Georgette sprang a leak. Sam Isaacs, an Aboriginal stockman, saw the wreck and ran twenty kilometres for help. He and sixteen-year-old Grace Bussell rode into the surf for over four hours, helping about fifty survivors ashore.",
+          "more": [
+            "Grace received a silver medal and a gold watch. Sam received a bronze medal and much less recognition, a difference now noted in the record. His medal is in the Augusta museum."
+          ],
+          "noPhoto": "No open-licensed photograph for this story could be found.",
+          "links": []
+        },
+        {
+          "id": "water-wheel",
+          "sort": "1895-01-01",
+          "dateLabel": "1895",
+          "title": "The wheel that turned to stone",
+          "place": "Cape Leeuwin",
+          "hook": "The lighthouse builders built a timber water wheel fed from a spring. The water held so much lime that the wheel slowly turned to stone where it stood.",
+          "more": [
+            "The lighthouse, the tallest on the Australian mainland, first shone on 1 December 1896."
+          ],
+          "image": {
+            "src": "images/cape-leeuwin-water-wheel-february-2021-01.jpg",
+            "alt": "An old wheel encrusted with white limestone",
+            "caption": "The Cape Leeuwin water wheel, now coated in stone.",
+            "credit": "Photograph: Calistemon, 27 February 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Leeuwin_water_wheel,_February_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "gloucester-tree",
+          "sort": "1912-02-01",
+          "dateLabel": "Pemberton's forest years",
+          "title": "The Gloucester Tree",
+          "place": "Pemberton",
+          "hook": "A ladder of 153 spikes spirals up the trunk to a fire lookout cabin fifty-eight metres above the ground. The Duke of Gloucester came to watch the work and tried boring a hole for a peg himself.",
+          "more": [],
+          "image": {
+            "src": "images/gloucester-tree-western-australia.jpg",
+            "alt": "Metal pegs spiralling up a huge karri tree trunk",
+            "caption": "The Gloucester Tree near Pemberton.",
+            "credit": "Photograph: David La Rosa, 3 January 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gloucester_Tree,_Western_Australia.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "nizam",
+          "sort": "1945-02-11",
+          "dateLabel": "11 February 1945",
+          "title": "HMAS Nizam",
+          "place": "Cape Leeuwin",
+          "hook": "Rounding the cape in a squall, the destroyer HMAS Nizam was hit by a freak wave. Ten sailors were swept overboard and never found. A stone memorial near the lighthouse was dedicated in 1993.",
+          "more": [
+            "Every February, a service is held there."
+          ],
+          "image": {
+            "src": "images/hmas-nizam-memorial-february-2021-01.jpg",
+            "alt": "A stone memorial with a plaque near a lighthouse",
+            "caption": "The HMAS Nizam Memorial at Cape Leeuwin.",
+            "credit": "Photograph: Calistemon, 27 February 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMAS_Nizam_Memorial,_February_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "our",
       "title": "Our Time",
-      "points": []
+      "points": [
+        {
+          "id": "migrant-tree",
+          "sort": "2018-11-24",
+          "dateLabel": "24 November 2018",
+          "title": "A tree for those who came without one",
+          "place": "Cobblestone Drive, Bunbury",
+          "hook": "The Southwest Migrant Memorial is a man-made tree. Each metal leaf is a plaque for someone who came, with their name and a piece of their story. It launched with 509 names.",
+          "more": [],
+          "noPhoto": "No open-licensed photograph of the migrant memorial could be found.",
+          "links": []
+        },
+        {
+          "id": "underwater",
+          "sort": "2023-01-01",
+          "dateLabel": "2023",
+          "title": "The gallery you have to dive to see",
+          "place": "Busselton Jetty",
+          "hook": "Eight metres below the end of the jetty, thirteen sculptures sit on the seabed, each made to be a reef. Georgia Zoric's Postmaster honours the man who rode his bike along the jetty to collect the mail.",
+          "more": [],
+          "image": {
+            "src": "images/00-1701-busselton-jetty-western-australia.jpg",
+            "alt": "The long jetty stretching out to sea",
+            "caption": "Busselton Jetty from the shore.",
+            "credit": "Photograph: W. Bulach, 3 May 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1701_Busselton_Jetty_-_Western_Australia.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     }
   ]
 }

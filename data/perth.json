@@ -3,23 +3,375 @@
   "number": 2,
   "name": "Perth and Fremantle",
   "shortName": "Perth and Fremantle",
-  "status": "coming-soon",
-  "blurb": "",
+  "status": "ready",
+  "blurb": "The capital on the river, and its port at the river's mouth. Each point sits at the date of the story, not the date the artwork was made.",
   "sections": [
     {
       "id": "deep",
       "title": "Deep Time",
-      "points": []
+      "points": [
+        {
+          "id": "derbarl-yerrigan",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "The leg-deep crossing",
+          "place": "Derbarl Yerrigan, the Swan River",
+          "hook": "Perth is built on Derbarl Yerrigan, the Swan River, on the land of the local Aboriginal people. The river was the main road. Matagarup, the place where the river is only leg deep, was where people waded across.",
+          "more": [
+            "The Matagarup Bridge, opened in July 2018 and named by the Whadjuk Working Party, now stands where people once waded. Other sources give the meaning as knee-deep or one-leg-deep."
+          ],
+          "image": {
+            "src": "images/matagarup-bridge-seen-from-the-north-east-march-2021.jpg",
+            "alt": "A white arched footbridge across a wide river",
+            "caption": "The Matagarup Bridge over the Swan River, opened in 2018.",
+            "credit": "Photograph: Calistemon, 7 March 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matagarup_Bridge_seen_from_the_north-east,_March_2021.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "quick",
       "title": "Quick Time",
-      "points": []
+      "points": [
+        {
+          "id": "round-house",
+          "sort": "1829-05-02",
+          "dateLabel": "2 May 1829",
+          "title": "Fremantle raises the flag",
+          "place": "Arthur Head, Fremantle",
+          "hook": "Captain Charles Fremantle raised the Union Jack on the south head of the river mouth, claiming \"the whole of the West Coast of New Holland\". The Act that authorised it got royal assent twelve days later.",
+          "more": [
+            "There is no marker for the 1829 camp. The Round House on Arthur Head dates from 1831."
+          ],
+          "image": {
+            "src": "images/round-house-23447909183.jpg",
+            "alt": "A small round limestone building on a rise",
+            "caption": "The Round House on Arthur Head, Fremantle, built in 1831.",
+            "credit": "Photograph: David Stanley from Nanaimo, Canada, 6 June 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Round_House_(23447909183).jpg",
+            "licence": "CC BY 2.0"
+          },
+          "links": []
+        },
+        {
+          "id": "stirling",
+          "sort": "1829-08-12",
+          "dateLabel": "12 August 1829",
+          "title": "The founding, and the statue that came later",
+          "place": "Perth",
+          "hook": "With Ellen Stirling unwell, Helena Dance struck the first blow to fell the tree marking Perth's foundation. Stirling's bronze, a gift for the state's 150th birthday, was unveiled in 1979.",
+          "more": [],
+          "image": {
+            "src": "images/public-art-james-stirling-perth.jpg",
+            "alt": "A bronze statue of a man in a long coat",
+            "caption": "The bronze statue of James Stirling in Perth.",
+            "credit": "Photograph: Moondyne, 17 February 2011.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art-_James_Stirling,_Perth.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        },
+        {
+          "id": "prison",
+          "sort": "1850-06-01",
+          "dateLabel": "1850 to 1868",
+          "title": "The prison the convicts built",
+          "place": "Fremantle",
+          "hook": "Nearly ten thousand convicts were sent to the Swan River Colony. Their great work is Fremantle Prison, built of local limestone. It first held its own builders.",
+          "more": [
+            "Peter Cameron, an Aboriginal man born in Geraldton in 1960, designed and painted the mural in the 4 Division yard with two other prisoners."
+          ],
+          "image": {
+            "src": "images/fremantle-prison-gatehouse-july-2023-01.jpg",
+            "alt": "A limestone gatehouse with a clock above the arch",
+            "caption": "The gatehouse of Fremantle Prison.",
+            "credit": "Photograph: Calistemon, 5 July 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Prison_Gatehouse,_July_2023_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Fremantle Prison — Cartogramme",
+              "url": "https://www.cartogramme.com/explore/fremantle-prison-western-australia/"
+            }
+          ]
+        },
+        {
+          "id": "asylum",
+          "sort": "1861-01-01",
+          "dateLabel": "1861 to 1868",
+          "title": "The asylum that became an arts centre",
+          "place": "Finnerty Street, Fremantle",
+          "hook": "Convicts built the colony's lunatic asylum, with Gothic stone wards behind high walls. It is now the Fremantle Arts Centre. In 1994 about twenty women artists answered its wards in the exhibition Absence of Evidence.",
+          "more": [],
+          "image": {
+            "src": "images/fremantle-arts-centre.jpg",
+            "alt": "A Gothic limestone building with steep gables",
+            "caption": "The Fremantle Arts Centre, built as the colony's asylum.",
+            "credit": "Photograph: Moondyne.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Arts_Centre.jpg",
+            "licence": "Public domain"
+          },
+          "links": []
+        },
+        {
+          "id": "the-strike",
+          "sort": "1892-09-17",
+          "dateLabel": "1892",
+          "title": "The Strike",
+          "place": "The Perth Mint",
+          "hook": "Greg James's bronze of 1991 shows Arthur Bayley and William Ford at the moment they found gold at Fly Flat, Coolgardie. That find set off the rushes and led to the Mint.",
+          "more": [
+            "The Mint's newest artwork, Kwobidak Boodja, unveiled in July 2022, is Kevin Bynder's painting turned into a mosaic by Jenny Dawson."
+          ],
+          "image": {
+            "src": "images/statue-the-strike-by-greg-james-near-perth-mint-imgp7557p1.jpg",
+            "alt": "A bronze of two prospectors kneeling over a find",
+            "caption": "The Strike, by Greg James, outside the Perth Mint.",
+            "credit": "Photograph: Alexey V. Kurochkin, 29 October 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_The_Strike_by_Greg_James_near_Perth_Mint_(IMGP7557p1).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "oconnor",
+          "sort": "1897-05-04",
+          "dateLabel": "1897",
+          "title": "C. Y. O'Connor builds the port",
+          "place": "Victoria Quay, Fremantle",
+          "hook": "The Inner Harbour was blasted and dredged from the river mouth, though many said it could not be done. It opened in 1897 and still handles trade for the whole state.",
+          "more": [
+            "Pietro Porcelli's bronze of O'Connor stands in front of the Port Authority building."
+          ],
+          "image": {
+            "src": "images/c-y-o-connor-statue.jpg",
+            "alt": "A bronze statue of an engineer on a stone plinth",
+            "caption": "The C. Y. O'Connor memorial on Victoria Quay, Fremantle.",
+            "credit": "Photograph: Sam Wilson.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:C.Y._O%27Connor_statue.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "C. Y. O'Connor Memorial — WA Public Art Inventory",
+              "url": "https://www.wapublicartinventory.com/inventory/cyoconnormemorial"
+            }
+          ]
+        },
+        {
+          "id": "mosque",
+          "sort": "1906-01-01",
+          "dateLabel": "1906",
+          "title": "The cameleers' mosque",
+          "place": "William Street, Perth",
+          "hook": "From around 1890, Afghan and Indian cameleers opened up the inland with their teams: about twenty thousand camels and up to four thousand men over the years. They gave Perth its mosque.",
+          "more": [],
+          "image": {
+            "src": "images/mosque-perth-20180108-3.jpg",
+            "alt": "A white mosque with arched windows and a small dome",
+            "caption": "Perth Mosque, William Street.",
+            "credit": "Photograph: Zenwort, 8 January 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosque_Perth_20180108-3.jpg",
+            "licence": "CC BY 4.0"
+          },
+          "links": [
+            {
+              "label": "Perth Mosque — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Perth_Mosque"
+            }
+          ]
+        },
+        {
+          "id": "anzac-cottage",
+          "sort": "1916-02-12",
+          "dateLabel": "12 February 1916",
+          "title": "A house built in a day",
+          "place": "Mount Hawthorn",
+          "hook": "A town crier rang a bell through the streets before dawn. More than two hundred volunteers built ANZAC Cottage in a single day for Private John Porter, wounded on the first day at Gallipoli.",
+          "more": [
+            "Marjorie Porter, born in the front room in 1921, was photographed there at the cottage's centenary in 2016."
+          ],
+          "image": {
+            "src": "images/anzac-cottage-front.jpg",
+            "alt": "A small weatherboard cottage with a picket fence",
+            "caption": "ANZAC Cottage, Mount Hawthorn, built in 1916.",
+            "credit": "Photograph: Mitch Ames, 7 November 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anzac_Cottage,_front.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Anzac Cottage — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Anzac_Cottage"
+            }
+          ]
+        },
+        {
+          "id": "honour-avenues",
+          "sort": "1919-08-03",
+          "dateLabel": "3 August 1919",
+          "title": "A tree for every name",
+          "place": "Kings Park, Perth",
+          "hook": "May Drive, the first Honour Avenue, was planted on 3 August 1919, each tree with a plaque for a named soldier. Families paid for the plaques and at first looked after their own tree.",
+          "more": [
+            "The State War Memorial above the river was unveiled in 1929."
+          ],
+          "image": {
+            "src": "images/kings-park-war-memorial-oblique-closeup.jpg",
+            "alt": "A tall stone obelisk war memorial",
+            "caption": "The State War Memorial, Kings Park.",
+            "credit": "Photograph: Dcoetzee.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kings_Park_War_Memorial_oblique_closeup.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Kings Park — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kings_Park,_Western_Australia"
+            }
+          ]
+        },
+        {
+          "id": "cowan",
+          "sort": "1921-03-12",
+          "dateLabel": "1921",
+          "title": "The clock at the gate",
+          "place": "Kings Park entrance, Perth",
+          "hook": "In 1921 Edith Cowan became the first woman elected to an Australian parliament. The city raised her a clock tower at the gates of Kings Park, unveiled on 9 June 1934.",
+          "more": [],
+          "image": {
+            "src": "images/edith-dircksey-cowan-memorial1.jpg",
+            "alt": "An ornate memorial clock tower at a road junction",
+            "caption": "The Edith Dircksey Cowan Memorial clock, Kings Park entrance.",
+            "credit": "Photograph: Moondyne.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edith_Dircksey_Cowan_Memorial1.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Edith Dircksey Cowan Memorial — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Edith_Dircksey_Cowan_Memorial"
+            }
+          ]
+        },
+        {
+          "id": "submarines",
+          "sort": "1942-03-01",
+          "dateLabel": "1942 to 1945",
+          "title": "The secret submarine base",
+          "place": "Fremantle",
+          "hook": "Fremantle became the largest submarine base in the southern hemisphere, home to more than 170 Allied submarines. It was meant to be secret. Many locals knew.",
+          "more": [
+            "HMAS Ovens, an Oberon-class submarine, now sits beside the Maritime Museum."
+          ],
+          "image": {
+            "src": "images/hmas-ovens-fremantle-november-2022-01.jpg",
+            "alt": "A black submarine on a slipway",
+            "caption": "HMAS Ovens on display at Fremantle.",
+            "credit": "Photograph: Calistemon, 21 November 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMAS_Ovens,_Fremantle,_November_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "HMAS Ovens — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/HMAS_Ovens"
+            }
+          ]
+        },
+        {
+          "id": "ore-obelisk",
+          "sort": "1971-07-23",
+          "dateLabel": "23 July 1971",
+          "title": "The Kebab",
+          "place": "St Georges Terrace, Perth",
+          "hook": "Paul Ritter's Ore Obelisk marked the state's millionth resident. Locals called it the Kebab. In 2020 an 80-kilogram piece fell off, and in 2021 it was cut down.",
+          "more": [],
+          "image": {
+            "src": "images/public-art-ore-obelisk.jpg",
+            "alt": "A tall concrete spike sculpture on a city street",
+            "caption": "The Ore Obelisk on St Georges Terrace, photographed in 2011.",
+            "credit": "Photograph: Moondyne, 9 February 2011.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_-_Ore_Obelisk.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": []
+        }
+      ]
     },
     {
       "id": "our",
       "title": "Our Time",
-      "points": []
+      "points": [
+        {
+          "id": "swan-bells",
+          "sort": "2000-12-10",
+          "dateLabel": "2000",
+          "title": "Bells older than the colony",
+          "place": "Barrack Square, Perth",
+          "hook": "Twelve of the Bell Tower's bells were cast in Gloucester, mostly in 1725, and rang over Trafalgar Square for more than 250 years. A Perth ringer, Laith Reynolds, arranged for them to come to Western Australia.",
+          "more": [],
+          "image": {
+            "src": "images/perth-au-the-bell-tower-2019-0320-4.jpg",
+            "alt": "A tall glass and copper bell tower by the river",
+            "caption": "The Bell Tower, Barrack Square, Perth.",
+            "credit": "Photograph: Dietmar Rabich.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perth_(AU),_The_Bell_Tower_--_2019_--_0320-4.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": []
+        },
+        {
+          "id": "rischbieth",
+          "sort": "2016-01-29",
+          "dateLabel": "2016",
+          "title": "Bessie Rischbieth in the shallows",
+          "place": "Elizabeth Quay, Perth",
+          "hook": "In April 1964, at 89, Bessie Rischbieth took off her shoes and stood in the shallows of Mounts Bay with an umbrella, to protect the foreshore. In 2016 she rose in bronze at Elizabeth Quay.",
+          "more": [],
+          "image": {
+            "src": "images/bessie-rischbieth-statue-147358219.jpg",
+            "alt": "A bronze woman holding an umbrella",
+            "caption": "The statue of Bessie Rischbieth at Elizabeth Quay.",
+            "credit": "Photograph: Wai Yin Chong.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bessie_Rischbieth_Statue_(147358219).jpeg",
+            "licence": "CC BY 3.0"
+          },
+          "links": [
+            {
+              "label": "Elizabeth Quay — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Elizabeth_Quay"
+            }
+          ]
+        },
+        {
+          "id": "wirin",
+          "sort": "2018-03-03",
+          "dateLabel": "2018",
+          "title": "Wirin, in Yagan Square",
+          "place": "Yagan Square, Perth",
+          "hook": "The great figure of Wirin stands in Yagan Square. Beside it, Bruce Ramus's Digital Tower has fourteen columns, one for each of the south-west's language groups.",
+          "more": [],
+          "image": {
+            "src": "images/yagan-square-wirin-march-2018-01.jpg",
+            "alt": "A tall slender sculpture in a city square",
+            "caption": "Wirin, by Tjyllyungoo, at Yagan Square.",
+            "credit": "Photograph: Samuel Wiki.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yagan_Square_-_Wirin,_March_2018_01.jpg",
+            "licence": "CC0"
+          },
+          "links": [
+            {
+              "label": "Yagan Square — Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Yagan_Square"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

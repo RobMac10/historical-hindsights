@@ -1088,3 +1088,52 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: Samuel Wiki.
 - Licence: CC0
 - Source: https://commons.wikimedia.org/wiki/File:Yagan_Square_-_Digital_Tower,_March_2018_01.jpg
+
+## The gates of Cantwell Park in Pinjarra.
+
+- File: `images/cantwell-park-pinjarra-february-2020.jpg`
+- Credit: Photograph: Calistemon, 1 February 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Cantwell_Park,_Pinjarra,_February_2020.jpg
+
+## The Coolup Community Hall.
+
+- File: `images/coolup-community-hall-december-2023-01.jpg`
+- Credit: Photograph: Calistemon, 20 December 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Coolup_Community_Hall,_December_2023_01.jpg
+
+## The Dwellingup Community Hall.
+
+- File: `images/dwellingup-community-hall-january-2023-01.jpg`
+- Credit: Photograph: Calistemon, 30 January 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Dwellingup_Community_Hall,_January_2023_01.jpg
+
+## The entrance to the Dwellingup Trails and Visitor Centre.
+
+- File: `images/dwellingup-trails-and-visitor-centre-december-2024-04.jpg`
+- Credit: Photograph: Calistemon, 18 December 2024.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Dwellingup_Trails_and_Visitor_Centre,_December_2024_04.jpg
+
+## Liveringa Homestead in Pinjarra.
+
+- File: `images/liveringa-homestead-pinjarra-december-2020-01.jpg`
+- Credit: Photograph: Calistemon, 28 December 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Liveringa_Homestead,_Pinjarra,_December_2020_01.jpg
+
+## The entrance to the Marrinup camp trail.
+
+- File: `images/marrinup-prisoner-of-war-camp-august-2020-02.jpg`
+- Credit: Photograph: Calistemon, 31 August 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Marrinup_Prisoner_of_War_Camp,_August_2020_02.jpg
+
+## The Yarloop War Memorial.
+
+- File: `images/yarloop-war-memorial-september-2026-01.jpg`
+- Credit: Photograph: Calistemon, 6 September 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Yarloop_War_Memorial,_September_2026_01.jpg

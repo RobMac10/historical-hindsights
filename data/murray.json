@@ -28,7 +28,13 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murray_River_in_Pinjarra,_Western_Australia,_2022,_01.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Visit Pinjarra: Pinjarra Art Trail",
+              "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-art-trail/"
+            }
+          ],
+          "mapsQuery": "Pinjarra Junction Shopping Centre, George Street, Pinjarra WA"
         }
       ]
     },
@@ -57,7 +63,9 @@
           "title": "A ford town becomes a bridge town",
           "place": "Pinjarra",
           "hook": "A bridge across the Murray turned the crossing into a town: an inn, then a church, then farms along the river flats. St John's Church was consecrated in 1863.",
-          "more": [],
+          "more": [
+            "Anthony Cornish built the church in 1861. It is no longer used for services and won a heritage award in 2020. It stands in the Edenvale Heritage Precinct, on the Pinjarra Heritage Walk."
+          ],
           "image": {
             "src": "images/st-john-s-church-pinjarra-september-2019-01.jpg",
             "alt": "A small old brick church among trees",
@@ -66,7 +74,17 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_John%27s_Church,_Pinjarra,_September_2019_01.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Edenvale Heritage Precinct: The buildings",
+              "url": "https://www.edenvaleheritageprecinct.com.au/the-buildings"
+            },
+            {
+              "label": "Visit Pinjarra: Pinjarra Heritage Walk Trail",
+              "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-heritage-walk-trail/"
+            }
+          ],
+          "mapsQuery": "St John's Church, Pinjarra WA"
         },
         {
           "id": "james-service",
@@ -76,7 +94,8 @@
           "place": "Mandurah",
           "hook": "The iron barque struck Murray Reef in the dark, and all twenty people on board were lost. For weeks the sea brought in their belongings, among them a troupe of actors' luggage.",
           "more": [
-            "The anchor is kept at Christ's Church in Mandurah. At The Hook in the Ocean Marina, Gary Aitken's aluminium wreckage of 2009 is laid out as the sea brought it in."
+            "The ship's anchor is kept at Christ's Church in Mandurah.",
+            "At The Hook in the Ocean Marina, aluminium wreckage by Gary Aitken, with Richard Foulds, Kahil Aitken and Jarrad Steward, is laid out as the sea brought it in: suitcases, cargo and wreckage together. It was made for the Stretch Festival of 2009."
           ],
           "image": {
             "src": "images/james-service-anchor-gnangarra.jpg",
@@ -86,7 +105,17 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_service_anchor_gnangarra.jpg",
             "licence": "CC BY 2.5 au"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Monument Australia: James Service",
+              "url": "https://www.monumentaustralia.org/themes/disaster/maritime/display/60748-%22james-service%22"
+            },
+            {
+              "label": "Western Australian Museum: Mandurah shipwrecks (PDF)",
+              "url": "https://museum.wa.gov.au/sites/default/files/Mandurah.pdf"
+            }
+          ],
+          "mapsQuery": "Christ Church, Pinjarra Road, Mandurah WA"
         },
         {
           "id": "cannery",
@@ -95,9 +124,52 @@
           "title": "Five thousand cans a day",
           "place": "Mandurah foreshore",
           "hook": "Mandurah's first industry canned sea mullet for the goldfields. Mary Knott's bronze fisherman holds a mullet, with tin cans at his feet.",
-          "more": [],
-          "noPhoto": "No open-licensed photograph of the bronze fisherman could be found.",
-          "links": []
+          "more": [
+            "C. Tuckey and Company's Peel Inlet Preserving Works canned its first sea mullet in September 1880. It paid fishermen seven or eight shillings for every hundred fish, and at its peak sent out five thousand cans a day to the Kalgoorlie goldfields.",
+            "The bronze fisherman stands on the Mandurah Terrace foreshore at three-quarter life size. He carries his net and his tools, so the whole trade is in one figure. It was commissioned in 1998."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Monument Australia: The Fisherman",
+              "url": "https://www.monumentaustralia.org/themes/technology/industry/display/95334-the-fisherman-monument-"
+            },
+            {
+              "label": "Mary Knott: commissions",
+              "url": "https://maryknott.com/about-the-artist/awards-grants-and-commissions/"
+            }
+          ],
+          "mapsQuery": "The Fisherman statue, Mandurah Terrace, Mandurah WA"
+        },
+        {
+          "id": "liveringa",
+          "sort": "1885-01-01",
+          "dateLabel": "1885",
+          "title": "Liveringa",
+          "place": "Pinjarra",
+          "hook": "Liveringa was built in 1885, on the river flats beside the town. It is now the Liveringa Gallery, where the Pinjarra Art Trail begins.",
+          "more": [
+            "Liveringa is part of the Edenvale Heritage Precinct, a short walk from Edenvale itself."
+          ],
+          "image": {
+            "src": "images/liveringa-homestead-pinjarra-december-2020-01.jpg",
+            "alt": "A single-storey colonial house with a verandah and a lawn",
+            "caption": "Liveringa Homestead in Pinjarra.",
+            "credit": "Photograph: Calistemon, 28 December 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liveringa_Homestead,_Pinjarra,_December_2020_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Edenvale Heritage Precinct: The buildings",
+              "url": "https://www.edenvaleheritageprecinct.com.au/the-buildings"
+            },
+            {
+              "label": "Visit Pinjarra: Pinjarra Art Trail",
+              "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-art-trail/"
+            }
+          ],
+          "mapsQuery": "Liveringa Homestead, Pinjarra WA"
         },
         {
           "id": "edenvale",
@@ -106,7 +178,9 @@
           "title": "Edenvale",
           "place": "Pinjarra",
           "hook": "Edward McLarty built Edenvale for his wife and growing family. His son Ross became Premier from 1947 to 1953 and raised his own family there. The Pinjarra Art Trail now passes through it.",
-          "more": [],
+          "more": [
+            "Edward McLarty was a farmer and businessman who later served in the Legislative Council. The house and its outbuildings are now the Edenvale Heritage Precinct."
+          ],
           "image": {
             "src": "images/edenvale-pinjarra-september-2020-02.jpg",
             "alt": "A brick homestead with a long verandah",
@@ -115,17 +189,50 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edenvale,_Pinjarra,_September_2020_02.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Edenvale Heritage Precinct: The buildings",
+              "url": "https://www.edenvaleheritageprecinct.com.au/the-buildings"
+            },
+            {
+              "label": "Visit Pinjarra: Pinjarra Heritage Walk Trail",
+              "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-heritage-walk-trail/"
+            }
+          ],
+          "mapsQuery": "Edenvale Heritage Precinct, Pinjarra WA"
+        },
+        {
+          "id": "railway-wall",
+          "sort": "1893-01-01",
+          "dateLabel": "1893",
+          "title": "The railway and the history wall",
+          "place": "George Street, Pinjarra",
+          "hook": "The railway from Perth to Bunbury came through Pinjarra in 1893, and the town grew around its station. Two murals on George Street now tell that story, and the one before it.",
+          "more": [
+            "Robert Ewing's Community Cultural Mural shows the century on one wall: a cubist steam locomotive, an emu, a framed picture of Creaton Hall, and scenes of farming and of the town's Aboriginal heritage. It was painted with the Progress Association and local school students.",
+            "Taylor's store, founded in 1897, burned down in 1906 and was rebuilt. Its long southern wall is Pinjarra's history book. The first mural went up in 2003, and no one has recorded who painted it. The second, finished in 2015, was coordinated by Robert Ewing, who worked with a local Aboriginal artist and young people in free workshops.",
+            "The panels show Creaton Hall in 1857, the old Pingarah Bridge from Captain Henderson's 1850s sketch, a steam locomotive in fragments, and two local workers, Clyde Pearson and Elaine Edwards. Two older panels show a colonial officer in a red coat with an Aboriginal elder, and a portrait of Munjie, an Aboriginal woman born in 1829, with her life story beside her."
+          ],
+          "noPhoto": "No picture of these murals is shown here, out of respect. Some panels show Aboriginal people who have passed. Their story is told in words.",
+          "links": [
+            {
+              "label": "Visit Pinjarra: Pinjarra Art Trail",
+              "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-art-trail/"
+            }
+          ],
+          "culturalNote": true
         },
         {
           "id": "fairbridge",
-          "sort": "1912-01-01",
-          "dateLabel": "1912",
+          "sort": "1912-10-19",
+          "dateLabel": "19 October 1912",
           "title": "Fairbridge",
           "place": "Near Pinjarra",
-          "hook": "Fairbridge Farm School opened in the bush outside town, and thirteen child migrants from Britain arrived the next year. Their story runs through the district for the rest of the century, with both good and harm.",
+          "hook": "Fairbridge Farm School opened in the bush outside town, and thirteen boys from Britain arrived the next year. Their story runs through the district for the rest of the century, with both good and harm.",
           "more": [
-            "The chapel, designed by Sir Herbert Baker in 1928, was dedicated in 1931."
+            "Kingsley Fairbridge had the idea as a boy in Rhodesia, looking over empty, fertile valleys and wishing there were farmers to work them. Later, in England, he saw children growing up in poverty and joined the two ideas.",
+            "The chapel, designed by Sir Herbert Baker in 1928, was dedicated in 1931. A gift of £6,000 from Thomas Wall paid for most of it. Today the village has an art gallery.",
+            "Jen Ruyter, who was born in Pinjarra, was Fairbridge's caretaker and artist-in-residence for nearly a decade. Her wildflowers and fairies now brighten George Street."
           ],
           "image": {
             "src": "images/fairbridge-church.jpg",
@@ -135,7 +242,45 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fairbridge_church.jpg",
             "licence": "CC BY 3.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Fairbridge Village: history of the village",
+              "url": "https://fairbridge.asn.au/history-of-the-village/"
+            },
+            {
+              "label": "Find and Connect: Fairbridge Farm School, Pinjarra",
+              "url": "https://www.findandconnect.gov.au/entity/fairbridge-farm-school-pinjarra/"
+            }
+          ],
+          "mapsQuery": "Fairbridge Village, Pinjarra WA"
+        },
+        {
+          "id": "yaburgurt",
+          "sort": "1915-01-01",
+          "dateLabel": "1915 and 2017",
+          "title": "Yaburgurt, George Winjan",
+          "place": "Mandjar Square, Mandurah",
+          "hook": "Yaburgurt, George Winjan, was a leader of the local Aboriginal people. He died in 1915. A century later, at the request of the local Aboriginal community, Mandurah placed a memorial to him on the foreshore.",
+          "more": [
+            "The memorial is a large orb with tall glass panels, made by Aboriginal artist Peter Farmer with Little Rhino Designs. The panels carry designs for the six seasons of the south-west, made in community workshops, and they are lit from within at night over the estuary.",
+            "In May 2023 the Coodanup Giant was rebuilt and named for him. Now two artworks, one in glass and one in timber, carry his name around the estuary where he lived."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Monument Australia: Yaburgurt",
+              "url": "https://www.monumentaustralia.org/themes/people/indigenous/display/123041-yaburgurt"
+            },
+            {
+              "label": "Little Rhino Designs: Mandurah foreshore",
+              "url": "https://littlerhinodesigns.com/portfolio/mandurah-foreshore/"
+            },
+            {
+              "label": "Our Knowledge Our Land: Yaburgurt public art project",
+              "url": "https://www.ourknowledgeourland.com.au/gallery/yaburgurt-public-art-project/"
+            }
+          ],
+          "mapsQuery": "Mandjar Square, Mandurah WA"
         },
         {
           "id": "coolup",
@@ -145,7 +290,8 @@
           "place": "Murray Street, Coolup",
           "hook": "Coolup sent the three Baker brothers to the war, and one came home. In March 1924 the district raised a plain Celtic cross, for its strength and simplicity.",
           "more": [
-            "The cross reads: their deeds will ne'er be forgotten, their names will be remembered. In 2023 Shakey told the story again in paint."
+            "The Archbishop of Perth and General Talbot Hobbs unveiled it. The cross reads: their deeds will ne'er be forgotten, their names will be remembered. After the next war, a second name was added.",
+            "Ethel Rose McKay of Glen Isla farm trained as a nurse in Fremantle and joined the Army Nursing Service in 1915. Her sister married the Baker brother who came home. In 2023 Shakey told the story again in paint."
           ],
           "image": {
             "src": "images/coolup-war-memorial-december-2023-01.jpg",
@@ -155,7 +301,43 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coolup_War_Memorial,_December_2023_01.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Monument Australia: Coolup War Memorial",
+              "url": "https://www.monumentaustralia.org/themes/conflict/multiple/display/60313-coolup-war-memorial"
+            }
+          ],
+          "mapsQuery": "Coolup War Memorial, Murray Street, Coolup WA"
+        },
+        {
+          "id": "marrinup",
+          "sort": "1943-08-01",
+          "dateLabel": "August 1943 to April 1946",
+          "title": "Marrinup prisoner of war camp",
+          "place": "Marrinup State Forest, Dwellingup",
+          "hook": "No. 16 Camp held German and Italian prisoners of war in the forest near Dwellingup. Today it is a ruin on a walking trail, where mess-hut floors, guard-tower stumps and the prisoners' flower gardens can still be found.",
+          "more": [
+            "The loop is about 1.6 km and takes around an hour. Check the access road before you go, because it is rough in places."
+          ],
+          "image": {
+            "src": "images/marrinup-prisoner-of-war-camp-august-2020-02.jpg",
+            "alt": "A bush track through a forest under a wooden sign reading No 16 P.O.W. Camp",
+            "caption": "The entrance to the Marrinup camp trail.",
+            "credit": "Photograph: Calistemon, 31 August 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marrinup_Prisoner_of_War_Camp,_August_2020_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Trails WA: Marrinup POW Camp Walk Trail",
+              "url": "https://trailswa.com.au/trails/trail/marrinup-pow-camp-trail"
+            },
+            {
+              "label": "Destination Murray: Marrinup POW Camp",
+              "url": "https://dwellingup.destinationmurray.com.au/culture-history/our-stories/marrinup-pow-camp/"
+            }
+          ],
+          "mapsQuery": "Marrinup POW Camp Walk Trail, Marrinup State Forest, Dwellingup WA"
         },
         {
           "id": "dwellingup",
@@ -163,12 +345,31 @@
           "dateLabel": "24 January 1961",
           "title": "The fire",
           "place": "Dwellingup",
-          "hook": "Lightning-started fires reached Dwellingup at night. The hospital, the businesses and well over a hundred homes burned. No one died. The nearby mill towns were never rebuilt.",
+          "hook": "Lightning started fires in the forest on 19 January, and on the night of 24 January the fire reached Dwellingup. The hospital, the businesses and well over a hundred homes burned. No one died. The nearby mill towns were never rebuilt.",
           "more": [
-            "The story is told at the Trails and Visitor Centre through photographs and one small object: a milk tin of coins fused together by the fire."
+            "Published counts of the houses lost still do not agree. Holyoake, Nanga Brook, Marrinup and Banksiadale all ended as towns that week.",
+            "The story is told at the Trails and Visitor Centre through photographs, first-hand accounts and one small object: a Sunshine milk tin of coins fused together by the fire, all that was left of someone's savings in a burnt house.",
+            "Nanga Brook was a timber mill town from 1909, with houses, a store, a hall and a school. Its mill closed in 1962. Helen Fordham wrote down what was left in 1986, and her words are its memorial: 'the rambling brick footpath that leads nowhere, the rusty fencing wire and occasional protruding pipe, the wild fruit trees and the crumbling charred chimney stacks'."
           ],
-          "noPhoto": "No open-licensed photograph for this story could be found.",
-          "links": []
+          "image": {
+            "src": "images/dwellingup-trails-and-visitor-centre-december-2024-04.jpg",
+            "alt": "A timber-framed entrance with a Trails and Visitor Centre sign and two banners",
+            "caption": "The entrance to the Dwellingup Trails and Visitor Centre.",
+            "credit": "Photograph: Calistemon, 18 December 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dwellingup_Trails_and_Visitor_Centre,_December_2024_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WAnderland: Melted Coins",
+              "url": "https://visitwanderland.com.au/explore/south-west/dwellingup-visitors-centre/melted-coins"
+            },
+            {
+              "label": "WAnderland: Dwellingup Trails and Visitor Centre",
+              "url": "https://visitwanderland.com.au/explore/south-west/dwellingup-trails-and-visitor-centre"
+            }
+          ],
+          "mapsQuery": "Dwellingup Trails and Visitor Centre, Marrinup Street, Dwellingup WA"
         }
       ]
     },
@@ -177,13 +378,115 @@
       "title": "Our Time",
       "points": [
         {
+          "id": "town-square",
+          "sort": "2000-01-26",
+          "dateLabel": "26 January 2000",
+          "title": "The town square",
+          "place": "Murray River Square, Pinjarra",
+          "hook": "The town square opened on Australia Day, with a clock made by Dwellingup artisan Carl Macmillan and mosaic bench seats made by local artists and students.",
+          "more": [
+            "The mosaics show the river, Sandy Banks, a G-class steam locomotive and the words Town of Friendship."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Visit Pinjarra: Pinjarra Heritage Walk Trail",
+              "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-heritage-walk-trail/"
+            },
+            {
+              "label": "Shire of Murray: Murray River Square and Foreshore",
+              "url": "https://www.murray.wa.gov.au/places-and-spaces/murray-river-square-and-foreshore"
+            }
+          ],
+          "mapsQuery": "Murray River Square, Pinjarra WA"
+        },
+        {
+          "id": "yarloop",
+          "sort": "2016-01-07",
+          "dateLabel": "7 January 2016",
+          "title": "Yarloop after the fire",
+          "place": "Yarloop",
+          "hook": "Lightning started the Waroona fire on 5 January 2016, and by the evening of 7 January it had swept through Yarloop. Two people died and most of the town's homes were lost. Yarloop's war memorial survived.",
+          "more": [
+            "The memorial is a granite obelisk with crouching marble lions, made by Pietro Porcelli, who also sculpted O'Connor's statue at Fremantle. It came through with smoke damage, though its picket fence burned. A thousand people attended the dawn service there on Anzac Day.",
+            "The honour board that listed local men who served in the First World War was destroyed. It was recreated from memory and unveiled on 22 November 2019, the day the new community centre opened. A plaque says it was reproduced from memories of the original.",
+            "In 2018 the fire-affected towns made the Recovery and Regrowth exhibition: more than 130 handmade mandalas, knitted, crocheted, patched and felted, sewn into one cloth the size of a king bedsheet."
+          ],
+          "image": {
+            "src": "images/yarloop-war-memorial-september-2026-01.jpg",
+            "alt": "A granite obelisk behind a white fence beside a quiet street",
+            "caption": "The Yarloop War Memorial.",
+            "credit": "Photograph: Calistemon, 6 September 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yarloop_War_Memorial,_September_2026_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Harvey Region: Yarloop War Memorial",
+              "url": "https://harveyregion.com.au/blog/operator/yarloop-war-memorial/"
+            },
+            {
+              "label": "Australian War Memorial, Places of Pride: Yarloop War Memorial",
+              "url": "https://placesofpride.awm.gov.au/stories/198381/198491"
+            },
+            {
+              "label": "Harvey History Online: Yarloop Cookernup Wagerup Honor Roll",
+              "url": "https://www.harveyhistoryonline.com/yarloop-cookernup-wagerup-honor-roll/"
+            }
+          ],
+          "mapsQuery": "Yarloop War Memorial, Yarloop WA"
+        },
+        {
+          "id": "ruyter-2021",
+          "sort": "2021-01-01",
+          "dateLabel": "2021",
+          "title": "Jen Ruyter at Liveringa",
+          "place": "Liveringa Gallery, Pinjarra",
+          "hook": "Jen Ruyter painted a community mural at the Liveringa Gallery with local people during Pinjarra Garden Day in 2021. It sits at the start of the Pinjarra Art Trail.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Visit Pinjarra: Pinjarra Art Trail",
+              "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-art-trail/"
+            }
+          ],
+          "mapsQuery": "Liveringa Gallery, Pinjarra WA"
+        },
+        {
+          "id": "dandalup-tank",
+          "sort": "2021-02-01",
+          "dateLabel": "February 2021",
+          "title": "The North Dandalup water tank",
+          "place": "North Dandalup",
+          "hook": "Brenton See painted the town's water tank with native birds and a steam train. A local group asked for it and worked with Alcoa, the Shire of Murray and Doral to make it happen.",
+          "more": [
+            "He chose two local animals that are rarely seen in the wild: a tiny western pygmy possum and a female red-tailed black cockatoo."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Mandurah Mail: North Dandalup artwork",
+              "url": "https://www.mandurahmail.com.au/story/7132607/a-site-to-marvel-north-dandalup-artwork-to-make-history/"
+            },
+            {
+              "label": "Australian Silo Art Trail: North Dandalup water tank art",
+              "url": "https://www.australiansiloarttrail.com/north-dandalup-water-tank-art"
+            }
+          ],
+          "mapsQuery": "North Dandalup water tank mural, North Dandalup WA"
+        },
+        {
           "id": "giants",
           "sort": "2022-11-01",
           "dateLabel": "November 2022",
           "title": "The Giants",
           "place": "Mandurah",
           "hook": "Thomas Dambo built his Giants from recycled timber as protectors of the wetlands, each taking about 750 hours. Families follow a map to find them. A sixth Giant ended up in Subiaco.",
-          "more": [],
+          "more": [
+            "FORM and the City of Mandurah backed the project, and local volunteers helped in the bush. Santi Ikto sits in the Halls Head dunes with arms raised to the sky. Seba's Song looks out over the estuary at Wannanup, and her full face can only be seen from the water.",
+            "The Coodanup Giant has a special story. The first sculpture there was burned soon after it opened. Its replacement, built with community volunteers in May 2023, was named for Yaburgurt Winjan."
+          ],
           "image": {
             "src": "images/billie-bob-giant-sculpture-subiaco.jpg",
             "alt": "A huge wooden troll sculpture made of recycled timber",
@@ -192,7 +495,17 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Billie_Bob,_Giant_sculpture,_Subiaco.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Giants of Mandurah: start your adventure",
+              "url": "https://www.giantsofmandurah.com.au/start-your-adventure/"
+            },
+            {
+              "label": "Visit Mandurah: Giants of Mandurah",
+              "url": "https://visitmandurah.com/giants-of-mandurah/"
+            }
+          ],
+          "mapsQuery": "Santi Ikto Giant, Halls Head, Mandurah WA"
         },
         {
           "id": "maar",
@@ -201,7 +514,9 @@
           "title": "Bindjareb Maar",
           "place": "Pinjarra town square",
           "hook": "Five interpretive poles went up in the town square, with images gathered by the local community for the past, present and future. A bush-tucker trail leads from the square to the suspension bridge.",
-          "more": [],
+          "more": [
+            "Maar means five. The poles are softly lit at dusk. The trail names the plants that fed local Aboriginal families: balga, koola, gumug and janda."
+          ],
           "image": {
             "src": "images/pinjarra-suspension-bridge-december-2021-01.jpg",
             "alt": "A footbridge across the river",
@@ -210,7 +525,171 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinjarra_Suspension_Bridge,_December_2021_01.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Visit Pinjarra: Pinjarra Heritage Walk Trail",
+              "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-heritage-walk-trail/"
+            }
+          ],
+          "mapsQuery": "Murray River Square, Pinjarra WA"
+        },
+        {
+          "id": "coolup-mural",
+          "sort": "2023-04-01",
+          "dateLabel": "2023",
+          "title": "Shakey paints the Baker Boys",
+          "place": "Coolup Community Hall",
+          "hook": "Shakey's mural runs sixteen metres across the Coolup hall in black and white. It shows the Baker Boys and Nurse McKay at full size.",
+          "more": [
+            "It was unveiled at dusk with the Light Horse Brigade present and two riderless horses in the line. The brothers and the nurse are honoured twice, once in stone in 1924 and again in paint."
+          ],
+          "image": {
+            "src": "images/coolup-community-hall-december-2023-01.jpg",
+            "alt": "A hall with a black and white mural of soldiers painted along its wall",
+            "caption": "The Coolup Community Hall.",
+            "credit": "Photograph: Calistemon, 20 December 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coolup_Community_Hall,_December_2023_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Mandurah Mail: Coolup mural",
+              "url": "https://www.mandurahmail.com.au/story/8161602/new-coolup-mural-depicts-stories-of-local-anzac-legends/"
+            },
+            {
+              "label": "Farm Weekly: Coolup Anzac history memorialised",
+              "url": "https://www.farmweekly.com.au/story/8174868/coolup-anzac-history-memorialised/"
+            }
+          ],
+          "mapsQuery": "Coolup Community Hall, Coolup WA"
+        },
+        {
+          "id": "bedingfeld",
+          "sort": "2026-03-01",
+          "dateLabel": "2026",
+          "title": "Anzac poppies at Bedingfeld Park",
+          "place": "Bedingfeld Park, Pinjarra",
+          "hook": "In 2026 Shakey added an Anzac memorial mural at Bedingfeld Park, with residents joining in to paint. It shows the community remembering its own history in its own park.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shakey: Bedingfeld Park Anzac memorial",
+              "url": "https://www.shakey.com.au/art-trail/2026/3/6/bedingfeld-park-anzac-memorial"
+            },
+            {
+              "label": "PerthNow: new mural honours Anzacs at Bedingfeld Park",
+              "url": "https://www.perthnow.com.au/wa/mandurah/new-mural-by-artist-jacob-butler-honours-anzacs-at-bedingfeld-park-aged-care-facility-c-21909370"
+            }
+          ],
+          "mapsQuery": "Bedingfeld Park, Pinjarra WA"
+        },
+        {
+          "id": "trail-pinjarra",
+          "sort": "2026-06-01",
+          "dateLabel": "Walk it today",
+          "title": "The Pinjarra Art Trail",
+          "place": "Pinjarra",
+          "hook": "The trail is a loop of just over a kilometre, starting in the Edenvale precinct. It follows the order of the murals, not the order of history.",
+          "more": [
+            "Paul Rudd's bank mural at 35 George Street brings together the river, Edenvale, the suspension bridge, a red-tailed black cockatoo on one side and a Carnaby's cockatoo on the other.",
+            "Clare Martella's river mural at Cantwell Park lets the water take centre stage, with ripples, native animals and a kayaker passing by.",
+            "Tahnee Kelland's kookaburra, Kooky, laughs among banksias on the bakery wall in Peel Street. Joshua de Gruchy painted the river's trail across the aquatic and leisure centre at Camp Road. Ricky Gibson painted a barista at the ROAR Café in George Street. The café has closed, but the mural stays.",
+            "Vanessa Liebenberg's Splash of Colour at Kingfisher Park in North Yunderup has the red-capped parrot, the red-tailed black cockatoo and the New Holland honeyeater."
+          ],
+          "image": {
+            "src": "images/cantwell-park-pinjarra-february-2020.jpg",
+            "alt": "White gateposts and an iron gate at the edge of a shady park",
+            "caption": "The gates of Cantwell Park in Pinjarra.",
+            "credit": "Photograph: Calistemon, 1 February 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cantwell_Park,_Pinjarra,_February_2020.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Visit Pinjarra: Pinjarra Art Trail",
+              "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-art-trail/"
+            },
+            {
+              "label": "Western Australia: Pinjarra Art Trail",
+              "url": "https://www.westernaustralia.com/en/attraction/pinjarra-art-trail/699d63bf4e8d41c37b3e0cf5"
+            }
+          ],
+          "mapsQuery": "Edenvale Heritage Precinct, Pinjarra WA"
+        },
+        {
+          "id": "trail-heritage",
+          "sort": "2026-06-02",
+          "dateLabel": "Walk it today",
+          "title": "The Pinjarra Heritage Walk",
+          "place": "Pinjarra",
+          "hook": "The heritage walk links the old post office, the courthouse, the old schoolhouse, Edenvale and the river square, so the same walk gives you the buildings behind the murals.",
+          "more": [
+            "The old post office dates from 1895, the old schoolhouse from 1896 and the courthouse from 1935."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Visit Pinjarra: Pinjarra Heritage Walk Trail",
+              "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-heritage-walk-trail/"
+            },
+            {
+              "label": "Trails WA: Pinjarra Heritage Walk Trail",
+              "url": "https://trailswa.com.au/trails/trail/the-heritage-walk-trail-pinjarra"
+            }
+          ],
+          "mapsQuery": "Edenvale Heritage Precinct, Pinjarra WA"
+        },
+        {
+          "id": "trail-dwellingup",
+          "sort": "2026-06-03",
+          "dateLabel": "Walk it today",
+          "title": "The Dwellingup Art Trail",
+          "place": "Dwellingup",
+          "hook": "Dwellingup is the only mill town that rebuilt, and now its walls tell the story of the fire and the forest. The trail is about a kilometre long, an open-air gallery of murals and sculptures.",
+          "more": [
+            "Tony Pankiw's Window to the Forest and Carl Macmillan's Sleepercutter stand beside the Trails and Visitor Centre. Sleepercutter is made from old metal to honour the men who cut railway sleepers by hand in the forest.",
+            "Amok Island painted a grevillea mural on the Community Hall, and Kyle Hughes-Odgers painted A Bird in the Hand on the General Store.",
+            "One 1940s building survived the 1961 fire. It now holds Lost Eden Creative, a gallery and studio for local artists, with murals by Jack Bromell on its walls."
+          ],
+          "image": {
+            "src": "images/dwellingup-community-hall-january-2023-01.jpg",
+            "alt": "A hall with a painted banksia and patterned mural on its wall",
+            "caption": "The Dwellingup Community Hall.",
+            "credit": "Photograph: Calistemon, 30 January 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dwellingup_Community_Hall,_January_2023_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Visit Dwellingup: Dwellingup Art Trail",
+              "url": "https://dwellingup.destinationmurray.com.au/culture-history/dwellingup-art-trail/"
+            },
+            {
+              "label": "Shire of Murray: Dwellingup General Store mural",
+              "url": "https://www.murray.wa.gov.au/news/dwellingup-general-store-mural-by-perth-artist-kyle-hughes-odgers/10184"
+            }
+          ],
+          "mapsQuery": "Dwellingup Community Hall, Dwellingup WA"
+        },
+        {
+          "id": "trail-mandurah",
+          "sort": "2026-06-04",
+          "dateLabel": "Walk it today",
+          "title": "The Mandurah City Art Trail",
+          "place": "Mandurah",
+          "hook": "A walk of about 1.5 km runs from the Mandurah Visitor Centre to the Eastern Foreshore, past about fifteen artworks.",
+          "more": [
+            "On the Eastern Foreshore look for Snakes and Ladders near the playground, Bonu-Wongie (Message Stick), The Three Vessels of Hope, The Fisherman and the Bindjareb Fishing Site."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Destination Perth: Mandurah art trails",
+              "url": "https://www.destinationperth.com.au/blog/post/take-a-journey-along-mandurahs-art-trails/"
+            }
+          ],
+          "mapsQuery": "Eastern Foreshore, Mandurah WA"
         }
       ]
     }

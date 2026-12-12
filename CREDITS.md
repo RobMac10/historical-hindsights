@@ -1179,3 +1179,52 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: Calistemon, 27 February 2021.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:SS_Georgette_memorial,_Redgate_Beach,_Western_Australia,_February_2021_01.jpg
+
+## The limestone buildings of the Central Greenough Historic Settlement.
+
+- File: `images/central-greenough-historic-settlement-october-2023-03.jpg`
+- Credit: Photograph: DaHuzyBru, 21 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Central_Greenough_Historic_Settlement,_October_2023_03.jpg
+
+## The former Convent of the Sacred Heart, Northampton.
+
+- File: `images/former-convent-of-the-sacred-heart-northampton-western-austr.jpg`
+- Credit: Photograph: Michal Lewi, 30 September 2004.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Former_Convent_of_the_Sacred_Heart,_Northampton,_Western_Australia.jpg
+
+## The rebuilt Junction pub at Gascoyne Junction.
+
+- File: `images/junction-pub-tourist-park-gascoyne-junction-july-2020-01.jpg`
+- Credit: Photograph: Calistemon, 11 July 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Junction_Pub_%26_Tourist_Park,_Gascoyne_Junction,_July_2020_01.jpg
+
+## The red and white Point Moore Lighthouse.
+
+- File: `images/point-moore-lighthouse-october-2023-01.jpg`
+- Credit: Photograph: DaHuzyBru, 20 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Point_Moore_Lighthouse_October_2023_01.jpg
+
+## The Cue rotunda beside a former bank.
+
+- File: `images/rotunda-and-former-bank.jpg`
+- Credit: Photograph: Michal Lewi, 7 September 2004.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Rotunda_and_former_bank.jpg
+
+## The rusted remains of the SS Mildura in the shallows.
+
+- File: `images/ss-mildura-wreck-off-exmouth-wa.jpg`
+- Credit: Photograph: Dinkum.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:SS_Mildura_Wreck_off_Exmouth_WA.JPG
+
+## A rust-steel figure on Perenjori's main street.
+
+- File: `images/sculpture-perenjori-2018-02.jpg`
+- Credit: Photograph: Bahnfrend, 1 April 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Sculpture,_Perenjori,_2018_(02).jpg

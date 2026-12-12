@@ -17,7 +17,9 @@
           "title": "Where five language groups meet",
           "place": "Carnarvon",
           "hook": "Carnarvon sits at the Gascoyne River's mouth, where the region's five language groups meet at Gwoonwardu Mia, the cultural centre built to hold their art and history together. South, the coast runs past the Murchison to Geraldton and the Abrolhos.",
-          "more": [],
+          "more": [
+            "Gwoonwardu Mia is run with the Western Australian Museum and the local Aboriginal communities. It reopened in November 2019."
+          ],
           "image": {
             "src": "images/kalbarri-western-australia.jpg",
             "alt": "A river mouth meeting the sea at dusk",
@@ -26,7 +28,13 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalbarri,_Western_Australia.jpg",
             "licence": "CC BY-SA 3.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "WA Government: Gwoonwardu Mia reopens",
+              "url": "https://www.wa.gov.au/government/media-statements/McGowan%20Labor%20Government/Gwoonwardu-Mia-Aboriginal-Cultural-Centre-re-opens-20191107"
+            }
+          ],
+          "mapsQuery": "Gwoonwardu Mia, Carnarvon WA"
         }
       ]
     },
@@ -42,7 +50,9 @@
           "place": "Cape Inscription, Dirk Hartog Island",
           "hook": "Dirk Hartog's crew landed at the island's northern tip. Before leaving, he inscribed a flattened pewter dish and nailed it to a post on the cliffs. It is the first surviving European object left on Australian soil.",
           "more": [
-            "The plate is now in the Rijksmuseum, Amsterdam, in seventeen pieces. In October 2016 the King and Queen of the Netherlands unveiled it on loan at the WA Maritime Museum."
+            "The inscription gives the ship, the captain, the date and the names of the senior crew. No one claimed the land. For eighty years the plate stood in the salty wind.",
+            "Vlamingh removed it in 1697 and left his own plate. The Hartog plate is now in the Rijksmuseum, Amsterdam, in seventeen pieces. In October 2016 the King and Queen of the Netherlands unveiled it on loan at the WA Maritime Museum in Fremantle.",
+            "At Cape Inscription, reproductions of both plates stand on the post, installed for the 400th anniversary in 2016."
           ],
           "image": {
             "src": "images/ac-dirkhartogplate.jpg",
@@ -52,17 +62,29 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ac_dirkhartogplate.jpg",
             "licence": "Public domain"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Parks and Wildlife: Cape Inscription",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/cape-inscription"
+            },
+            {
+              "label": "WA Government: 400 years of WA history unveiled in Shark Bay",
+              "url": "https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/400-years-of-WA-history-unveiled-in-Shark-Bay-20161024"
+            }
+          ],
+          "mapsQuery": "Cape Inscription, Dirk Hartog Island WA"
         },
         {
           "id": "batavia",
           "sort": "1629-06-04",
-          "dateLabel": "1629",
+          "dateLabel": "4 June 1629",
           "title": "The Batavia",
           "place": "Houtman Abrolhos",
           "hook": "The new flagship of the Dutch East India Company's fleet ran onto Morning Reef at night. While the commander sailed for help, a mutiny turned to murder on the islands. The trials there were the first European legal proceedings in Australia.",
           "more": [
-            "From 1972 to 1976 WA Museum divers raised the port stern timbers. They now fill the Batavia Gallery in Fremantle. In Geraldton are 137 sandstone blocks of the stone gateway she was carrying."
+            "Commander Francisco Pelsaert sailed about 3,000 kilometres in the ship's longboat to Batavia to get help. The soldier Wiebbe Hayes and his men found water on West Wallabi Island, built defences and held off the mutineers until Pelsaert returned. Their stone huts are still standing.",
+            "On 16 November 1629 two of the mutineers, Wouter Loos and Jan Pelgrom de Bye, were put ashore on the mainland. Nothing more was ever heard of them. Where they landed is still debated.",
+            "From 1972 to 1976 WA Museum divers raised the port stern timbers. They now fill the Batavia Gallery in Fremantle. In Geraldton are the 137 sandstone blocks of the stone gateway she was carrying, rebuilt as the original portico. Geraldton also has a full-size replica of the longboat, built by the community and launched by the Premier in March 2003."
           ],
           "image": {
             "src": "images/batavia-01-gnangarra.jpg",
@@ -72,17 +94,28 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batavia_01_gnangarra.jpg",
             "licence": "CC BY 2.5 au"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Western Australian Museum: Shipwrecks Gallery, Geraldton",
+              "url": "https://visit.museum.wa.gov.au/geraldton/shipwrecks-gallery"
+            },
+            {
+              "label": "WA Government: Premier launches Batavia longboat replica in Geraldton",
+              "url": "https://www.wa.gov.au/government/media-statements/Gallop%20Labor%20Government/Premier-launches-Batavia-longboat-replica-in-Geraldton-20030326"
+            }
+          ],
+          "mapsQuery": "Museum of Geraldton, 2 Museum Place, Geraldton WA"
         },
         {
           "id": "zuytdorp",
           "sort": "1712-06-01",
-          "dateLabel": "1712",
+          "dateLabel": "June 1712",
           "title": "The Zuytdorp",
           "place": "Kalbarri",
           "hook": "The Zuytdorp sailed from the Cape with 286 people and was never seen again by Europeans. She is the only Dutch wreck on this coast whose survivors never told their story.",
           "more": [
-            "The Zuytdorp Memorial at Chinaman's Beach, Kalbarri, was unveiled in June 2012 for the 300th anniversary. It names the Batavia and the Zeewijk too."
+            "In 1926 and 1927 stockmen found wreckage along the shore, among it coins from 1711 and the remains of large campfires. People made it to the top of the cliffs, lit fires and camped there.",
+            "The Zuytdorp Memorial at Chinaman's Beach, Kalbarri, was unveiled on 2 June 2012 for the 300th anniversary. It names the Batavia and the Zeewijk too."
           ],
           "image": {
             "src": "images/oic-kalbarri-murchison-river-mouth-and-zuytdorp.jpg",
@@ -92,7 +125,53 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_kalbarri_murchison_river_mouth_and_zuytdorp.jpg",
             "licence": "CC BY-SA 3.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Monument Australia: Zuytdorp Memorial",
+              "url": "https://www.monumentaustralia.org/themes/disaster/maritime/display/98874-%22zuytdorp%22-memorial-"
+            }
+          ],
+          "mapsQuery": "Zuytdorp Memorial, Chinaman's Beach, Kalbarri WA"
+        },
+        {
+          "id": "zeewijk",
+          "sort": "1727-06-09",
+          "dateLabel": "9 June 1727",
+          "title": "The Zeewijk and the Sloepie",
+          "place": "Gun Island, Houtman Abrolhos",
+          "hook": "The Zeewijk hit Half Moon Reef in the Abrolhos, ninety-eight years after the Batavia. The survivors camped on Gun Island, and they built a ship.",
+          "more": [
+            "The keel of the Sloepie was laid on 7 November 1727, from wreck timber and local mangrove. She was launched on 28 February 1728, the first European vessel built in Australia. Eighty-eight men sailed her for Batavia on 26 March, and eighty-two walked ashore there on 30 April 1728.",
+            "Divers found the wreck in March 1968. Objects from the Zeewijk now stand in the Shipwrecks Gallery at Geraldton beside the Batavia's portico, and she is named on the plaque at Kalbarri."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Western Australian Museum: Shipwrecks Gallery, Geraldton",
+              "url": "https://visit.museum.wa.gov.au/geraldton/shipwrecks-gallery"
+            }
+          ],
+          "mapsQuery": "Museum of Geraldton, 2 Museum Place, Geraldton WA"
+        },
+        {
+          "id": "saint-alouarn",
+          "sort": "1772-03-30",
+          "dateLabel": "30 March 1772",
+          "title": "France's claim at Turtle Bay",
+          "place": "Turtle Bay, Dirk Hartog Island",
+          "hook": "On 30 March 1772, officers from the French ship Gros Ventre went ashore at the bay now called Turtle Bay. They raised the white flag of the Bourbons, fired a volley and claimed the western coast for Louis XV.",
+          "more": [
+            "They buried a bottle with the proclamation at the foot of a shrub, with two silver coins near it. It was the first formal European claim to Western Australia, but France never settled there.",
+            "In January 1998 a search party found a lead cap with a French coin of 1766. On 1 April 1998 a WA Museum team found an intact bottle with a matching cap and a coin of 1767. The parchment has never been found. The WA Museum holds the bottle and coins."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Western Australian Museum: De Saint Aloüarn",
+              "url": "https://museum.wa.gov.au/research/research-areas/maritime-archaeology/batavia-cape-inscription/cape-inscription/de-saint-alouarn/index.html"
+            }
+          ],
+          "mapsQuery": "Turtle Bay, Dirk Hartog Island WA"
         },
         {
           "id": "lynton",
@@ -101,7 +180,10 @@
           "title": "The convict depot",
           "place": "Lynton, near Port Gregory",
           "hook": "The Mid West's first public works were the walls of a convict hiring depot, built to supply workers for the colony's first commercial mine. It closed in 1857.",
-          "more": [],
+          "more": [
+            "The Geraldine lead had been found in the Murchison River bed in 1848. The depot closed because it was too remote and expensive to keep. Men with tickets of leave worked there for the mine and nearby sheep stations, and many suffered from scurvy.",
+            "The limestone ruins, including the lockup, remain in a small coastal valley. Captain Sanford's two-storey house still stands at Lynton, with its date carved in the keystone."
+          ],
           "image": {
             "src": "images/lynton-convict-hiring-depot-yallabatharra.jpg",
             "alt": "Old stone ruins in dry scrub",
@@ -110,7 +192,83 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lynton_Convict_Hiring_Depot,_Yallabatharra.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Shire of Northampton: Heritage List (PDF)",
+              "url": "https://www.northampton.wa.gov.au/Profiles/northampton/Assets/ClientData/Documents/Schedule_17Heritage_List.pdf"
+            }
+          ],
+          "mapsQuery": "Lynton Convict Hiring Depot, Port Gregory Road, Yallabatharra WA"
+        },
+        {
+          "id": "gwalla",
+          "sort": "1864-10-04",
+          "dateLabel": "4 October 1864",
+          "title": "The Gwalla Church",
+          "place": "Northampton",
+          "hook": "The first church service at Gwalla was held on 4 October 1864. Joseph Horrocks built it for the mining families from Cornwall, with separate pulpits so that no denomination had priority.",
+          "more": [
+            "Horrocks had been the medical attendant at the Lynton depot, a convict transported for forgery. He settled in Northampton and employed sixty ticket-of-leave men in his copper business. He also petitioned for the state's first public railway, which opened in 1879, fourteen years after he died.",
+            "Regular services ended in 1913. Cyclones and time have left only low stone walls on the hill above Northampton. In 2021 a large steel panel was installed at the site of the Gwalla station, recreating the lost railway precinct building by building."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Northampton: Heritage List (PDF)",
+              "url": "https://www.northampton.wa.gov.au/Profiles/northampton/Assets/ClientData/Documents/Schedule_17Heritage_List.pdf"
+            }
+          ],
+          "mapsQuery": "Gwalla Church ruins, Gwalla Street, Northampton WA"
+        },
+        {
+          "id": "point-moore",
+          "sort": "1878-01-01",
+          "dateLabel": "1878",
+          "title": "Point Moore Lighthouse",
+          "place": "Point Moore, Geraldton",
+          "hook": "The Point Moore lighthouse was first lit in 1878. Its original lens, replaced in 2009, is now on permanent display at the Museum of Geraldton.",
+          "more": [],
+          "image": {
+            "src": "images/point-moore-lighthouse-october-2023-01.jpg",
+            "alt": "A tall red and white striped lighthouse beside a road under a blue sky",
+            "caption": "The red and white Point Moore Lighthouse.",
+            "credit": "Photograph: DaHuzyBru, 20 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Point_Moore_Lighthouse_October_2023_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Western Australian Museum: Museum of Geraldton",
+              "url": "https://visit.museum.wa.gov.au/geraldton"
+            }
+          ],
+          "mapsQuery": "Point Moore Lighthouse, Geraldton WA"
+        },
+        {
+          "id": "greenough-flood",
+          "sort": "1888-02-01",
+          "dateLabel": "February 1888",
+          "title": "The Greenough flood",
+          "place": "Greenough",
+          "hook": "In February 1888 the Greenough River flooded suddenly at night. Rain had fallen upstream but not on the Flats, and there was no telegraph to give warning. Four people died.",
+          "more": [
+            "There is no flood memorial at Greenough. The memory lives on in the buildings: the church built in 1908 to replace the one destroyed by the flood, and the cottage built soon after for Ned Hackett, who served as storekeeper, blacksmith, cobbler, carpenter and undertaker for the flats."
+          ],
+          "image": {
+            "src": "images/central-greenough-historic-settlement-october-2023-03.jpg",
+            "alt": "A row of old limestone buildings and a sign across a dry paddock",
+            "caption": "The limestone buildings of the Central Greenough Historic Settlement.",
+            "credit": "Photograph: DaHuzyBru, 21 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Greenough_Historic_Settlement,_October_2023_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "National Trust WA: Central Greenough on Yamatji Country",
+              "url": "https://www.nationaltrustwa.com.au/places-to-visit/central-greenough/"
+            }
+          ],
+          "mapsQuery": "Central Greenough Historic Settlement, Brand Highway, Greenough WA"
         },
         {
           "id": "jetty",
@@ -120,7 +278,9 @@
           "place": "Carnarvon",
           "hook": "For sixty years the jetty was the town's only road to the world: wool, livestock, pearl shell, passengers, and schoolchildren on its tramway.",
           "more": [
-            "Its record has a dark page: Aboriginal people were shipped from this jetty to the lock hospitals on Bernier and Dorre Islands. Smith Sculptors' memorial, Don't Look at the Islands, was unveiled beside it on 17 April 2019."
+            "It was built in 1897 and 1898. Carnarvon was the first port in the state to load livestock directly onto ships, with a stock race running the full length of the jetty. The state ships stopped coming in 1966.",
+            "The town came together in 1998 to save the longest jetty in the north. It closed on safety grounds in 2017, and Cyclone Seroja tore away some 360 metres of it in April 2021.",
+            "In the jetty museum stand lifelike figures of jetty people, among them shopkeeper Winson Quan Sing and Barry Scott, the jetty's maintenance man."
           ],
           "image": {
             "src": "images/carnarvon-jetty-western-australia.jpg",
@@ -130,7 +290,95 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnarvon_Jetty,_Western_Australia.jpg",
             "licence": "CC BY-SA 3.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
+              "url": "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-mural-and-art-trail.aspx"
+            }
+          ],
+          "mapsQuery": "One Mile Jetty, Carnarvon WA"
+        },
+        {
+          "id": "cue-rotunda",
+          "sort": "1904-09-14",
+          "dateLabel": "14 September 1904",
+          "title": "The rotunda over the well",
+          "place": "Cue",
+          "hook": "Cue built an eight-sided timber and iron rotunda over its first well, and the mayoress laid the foundation stone on 14 September 1904.",
+          "more": [
+            "During the gold rush this well was Cue's only water source. Its water, contaminated by camps uphill, was linked to a typhoid outbreak. Seats were added in 1908, and local bands played there during late-night shopping.",
+            "Cue is known as the Queen of the Murchison. It was named after Tom Cue, who rode eighty kilometres to register the claim after his partner Fitzgerald's find on New Year's Day 1892."
+          ],
+          "image": {
+            "src": "images/rotunda-and-former-bank.jpg",
+            "alt": "An octagonal timber rotunda with a pointed roof next to a stone building",
+            "caption": "The Cue rotunda beside a former bank.",
+            "credit": "Photograph: Michal Lewi, 7 September 2004.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotunda_and_former_bank.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Shire of Cue: Rotunda",
+              "url": "https://www.cue.wa.gov.au/our-shire/rotunda.aspx"
+            },
+            {
+              "label": "Monument Australia: Pioneers of Murchison Region",
+              "url": "https://www.monumentaustralia.org/themes/landscape/settlement/display/60349-pioneers-of-murchison-region"
+            }
+          ],
+          "mapsQuery": "Cue Rotunda, Cue WA"
+        },
+        {
+          "id": "mildura",
+          "sort": "1907-03-12",
+          "dateLabel": "12 March 1907",
+          "title": "The SS Mildura",
+          "place": "Lighthouse Bay, Exmouth",
+          "hook": "The SS Mildura still lies where it ran aground on 12 March 1907, eighty metres off Lighthouse Bay. Its ribs and boilers can be seen at low tide.",
+          "more": [
+            "The ship was carrying about 481 bullocks from the Kimberley to Fremantle when a cyclone pushed it onto North West Reef. No crew were lost, but most of the bullocks drowned trying to swim ashore.",
+            "Timber and iron from the ship were used in the Yardie station homestead. During the Second World War the wreck was used for bombing practice. The lighthouse above the wreck was built because the shipwreck showed the cape needed one."
+          ],
+          "image": {
+            "src": "images/ss-mildura-wreck-off-exmouth-wa.jpg",
+            "alt": "Rusted iron ribs and boilers of a wreck in shallow blue water",
+            "caption": "The rusted remains of the SS Mildura in the shallows.",
+            "credit": "Photograph: Dinkum.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS_Mildura_Wreck_off_Exmouth_WA.JPG",
+            "licence": "CC0"
+          },
+          "links": [
+            {
+              "label": "Shire of Exmouth: Ningaloo Coast cultural history (PDF)",
+              "url": "https://www.exmouth.wa.gov.au/Profiles/exmouth/Assets/ClientData/Ningaloo_Coast_World_Heritage_Area_Cultural_History.pdf"
+            }
+          ],
+          "mapsQuery": "SS Mildura wreck, Lighthouse Bay, Exmouth WA"
+        },
+        {
+          "id": "lock-hospitals",
+          "sort": "1908-01-01",
+          "dateLabel": "1908 to 1919",
+          "title": "Don't Look at the Islands",
+          "place": "One Mile Jetty, Carnarvon",
+          "hook": "Between 1908 and 1919, Aboriginal people from across the north-west were forcibly taken to the lock hospitals on Bernier and Dorre Islands. Many were shipped from the One Mile Jetty. Descendants campaigned for about five years for a memorial.",
+          "more": [
+            "Don't Look at the Islands, by Smith Sculptors, was unveiled beside the jetty on 17 April 2019. It shows a young girl in bronze pointing out to sea, her other hand covering her eyes, and her little brother clinging to her waist with his back to the sea.",
+            "In January 2019 descendants travelled to the islands for a ceremony one hundred years after the last removal."
+          ],
+          "noPhoto": "No picture of this memorial is shown here, out of respect. Its story is told in words.",
+          "links": [
+            {
+              "label": "Carnarvon Visitor Centre: Lock Hospital Tragedy",
+              "url": "https://www.carnarvon.org.au/about-the-region/history-and-culture/lock-hospital-tragedy.aspx"
+            },
+            {
+              "label": "WA Government: commemorative sculpture acknowledges Lock Hospitals history",
+              "url": "https://www.wa.gov.au/government/media-statements/McGowan%20Labor%20Government/Commemorative-sculpture-acknowledges-Lock-Hospitals%27-history-20190417"
+            }
+          ],
+          "culturalNote": true
         },
         {
           "id": "hawes",
@@ -139,7 +387,11 @@
           "title": "The priest who built a cathedral",
           "place": "Geraldton",
           "hook": "John Hawes, an architect turned priest, arrived in November 1915 to build St Francis Xavier Cathedral, often working on it himself. It opened in sections and was finished in 1938.",
-          "more": [],
+          "more": [
+            "He spent about twenty-four years in the Geraldton diocese. The stone came from Chapman Valley, and the money arrived in stages. Work paused for a time under Bishop Ryan, who arrived in 1923.",
+            "In Mullewa, Hawes built the Church of Our Lady of Mount Carmel around the old iron church, which was then taken apart inside and carried out through the front doors. He wrote that he was building his heart into those stones. His fox terrier Dominie had his own entry built into the Priest's House.",
+            "He left in 1939 and never returned. Geraldton opened a heritage centre in his name in 2016, sharing his story through his diaries and drawings."
+          ],
           "image": {
             "src": "images/st-francis-xavier-cathedral-geraldton-october-2023-04.jpg",
             "alt": "A large stone cathedral with twin towers",
@@ -148,7 +400,85 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Francis_Xavier_Cathedral,_Geraldton,_October_2023_04.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Monsignor Hawes Heritage Centre",
+              "url": "https://www.monsignorhawes.com/heritagecentre/"
+            },
+            {
+              "label": "WA Government: Monsignor Hawes Heritage Centre opened",
+              "url": "https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/Monsignor-Hawes-Heritage-Centre-opened-20160903"
+            }
+          ],
+          "mapsQuery": "St Francis Xavier Cathedral, Cathedral Avenue, Geraldton WA"
+        },
+        {
+          "id": "northampton-churches",
+          "sort": "1919-01-01",
+          "dateLabel": "1919 and 1936",
+          "title": "Hawes's churches in Northampton",
+          "place": "Northampton",
+          "hook": "For Hawes's Convent of the Sacred Heart, built in 1919, the Presentation Sisters raised £200 from concerts, bazaars and raffles. His largest parish church, Our Lady in Ara Coeli, was built in 1936.",
+          "more": [
+            "Bishop Kelly gave £400 for the convent, and a local man paid for most of the stone. Until the late 1950s, the convent bells kept time for the town. The church was built from red sandstone donated by Mrs Williams of Willow Gully."
+          ],
+          "image": {
+            "src": "images/former-convent-of-the-sacred-heart-northampton-western-austr.jpg",
+            "alt": "A two-storey brick convent with verandahs and a tower",
+            "caption": "The former Convent of the Sacred Heart, Northampton.",
+            "credit": "Photograph: Michal Lewi, 30 September 2004.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Former_Convent_of_the_Sacred_Heart,_Northampton,_Western_Australia.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Shire of Northampton: Heritage List (PDF)",
+              "url": "https://www.northampton.wa.gov.au/Profiles/northampton/Assets/ClientData/Documents/Schedule_17Heritage_List.pdf"
+            }
+          ],
+          "mapsQuery": "Former Convent of the Sacred Heart, Hampton Road, Northampton WA"
+        },
+        {
+          "id": "yalgoo",
+          "sort": "1920-01-01",
+          "dateLabel": "1920 to 1922",
+          "title": "Hawes's chapel at Yalgoo",
+          "place": "Yalgoo",
+          "hook": "Hawes's small Dominican chapel at Yalgoo was built from 1920 to 1922. He rode over from Mullewa on Mondays to work on site.",
+          "more": [
+            "The Yalgoo courthouse was brought by road from Day Dawn in 1921."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Monsignor Hawes Heritage Centre",
+              "url": "https://www.monsignorhawes.com/heritagecentre/"
+            }
+          ],
+          "mapsQuery": "Dominican chapel, Yalgoo WA"
+        },
+        {
+          "id": "smithy",
+          "sort": "1922-01-01",
+          "dateLabel": "1922 to 1926",
+          "title": "Smithy in Carnarvon",
+          "place": "Carnarvon",
+          "hook": "Charles Kingsford Smith lived in Carnarvon from 1922 to 1926, long before the Southern Cross made him famous. A mural called Smithy remembers him.",
+          "more": [
+            "In 1924, with Keith Anderson, he started the Gascoyne Transport Company to carry goods to the stations, and he sold it in 1926. The business carried on as the Gascoyne Trading Company, which marked its hundredth year in 2024."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
+              "url": "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-mural-and-art-trail.aspx"
+            },
+            {
+              "label": "WA Public Art Inventory: Smithy",
+              "url": "https://www.wapublicartinventory.com/inventory/smithy-warayute-bannatee"
+            }
+          ],
+          "mapsQuery": "Smithy mural, Carnarvon WA"
         },
         {
           "id": "sydney",
@@ -156,9 +486,11 @@
           "dateLabel": "19 November 1941",
           "title": "HMAS Sydney II",
           "place": "Mount Scott, Geraldton",
-          "hook": "HMAS Sydney met the raider Kormoran off this coast and sank with all 645 crew. At the memorial's dedication in 1998, as the Last Post played, a flock of silver gulls flew over the crowd. The sculptors put them in the dome.",
+          "hook": "HMAS Sydney met the raider Kormoran off this coast and sank with all 645 crew. At the dedication of the memorial site in 1998, as the Last Post played, a flock of silver gulls flew over the crowd. The sculptors put them in the dome.",
           "more": [
-            "The wreck was found on 16 March 2008, and the memorial gained a Pool of Remembrance. The Waiting Woman still looks out to sea."
+            "The Rotary Club of Geraldton started the memorial on Mount Scott in the 1990s, designed by sculptors Joan Walsh-Smith and Charles Smith. At its heart is the Dome of Souls, made of 645 stainless steel gulls, one for each man. A black granite wall lists all 645 names, and the bronze Waiting Woman looks out to sea.",
+            "The memorial was dedicated on 18 November 2001, and its eternal flame was lit the next day, sixty years after the loss.",
+            "The wreck was found on 16 March 2008, and the memorial gained a Pool of Remembrance, reached by terraces that lead down."
           ],
           "image": {
             "src": "images/hmas-sydney-ii-memorial-geraldton-october-2023-05.jpg",
@@ -168,7 +500,17 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMAS_Sydney_II_Memorial,_Geraldton,_October_2023_05.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "HMAS Sydney II Memorial, Geraldton",
+              "url": "https://www.hmassydneymemorialgeraldton.com.au/"
+            },
+            {
+              "label": "HMAS Sydney II Memorial: Dome of Souls",
+              "url": "https://www.hmassydneymemorialgeraldton.com.au/dome-of-souls-symbolism/"
+            }
+          ],
+          "mapsQuery": "HMAS Sydney II Memorial, Gummer Avenue, Geraldton WA"
         },
         {
           "id": "kormoran",
@@ -177,7 +519,9 @@
           "title": "A lifeboat from the Kormoran",
           "place": "Carnarvon",
           "hook": "Carnarvon holds the other end of the 1941 story: a lifeboat from the Kormoran, the raider that sank the Sydney and was itself sunk in the same battle.",
-          "more": [],
+          "more": [
+            "The lifeboat is kept at the One Mile Jetty museum. A Sydney memorial also stands on the town's Fascine."
+          ],
           "image": {
             "src": "images/kormoran-lifeboat-carnarvon.jpg",
             "alt": "An old wooden lifeboat on display",
@@ -186,7 +530,49 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kormoran_lifeboat,_Carnarvon.jpg",
             "licence": "CC BY-SA 3.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
+              "url": "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-mural-and-art-trail.aspx"
+            }
+          ],
+          "mapsQuery": "One Mile Jetty Interpretive Centre, Carnarvon WA"
+        },
+        {
+          "id": "flying-doctor",
+          "sort": "1945-01-01",
+          "dateLabel": "1945",
+          "title": "The Flying Doctor at Meekatharra",
+          "place": "Meekatharra",
+          "hook": "Meekatharra's Royal Flying Doctor base was set up in 1945 through local fundraising: wool sales, gymkhanas and sports days. It first flew with a local pilot's Tiger Moth under charter.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Royal Flying Doctor Service Western Australia",
+              "url": "https://www.flyingdoctor.org.au/"
+            }
+          ],
+          "mapsQuery": "Royal Flying Doctor Service base, Meekatharra WA"
+        },
+        {
+          "id": "monkey-mia",
+          "sort": "1964-01-01",
+          "dateLabel": "1964",
+          "title": "The dolphins of Monkey Mia",
+          "place": "Monkey Mia, Shark Bay",
+          "hook": "In 1964 Nyn Watts, who lived on her boat, took a fish from her icebox one moonlit night and fed a dolphin by hand. That began the dolphin feeding that made Monkey Mia famous.",
+          "more": [
+            "The dolphin later known as the matriarch Holeyfin was badly sunburnt during a stranding in 1987 and carried her scars until a stingray barb killed her in 1995."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shark Bay World Heritage",
+              "url": "https://www.sharkbay.org/"
+            }
+          ],
+          "mapsQuery": "Monkey Mia Dolphin Resort, Shark Bay WA"
         },
         {
           "id": "exmouth",
@@ -195,9 +581,17 @@
           "title": "Little America",
           "place": "Exmouth",
           "hook": "Exmouth was built for the naval communication station, its wires strung from thirteen towers on the cape. Tower Zero, at 387 metres, was the tallest structure in the southern hemisphere for years.",
-          "more": [],
-          "noPhoto": "No open-licensed photograph for this story could be checked, so it is told in words.",
-          "links": []
+          "more": [
+            "The station was later named for Harold Holt. The town thrived on American dollars, with a bowling alley and baseball, until the United States left in 1992 and the town turned to the reef."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Ningaloo Centre, Exmouth",
+              "url": "https://www.ningaloocentre.com.au/"
+            }
+          ],
+          "mapsQuery": "Exmouth WA"
         },
         {
           "id": "tracking",
@@ -207,7 +601,9 @@
           "place": "Carnarvon",
           "hook": "The OTC Satellite Earth Station's small Sugar Scoop antenna relayed Neil Armstrong's first steps into Perth's televisions, the first live telecast Western Australia ever saw.",
           "more": [
-            "The space museum exists because Phil Youd believed the town needed something positive."
+            "The OTC station opened in 1966. The Carnarvon Tracking Station was built for NASA's Gemini, Apollo and Skylab programs. In Carnarvon itself, people crowded into a hall to watch, and the screen was so small that some watched through binoculars.",
+            "The great OTC dish of 1969, nearly thirty metres across, still stands over the town, and the station is a museum now.",
+            "The space museum exists because Phil Youd believed the town needed something positive. Buzz Aldrin opened it on 22 June 2012."
           ],
           "image": {
             "src": "images/otc-satellite-earth-station-carnarvon-july-2020.jpg",
@@ -217,7 +613,13 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:OTC_Satellite_Earth_Station_Carnarvon,_July_2020.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Carnarvon Space and Technology Museum: about",
+              "url": "https://www.carnarvonmuseum.org.au/about/"
+            }
+          ],
+          "mapsQuery": "Carnarvon Space and Technology Museum, Mahony Avenue, Carnarvon WA"
         },
         {
           "id": "leaning-trees",
@@ -226,7 +628,9 @@
           "title": "The trees that bend",
           "place": "Greenough",
           "hook": "The river gums on the Greenough Flats, called Kurlayhi in the local Aboriginal language, bend almost flat under the southerly winds and salt. Since 1973 the tree has appeared on the Shire's logo.",
-          "more": [],
+          "more": [
+            "Eleven limestone buildings remain at Central Greenough, including the gaol, courthouse, churches, school and store, restored by the National Trust."
+          ],
           "image": {
             "src": "images/leaning-tree-greenough-october-2023-03.jpg",
             "alt": "A gum tree bent sideways almost to the ground",
@@ -235,7 +639,36 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaning_Tree,_Greenough,_October_2023_03.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "National Trust WA: Central Greenough on Yamatji Country",
+              "url": "https://www.nationaltrustwa.com.au/places-to-visit/central-greenough/"
+            }
+          ],
+          "mapsQuery": "Greenough leaning trees, Brand Highway, Greenough WA"
+        },
+        {
+          "id": "fishermen",
+          "sort": "1979-11-11",
+          "dateLabel": "11 November 1979",
+          "title": "The fishermen's memorial",
+          "place": "Leander Point, Port Denison",
+          "hook": "The fishermen's memorial is an obelisk on Leander Point, dedicated on 11 November 1979 for the men of Dongara and Port Denison who went out to fish and never returned. Its plaques name nine men lost between 1916 and 1977.",
+          "more": [
+            "One name stands out. Neville Hynes was sixteen, working as a deckhand on the cray boat Condor with his father Roy as skipper, when a rogue wave capsized the boat off Cleo's Reef on 5 August 1977. The memorial was unveiled by Michael Kailis, from the family that built the crayfishing industry."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Fishers' Lives Lost at Sea: memorial trail",
+              "url": "https://www.fisherslostatsea.org/memorial-trail"
+            },
+            {
+              "label": "Irwin Districts Historical Society: Port Denison Heritage Trail",
+              "url": "https://irwinhistory.org.au/port-denison-heritage-trail/"
+            }
+          ],
+          "mapsQuery": "Fishermen's Memorial, Leander Point, Port Denison WA"
         }
       ]
     },
@@ -244,15 +677,286 @@
       "title": "Our Time",
       "points": [
         {
+          "id": "boston-murals",
+          "sort": "2002-01-01",
+          "dateLabel": "2002",
+          "title": "The jetty world in paint",
+          "place": "Civic Centre, Camel Lane, Carnarvon",
+          "hook": "Markham Boston's murals on the Civic Centre show the working jetty world of the 1900s: the ships, wool bales and camel trains in the street named after the camels.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
+              "url": "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-mural-and-art-trail.aspx"
+            },
+            {
+              "label": "WA Public Art Inventory: One Mile Jetty and Camel Lane",
+              "url": "https://www.wapublicartinventory.com/inventory/one-mile-jetty-camel-lane-carnarvon"
+            }
+          ],
+          "mapsQuery": "Carnarvon Civic Centre, Camel Lane, Carnarvon WA"
+        },
+        {
+          "id": "junction-flood",
+          "sort": "2010-12-01",
+          "dateLabel": "December 2010",
+          "title": "The Gascoyne flood",
+          "place": "Gascoyne Junction",
+          "hook": "In December 2010 the Gascoyne River destroyed the hundred-year-old Junction Hotel at Gascoyne Junction. The town later made a book and DVD of local stories, High Water and Hope.",
+          "more": [
+            "Two Rivers Memorial Park now stands where the caravan park was flattened by the flood. Above its welcome sign is a 1962 Cessna, fixed in a permanent take-off, donated by pastoralist Laurie Bain, who used it to muster cattle for thirty years."
+          ],
+          "image": {
+            "src": "images/junction-pub-tourist-park-gascoyne-junction-july-2020-01.jpg",
+            "alt": "A modern low pub building beside a wide country road",
+            "caption": "The rebuilt Junction pub at Gascoyne Junction.",
+            "credit": "Photograph: Calistemon, 11 July 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junction_Pub_%26_Tourist_Park,_Gascoyne_Junction,_July_2020_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Government: stories of the 2010 Gascoyne flood released",
+              "url": "https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/Stories-of-the-2010-Gascoyne-flood-released-20151217"
+            }
+          ],
+          "mapsQuery": "Two Rivers Memorial Park, Gascoyne Junction WA"
+        },
+        {
+          "id": "ilgarijiri",
+          "sort": "2013-01-01",
+          "dateLabel": "2013",
+          "title": "Ilgarijiri, Things Belonging to the Sky",
+          "place": "Foreshore Drive, Geraldton",
+          "hook": "Ilgarijiri stands on the Geraldton waterfront as eight bronze half-eggs inlaid with ceramic mosaic, made by Aboriginal artists Barbara Merritt and Margaret Whitehurst.",
+          "more": [
+            "The designs come from two paintings: The Emu in the Sky by Margaret Whitehurst and The Seven Sisters and the Hunter by Barbara Merritt. The work grew from a cultural exchange at Boolardy Station, where Aboriginal artists worked with astronomers from the Square Kilometre Array."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Greater Geraldton: Public Art Walk Trail map (PDF)",
+              "url": "https://artgallery.cgg.wa.gov.au/profiles/artgallery/assets/clientdata/public_art_walk_trail_map_brochure_2026.pdf"
+            }
+          ],
+          "mapsQuery": "Ilgarijiri sculpture, Foreshore Drive, Geraldton WA"
+        },
+        {
+          "id": "denham-wall",
+          "sort": "2013-06-01",
+          "dateLabel": "2013",
+          "title": "The Sydney wall at Denham",
+          "place": "Denham, Shark Bay",
+          "hook": "Shark Bay has its own Sydney memorial. At Denham, a glass and steel wall by Smith Sculptors forms the image of a ship from the etched names of all 645 crew, set over poppies.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Smith Sculptors: HMAS Sydney II Memorial Wall, Denham",
+              "url": "https://www.smithsculptors.com/Memorial_HMAS_Sydney_II_Denham_WA.html"
+            },
+            {
+              "label": "WA Government: HMAS Sydney II Memorial Wall in Denham",
+              "url": "https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/HMAS-Sydney-II-Memorial-Wall-in-Denham-20120413"
+            }
+          ],
+          "mapsQuery": "HMAS Sydney II Memorial Wall, Denham WA"
+        },
+        {
+          "id": "windmill-clock",
+          "sort": "2017-01-01",
+          "dateLabel": "2017",
+          "title": "The windmill clock",
+          "place": "Carnarvon",
+          "hook": "Carnarvon's main street has a clock built like a windmill, made in 2017 to honour the district's pastoralists. Inside it is the plaque from the Lions clock of 1967.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
+              "url": "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-mural-and-art-trail.aspx"
+            },
+            {
+              "label": "WA Public Art Inventory: Town Clock, Carnarvon",
+              "url": "https://www.wapublicartinventory.com/inventory/town-clock-carnarvon"
+            }
+          ],
+          "mapsQuery": "Town Clock, Carnarvon WA"
+        },
+        {
+          "id": "ewe-turn",
+          "sort": "2018-06-01",
+          "dateLabel": "2018",
+          "title": "A Ewe Turn in Northampton",
+          "place": "Northampton",
+          "hook": "In 2018 Northampton filled its streets with painted fibreglass sheep for the Ewe Turn trail, to celebrate the district's sheep farmers.",
+          "more": [
+            "There were over forty ewes, lambs and kelpies, painted by local artists, clubs, schools and businesses. The public voted for their favourites. The winner was local artist Kathleen Gedling's Ulurewe, an outback scene with a stockman, with 93 votes."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Countryman: Northampton visitors make Ewe Turn for art",
+              "url": "https://www.countryman.com.au/countryman/country-communities/northampton-visitors-make-ewe-turn-for-art-ng-b88892094z"
+            }
+          ],
+          "mapsQuery": "Northampton WA"
+        },
+        {
+          "id": "horizon",
+          "sort": "2019-01-01",
+          "dateLabel": "2019",
+          "title": "Horizon",
+          "place": "Beresford Foreshore, Geraldton",
+          "hook": "Horizon is a clear acrylic sphere one and a half metres wide by Lucy Humphrey, holding 1,800 litres of water. Look into it and the sky, sea and beach appear upside down.",
+          "more": [
+            "It was installed in 2019, failed, was reinstalled, and was then vandalised."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Greater Geraldton: Public Art Walk Trail map (PDF)",
+              "url": "https://artgallery.cgg.wa.gov.au/profiles/artgallery/assets/clientdata/public_art_walk_trail_map_brochure_2026.pdf"
+            }
+          ],
+          "mapsQuery": "Horizon sculpture, Beresford Foreshore, Geraldton WA"
+        },
+        {
+          "id": "bollards",
+          "sort": "2021-05-01",
+          "dateLabel": "2021",
+          "title": "The painted bollards",
+          "place": "Marine Terrace and Foreshore Drive, Geraldton",
+          "hook": "In 2021 local artists painted new designs on the bollards of the Geraldton city centre, showing Midwest life: surfers, seagulls and the Point Moore lighthouse.",
+          "more": [
+            "One earlier design, Tuna Run by Meagan Plummer, was put back in memory of its painter."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Greater Geraldton: Bollards receive fresh new look",
+              "url": "https://www.cgg.wa.gov.au/news/bollards-receive-fresh-new-look/14097"
+            }
+          ],
+          "mapsQuery": "Marine Terrace, Geraldton WA"
+        },
+        {
           "id": "mango-whale",
-          "sort": "2021-01-01",
+          "sort": "2021-06-01",
           "dateLabel": "2021",
           "title": "The mango and the whale",
           "place": "Carnarvon",
           "hook": "Miranda Plum's mural shows a mango tree for the gifts of the earth beside a whale for the gifts of the sea, their roots joined together, in a town that feeds Perth from its plantations and boats.",
           "more": [],
-          "noPhoto": "No open-licensed photograph of this mural could be found.",
-          "links": []
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
+              "url": "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-mural-and-art-trail.aspx"
+            }
+          ],
+          "mapsQuery": "Carnarvon WA"
+        },
+        {
+          "id": "sandstone-tanks",
+          "sort": "2023-08-01",
+          "dateLabel": "August 2023",
+          "title": "The Sandstone water tanks",
+          "place": "Griffith Street, Sandstone",
+          "hook": "In August 2023 the travelling artist known as the Mural Nomad, Patrycja Hannagan, painted Sandstone's twin water tanks, with local artist Tegan Brown leading the project.",
+          "more": [
+            "She spent about a month on the tanks, painting the town's plants, animals and scenes from its gold mining and station days. The murals were finalists in the Australian Street Art Awards."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Australian Silo Art Trail: Sandstone water tank art",
+              "url": "https://www.australiansiloarttrail.com/sandstone"
+            }
+          ],
+          "mapsQuery": "Sandstone water tanks, Griffith Street, Sandstone WA"
+        },
+        {
+          "id": "perenjori",
+          "sort": "2026-06-01",
+          "dateLabel": "Walk it today",
+          "title": "Perenjori's People's Pathway",
+          "place": "Main Street, Perenjori",
+          "hook": "More than twenty life-size rust-steel figures stand along Perenjori's main street, each where that person's shop, school or workplace once stood, and each with a panel in that person's own words.",
+          "more": [
+            "Among them are the baker, the butcher, the bank teller, the barber, the mechanic, railway workers, farmers' wives, CWA ladies and Monsignor Hawes, with his dog. When asked what the artwork should say, residents replied that community was the district's greatest strength."
+          ],
+          "image": {
+            "src": "images/sculpture-perenjori-2018-02.jpg",
+            "alt": "A rusty steel cut-out figure of a person standing on a street verge",
+            "caption": "A rust-steel figure on Perenjori's main street.",
+            "credit": "Photograph: Bahnfrend, 1 April 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sculpture,_Perenjori,_2018_(02).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Kulbardi Hill: Perenjori People's Pathway",
+              "url": "https://www.kulbardihill.com.au/perenjori-peoples-pathway"
+            }
+          ],
+          "mapsQuery": "Perenjori People's Pathway, Main Street, Perenjori WA"
+        },
+        {
+          "id": "trail-geraldton",
+          "sort": "2026-06-02",
+          "dateLabel": "Walk it today",
+          "title": "The Geraldton Public Art Walk",
+          "place": "Geraldton",
+          "hook": "The City of Greater Geraldton's trail map leads you to the public art around the city, from the foreshore to the laneways.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Greater Geraldton: Public Art Walk Trail map (PDF)",
+              "url": "https://artgallery.cgg.wa.gov.au/profiles/artgallery/assets/clientdata/public_art_walk_trail_map_brochure_2026.pdf"
+            }
+          ],
+          "mapsQuery": "Geraldton Visitor Centre, Geraldton WA"
+        },
+        {
+          "id": "trail-carnarvon",
+          "sort": "2026-06-03",
+          "dateLabel": "Walk it today",
+          "title": "The Carnarvon Mural and Art Trail",
+          "place": "Carnarvon",
+          "hook": "The Carnarvon trail takes in the murals, the windmill clock and the art around the town.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
+              "url": "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-mural-and-art-trail.aspx"
+            },
+            {
+              "label": "Carnarvon Art Trail Map (PDF)",
+              "url": "https://www.carnarvon.org.au/Profiles/visit/Assets/ClientData/Document-Centre/Carnarvon_Art_Trail_Map_-_v20240222.pdf"
+            }
+          ],
+          "mapsQuery": "Carnarvon Visitor Centre, Carnarvon WA"
+        },
+        {
+          "id": "trail-yamaji",
+          "sort": "2026-06-04",
+          "dateLabel": "Walk it today",
+          "title": "The Yamaji Drive Trail",
+          "place": "Geraldton and Greenough",
+          "hook": "The Yamaji Drive Trail links places around Geraldton and Greenough, starting at the Esplanade and the Ilgarijiri sculpture.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Greater Geraldton Library: Yamaji Drive Trail (PDF)",
+              "url": "https://library.cgg.wa.gov.au/Profiles/library/Assets/ClientData/Yamaji.pdf"
+            }
+          ],
+          "mapsQuery": "Geraldton Visitor Centre, Geraldton WA"
         }
       ]
     }

@@ -115,14 +115,14 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Sons_of_Gwalia_headframe-1.JPG
 
-## The two-up shed outside Kalgoorlie. The game was legalised for Kalgoorlie in 1983. The shed closed in 2001.
+## The two-up shed outside Kalgoorlie. Two-up became legal here in July 1983, and the game is still played in the shed on Sundays.
 
 - File: `images/twoup-shed.jpg`
 - Credit: Photograph: Silverhorse.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Kalgoorlie_two_up_shed.jpg
 
-## The Super Pit at Kalgoorlie. In the 1980s the old Golden Mile leases were gathered into this one open cut.
+## The Super Pit at Kalgoorlie, made from the old Golden Mile leases in 1989.
 
 - File: `images/super-pit.jpg`
 - Credit: Photograph: Calistemon.
@@ -1375,3 +1375,45 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: Dan arndt, 2 August 2021.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Fitzroy_River,_Western_Australia_02.jpg
+
+## The Warden's Court at Coolgardie, built in 1898, photographed on 14 April 2017. It is now the Goldfields Exhibition Museum.
+
+- File: `images/warden-s-court-coolgardie-2017-01.jpg`
+- Credit: Photograph: Bahnfrend, 14 April 2017.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Warden%27s_Court,_Coolgardie,_2017_(01).jpg
+
+## The tin camels on the roundabout at Prinsep and Ramsay Streets, Norseman, photographed on 15 April 2017.
+
+- File: `images/tin-camel-roundabout-norseman-2017-01.jpg`
+- Credit: Photograph: Bahnfrend, 15 April 2017.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Tin_camel_roundabout,_Norseman,_2017_(01).jpg
+
+## Gianatti's Home from Home Hotel in Hannan Street after the riots of January 1934. The photograph is by Leslie Le Souef.
+
+- File: `images/kalgoorlie-riot-damage-1934.jpg`
+- Credit: State Library of Western Australia, b1924492. Photograph: Leslie Le Souef, 1934.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Kalgoorlie_riot_damage_1934.jpg
+
+## The pipeline running beside a track north of Norseman, photographed in July 2026. The scheme reached Norseman in 1935, after the first line to Kalgoorlie.
+
+- File: `images/goldfields-water-supply-scheme-pipeline-north-of-norseman-ju.jpg`
+- Credit: Photograph: Calistemon, 16 July 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Goldfields_Water_Supply_Scheme_pipeline_north_of_Norseman,_July_2026_02.jpg
+
+## The Skylab model on its pedestal outside the Esperance Museum, photographed on 30 January 2015.
+
+- File: `images/esperance-museum-building-and-skylab.jpg`
+- Credit: Photograph: Orderinchaos, 30 January 2015.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Esperance_Museum_building_and_skylab.jpg
+
+## The red headframe above the Museum of the Goldfields in Hannan Street, Kalgoorlie, photographed on 27 April 2017.
+
+- File: `images/kalgoorlie-museum-of-the-goldfields-mine-headframe.jpg`
+- Credit: Photograph: JarrahTree, 27 April 2017.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Kalgoorlie_Museum_of_the_Goldfields_mine_headframe.jpg

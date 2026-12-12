@@ -637,10 +637,12 @@
           "dateLabel": "21 July 1969",
           "title": "The Moon comes through Carnarvon",
           "place": "Carnarvon",
-          "hook": "The OTC Satellite Earth Station's small Sugar Scoop antenna relayed Neil Armstrong's first steps into Perth's televisions, the first live telecast Western Australia ever saw.",
+          "hook": "Carnarvon had no television on Moon-landing day, so the picture theatre got small monitors and the technicians on duty crowded round a 5-inch green test screen.",
           "more": [
-            "The OTC station opened in 1966. The Carnarvon Tracking Station was built for NASA's Gemini, Apollo and Skylab programs. In Carnarvon itself, people crowded into a hall to watch, and the screen was so small that some watched through binoculars.",
-            "The great OTC dish of 1969, nearly thirty metres across, still stands over the town, and the station is a museum now.",
+            "The Carnarvon Tracking Station opened in 1964, run by the Australian and US governments. It was the largest tracking station outside mainland USA, built for NASA's Gemini, Apollo and Skylab flights. When Apollo spacecraft left Cape Canaveral, they passed close to Carnarvon on their first orbits. The trackers checked the crew's wellbeing, then sent the green light to the spacecraft with a simple message: \"Okay, go!\" Carnarvon was also the last point of communication before the silent minutes of re-entry.",
+            "Ordinary locals kept it going. Tito Teraci arrived in 1964 as a TV repairman and became an electronics technician. Lauri Glocke was a waitress who served the NASA men; she was turned down because she had left school before finishing Year 10, so she talked her way into the job anyway. Croatian migrant Kathy Franin worked as an electronic equipment operator and said the women were treated well.",
+            "A town of about 2,000 had yet to receive television. Staff from the OTC Earth Station set up a temporary feed to small black and white monitors in the local picture theatre, and for many people it was the first time they had watched TV. On duty at the tracking station, the technicians routed the signal to a piece of test equipment with a tiny green screen. Colin Foster remembered 30 or 40 heads all around him, trying to see the 5-inch or 6-inch screen as the men walked on the Moon.",
+            "The great OTC dish still stands over the town, and the station is a museum now.",
             "The space museum exists because Phil Youd believed the town needed something positive. Buzz Aldrin opened it on 22 June 2012."
           ],
           "image": {
@@ -655,6 +657,10 @@
             {
               "label": "Carnarvon Space and Technology Museum: about",
               "url": "https://www.carnarvonmuseum.org.au/about/"
+            },
+            {
+              "label": "ABC News: How Carnarvon Tracking Station helped Apollo 11",
+              "url": "https://www.abc.net.au/news/2019-07-14/the-vital-role-played-by-carnarvon-in-the-apollo-11-moon-landing/11261800"
             }
           ],
           "mapsQuery": "Carnarvon Space and Technology Museum, Mahony Avenue, Carnarvon WA"

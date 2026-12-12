@@ -31,7 +31,27 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Lefroy.jpeg",
             "licence": "Public domain"
           },
-          "links": []
+          "links": [],
+          "noMap": true
+        },
+        {
+          "id": "bluff",
+          "sort": "-10000",
+          "dateLabel": "Deep Time",
+          "title": "The Coolgardie Bluff trail",
+          "place": "North-east of Coolgardie",
+          "hook": "The Coolgardie Bluff Cultural and Heritage Trail climbs a hill north-east of the town, with iron sculptures, lookouts and seats along the way. Signs on the trail explain what the area means to the local Aboriginal people.",
+          "more": [
+            "The shire suggests walking it in the cooler months. It is open all year."
+          ],
+          "noPhoto": "This app shows no pictures of the trail. The signs along it tell what the place means to the local Aboriginal people, and this app leaves that telling to them.",
+          "links": [
+            {
+              "label": "Coolgardie Shire, trails and tracks",
+              "url": "https://www.coolgardie.wa.gov.au/visit/things-to-do/trails-and-tracks"
+            }
+          ],
+          "culturalNote": true
         }
       ]
     },
@@ -69,10 +89,11 @@
               "url": "https://www.coolgardie.wa.gov.au/news/gold-is-discovered-and-coolgardie-is-born/20475"
             },
             {
-              "label": "Arthur Bayley, Obituaries Australia",
-              "url": "https://oa.anu.edu.au/obituary/bayley-arthur-wellesley-88"
+              "label": "Arthur Bayley, Australian Dictionary of Biography",
+              "url": "https://adb.anu.edu.au/biography/bayley-arthur-wellesley-88"
             }
-          ]
+          ],
+          "mapsQuery": "Bayley's Reward Gold Mine, Coolgardie WA"
         },
         {
           "id": "hannan",
@@ -86,7 +107,7 @@
             "The statue was a schoolboy's idea. In 1928 the council offered a prize for a memorial design, and fifteen-year-old Keith Craig won it. The sculptor, John Dominic McLeod, had wanted Hannan standing, and said he first thought of sculpting the pack horse.",
             "The original was moved inside the Kalgoorlie Town Hall in 1982. Peter Gelencser's heavier copy went out onto Hannan Street. In October 2023 that copy's head was cut off. The head was handed back the same day, and it was fixed on again by November.",
             "The marker tree has been planted three times in 130 years. The first was planted in 1897 and died in 1935. The tree there now, a kurrajong, was planted by a schoolgirl in 1993.",
-            "The Golden Mile that follows is called the richest square mile of gold country on earth. For a time Kalgoorlie stood as the second biggest town in Australia after Sydney."
+            "In 1896 Kalgoorlie and Boulder were joined to Perth by rail. The rich ground a few kilometres south of the find, found weeks after Hannan, became the Golden Mile."
           ],
           "image": {
             "src": "images/hannan-statue.jpg",
@@ -158,13 +179,43 @@
             },
             {
               "label": "Paddy Hannan's Tree, Monument Australia",
-              "url": "https://monumentaustralia.org.au/themes/technology/industry/display/60642-paddy-hannan%60s-tree"
+              "url": "https://www.monumentaustralia.org/themes/technology/industry/display/60642-paddy-hannan%60s-tree"
             },
             {
               "label": "Paddy Hannan's Tree, Kalgoorlie Tourism",
               "url": "https://www.kalgoorlietourism.com/whats-on/location/491-paddy-hannan-s-tree"
+            },
+            {
+              "label": "Eastern Goldfields Historical Society, the Golden Mile and the Super Pit",
+              "url": "https://kalgoorliehistory.org.au/goldfields-history/super-pit/"
             }
-          ]
+          ],
+          "mapsQuery": "Paddy Hannan statue, Hannan Street, Kalgoorlie WA"
+        },
+        {
+          "id": "kanowna",
+          "sort": "1893-07-01",
+          "dateLabel": "1893 to 1953",
+          "title": "Kanowna, the ghost town",
+          "place": "Kanowna, near Kalgoorlie",
+          "hook": "Gold was found at Kanowna in 1893. By the end of the century it was a busy town of about 12,500 people, with sixteen hotels, two breweries and a train to Kalgoorlie every hour. The last hotel closed in 1952, and by 1953 the town was empty.",
+          "more": [
+            "The town began as White Feather. The Under Secretary for Mines, H. C. Prinsep, renamed it Kanowna.",
+            "In 1898 a local priest, Father D. P. Long, was fooled into believing that a gold nugget of about 45 kilograms had been found. He was told to keep it secret and could not. He announced the place from the balcony of the Criterion Hotel to more than a thousand diggers. A short rush followed, and no gold was found. It was a hoax.",
+            "The railway platform, two cemeteries and some mine workings are all that is left. The Eastern Goldfields Historical Society runs the Kanowna Heritage Trail through the old town, with a guidebook. Mining started again in the area in 1986."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Kanowna Heritage Trail",
+              "url": "https://www.kanownaheritagetrail.au/"
+            },
+            {
+              "label": "Eastern Goldfields Historical Society, Kanowna",
+              "url": "https://kalgoorliehistory.org.au/towns/Kanowna"
+            }
+          ],
+          "mapsQuery": "Kanowna Heritage Trail, Kanowna WA"
         },
         {
           "id": "norseman",
@@ -172,10 +223,11 @@
           "dateLabel": "13 August 1894",
           "title": "The horse at Norseman",
           "place": "Marks Park, Norseman",
-          "hook": "The bronze horse in Norseman carries the story the town tells of its own name. On 13 August 1894, so the story goes, Laurie Sinclair's tethered horse pawed up gold-bearing quartz and was found lame in the morning. Sinclair, a Shetlander, named the horse Hardy Norseman, and the town took the name.",
+          "hook": "Norseman is named for a horse, or so the town tells it. In August 1894 Laurie Sinclair was riding from Coolgardie to Esperance on his horse, Hardy Norseman. He tethered the horse for the night near a sandy gully where his brother George and Jack Allsop were looking for gold. In the morning he saw a gold nugget where the horse had scraped the ground. Sinclair and Allsop registered the Norseman Reward claim on 13 August 1894.",
           "more": [
-            "Robert Hitchcock made the bronze. It was put up in February 1990 by a fundraising body of Norseman residents.",
-            "The Shire of Dundas accepts that the town is named for the horse."
+            "Sinclair, who came from the Shetland Islands, named the new settlement Norseman. People still argue about whether he named it after his horse or after his own Nordic roots.",
+            "The Shire of Dundas tells the story as local legend and gives the year as 1893. The Eastern Goldfields Historical Society gives August 1894, the date the claim was registered.",
+            "Robert Hitchcock made the bronze horse. It was put up in February 1990 by a fundraising group of Norseman residents."
           ],
           "image": {
             "src": "images/norseman-horse.jpg",
@@ -187,14 +239,19 @@
           },
           "links": [
             {
+              "label": "Eastern Goldfields Historical Society, Norseman",
+              "url": "https://kalgoorliehistory.org.au/towns/Norseman/"
+            },
+            {
               "label": "Shire of Dundas, Norseman the horse",
               "url": "https://www.dundas.wa.gov.au/tourism/visiting-dundas/attractions/norseman-the-horse.aspx"
             },
             {
               "label": "Norseman, Monument Australia",
-              "url": "https://monumentaustralia.org.au/themes/culture/animals/display/60895-norseman"
+              "url": "https://www.monumentaustralia.org/themes/culture/animals/display/60895-norseman"
             }
-          ]
+          ],
+          "mapsQuery": "Norseman the Horse statue, Marks Park, Norseman WA"
         },
         {
           "id": "finnerty",
@@ -221,7 +278,39 @@
               "label": "National Trust, Warden Finnerty's Residence",
               "url": "https://www.nationaltrustwa.com.au/explore-and-learn/our-place-portfolio/warden-finnertys-residence/"
             }
-          ]
+          ],
+          "mapsQuery": "Warden Finnerty's Residence, Coolgardie WA"
+        },
+        {
+          "id": "tin-camels",
+          "sort": "1895-06-01",
+          "dateLabel": "Norseman, 1890s",
+          "title": "The tin camels at Norseman",
+          "place": "Prinsep Street roundabout, Norseman",
+          "hook": "In Norseman's early days, camels brought the freight and mail. The streets were made wide so a camel train had room to turn around. Corrugated-iron camels now stand on the roundabout in Prinsep Street, as a tribute to that time.",
+          "more": [
+            "The owner of the camel farm at Coolgardie says the same thing about wide roads. A heavily loaded camel cannot turn sharply, so it needs a wide turning circle.",
+            "The cameleers who led the trains came from Afghanistan, India, Pakistan and other countries. The next two cards tell more of their story."
+          ],
+          "image": {
+            "src": "images/tin-camel-roundabout-norseman-2017-01.jpg",
+            "alt": "Corrugated iron camels standing on a roundabout under a big tree",
+            "caption": "The tin camels on the roundabout at Prinsep and Ramsay Streets, Norseman, photographed on 15 April 2017.",
+            "credit": "Photograph: Bahnfrend, 15 April 2017.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tin_camel_roundabout,_Norseman,_2017_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Shire of Dundas, Tin Camels",
+              "url": "https://www.dundas.wa.gov.au/tourism/visiting-dundas/attractions/tin-camels.aspx"
+            },
+            {
+              "label": "ABC News, Australia's Afghan cameleers, 2 February 2020",
+              "url": "https://www.abc.net.au/news/2020-02-02/descendents-remember-australias-cameleers/11890622"
+            }
+          ],
+          "mapsQuery": "Tin Camels, Prinsep Street, Norseman WA"
         },
         {
           "id": "safe",
@@ -250,7 +339,96 @@
               "label": "WA Museum WAnderland, Coolgardie safe",
               "url": "https://visitwanderland.com.au/explore/golden-outback/warden-finnertys-residence/coolgardie-safe"
             }
-          ]
+          ],
+          "mapsQuery": "Warden Finnerty's Residence, Coolgardie WA"
+        },
+        {
+          "id": "camels-bayley",
+          "sort": "1897-01-01",
+          "dateLabel": "The 1890s",
+          "title": "Camels on Bayley Street",
+          "place": "Tommy Talbot Park, Coolgardie",
+          "hook": "Camels walked down Bayley Street in the gold rush. In June 2020 Coolgardie put three metal statues in Tommy Talbot Park, a camel, a miner and a barrowman. The shire says the miner and barrowman stand for the early workers, and the camel for the transport that kept the town supplied.",
+          "more": [
+            "Camels were led by cameleers, mostly Muslim men from Afghanistan, India, Pakistan, Iran, Egypt, Turkey and other places. People called them Afghans or Ghans, though many were not from Afghanistan.",
+            "Their camels carried food and supplies to survey and building teams, and to Coolgardie, Kalgoorlie, Menzies and Leonora. The State Library says they were shown unfairly in the newspapers and faced new government restrictions. Under the White Australia Policy they were refused citizenship.",
+            "By the late 1920s, with roads and railways in, most of the cameleers had packed up and left."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Coolgardie Shire, historical statues in Coolgardie",
+              "url": "https://www.coolgardie.wa.gov.au/news/historical-statue-installations-in-coolgardie/127"
+            },
+            {
+              "label": "State Library of Western Australia, Afghan cameleers",
+              "url": "https://exhibitions.slwa.wa.gov.au/s/migration/page/afghan"
+            },
+            {
+              "label": "ABC News, Australia's Afghan cameleers, 2 February 2020",
+              "url": "https://www.abc.net.au/news/2020-02-02/descendents-remember-australias-cameleers/11890622"
+            }
+          ],
+          "mapsQuery": "Tommy Talbot Park, Bayley Street, Coolgardie WA"
+        },
+        {
+          "id": "crescent",
+          "sort": "1897-06-01",
+          "dateLabel": "The 1890s",
+          "title": "The mosque crescent in Hammond Park",
+          "place": "Hammond Park, Kalgoorlie",
+          "hook": "The cameleers built a mosque at Coolgardie, which a City of Kalgoorlie-Boulder historian says was the first in Western Australia. It was pulled down. The only thing left of it is the crescent moon on top of the rotunda in Hammond Park, Kalgoorlie.",
+          "more": [
+            "The historian, Tim Moore, says the cameleers were sharp businessmen who built up real wealth. Once they left, he says, almost everything disappeared: \"Otherwise you wouldn't actually know there was an Afghan population here during the gold rush period.\"",
+            "Descendants of cameleers are now working to have their families' part in the Goldfields remembered."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "ABC News, Australia's Afghan cameleers, 2 February 2020",
+              "url": "https://www.abc.net.au/news/2020-02-02/descendents-remember-australias-cameleers/11890622"
+            },
+            {
+              "label": "State Library of Western Australia, Afghan cameleers",
+              "url": "https://exhibitions.slwa.wa.gov.au/s/migration/page/afghan"
+            }
+          ],
+          "mapsQuery": "Hammond Park, Kalgoorlie WA"
+        },
+        {
+          "id": "wardens-court",
+          "sort": "1898-02-01",
+          "dateLabel": "1898",
+          "title": "The Warden's Court at Coolgardie",
+          "place": "Bayley Street, Coolgardie",
+          "hook": "The Warden's Court at Coolgardie was built in 1898, and it is the grandest building left from the gold rush. Between 1892 and 1895 Coolgardie's European population grew from nothing to 15,000. By 1898 the town had two stock exchanges, three breweries, 26 hotels, seven newspapers and two hospitals.",
+          "more": [
+            "The building is now the Goldfields Exhibition Museum and the Coolgardie Visitor Centre. Inside are a big photographic panorama of old Coolgardie and the Waghorn bottle collection, one of the largest collections of antique bottles in Australia.",
+            "The Glory Days Heritage Trail starts here. It is a walk along Bayley and Sylvester Streets, with markers at the Warden's Court, the railway station, the post office and the front of the Marvel Bar."
+          ],
+          "image": {
+            "src": "images/warden-s-court-coolgardie-2017-01.jpg",
+            "alt": "A two-storey red brick and stone building with arches and a verandah under a cloudy sky",
+            "caption": "The Warden's Court at Coolgardie, built in 1898, photographed on 14 April 2017. It is now the Goldfields Exhibition Museum.",
+            "credit": "Photograph: Bahnfrend, 14 April 2017.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warden%27s_Court,_Coolgardie,_2017_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Coolgardie Shire, Goldfields Exhibition Museum",
+              "url": "https://www.coolgardie.wa.gov.au/visit/things-to-do/coolgardie-goldfields-exhibition-and-visitors-centre.aspx"
+            },
+            {
+              "label": "Goldfields Tourism, Goldfields Exhibition Museum",
+              "url": "https://goldfieldstourism.com.au/attractions/goldfields-exhibition-museum/"
+            },
+            {
+              "label": "Coolgardie Shire, the Glory Days Heritage Trail",
+              "url": "https://www.coolgardie.wa.gov.au/visit/things-to-do/trails-and-tracks"
+            }
+          ],
+          "mapsQuery": "Goldfields Exhibition Museum, Bayley Street, Coolgardie WA"
         },
         {
           "id": "hoover-house",
@@ -293,7 +471,8 @@
               "label": "Hoover, Memoirs, volume 1 (1951)",
               "url": "https://hoover.archives.gov/sites/default/files/research/ebooks/b1v1_full.pdf"
             }
-          ]
+          ],
+          "mapsQuery": "Hoover House, Gwalia WA"
         },
         {
           "id": "hoover-poem",
@@ -495,7 +674,45 @@
               "label": "Palace Hotel, inHerit",
               "url": "https://inherit.dplh.wa.gov.au/public/inventory/printsinglerecord/5f7602f9-06e7-4902-a577-068259dc6889"
             }
-          ]
+          ],
+          "mapsQuery": "Palace Hotel, Hannan Street, Kalgoorlie WA"
+        },
+        {
+          "id": "pipeline",
+          "sort": "1898-06-01",
+          "dateLabel": "1898 to 1903",
+          "title": "The Goldfields water pipeline",
+          "place": "Mundaring Weir to Kalgoorlie",
+          "hook": "Work on the Goldfields water pipeline began in 1898. Engineer C. Y. O'Connor planned to pump water more than 500 kilometres from Mundaring, outside Perth, to the goldfields, lifting it 390 metres over the Darling Escarpment. Many people thought it was madness. The pipeline cost as much as the whole colony's yearly budget.",
+          "more": [
+            "The pipe was Mephan Ferguson's new locking bar pipe, which needed no rivets, so the water flowed better and leaked less. More than 60,000 pipes were needed, each 762 millimetres wide and 8.5 metres long. The joints were sealed with rope and molten lead.",
+            "The scheme was split into eight sections, each with its own steam pumping station.",
+            "It was opened at Coolgardie on 22 January 1903 and at Mount Charlotte in Kalgoorlie two days later.",
+            "The National Trust now runs the Golden Pipeline Heritage Trail, a self-drive trail that follows the water from Mundaring Weir to the goldfields."
+          ],
+          "image": {
+            "src": "images/goldfields-water-supply-scheme-pipeline-north-of-norseman-ju.jpg",
+            "alt": "A steel pipe running along a red dirt track through eucalypt scrub",
+            "caption": "The pipeline running beside a track north of Norseman, photographed in July 2026. The scheme reached Norseman in 1935, after the first line to Kalgoorlie.",
+            "credit": "Photograph: Calistemon, 16 July 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldfields_Water_Supply_Scheme_pipeline_north_of_Norseman,_July_2026_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Western Australian Museum, building a pipeline",
+              "url": "https://museum.wa.gov.au/explore/wa-goldfields/water-arid-land/building-pipeline/index.html"
+            },
+            {
+              "label": "Golden Pipeline Heritage Trail",
+              "url": "https://www.goldenpipeline.com.au/"
+            },
+            {
+              "label": "National Trust, Golden Pipeline Heritage Trail",
+              "url": "https://www.nationaltrustwa.com.au/things-to-do/golden-pipeline-heritage-trail/"
+            }
+          ],
+          "noMap": true
         },
         {
           "id": "auralia",
@@ -517,7 +734,17 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldfields_colony.jpg",
             "licence": "Public domain"
           },
-          "links": []
+          "links": [
+            {
+              "label": "State Library of Western Australia, Separation for Federation",
+              "url": "https://exhibitions.slwa.wa.gov.au/s/federation/page/separation"
+            },
+            {
+              "label": "Western Australian Museum, the plan to split WA in half",
+              "url": "https://visit.museum.wa.gov.au/learn/news-stories/time-capsule-reveals-little-known-plan-split-wa-half"
+            }
+          ],
+          "noMap": true
         },
         {
           "id": "water",
@@ -552,7 +779,8 @@
               "label": "The eight steam pumping stations, Monument Australia",
               "url": "https://www.monumentaustralia.org/themes/technology/industry/display/60649-phasing-out-of-the-original-eight-steam-pumping-stations-"
             }
-          ]
+          ],
+          "mapsQuery": "Mount Charlotte Reservoir, Kalgoorlie WA"
         },
         {
           "id": "menzies-clock",
@@ -582,7 +810,34 @@
               "label": "Shire of Menzies, heritage sites",
               "url": "https://www.menzies.wa.gov.au/heritage-sites.aspx"
             }
-          ]
+          ],
+          "mapsQuery": "Menzies Town Hall, Menzies WA"
+        },
+        {
+          "id": "varischetti",
+          "sort": "1907-03-19",
+          "dateLabel": "19 March 1907",
+          "title": "Varischetti trapped underground",
+          "place": "Goldfields Exhibition Museum, Coolgardie",
+          "hook": "On 19 March 1907 a storm flooded the Westralia mine at Bonnievale, near Coolgardie. All but one of the 160 men underground got out. Modesto Varischetti, working on the No. 10 level, was trapped under about 50 feet of water, in an air pocket where he could still breathe.",
+          "more": [
+            "His workmates thought he was dead until they heard him tapping from below the waterline.",
+            "A special train brought an air hose and two divers, Jack Curtis and Tom Hearne, from Fremantle. Two Kalgoorlie miners, Frank Hughes and Fox, offered their diving and mining skills too. The divers reached him on the sixth day with a strong lamp, food and candles, and visited every day while the water was pumped down.",
+            "On day nine they tied a rope around his waist and led him back through deep water and sludge. He came up on 28 March, recovered, and went back to work underground.",
+            "The Goldfields Exhibition Museum at Coolgardie has a display on the rescue."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Western Australian Museum, a miraculous rescue",
+              "url": "https://museum.wa.gov.au/explore/wa-goldfields/dangerous-life/miraculous-rescue/index.html"
+            },
+            {
+              "label": "Coolgardie Shire, Modesto Varischetti",
+              "url": "https://www.coolgardie.wa.gov.au/news/miner-modesto-varischetti-defies-all-odds/20473"
+            }
+          ],
+          "mapsQuery": "Goldfields Exhibition Museum, Bayley Street, Coolgardie WA"
         },
         {
           "id": "goatcher",
@@ -613,7 +868,8 @@
               "label": "Kalgoorlie Boulder Tourism, the Goatcher curtain",
               "url": "https://www.kalgoorlietourism.com/goatcher-curtain"
             }
-          ]
+          ],
+          "mapsQuery": "Boulder Town Hall, Burt Street, Boulder WA"
         },
         {
           "id": "golden-eagle",
@@ -656,7 +912,41 @@
               "label": "ABC News, King Henry, 8 June 2021",
               "url": "https://www.abc.net.au/news/2021-06-08/perth-mint-buys-king-henry-gold-specimen/100196356"
             }
-          ]
+          ],
+          "mapsQuery": "Widgiemooltha Roadhouse, Widgiemooltha WA"
+        },
+        {
+          "id": "riots-1934",
+          "sort": "1934-01-28",
+          "dateLabel": "28 January 1934",
+          "title": "The Kalgoorlie riots",
+          "place": "Hannan Street, Kalgoorlie",
+          "hook": "On 28 January 1934, in the Depression, a fight at the Home from Home Hotel set off riots that lasted three days. The Western Australian Museum says they have been described as Australia's worst ethnic conflict. Mobs burned and looted hotels, homes and shops owned by Italian and Slav families.",
+          "more": [
+            "It began with the accidental death of George Edward Jordan, a popular miner and sportsman. The Italian barman, Claudio Mattaboni, had twice put him out of the hotel. Jordan fell in the street and hit his head on the kerb. He died of a fractured skull. Rumours that the barman had murdered him spread through town.",
+            "Behind it was long-held anger at workers from southern Europe, who were said to pay bribes for jobs and to accept lower wages and conditions while work was scarce.",
+            "Two people died, and it took three days to restore order. Police secured 83 convictions, and 14 men were sent to gaol.",
+            "The museum says many workers ignored the racist divide, and the goldfields workforce carried on living, working and mixing together."
+          ],
+          "image": {
+            "src": "images/kalgoorlie-riot-damage-1934.jpg",
+            "alt": "A burnt-out stone hotel with empty windows and rubble in the street",
+            "caption": "Gianatti's Home from Home Hotel in Hannan Street after the riots of January 1934. The photograph is by Leslie Le Souef.",
+            "credit": "State Library of Western Australia, b1924492. Photograph: Leslie Le Souef, 1934.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalgoorlie_riot_damage_1934.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Western Australian Museum, ethnic riots",
+              "url": "https://museum.wa.gov.au/explore/wa-goldfields/getting-gold/ethnic-riots/index.html"
+            },
+            {
+              "label": "West Australian Croatian History Group, Kalgoorlie riots",
+              "url": "https://wacroatianhistorygroup.org/kalgoorlie-riots/"
+            }
+          ],
+          "noMap": true
         },
         {
           "id": "gwalia-end",
@@ -686,54 +976,166 @@
               "label": "Hoover House, inHerit",
               "url": "https://inherit.dplh.wa.gov.au/Public/Inventory/Details/49e2f3b3-dc68-4677-b684-4c966863ccd8"
             }
-          ]
+          ],
+          "mapsQuery": "Gwalia Ghost Town and Museum, Leonora WA"
+        },
+        {
+          "id": "nickel",
+          "sort": "1966-01-28",
+          "dateLabel": "28 January 1966",
+          "title": "Nickel at Kambalda",
+          "place": "Red Hill, Kambalda",
+          "hook": "On 28 January 1966 Western Mining Corporation drilled under green-stained rock at Kambalda and found the first of many big nickel deposits. In the same year the company opened Australia's first nickel mine.",
+          "more": [
+            "A prospector, George Cowcill, first found the green-stained rock in 1939, near the old Red Hill gold mine on Lake Lefroy. In 1954 he sent samples to the School of Mines at Kalgoorlie, thinking they might be uranium. Bill Cleverly found they held nickel.",
+            "Ten years later Cowcill and his friend John Morgan sent more samples to Roy Woodall, a geologist with Western Mining, and the company drilled underneath.",
+            "Western Mining built modern Kambalda as a company town, on two town sites 4 kilometres apart.",
+            "Red Hill Lookout looks out over Lake Lefroy."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Eastern Goldfields Historical Society, Kambalda",
+              "url": "https://www.kalgoorliehistory.org.au/towns/Kambalda"
+            },
+            {
+              "label": "State Library of Western Australia, nickel",
+              "url": "https://exhibitions.slwa.wa.gov.au/s/mewa/page/nickel"
+            },
+            {
+              "label": "Coolgardie Shire, Red Hill Lookout and trails",
+              "url": "https://www.coolgardie.wa.gov.au/visit/things-to-do/trails-and-tracks"
+            }
+          ],
+          "mapsQuery": "Red Hill Lookout, Kambalda East WA"
+        },
+        {
+          "id": "skylab",
+          "sort": "1979-07-12",
+          "dateLabel": "12 July 1979",
+          "title": "Skylab lands at Esperance",
+          "place": "Esperance Museum, Esperance",
+          "hook": "At about 12:30 in the morning on 12 July 1979, the old American space station Skylab broke up over Esperance. It split into about twenty large pieces and several small ones, which fell around the town, its farms and Rawlinna, a railway outpost.",
+          "more": [
+            "The Esperance Museum collected pieces. It now holds oxygen tanks, metal fragments, huge titanium nitrogen spheres, insulation foam, the main hatch, circuit boards and the Skylab freezer.",
+            "The Shire of Esperance fined NASA $400 for littering. NASA never paid. In 2009 a radio presenter, Scott Barley, raised the money from his listeners and paid it for them, in time for the 30th anniversary.",
+            "A model of Skylab stands on a pedestal outside the museum, with a billboard that says: \"In 1979, a spaceship crashed over Esperance. We fined them $400 for littering. Paid in Full.\""
+          ],
+          "image": {
+            "src": "images/esperance-museum-building-and-skylab.jpg",
+            "alt": "A small model of a space station on a pedestal on the lawn in front of a low museum building",
+            "caption": "The Skylab model on its pedestal outside the Esperance Museum, photographed on 30 January 2015.",
+            "credit": "Photograph: Orderinchaos, 30 January 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esperance_Museum_building_and_skylab.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Esperance Museum, Skylab",
+              "url": "https://esperancemuseum.com.au/skylab/"
+            },
+            {
+              "label": "Guinness World Records, first fine for littering from space",
+              "url": "https://www.guinnessworldrecords.com/world-records/114725-first-fine-for-littering-from-space"
+            }
+          ],
+          "mapsQuery": "Esperance Museum, Esperance WA"
         },
         {
           "id": "twoup",
-          "sort": "1983-01-01",
-          "dateLabel": "1983",
+          "sort": "1983-07-01",
+          "dateLabel": "July 1983",
           "title": "The two-up shed",
           "place": "Outside Kalgoorlie",
-          "hook": "Police raided the two-up school in the bush outside Kalgoorlie in 1952, and forty-two men were arrested. The game was legalised for Kalgoorlie alone in 1983. Bill Donovan, aged ninety-five, made the first legal toss.",
+          "hook": "Two-up was illegal in Western Australia until July 1983, but the miners of Kalgoorlie had played it for more than a century. Police tolerated the game in the bush outside town for about 25 years, until police from Perth raided it on the eve of the Kalgoorlie Cup in 1982. In July 1983 a change to the Police Act made bush two-up at Kalgoorlie legal.",
           "more": [
-            "The regulations named the conductors, Bill Sheehan and Nicholas Turich. The school closed in 2001. The shed still stands in the mulga, rusted sheets over a dirt ring."
+            "Before the corrugated-iron shed was built in 1958, the games moved around, and a 44-gallon drum on the side of the road marked the way down a bush track.",
+            "Police charged 63 men in the 1982 raid. The local MLA, Ian Taylor, lobbied for months to change the law. The new rules named two men to run the game, Jack Sheehan and Nick Turich.",
+            "The Sheehan family still runs it. The game is played once a week, on a Sunday, in the shed about 7 kilometres from the middle of Kalgoorlie."
           ],
           "image": {
             "src": "images/twoup-shed.jpg",
             "alt": "A low shed of weathered corrugated iron under gum trees on red dirt",
-            "caption": "The two-up shed outside Kalgoorlie. The game was legalised for Kalgoorlie in 1983. The shed closed in 2001.",
+            "caption": "The two-up shed outside Kalgoorlie. Two-up became legal here in July 1983, and the game is still played in the shed on Sundays.",
             "credit": "Photograph: Silverhorse.",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalgoorlie_two_up_shed.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "ABC News, family ties keep the two-up tradition alive, 23 July 2023",
+              "url": "https://www.abc.net.au/news/2023-07-23/family-ties-keep-kalgoorlie-two-up-tradition-alive/102627408"
+            },
+            {
+              "label": "Kalgoorlie Boulder Tourism, the Two Up Ring",
+              "url": "https://www.kalgoorlietourism.com/two-up-ring"
+            }
+          ],
+          "mapsQuery": "Kalgoorlie Two Up School, Kalgoorlie WA"
+        },
+        {
+          "id": "museum-goldfields",
+          "sort": "1989-01-01",
+          "dateLabel": "1989",
+          "title": "The Museum of the Goldfields",
+          "place": "Hannan Street, Kalgoorlie",
+          "hook": "The Museum of the Goldfields opened to the public in 1968, inside the British Arms Hotel in Hannan Street. A new museum building opened beside the hotel in 1989, paid for with Bicentenary grants.",
+          "more": [
+            "The museum has moved or rebuilt old buildings on its site. The Sheehan family cottage was moved there in 1998. The De Bernales building holds Claude De Bernales' boardroom and his East Perth office. The Hainault shed uses timber from the Hainault mine.",
+            "It has the biggest display of the State's gold bars and nuggets, in the Gold Vault, and the red Ivanhoe Headframe stands over the site."
+          ],
+          "image": {
+            "src": "images/kalgoorlie-museum-of-the-goldfields-mine-headframe.jpg",
+            "alt": "A tall red steel mining headframe with a sign reading Museum against a grey sky",
+            "caption": "The red headframe above the Museum of the Goldfields in Hannan Street, Kalgoorlie, photographed on 27 April 2017.",
+            "credit": "Photograph: JarrahTree, 27 April 2017.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalgoorlie_Museum_of_the_Goldfields_mine_headframe.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "Western Australian Museum, Museum of the Goldfields",
+              "url": "https://museum.wa.gov.au/museums/museum-of-the-goldfields/index.html"
+            },
+            {
+              "label": "Western Australian Museum, 20 years of the new building, 2009",
+              "url": "https://visit.museum.wa.gov.au/learn/news-stories/museum-exhibition-celebrate-people-who-shaped-kalgoorlie"
+            }
+          ],
+          "mapsQuery": "Museum of the Goldfields, Hannan Street, Kalgoorlie WA"
         },
         {
           "id": "super-pit",
-          "sort": "1985-01-01",
-          "dateLabel": "The 1980s",
+          "sort": "1989-03-29",
+          "dateLabel": "29 March 1989",
           "title": "The Super Pit",
           "place": "Kalgoorlie",
-          "hook": "In the 1980s the tangle of old Golden Mile leases was gathered into one open cut, the Super Pit. For decades it was the biggest gold mine in Australia, eating the edge of the town that gold built. The digging is still going on.",
+          "hook": "Kalgoorlie Consolidated Gold Mines was formed on 29 March 1989 to run the Fimiston Open Pit, now widely known as the Super Pit. It brought the old Golden Mile leases together into one huge open cut, about 3.5 kilometres long, 1.5 kilometres wide and more than 600 metres deep.",
           "more": [
-            "Kalgoorlie is the place in this story where the thing being marked is still happening underneath it."
+            "Businessman Alan Bond set out in the 1980s to buy the Golden Mile leases and join them into one open pit. He could not finish the takeover, but the deal went ahead.",
+            "From the first find in 1893 until the mine company was formed in 1989, the Golden Mile produced more than 40 million ounces of gold. The names of early leases, Paringa, Oroya, Brown Hill, Chaffers and Hainault, live on as sections of the pit.",
+            "The mine is still working, and it is Kalgoorlie-Boulder's biggest employer."
           ],
           "image": {
             "src": "images/super-pit.jpg",
             "alt": "A huge open-cut mine with terraced walls of red, grey and orange rock and trucks on the floor",
-            "caption": "The Super Pit at Kalgoorlie. In the 1980s the old Golden Mile leases were gathered into this one open cut.",
+            "caption": "The Super Pit at Kalgoorlie, made from the old Golden Mile leases in 1989.",
             "credit": "Photograph: Calistemon.",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalgoorlie_Super_Pit_1.jpg",
             "licence": "CC BY-SA 3.0"
           },
-          "links": []
-        }
-      ]
-    },
-    {
-      "id": "our",
-      "title": "Our Time",
-      "points": [
+          "links": [
+            {
+              "label": "Eastern Goldfields Historical Society, the Golden Mile and the Super Pit",
+              "url": "https://kalgoorliehistory.org.au/goldfields-history/super-pit/"
+            },
+            {
+              "label": "Super Pit Lookout",
+              "url": "https://www.superpit.com.au/community/lookout/"
+            }
+          ],
+          "mapsQuery": "Super Pit Lookout, Kalgoorlie WA"
+        },
         {
           "id": "st-barbara",
           "sort": "1999-01-01",
@@ -759,8 +1161,15 @@
               "label": "St Barbara's Festival",
               "url": "https://www.stbarbs.com.au/"
             }
-          ]
-        },
+          ],
+          "mapsQuery": "St Barbara's Square, Hannan Street, Kalgoorlie WA"
+        }
+      ]
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": [
         {
           "id": "inside-australia",
           "sort": "2003-01-01",
@@ -790,15 +1199,40 @@
               "label": "Simon Pierse, Peeling off the Skin (2004)",
               "url": "https://www.bristol.ac.uk/artontheline/journal_20041/articles/pdf/20041_05.pdf"
             }
-          ]
+          ],
+          "mapsQuery": "Lake Ballard, Western Australia"
+        },
+        {
+          "id": "great-beyond",
+          "sort": "2006-01-01",
+          "dateLabel": "2006",
+          "title": "The Great Beyond, Laverton",
+          "place": "Augusta Street, Laverton",
+          "hook": "The Great Beyond Visitor Centre at Laverton opened in 2006 and reopened after a refit in November 2022. It is home to the Explorers Hall of Fame, where the explorers seem to speak and tell their own stories of hardship and distance.",
+          "more": [
+            "Gold was found at Laverton in 1896, in the area then called British Flag. The town is named after a doctor, Charles Laver, who travelled to London many times to raise money for mining ventures.",
+            "The Hall of Fame also covers the pioneers and women of the same era, the gold rush, pastoral history and the nickel boom of 1969."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Laverton, the Great Beyond Visitor Centre",
+              "url": "https://laverton.wa.gov.au/visiting/the-great-beyond/"
+            },
+            {
+              "label": "WAnderland, the Great Beyond Explorers Hall of Fame",
+              "url": "https://visitwanderland.com.au/explore/golden-outback/great-beyond-explorers-hall-fame-and-visitor-centre"
+            }
+          ],
+          "mapsQuery": "Great Beyond Visitor Centre, Augusta Street, Laverton WA"
         },
         {
           "id": "heartwalk",
-          "sort": "2017-01-01",
-          "dateLabel": "2017–2018",
+          "sort": "2017-05-01",
+          "dateLabel": "May 2017 and May 2018",
           "title": "The Heartwalk",
           "place": "Hannan Street, Kalgoorlie",
-          "hook": "In 2017 and 2018, after hard years on Hannan Street, empty shops and trouble after dark, Kalgoorlie painted its own walls. In two festival weeks, a year apart, local, Aboriginal and visiting artists put up more than sixty murals, a walk of four and a half kilometres through the town.",
+          "hook": "In May 2017 and May 2018 Kalgoorlie painted its own walls. Artgold ran two week-long festivals, and local, Aboriginal and visiting artists put more than sixty murals on building walls and in the windows of empty shops in the middle of town. The self-guided walk is about 4 kilometres.",
           "more": [
             "Some of those murals carry older stories of the local Aboriginal people. Those stories belong with the artists, and this app does not retell them.",
             "One mural from the 2018 Heartwalk, Sarah McCloskey's A Lovers' Promenade, is about the Palace Hotel poem. That story is in the Palace Hotel poem card."
@@ -813,10 +1247,45 @@
           },
           "links": [
             {
+              "label": "Artgold, Heartwalk Kalgoorlie",
+              "url": "https://www.artgold.net.au/heartwalk"
+            },
+            {
+              "label": "Kalgoorlie Boulder Tourism, Heartwalk",
+              "url": "https://www.kalgoorlietourism.com/heartwalk"
+            },
+            {
               "label": "Kalgoorlie Miner, the 2018 mural and the poem",
               "url": "https://www.kalminer.com.au/news/regional/hoovers-love-lines-ng-b88824721z"
             }
-          ]
+          ],
+          "mapsQuery": "Heartwalk mural trail, Hannan Street, Kalgoorlie WA"
+        },
+        {
+          "id": "hay-street",
+          "sort": "2019-07-09",
+          "dateLabel": "July 2019",
+          "title": "Hay Street, Kalgoorlie",
+          "place": "Hay Street, Kalgoorlie",
+          "hook": "Hay Street grew out of the gold rush of the 1890s, when thousands of men came to the goldfields without their families. At its busiest the street was lined with brothels, famous for their corrugated-iron starting stalls. In July 2019 the ABC reported that only one working brothel was left on the street, Questa Casa, known as the Pink House.",
+          "more": [
+            "Police tolerated the brothels for more than a century, as long as they stayed on Hay Street. That rule, called the containment policy, ended in 2000.",
+            "ABC reports from 1975 counted about 20 women working at any one time in eight houses on the street.",
+            "Langtrees 181 stopped being a brothel in 2012 and became a boutique hotel, then a tapas restaurant and bar.",
+            "Questa Casa runs tours for adults only. Nobody under 18 is allowed in."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "ABC News, the last brothel on Hay Street, 9 July 2019",
+              "url": "https://www.abc.net.au/news/2019-07-09/brothel-closure-leaves-last-bordello-on-historic-hay-street/11289954"
+            },
+            {
+              "label": "Kalgoorlie Boulder Tourism, Questa Casa",
+              "url": "https://www.kalgoorlietourism.com/questa-casa-australias-oldest-brothel"
+            }
+          ],
+          "mapsQuery": "Questa Casa, Hay Street, Kalgoorlie WA"
         }
       ]
     }

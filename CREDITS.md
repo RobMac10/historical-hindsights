@@ -1508,3 +1508,80 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Image: MODIS Land Rapid Response Team, NASA Goddard Space Flight Center, December 2018.
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:Salt_Lakes_in_Australia%27s_Wheatbelt_(MODIS_2018-12-14).jpg
+
+## Bluff Knoll in the Stirling Range, photographed on 3 March 2007.
+
+- File: `images/bluff-knoll-01-gnangarra.jpg`
+- Credit: Photograph: Gnangarra, 3 March 2007.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Bluff_knoll_01_gnangarra.jpg
+
+## Granite boulders at Castle Rock in Porongurup National Park, with the Granite Skywalk on top, photographed on 21 April 2022.
+
+- File: `images/granite-skywalk-castle-rock-porongurup-national-park-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 21 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Granite_Skywalk,_Castle_Rock,_Porongurup_National_Park,_April_2022_01.jpg
+
+## Natural Bridge in Torndirrup National Park, photographed on 22 April 2022.
+
+- File: `images/natural-bridge-torndirrup-national-park-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 22 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Natural_Bridge,_Torndirrup_National_Park,_April_2022_01.jpg
+
+## Patrick Taylor Cottage in Albany, photographed on 23 April 2022.
+
+- File: `images/patrick-taylor-cottage-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 23 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Patrick_Taylor_Cottage,_April_2022_01.jpg
+
+## The Old Gaol in Albany, photographed on 23 April 2022.
+
+- File: `images/old-gaol-albany-april-2022-04.jpg`
+- Credit: Photograph: Calistemon, 23 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Old_Gaol,_Albany,_April_2022_04.jpg
+
+## The Old Police Station and Museum in Mount Barker, photographed on 8 April 2021.
+
+- File: `images/old-police-station-museum-mount-barker-april-2021-01.jpg`
+- Credit: Photograph: Calistemon, 8 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Old_Police_Station_%26_Museum,_Mount_Barker,_April_2021_01.jpg
+
+## Buildings of the Princess Royal Fortress, Albany, photographed on 23 April 2022.
+
+- File: `images/princess-royal-fortress-buildings-april-2022-12.jpg`
+- Credit: Photograph: Calistemon, 23 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Princess_Royal_Fortress_buildings,_April_2022_12.jpg
+
+## Kobeelya in Katanning, photographed on 5 March 2018.
+
+- File: `images/kobeelya-2018-01.jpg`
+- Credit: Photograph: Bahnfrend, 5 March 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Kobeelya,_2018_(01).jpg
+
+## The Tree Top Walk in the Valley of the Giants, photographed on 7 March 2009.
+
+- File: `images/valley-of-the-giants-tree-top-walk-2009.jpg`
+- Credit: Photograph: Tamsin Slater, 7 March 2009.
+- Licence: CC BY-SA 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Valley_of_the_Giants_Tree_Top_Walk_(2009).jpg
+
+## The Granite Skywalk at Castle Rock, photographed on 21 April 2022.
+
+- File: `images/granite-skywalk-castle-rock-porongurup-national-park-april-2022-02.jpg`
+- Credit: Photograph: Calistemon, 21 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Granite_Skywalk,_Castle_Rock,_Porongurup_National_Park,_April_2022_02.jpg
+
+## The All Ages Playground in Katanning, photographed on 6 April 2021.
+
+- File: `images/katanning-all-ages-playground-april-2021-01.jpg`
+- Credit: Photograph: Calistemon, 6 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Katanning_All_Ages_Playground,_April_2021_01.jpg

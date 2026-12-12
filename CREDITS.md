@@ -962,3 +962,129 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: JarrahTree, 28 June 2012.
 - Licence: CC BY 2.5 au
 - Source: https://commons.wikimedia.org/wiki/File:Whalers_tunnel_from_west_end_12.JPG
+
+## The Western Australian Botanic Garden in Kings Park.
+
+- File: `images/aus-perth-central-business-district-western-australian-botan.jpg`
+- Credit: Photograph: -wuppertaler, 18 February 2023.
+- Licence: CC BY 4.0
+- Source: https://commons.wikimedia.org/wiki/File:AUS_Perth,_Central_Business_District,_Western_Australian_Botanic_Garden_036.jpg
+
+## Boola Bardip, the Western Australian Museum.
+
+- File: `images/boola-bardip-western-australian-museum-perth-2023-01.jpg`
+- Credit: Photograph: Kgbo, 6 August 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Boola_Bardip,_Western_Australian_Museum,_Perth,_2023,_01.jpg
+
+## Der Rufer (The Caller) by Gerhard Marcks, at the Perth Cultural Centre.
+
+- File: `images/der-rufer-perth-western-australia.jpg`
+- Credit: Photograph: Nachoman-au, 15 January 2006.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Der_Rufer,_Perth,_Western_Australia.jpg
+
+## Heirisson Island in the Swan River.
+
+- File: `images/heirisson-island-aug2020.jpg`
+- Credit: Photograph: Moondyne, 19 August 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Heirisson_Island_Aug2020.jpg
+
+## His Majesty's Theatre, Hay Street, Perth.
+
+- File: `images/his-majesty-s-gn1104231.jpg`
+- Credit: Photograph: Gnangcomapp.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:His_majesty%27s_gn1104231.jpg
+
+## Boonji Spaceman: Lightning outside Council House, November 2026.
+
+- File: `images/kangaroo-and-a-spaceman-november-2026.jpg`
+- Credit: Photograph: James Henstridge, 29 November 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Kangaroo_and_a_Spaceman,_November_2026.jpg
+
+## The Matagarup Bridge over the Swan River.
+
+- File: `images/matagarup-bridge-perth-2023-01.jpg`
+- Credit: Photograph: Chris Olszewski, 30 July 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Matagarup_Bridge,_Perth,_2023,_01.jpg
+
+## The Peace memorial at the Midland Railway Workshops.
+
+- File: `images/midland-workshops-memorial-western-australia.jpg`
+- Credit: Photograph: Nachoman-au, 25 December 2005.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Midland_Workshops_Memorial,_Western_Australia.jpg
+
+## Perth Town Hall.
+
+- File: `images/perth-town-hall-perth.jpg`
+- Credit: Photograph: JJ Harrison (https://www.jjharrison.com.au/), 23 March 2012.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Perth_Town_Hall_-_Perth.jpg
+
+## The plaque of the Qantas Catalina Memorial at Crawley.
+
+- File: `images/plaque-for-the-qantas-catalina-memorial-on-the-esplanade-in-.jpg`
+- Credit: Photograph: Zigzig20s, 27 February 2014.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Plaque_for_the_Qantas_Catalina_Memorial_on_the_Esplanade_in_Crawley,_Western_Australia.JPG
+
+## Public art in the Perth city centre.
+
+- File: `images/public-art-conic-fugue-enigma-perth2.jpg`
+- Credit: Photograph: Moondyne, 17 February 2011.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Conic_Fugue_(Enigma),_Perth2.jpg
+
+## The Pioneer Women's Memorial fountain, Kings Park.
+
+- File: `images/public-art-pioneer-womens-memorial-kings-park-perth.jpg`
+- Credit: Photograph: Moondyne, 28 January 2011.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Pioneer_Womens_Memorial,_Kings_Park_Perth.jpg
+
+## Unfolding Lives, by Judith Forrest, photographed in Northbridge in 2011.
+
+- File: `images/public-art-unfolding-lives-northbridge.jpg`
+- Credit: Photograph: Moondyne, 9 February 2011.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Unfolding_Lives,_Northbridge.jpg
+
+## Spanda, by Christian de Vietri, at Elizabeth Quay.
+
+- File: `images/spanda-elizabeth-quay.jpg`
+- Credit: Photograph: Dan arndt, 17 January 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Spanda_-_Elizabeth_Quay.jpg
+
+## Frederick Garling, View of the Swan River, taken at the commencement of fresh water, 1827.
+
+- File: `images/view-of-swan-river-in-1827-by-garling.jpg`
+- Credit: Painting: Frederick Garling, 1827.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:View_of_Swan_River_in_1827_by_Garling.png
+
+## The Vlamingh Memorial above the beach on Curtin Avenue.
+
+- File: `images/vlamingh-memorial-cottesloe-beach-march-2022-01.jpg`
+- Credit: Photograph: Calistemon, 15 March 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Vlamingh_Memorial,_Cottesloe_Beach,_March_2022_01.jpg
+
+## The People, the Wireless Hill War Memorial.
+
+- File: `images/wireless-hill-war-memorial-april-2021-01.jpg`
+- Credit: Photograph: Calistemon, 5 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Wireless_Hill_War_Memorial,_April_2021_01.jpg
+
+## The Digital Tower at Yagan Square, March 2018.
+
+- File: `images/yagan-square-digital-tower-march-2018-01.jpg`
+- Credit: Photograph: Samuel Wiki.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Yagan_Square_-_Digital_Tower,_March_2018_01.jpg

@@ -495,6 +495,56 @@
             }
           ],
           "mapsQuery": "Marinko Tomas memorial, Nannup WA"
+        },
+        {
+          "id": "daisy-cow",
+          "sort": "1973-07-13",
+          "dateLabel": "1973",
+          "title": "Daisy, the Cow on the Corner",
+          "place": "Ommaney Road and Beela Road, Brunswick Junction",
+          "hook": "Daisy is a concrete-and-steel Friesian cow on a stone base in the park at the corner of Ommaney Road and Beela Road, in the centre of Brunswick Junction. The Brunswick Lions Club put her up to honour the district's dairy industry, and the sculptor Elsie Manning of Albany made her.",
+          "more": [
+            "The Lions Club planned the cow in 1972. The plaque says she was unveiled by T. W. Pearson on 13 July 1973.",
+            "After the First World War, soldier settlers took up blocks on the Korejikup Estate at Harvey. Nearly all of them went into dairy farming, and Harvey became a big milk-producing district. The Harvey irrigation works, opened on 21 June 1916, brought water to the district.",
+            "In the 1920s the Group Settlers cleared and farmed the South West, and many of them turned to dairying.",
+            "Western Australia's first condensed milk factory began production at Harvey in September 1931. Nestlé opened a condensed milk factory at Waroona in August 1932. Brownes Dairy opened its depot and cheese factory at Coolup, formally opened in December 1952.",
+            "Daisy gave her name to the Daisy Trail, a growing outdoor gallery of murals by local artists and community groups around Brunswick."
+          ],
+          "image": {
+            "src": "images/cow-on-the-corner-brunswick-junction-january-2023.jpg",
+            "alt": "A black and white concrete cow standing on a stone base with a sign in front",
+            "caption": "Daisy, the Cow on the Corner, Brunswick Junction, January 2023.",
+            "credit": "Photograph: Calistemon, 14 January 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cow_on_the_Corner,_Brunswick_Junction,_January_2023.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Harvey Region: Cow on the Corner",
+              "url": "https://harveyregion.com.au/blog/operator/cow-on-the-corner/"
+            },
+            {
+              "label": "Brunswick WA: The Daisy Trail",
+              "url": "https://brunswickwa.com/thedaisytrail"
+            },
+            {
+              "label": "Monument Australia: Cow on the Corner",
+              "url": "https://www.monumentaustralia.org/themes/technology/agriculture/display/60187-cow-on-the-corner"
+            },
+            {
+              "label": "Harvey History Online: Thornton, Swinhoe, Dorries and Daisy",
+              "url": "https://www.harveyhistoryonline.com/thornton-swinhoe-dorries-and-daisy/"
+            },
+            {
+              "label": "Harvey Region: WA Condensed Milk Factory historic site",
+              "url": "https://harveyregion.com.au/blog/operator/wa-condensed-milk-factory-historic-site-1931/"
+            },
+            {
+              "label": "Shire of Waroona: The Nestle Factory",
+              "url": "https://www.waroona.wa.gov.au/the-nestle-factory.aspx"
+            }
+          ],
+          "mapsQuery": "Daisy the Cow on the Corner, Ommaney Road and Beela Road, Brunswick Junction WA"
         }
       ]
     },

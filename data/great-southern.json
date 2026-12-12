@@ -884,6 +884,34 @@
           "mapsQuery": "The Horsepower Highway, Broomehill WA"
         },
         {
+          "id": "rocky-gully-first-years",
+          "sort": "2023-04-23",
+          "dateLabel": "23 April 2023",
+          "title": "The First Years Memorial at Rocky Gully",
+          "place": "Rocky Gully",
+          "hook": "After the Second World War, former servicemen drew blocks of Crown land at Rocky Gully under the War Service Land Settlement Scheme, and the farming community was set up in 1951. The First Years Memorial, shaped like the tents the first settlers lived in, was launched on 23 April 2023.",
+          "more": [
+            "The settlers, their wives and families, and the European migrants who helped clear the bush and worked in the timber mills, lived in two-room tents for up to two years. They cleared the land, built fences, houses and dams, and helped set up a school.",
+            "Descendants of the first settlers, with the support of the Rocky Gully Country Women's Association, spent four years collecting stories and photographs. The memorial holds historical text and photographs of early life in Rocky Gully."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Mount Barker Tourism: Rocky Gully",
+              "url": "https://mountbarkerwa.com.au/towns/rocky-gully/"
+            },
+            {
+              "label": "Albany Advertiser: memorial to Rocky Gully's soldier settler tent town",
+              "url": "https://www.albanyadvertiser.com.au/news/albany-advertiser/memorial-to-rocky-gullys-soldier-settler-tent-town-nears-completion-ahead-of-april-launch-c-9787196"
+            },
+            {
+              "label": "KMT Contracting: Rocky Gully Soldier Settler Memorial",
+              "url": "https://kmtcontracting.com.au/rocky-gully-soldier-settler-memorial/"
+            }
+          ],
+          "mapsQuery": "Rocky Gully WA"
+        },
+        {
           "id": "denmark-walks",
           "sort": "2026-06-02",
           "dateLabel": "Today",

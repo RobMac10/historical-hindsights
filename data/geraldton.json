@@ -413,6 +413,44 @@
           "mapsQuery": "St Francis Xavier Cathedral, Cathedral Avenue, Geraldton WA"
         },
         {
+          "id": "carnarvon-growers",
+          "sort": "1916-01-01",
+          "dateLabel": "1916 onwards",
+          "title": "Carnarvon's plantation and market-garden growers",
+          "place": "Carnarvon and the Gascoyne River",
+          "hook": "In 1916 Chinese market gardeners were living and working at Yankee Town, now East Carnarvon. Among them were Ah Lee, who came to Western Australia in 1886, and Ah Tay, who arrived in 1885.",
+          "more": [
+            "In the early 1900s, Afghan camel drivers and Chinese labourers grew vegetables beside the few waterholes near the town.",
+            "After the First World War, land along the Gascoyne River was opened for tropical farming. By the late 1920s some banana plantations had been set up, and Yugoslav, Italian and Czechoslovakian migrants grew tomatoes and beans. The first banana consignments were sold in 1930.",
+            "After the Second World War many European migrants came north to grow produce for Perth, and later Croatian, Portuguese and Vietnamese growers joined them. The Vietnamese growers became big tomato producers.",
+            "In October 2022, at a festival celebrating Carnarvon's Italian heritage, a mural was unveiled to honour the town's Italian banana farmers."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "UWA Collected: Ah Lee, market gardener at Yankee Town, Carnarvon",
+              "url": "https://collected.uwa.edu.au/nodes/view/16054"
+            },
+            {
+              "label": "UWA Collected: Ah Tay, market gardener at Yankee Town, Carnarvon",
+              "url": "https://collected.uwa.edu.au/nodes/view/16394"
+            },
+            {
+              "label": "Shire of Carnarvon: Municipal Heritage Inventory (PDF)",
+              "url": "https://www.carnarvon.wa.gov.au/Profiles/carnarvon/Assets/ClientData/Document-Centre/Municipal_Inventory_2015__Large_File_.pdf"
+            },
+            {
+              "label": "DPIRD: Carnarvon Research Station history",
+              "url": "https://www.dpird.wa.gov.au/research/laboratory-and-research-facilities/canarvon-research-station/"
+            },
+            {
+              "label": "Midwest Times: Carnarvon Italian festival a huge success (October 2022)",
+              "url": "https://www.midwesttimes.com.au/news/midwest-times/carnarvon-italian-festival-a-huge-success--c-8437739"
+            }
+          ],
+          "mapsQuery": "Carnarvon WA"
+        },
+        {
           "id": "northampton-churches",
           "sort": "1919-01-01",
           "dateLabel": "1919 and 1936",
@@ -802,6 +840,31 @@
             }
           ],
           "mapsQuery": "Northampton WA"
+        },
+        {
+          "id": "eneabba-wsls",
+          "sort": "2018-06-02",
+          "dateLabel": "2 June 2018",
+          "title": "The Eneabba War Service Land Settlement Memorial",
+          "place": "Eneabba Drive, Eneabba",
+          "hook": "A sandstone wall on Eneabba Drive, with a plaque and metal cut-out figures at each end, honours 36 Second World War veterans and their families. They moved onto their War Service Land Settlement farms at Eneabba between late 1959 and 1961. The memorial opened on 2 June 2018.",
+          "more": [
+            "The farms averaged 3,500 acres each. Each had a timber and asbestos house, a shearing shed, windmills and water tanks.",
+            "When the first settlers arrived there was no town, no telephones and no power, and for the first year the children went to school in a shearing shed.",
+            "The plaque says the memorial is \"a tribute to the determination, perseverance and fellowship of these early settlers, and the private settlers and business owners who followed.\""
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Virtual War Memorial Australia: Eneabba War Service Land Settlement Memorial",
+              "url": "https://vwma.org.au/explore/memorials/13998"
+            },
+            {
+              "label": "Carnamah Historical Society: War Service Land Settlement in Eneabba",
+              "url": "https://www.blog.carnamah.com.au/2019/01/war-service-land-settlement-eneabba.html"
+            }
+          ],
+          "mapsQuery": "Eneabba War Service Land Settlement Memorial, Eneabba Drive, Eneabba WA"
         },
         {
           "id": "horizon",

@@ -262,6 +262,47 @@
           "mapsQuery": "Perth Town Hall, 601 Hay Street, Perth WA"
         },
         {
+          "id": "south-perth-chinese-gardens",
+          "sort": "1880-01-01",
+          "dateLabel": "1880s to 1968",
+          "title": "South Perth's Chinese market gardens",
+          "place": "Sir James Mitchell Park, South Perth",
+          "hook": "From the early 1880s, Chinese market gardeners cultivated the marshy land along the South Perth foreshore. By 1888 their gardens supplied most of the fresh vegetables, and some of the fruit, eaten in Perth.",
+          "more": [
+            "Most of the produce was sold at the James Street Markets and in Chinese-owned grocery shops in Perth. Vegetables were even carted as far as Bunbury.",
+            "In 1951 the remaining gardeners were forcibly evicted and their gardens bulldozed, so the foreshore could be turned into sporting fields. The promised fields did not come quickly.",
+            "In 1957 Wong Chew, the brother of the gardener Wong Bue, came back to the land and became the last Chinese market gardener on the South Perth foreshore. He stayed until he left for Hong Kong in 1968.",
+            "The park is on the City of South Perth's heritage list, recognised for its long association with the Chinese market gardeners. At Glendalough Station, near Osborne Park, a bronze heritage marker from 2000 remembers the Chinese market gardens of that area."
+          ],
+          "image": {
+            "src": "images/sir-james-mitchell-park-from-mill-point-road.jpg",
+            "alt": "Green parkland with trees beside the river, with the Perth city skyline across the water",
+            "caption": "Sir James Mitchell Park on the South Perth foreshore, looking across to the city.",
+            "credit": "Photograph: JarrahTree, 2 October 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_James_Mitchell_Park_from_Mill_Point_Road.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "UWA Collected: Chinese Market Gardens in South Perth",
+              "url": "https://collected.uwa.edu.au/nodes/view/60111"
+            },
+            {
+              "label": "City of South Perth: Heritage List (PDF)",
+              "url": "https://southperth.wa.gov.au/docs/default-source/4-develop/planning/heritage/heritage-list---final-adopted-2025.pdf?sfvrsn=34d4b0bd_0"
+            },
+            {
+              "label": "City of South Perth: local history",
+              "url": "https://southperth.wa.gov.au/discover/pictures-and-stories/local-history"
+            },
+            {
+              "label": "City of Stirling: heritage site marker, Chinese market gardens",
+              "url": "https://collections.stirling.wa.gov.au/nodes/view/12735"
+            }
+          ],
+          "mapsQuery": "Sir James Mitchell Park, South Perth WA"
+        },
+        {
           "id": "the-strike",
           "sort": "1892-09-17",
           "dateLabel": "1892",
@@ -766,6 +807,33 @@
       "id": "our",
       "title": "Our Time",
       "points": [
+        {
+          "id": "looking-west",
+          "sort": "2000-01-01",
+          "dateLabel": "Wanneroo",
+          "title": "Looking West",
+          "place": "Dundebar Road roundabout, Wanneroo",
+          "hook": "On the roundabout in front of the Wanneroo Civic Centre stands Looking West, a cast-steel figure by Jon Tarry. It strides out on a granite base, facing west into the wind off the sea.",
+          "more": [
+            "A garden rake sits on one side of the base and a fishing net on the other. The sculpture honours Wanneroo's market-gardening and fishing heritage. The rake stands for gardening, growth and cultivation, and the net for harvest and life."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Collections WA: Looking West, City of Wanneroo Public Art Collection",
+              "url": "https://collectionswa.net.au/items/679f9820-6a1a-44c3-afa6-b44b208f7e00"
+            },
+            {
+              "label": "WA Public Art Inventory: Looking West",
+              "url": "https://www.wapublicartinventory.com/inventory/lookingwest"
+            },
+            {
+              "label": "City of Wanneroo: Public art collection",
+              "url": "https://www.wanneroo.wa.gov.au/things-to-do/arts-and-culture/public-art-collection"
+            }
+          ],
+          "mapsQuery": "Looking West sculpture, Dundebar Road, Wanneroo WA"
+        },
         {
           "id": "swan-bells",
           "sort": "2000-12-10",

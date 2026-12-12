@@ -1228,3 +1228,59 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: Bahnfrend, 1 April 2018.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Sculpture,_Perenjori,_2018_(02).jpg
+
+## The Pilbara: The arches of the Bond Store at Cossack.
+
+- File: `images/2019-06-07-arches-of-the-bond-store-at-cossack.jpg`
+- Credit: Photograph: Sam Wilson, 7 June 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:2019-06-07_Arches_of_the_Bond_Store_at_Cossack.jpg
+
+## The Pilbara: The former courthouse at Cossack, now the museum.
+
+- File: `images/cossack-former-courthouse.jpg`
+- Credit: Photograph: Michal Lewi, 6 August 2009.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Cossack,_former_Courthouse.jpg
+
+## The Pilbara: The arts centre in Newman.
+
+- File: `images/martu-milli-arts-centre.jpg`
+- Credit: Photograph: Loomhigh223555.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Martu_Milli_Arts_Centre.jpg
+
+## The Pilbara: Milpaku Kuma, the Port Hedland Community Centre.
+
+- File: `images/milpaku-kuma-port-hedland-community-centre-2023.jpg`
+- Credit: Photograph: Kgbo, 28 July 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Milpaku_Kuma_-_Port_Hedland_Community_Centre,_2023.jpg
+
+## The Pilbara: The stone ruins of Old Onslow.
+
+- File: `images/onslow-western-australia-1.jpg`
+- Credit: Photograph: Calistemon, 26 November 2009.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Onslow,_Western_Australia_1.JPG
+
+## The Pilbara: The Roebourne Courthouse, built in 1886.
+
+- File: `images/roebourne-courthouse-g-temple-poole-1886.jpg`
+- Credit: Photograph: Michal Lewi, 4 August 2009.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Roebourne_Courthouse,_G_Temple_Poole_(1886).jpg
+
+## Perth: Sir James Mitchell Park on the South Perth foreshore, looking across to the city.
+
+- File: `images/sir-james-mitchell-park-from-mill-point-road.jpg`
+- Credit: Photograph: JarrahTree, 2 October 2016.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Sir_James_Mitchell_Park_from_Mill_Point_Road.jpg
+
+## South West: Daisy, the Cow on the Corner, Brunswick Junction, January 2023.
+
+- File: `images/cow-on-the-corner-brunswick-junction-january-2023.jpg`
+- Credit: Photograph: Calistemon, 14 January 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Cow_on_the_Corner,_Brunswick_Junction,_January_2023.jpg

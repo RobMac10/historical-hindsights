@@ -957,6 +957,35 @@
           "noMap": true
         },
         {
+          "id": "spearwood-market-gardens",
+          "sort": "2019-07-01",
+          "dateLabel": "July 2019",
+          "title": "Spearwood's market gardens in paint and steel",
+          "place": "Spearwood Avenue, Spearwood",
+          "hook": "Spearwood's red-brown soil was so productive that it became Perth's food bowl. A railway reached the district in 1905, and during the Second World War its growers were exempted from military service because supplying food was essential work.",
+          "more": [
+            "In July 2019 a 22-panel mural, Spearwood Heritage Walls, was unveiled on the corner of Rockingham Road and Spearwood Avenue. Local artist Irene Osborne painted the panels from about a hundred old photographs lent by local families. They show the vineyards, lime kilns, steam train, churches and the migrant families who worked the market gardens.",
+            "The mural was the idea of a group of local people, led by Len Glamuzina, who wanted Spearwood's history remembered after the housing boom of the 1980s covered the gardens.",
+            "Further along Spearwood Avenue, near the Beeliar Road roundabout, stand three metal sculptures by Dawn and Phillip Gamblen, made with local Croatian community representatives. They honour the market-gardening history that Cockburn shares with its sister city, Split in Croatia. The checkerboard of the Croatian flag and the Split coat of arms is cut with the shapes of market-garden crops."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Cockburn: Drive Thru Art Gallery",
+              "url": "https://www.cockburn.wa.gov.au/Adventure-and-Leisure/Libraries-History-Art-and-Culture/Drive-Thru-Art-Gallery"
+            },
+            {
+              "label": "Fremantle Herald: Growing identity (July 2019)",
+              "url": "https://heraldonlinejournal.com/2019/07/12/growing-identity/"
+            },
+            {
+              "label": "City of Cockburn: Sister Cities and Friendship Way",
+              "url": "https://www.cockburn.wa.gov.au/Adventure-and-Leisure/Libraries-History-Art-and-Culture/Sister-Cities-and-Friendship-Way"
+            }
+          ],
+          "mapsQuery": "Spearwood Heritage Walls, Rockingham Road and Spearwood Avenue, Spearwood WA"
+        },
+        {
           "id": "escape-artist",
           "sort": "2020-01-29",
           "dateLabel": "2020",

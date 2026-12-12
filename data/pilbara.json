@@ -318,6 +318,30 @@
           "culturalNote": true
         },
         {
+          "id": "monte-bello",
+          "sort": "1952-10-03",
+          "dateLabel": "3 October 1952",
+          "title": "The first British atomic test",
+          "place": "Trimouille Island, Montebello Islands",
+          "hook": "On 3 October 1952 Britain exploded its first atomic weapon at the Montebello Islands. Code-named Operation Hurricane, the bomb was set off inside the hull of the warship HMS Plym, anchored off Trimouille Island.",
+          "more": [
+            "Two more devices were exploded in 1956, one on a tower at the north end of Trimouille Island and one on a tower on Alpha Island.",
+            "A monument on Trimouille Island, put up for the 50th anniversary, marks the first test. Low levels of radiation remain, so visitors are asked to spend no more than one hour a day on Trimouille and Alpha Islands, and not to dig the soil or take away relics."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Explore Parks WA: Montebello Islands Conservation Estate",
+              "url": "https://exploreparks.dbca.wa.gov.au/get-inspired/park-feature-montebello-islands-conservation-estate"
+            },
+            {
+              "label": "Monument Australia: First British Atomic Test",
+              "url": "https://www.monumentaustralia.org/themes/government/foreign/display/101712-first-british-atomic-test"
+            }
+          ],
+          "mapsQuery": "Trimouille Island, Montebello Islands WA"
+        },
+        {
           "id": "hilditch",
           "sort": "1957-01-01",
           "dateLabel": "1957",

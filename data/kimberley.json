@@ -262,6 +262,36 @@
           "mapsQuery": "Cable Beach, Broome WA"
         },
         {
+          "id": "cable-house",
+          "sort": "1889-02-27",
+          "dateLabel": "1889 to 1914",
+          "title": "From Cable House to Court House",
+          "place": "Broome Court House",
+          "hook": "The building that is now the Broome Court House was the station for the telegraph cable from Java. It worked as the cable station from 1889 until 1914.",
+          "more": [
+            "In 2006 Engineers Australia and the Shire of Broome put a heritage marker plaque at the Court House, telling the story of the 1,650 kilometre cable."
+          ],
+          "image": {
+            "src": "images/broome-courthouse.jpg",
+            "alt": "A brick path under shady trees leading to a low building, with a sign beside the path",
+            "caption": "The path to the Broome Courthouse, with its sign reading Former Cable Station, photographed in October 2005.",
+            "credit": "Photograph: christophe mallet, 1 October 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broome_Courthouse.jpg",
+            "licence": "CC BY-SA 2.0"
+          },
+          "links": [
+            {
+              "label": "Engineers Australia: Broome to Java submarine telegraph cable, plaque booklet (PDF)",
+              "url": "https://www.engineersaustralia.org.au/sites/default/files/resource-files/2017-01/Pages%20from%20Broome%20Java%20Booklet.compressed.pdf"
+            },
+            {
+              "label": "Engineers Australia: Broome to Java Telegraph Cable, 1889",
+              "url": "https://portal.engineersaustralia.org.au/heritage/broome-java-telegraph-cable-1889"
+            }
+          ],
+          "mapsQuery": "Broome Courthouse, Broome WA"
+        },
+        {
           "id": "roebuck-plains",
           "sort": "1889-06-01",
           "dateLabel": "1880s and 1890s",
@@ -530,6 +560,26 @@
           "mapsQuery": "Prison Boab Tree, Derby WA"
         },
         {
+          "id": "rfds-derby",
+          "sort": "1955-07-21",
+          "dateLabel": "1955",
+          "title": "The Flying Doctor comes to Derby",
+          "place": "Derby Airport",
+          "hook": "The Royal Flying Doctor Service opened its Derby base in 1955. It was the start of the Flying Doctor working out of the Kimberley.",
+          "more": [
+            "Between 2011 and 2015 the base was upgraded from an aircraft hangar to a transfer centre for staff and patients.",
+            "In 2017 the RFDS said it would move the Derby crews to its new base in Broome, 220 kilometres away, by 2018."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Broome Advertiser: Derby base to close after six decades (2017)",
+              "url": "https://www.broomead.com.au/news/regional/derby-base-to-close-after-six-decades-ng-b88631713z"
+            }
+          ],
+          "mapsQuery": "Derby Airport, Derby WA"
+        },
+        {
           "id": "kuri-bay",
           "sort": "1956-01-01",
           "dateLabel": "1956",
@@ -577,6 +627,25 @@
             }
           ],
           "mapsQuery": "Mowanjum Aboriginal Art and Culture Centre, Derby WA"
+        },
+        {
+          "id": "ksota",
+          "sort": "1960-01-01",
+          "dateLabel": "1960",
+          "title": "The Kimberley School of the Air",
+          "place": "Derby",
+          "hook": "The Kimberley School of the Air began in 1960 at the Flying Doctor base at Derby Airport. Children on far-off stations had their lessons by radio.",
+          "more": [
+            "The school later moved to Derby District High School, and in 2002 into a new building of its own. Today teachers give lessons over the internet, helped by a home tutor with each child."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Kimberley School of the Air: about us",
+              "url": "https://www.ksota.wa.edu.au/about-us/"
+            }
+          ],
+          "mapsQuery": "Kimberley School of the Air, Marmion Street, Derby WA"
         },
         {
           "id": "ord",

@@ -334,6 +334,34 @@
           "mapsQuery": "The Perth Mint, 310 Hay Street, East Perth WA"
         },
         {
+          "id": "perth-synagogue",
+          "sort": "1897-01-01",
+          "dateLabel": "1897",
+          "title": "The synagogue in Brisbane Street",
+          "place": "Brisbane Street, Northbridge",
+          "hook": "The Perth Hebrew Congregation was founded in 1892, when the small Jewish community of Perth began holding regular services. Its synagogue in Brisbane Street opened in 1897, designed by William Wolf.",
+          "more": [
+            "The gold rush of the 1890s brought many Jewish families to Perth. The congregation became the main home of Jewish life in Western Australia.",
+            "The Brisbane Street synagogue was pulled down in 1975, and the congregation moved to a new synagogue in Menora. The stained glass memorial windows from Brisbane Street were set into a wall of the new building."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Perth Hebrew Congregation: history",
+              "url": "https://www.thephc.com.au/history"
+            },
+            {
+              "label": "City of Stirling Art and History Collection: Perth Hebrew Congregation",
+              "url": "https://collections.stirling.wa.gov.au/nodes/view/12564"
+            },
+            {
+              "label": "Office of Multicultural Interests: Judaism information sheet (PDF)",
+              "url": "https://www.omi.wa.gov.au/docs/librariesprovider2/culture-and-religion-information-sheets/judaism.pdf?sfvrsn=6c708717_3"
+            }
+          ],
+          "mapsQuery": "Perth Hebrew Congregation, Menora WA"
+        },
+        {
           "id": "his-majestys",
           "sort": "1904-12-24",
           "dateLabel": "1904",
@@ -638,6 +666,52 @@
           "noMap": true
         },
         {
+          "id": "perry-lakes-scoreboard",
+          "sort": "1962-11-01",
+          "dateLabel": "1962",
+          "title": "The Perry Lakes scoreboard",
+          "place": "Floreat",
+          "hook": "Perth hosted the 1962 British Empire and Commonwealth Games, and Perry Lakes Stadium was built as the main venue. The old scoreboard is the only part of the stadium still standing.",
+          "more": [
+            "The Heritage Council of Western Australia says the Games were one of the biggest events in the State after the Second World War, and marked Western Australia's coming of age on the world stage.",
+            "In 2026 the Heritage Council asked the public for comments on adding the former scoreboard to the State Register of Heritage Places. The apartments built around it in 2016 are not part of the listing."
+          ],
+          "image": {
+            "src": "images/timeboard-pl-gnangarra.jpg",
+            "alt": "A tall brick building with a large grid of scoreboard panels and a clock on top, with trees behind",
+            "caption": "The former Perry Lakes scoreboard, photographed on 13 May 2008.",
+            "credit": "Photograph: Gnangarra, 13 May 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timeboard_pl_gnangarra.jpg",
+            "licence": "CC BY 3.0 AU"
+          },
+          "links": [
+            {
+              "label": "Have Your Say WA: Perry Lakes Scoreboard (fmr), proposed State Register entry",
+              "url": "https://haveyoursay.dplh.wa.gov.au/perry-lakes-scoreboard"
+            }
+          ],
+          "mapsQuery": "Perry Lakes Scoreboard, Floreat WA"
+        },
+        {
+          "id": "rfds-jandakot",
+          "sort": "1964-01-01",
+          "dateLabel": "1964",
+          "title": "The Flying Doctor base at Jandakot",
+          "place": "Jandakot Airport",
+          "hook": "The Royal Flying Doctor Service set up its Jandakot base in 1964. Today it is the main transfer base in Western Australia, and patients are flown in from all over the State.",
+          "more": [
+            "The base holds the State-wide coordination centre, training rooms for nurses, doctors and pilots, an engineering hangar and a patient transfer unit. Planes also leave from here to take patients home to remote places."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Royal Flying Doctor Service: our bases (Jandakot)",
+              "url": "https://www.flyingdoctor.org.au/about-the-rfds/our-bases/"
+            }
+          ],
+          "mapsQuery": "Jandakot Airport WA"
+        },
+        {
           "id": "pioneer-women",
           "sort": "1968-01-01",
           "dateLabel": "1968",
@@ -889,6 +963,30 @@
           "mapsQuery": "Fraser Point Reserve, Riverside Drive, East Perth WA"
         },
         {
+          "id": "bali-burns",
+          "sort": "2002-10-13",
+          "dateLabel": "October 2002",
+          "title": "The burns team at Royal Perth Hospital",
+          "place": "Royal Perth Hospital",
+          "hook": "After the Bali bombings of 12 October 2002, the biggest group of survivors was flown to Royal Perth Hospital. Fiona Wood led the team that treated 28 patients with burns covering from 2 to 92 per cent of their bodies.",
+          "more": [
+            "Four operating theatres, 19 surgeons and 130 medical staff worked around the clock. Twenty-five of the patients survived.",
+            "Fiona Wood and scientist Marie Stoner started the first skin cell laboratory in Western Australia. Their spray-on skin method, used to cut down scarring from burns, is now used around the world."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Fiona Wood Foundation: about Fiona Wood",
+              "url": "https://www.fionawoodfoundation.org.au/fiona-wood/bio/"
+            },
+            {
+              "label": "Western Australian Government: WA medical icon to join State's key research fund (2024)",
+              "url": "https://www.wa.gov.au/government/media-statements/Cook-Labor-Government/WA-medical-icon-to-join-State%27s-key-research-fund--20240224"
+            }
+          ],
+          "mapsQuery": "Royal Perth Hospital, Perth WA"
+        },
+        {
           "id": "wheatley-figures",
           "sort": "2002-12-11",
           "dateLabel": "11 December 2002",
@@ -910,6 +1008,33 @@
             }
           ],
           "mapsQuery": "Yelverton Drive, Midland WA"
+        },
+        {
+          "id": "bali-memorial",
+          "sort": "2003-10-12",
+          "dateLabel": "12 October 2003",
+          "title": "The Bali Memorial in Kings Park",
+          "place": "Fraser Avenue, Kings Park",
+          "hook": "The Bali Memorial remembers the loss and suffering of the Bali terrorist attacks of 12 October 2002. The Governor, Lieutenant General John Sanderson, dedicated it on the first anniversary.",
+          "more": [
+            "The Sunrise Axis is lined up so that a ray of light enters the memorial at sunrise on 12 October each year.",
+            "As well as the engraved plaque, a grove of sixteen grass trees was planted, one for each Western Australian who died."
+          ],
+          "image": {
+            "src": "images/public-art-bali-memorial-kings-park.jpg",
+            "alt": "Curved rust-red walls on a paved terrace on a hilltop, with the river and city beyond",
+            "caption": "The Bali Memorial in Kings Park, photographed on 4 February 2011.",
+            "credit": "Photograph: Moondyne, 4 February 2011.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_-_Bali_Memorial,_Kings_Park.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Kings Park and Botanic Garden: memorials",
+              "url": "https://www.bgpa.wa.gov.au/memorials"
+            }
+          ],
+          "mapsQuery": "Bali Memorial, Kings Park, Perth WA"
         },
         {
           "id": "workers-wall",
@@ -1175,6 +1300,61 @@
           "mapsQuery": "Matagarup Bridge, Burswood WA"
         },
         {
+          "id": "wittenoom-plaque",
+          "sort": "2018-08-18",
+          "dateLabel": "18 August 2018",
+          "title": "The asbestos memorial in Solidarity Park",
+          "place": "Solidarity Park, West Perth",
+          "hook": "On 18 August 2018 a plaque was unveiled in Solidarity Park, opposite Parliament House. It honours the 4,000 Western Australians who have died from diseases caused by asbestos.",
+          "more": [
+            "The memorial was organised by the Asbestos Diseases Society and Unions WA. About 200 Wittenoom survivors and supporters came to the unveiling.",
+            "Blue asbestos was mined and milled at Wittenoom in the Pilbara until the industry closed in 1966. The Asbestos Diseases Society of Australia was formed in 1979 to help people from the town who became ill."
+          ],
+          "image": {
+            "src": "images/solidarity-park.jpg",
+            "alt": "Steps up to a small park with a brick memorial pillar and brick walls holding plaques",
+            "caption": "Solidarity Park, West Perth, photographed on 20 June 2024.",
+            "credit": "Photograph: The Logical Positivist, 20 June 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solidarity_Park.jpg",
+            "licence": "CC0"
+          },
+          "links": [
+            {
+              "label": "ABC News: A memorial honours the many people who died because of Wittenoom's asbestos history (2018)",
+              "url": "https://www.abc.net.au/news/2018-08-18/wittenoom-asbestos-memorial-unveiled-in-perth/10135906"
+            },
+            {
+              "label": "Asbestos Diseases Society of Australia: Wittenoom",
+              "url": "https://asbestosdiseases.org.au/information/wittenoom-overview/wittenoom-memorial/"
+            }
+          ],
+          "mapsQuery": "Solidarity Park, West Perth WA"
+        },
+        {
+          "id": "winmar-statue",
+          "sort": "2019-07-06",
+          "dateLabel": "6 July 2019",
+          "title": "The Nicky Winmar statue",
+          "place": "Optus Stadium, Burswood",
+          "hook": "On 6 July 2019 a statue of AFL great Nicky Winmar was unveiled at Optus Stadium. It shows his stand against racist abuse from the crowd at a St Kilda and Collingwood match in 1993.",
+          "more": [
+            "Nicky Winmar unveiled the statue himself, with the Premier and the AFL chief executive, before the 50th Western Derby and during NAIDOC Week. It stands between the stadium and the Matagarup Bridge.",
+            "Over at Subiaco, the old home of WA football, the heritage-listed Subiaco Oval entry gates were refurbished and kept as the main entry into the new Subi East."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Western Australian Government: Nicky Winmar statue unveiled at Optus Stadium",
+              "url": "https://www.wa.gov.au/government/media-statements/McGowan%20Labor%20Government/Nicky-Winmar-statue-unveiled-at-Optus-Stadium-20190706"
+            },
+            {
+              "label": "DevelopmentWA: The Oval, Subi East, culture and heritage",
+              "url": "https://developmentwa.com.au/projects/residential/the-oval-subi-east/culture-and-heritage"
+            }
+          ],
+          "mapsQuery": "Optus Stadium, Burswood WA"
+        },
+        {
           "id": "boola-bardip",
           "sort": "2020-11-21",
           "dateLabel": "21 November 2020",
@@ -1203,6 +1383,26 @@
             }
           ],
           "mapsQuery": "Western Australian Museum Boola Bardip, 14 Francis Street, Perth WA"
+        },
+        {
+          "id": "sw-native-title",
+          "sort": "2021-02-25",
+          "dateLabel": "25 February 2021",
+          "title": "The South West Native Title Settlement",
+          "place": "The south-west of Western Australia",
+          "hook": "The South West Native Title Settlement began on 25 February 2021. It is the most comprehensive native title agreement ever negotiated in Australia, made between the local Aboriginal people and the Western Australian Government.",
+          "more": [
+            "The Settlement is made up of six Indigenous Land Use Agreements and covers about 200,000 square kilometres of the south-west.",
+            "On 29 March 2021 the Noongar Boodja Trust was set up to hold the Settlement's assets, and the first payments were made into it."
+          ],
+          "noPhoto": "No picture or map is shown here. This is the local Aboriginal people's agreement, and they tell its story best.",
+          "links": [
+            {
+              "label": "Western Australian Government: South West Native Title Settlement",
+              "url": "https://www.wa.gov.au/organisation/department-of-the-premier-and-cabinet/south-west-native-title-settlement"
+            }
+          ],
+          "culturalNote": true
         },
         {
           "id": "kalla-wirin",

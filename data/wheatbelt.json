@@ -266,6 +266,26 @@
           "noMap": true
         },
         {
+          "id": "moore-river",
+          "sort": "1918-01-01",
+          "dateLabel": "1918 to 1951",
+          "title": "The Moore River Native Settlement",
+          "place": "Near Mogumber",
+          "hook": "The Western Australian Government set up the Moore River Native Settlement in 1918. Under the Aborigines Act 1905, Aboriginal children from all over the State were sent there against their will.",
+          "more": [
+            "Children were taken from their families and kept in dormitories inside a fenced compound. Overcrowding, disease and poor health care went on for the whole life of the settlement, and many children ran away to get back to their families.",
+            "On 18 August 1951 the settlement was closed and handed to the Methodist Overseas Mission, which reopened it as Mogumber. It is a place of great significance to Aboriginal people across the State."
+          ],
+          "noPhoto": "No picture or map is shown here, out of respect for the Aboriginal families whose story this is.",
+          "links": [
+            {
+              "label": "Find and Connect: Moore River Native Settlement",
+              "url": "https://www.findandconnect.gov.au/entity/moore-river-native-settlement/"
+            }
+          ],
+          "culturalNote": true
+        },
+        {
           "id": "popes-hill",
           "sort": "1922-01-01",
           "dateLabel": "The 1920s",

@@ -373,6 +373,37 @@
             }
           ],
           "mapsQuery": "Dwellingup Trails and Visitor Centre, Marrinup Street, Dwellingup WA"
+        },
+        {
+          "id": "dawesville-channel",
+          "sort": "1994-04-23",
+          "dateLabel": "23 April 1994",
+          "title": "The Dawesville Channel",
+          "place": "Dawesville, south of Mandurah",
+          "hook": "On 23 April 1994 the Premier opened the Dawesville Channel, a $54 million cut through to the ocean. It was built to let sea water flush the Peel-Harvey Estuary, where algal blooms were killing fish every year.",
+          "more": [
+            "The opening was held on board the sail training ship Leeuwin. The job was finished eight months ahead of time, and more than 120 other ideas were looked at before the channel was chosen.",
+            "The $15.5 million Port Bouvard Bridge over the cut had opened on 18 September 1993."
+          ],
+          "image": {
+            "src": "images/dawesville-channel-showing-bridge.jpg",
+            "alt": "A long concrete bridge over a wide blue channel, with a rock wall in the front",
+            "caption": "The Dawesville Channel and the Port Bouvard Bridge, photographed on 22 December 2006.",
+            "credit": "Photograph: Orderinchaos, 22 December 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawesville_Channel_showing_bridge.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Western Australian Government: Official opening of Dawesville Channel (1994)",
+              "url": "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Official-opening-of-Dawesville-Channel-19940423"
+            },
+            {
+              "label": "Western Australian Government: Bridge over Dawesville Cut opened (1993)",
+              "url": "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Bridge-over-Dawesville-Cut-opened-19930918"
+            }
+          ],
+          "mapsQuery": "Dawesville Channel, Dawesville WA"
         }
       ]
     },

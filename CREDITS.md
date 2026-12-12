@@ -1585,3 +1585,45 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: Calistemon, 6 April 2021.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Katanning_All_Ages_Playground,_April_2021_01.jpg
+
+## The former Perry Lakes scoreboard, photographed on 13 May 2008.
+
+- File: `images/timeboard-pl-gnangarra.jpg`
+- Credit: Photograph: Gnangarra, 13 May 2008.
+- Licence: CC BY 3.0 AU
+- Source: https://commons.wikimedia.org/wiki/File:Timeboard_pl_gnangarra.jpg
+
+## The Bali Memorial in Kings Park, photographed on 4 February 2011.
+
+- File: `images/public-art-bali-memorial-kings-park.jpg`
+- Credit: Photograph: Moondyne, 4 February 2011.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Bali_Memorial,_Kings_Park.jpg
+
+## Solidarity Park, West Perth, photographed on 20 June 2024.
+
+- File: `images/solidarity-park.jpg`
+- Credit: Photograph: The Logical Positivist, 20 June 2024.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Solidarity_Park.jpg
+
+## The Dawesville Channel and the Port Bouvard Bridge, photographed on 22 December 2006.
+
+- File: `images/dawesville-channel-showing-bridge.jpg`
+- Credit: Photograph: Orderinchaos, 22 December 2006.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Dawesville_Channel_showing_bridge.jpg
+
+## The ruins of the old telegraph station at Eucla, photographed on 16 April 2017.
+
+- File: `images/eucla-telegraph-station-2017-03.jpg`
+- Credit: Photograph: Bahnfrend, 16 April 2017.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Eucla_Telegraph_Station,_2017_(03).jpg
+
+## The path to the Broome Courthouse, with its sign reading Former Cable Station, photographed in October 2005.
+
+- File: `images/broome-courthouse.jpg`
+- Credit: Photograph: christophe mallet, 1 October 2005.
+- Licence: CC BY-SA 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Broome_Courthouse.jpg

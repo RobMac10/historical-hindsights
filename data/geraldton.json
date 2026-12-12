@@ -594,6 +594,26 @@
           "mapsQuery": "Royal Flying Doctor Service base, Meekatharra WA"
         },
         {
+          "id": "meekatharra-sota",
+          "sort": "1959-09-14",
+          "dateLabel": "14 September 1959",
+          "title": "The first School of the Air in WA",
+          "place": "Meekatharra",
+          "hook": "The Meekatharra School of the Air began on 14 September 1959. It was the first School of the Air in Western Australia, run by radio from the Flying Doctor base.",
+          "more": [
+            "Rhonda Finch of Lorna Glen Station and the Country Women's Association talked the Education Department into starting it. At first there was one teacher, John Smedley, who already knew most of the children from his travels as the district's visiting teacher.",
+            "The base radio operator lent his studio, a room, a desk and a chair. On 27 November 1959 the parents held their first P&C meeting, on air."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Meekatharra School of the Air: our history",
+              "url": "https://meekatharrasota.wa.edu.au/history/"
+            }
+          ],
+          "mapsQuery": "Meekatharra School of the Air, Meekatharra WA"
+        },
+        {
           "id": "monkey-mia",
           "sort": "1964-01-01",
           "dateLabel": "1964",
@@ -945,6 +965,29 @@
             }
           ],
           "mapsQuery": "Sandstone water tanks, Griffith Street, Sandstone WA"
+        },
+        {
+          "id": "cocos-malay-geraldton",
+          "sort": "2025-02-18",
+          "dateLabel": "February 2025",
+          "title": "Cocos Malay treasures at the Museum of Geraldton",
+          "place": "Museum of Geraldton",
+          "hook": "From 18 February to 17 March 2025 the Museum of Geraldton held Living Histories. It showed traditional dress and treasured objects from Geraldton's Cocos Malay community, alongside the town's Chinese community.",
+          "more": [
+            "The Cocos (Keeling) Islands and Christmas Island are Australia's Indian Ocean Territories. The Western Australian Government delivers many state-type services to the islands under agreements with the Australian Government."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Western Australian Museum: Living Histories, Museum of Geraldton",
+              "url": "https://visit.museum.wa.gov.au/geraldton/living-histories"
+            },
+            {
+              "label": "Australian Government: Indian Ocean Territories",
+              "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/indian-ocean-territories"
+            }
+          ],
+          "mapsQuery": "Museum of Geraldton, Geraldton WA"
         },
         {
           "id": "perenjori",

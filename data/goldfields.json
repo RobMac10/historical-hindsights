@@ -60,6 +60,41 @@
       "title": "Quick Time",
       "points": [
         {
+          "id": "eucla-telegraph",
+          "sort": "1877-01-01",
+          "dateLabel": "1877",
+          "title": "The old telegraph station at Eucla",
+          "place": "Eucla, on the Nullarbor",
+          "hook": "Eucla began in 1877 as a repeater station on the overland telegraph. South Australia and Western Australia used different versions of Morse code, so every message passing through was copied from one code to the other by hand.",
+          "more": [
+            "A jetty and a tram line about a kilometre long were built to bring supplies in by sea.",
+            "In the 1890s a plague of rabbits ate the plants on the dunes. The sand began to drift, and it has buried and uncovered the station again and again. Today only stone walls show above the dunes, about 4 kilometres south of the roadhouse."
+          ],
+          "image": {
+            "src": "images/eucla-telegraph-station-2017-03.jpg",
+            "alt": "Roofless stone walls half buried in white sand, with trees behind and a blue sky",
+            "caption": "The ruins of the old telegraph station at Eucla, photographed on 16 April 2017.",
+            "credit": "Photograph: Bahnfrend, 16 April 2017.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucla_Telegraph_Station,_2017_(03).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Tourism Western Australia: Old Eucla Telegraph Station",
+              "url": "https://www.westernaustralia.com/en/attraction/old-eucla-telegraph-station/56b267a02cbcbe7073ae17d2"
+            },
+            {
+              "label": "Nullarbor Net: Eucla and the Old Telegraph Station",
+              "url": "https://www.nullarbornet.com.au/towns/eucla.html"
+            },
+            {
+              "label": "Shire of Dundas: Eucla Historical Museum",
+              "url": "https://visitdundas.com.au/things-to-do/attractions/eucla-historical-museum.aspx"
+            }
+          ],
+          "mapsQuery": "Eucla Telegraph Station, Eucla WA"
+        },
+        {
           "id": "bayley",
           "sort": "1892-09-17",
           "dateLabel": "17 September 1892",
@@ -341,6 +376,25 @@
             }
           ],
           "mapsQuery": "Warden Finnerty's Residence, Coolgardie WA"
+        },
+        {
+          "id": "coolgardie-synagogue",
+          "sort": "1896-09-01",
+          "dateLabel": "1896",
+          "title": "A synagogue on the goldfields",
+          "place": "Coolgardie",
+          "hook": "For Rosh Hashanah in 1894, eleven Jewish men held their service in a tent at Coolgardie. By Rosh Hashanah 1896 they had built a synagogue, named the Goldfields Hebrew Congregation.",
+          "more": [
+            "Most of the congregation were businessmen who followed the miners to the goldfields. The Coolgardie synagogue was out of use by 1899, as the town faded."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Australian Jewish Historical Society: 1894 Rosh Hashanah in Coolgardie",
+              "url": "https://ajhs.com.au/2021/09/14/1894-coolgardie-wa-and-rosh-hashana/"
+            }
+          ],
+          "mapsQuery": "Coolgardie WA"
         },
         {
           "id": "camels-bayley",
@@ -746,6 +800,30 @@
             }
           ],
           "noMap": true
+        },
+        {
+          "id": "kalgoorlie-synagogue",
+          "sort": "1902-01-01",
+          "dateLabel": "1902",
+          "title": "The Kalgoorlie synagogue",
+          "place": "Kalgoorlie",
+          "hook": "In 1896 the Jewish people of Kalgoorlie asked the government for land for a synagogue, saying there were over 50 of them in town. After some years of red tape, the synagogue was built in 1902.",
+          "more": [
+            "High Holy Day services were held in Kalgoorlie's municipal buildings from 1896 until the synagogue was ready.",
+            "The Australian Jewish Historical Society found little sign of anti-Jewish feeling on the goldfields. Some Jewish residents took part in local politics."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Australian Jewish Historical Society: 1894 Rosh Hashanah in Coolgardie",
+              "url": "https://ajhs.com.au/2021/09/14/1894-coolgardie-wa-and-rosh-hashana/"
+            },
+            {
+              "label": "Office of Multicultural Interests: Judaism information sheet (PDF)",
+              "url": "https://www.omi.wa.gov.au/docs/librariesprovider2/culture-and-religion-information-sheets/judaism.pdf?sfvrsn=6c708717_3"
+            }
+          ],
+          "mapsQuery": "Kalgoorlie WA"
         },
         {
           "id": "water",

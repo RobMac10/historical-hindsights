@@ -1473,3 +1473,38 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: Calistemon, 11 April 2022.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Loaded_coal_train_passing_through_Collie,_April_2022_01.jpg
+
+## The Abbey Church at New Norcia, photographed on 11 March 2010.
+
+- File: `images/new-norcia-gnangarra-1-v2.jpg`
+- Credit: Photograph: Gnangarra, 11 March 2010.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:New_norcia_gnangarra_1_v2.jpg
+
+## The Newcastle Gaol Museum in Toodyay, photographed on 16 November 2026.
+
+- File: `images/newcastle-gaol-museum-toodyay-november-2026-03.jpg`
+- Credit: Photograph: Calistemon, 16 November 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Newcastle_Gaol_Museum,_Toodyay,_November_2026_03.jpg
+
+## The Albert Facey Homestead in Wickepin, photographed on 5 October 2020.
+
+- File: `images/albert-facey-homestead-october-2020-02.jpg`
+- Credit: Photograph: Calistemon, 5 October 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Albert_Facey_Homestead,_October_2020_02.jpg
+
+## Lake Dumbleyung, photographed on 28 September 2021.
+
+- File: `images/dumbleyung-lake-2.jpg`
+- Credit: Photograph: Hughesdarren, 28 September 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Dumbleyung_Lake_2.jpg
+
+## Salt lakes in the Wheatbelt, seen from space by NASA in December 2018. The white patches are salt.
+
+- File: `images/salt-lakes-in-australia-s-wheatbelt-modis-2018-12-14.jpg`
+- Credit: Image: MODIS Land Rapid Response Team, NASA Goddard Space Flight Center, December 2018.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Salt_Lakes_in_Australia%27s_Wheatbelt_(MODIS_2018-12-14).jpg

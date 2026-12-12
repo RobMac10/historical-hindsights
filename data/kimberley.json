@@ -11,12 +11,73 @@
       "title": "Deep Time",
       "points": [
         {
+          "id": "gantheaume",
+          "sort": "-130000000",
+          "dateLabel": "Deep Time",
+          "title": "Dinosaur tracks at Broome",
+          "place": "Gantheaume Point, Broome",
+          "hook": "The footprints in the reef around Broome are about 130 million years old. Scientists say meat-eating dinosaurs three to four metres long made them. They are part of 21 kinds of dinosaur track found along 25 kilometres of the Kimberley coast.",
+          "more": [
+            "The Goolarabooloo people tell the story of these tracks as part of the Law of Marella, the Emu Man, who walked this coast. Some of that story is shared and some stays with the community. The Goolarabooloo have worked with scientists and the local council to look after the tracks."
+          ],
+          "image": {
+            "src": "images/dinosaur-footprints-broome-australia.jpg",
+            "alt": "Large footprints pressed into pale rock",
+            "caption": "Dinosaur footprints in the rock at Broome.",
+            "credit": "Photograph: Sixcherries, 26 May 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinosaur_footprints_Broome_Australia.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "ABC Deep Time: Dinosaur Dreaming tracks",
+              "url": "https://www.abc.net.au/news/deeptime/tell-me-a-story/goolarabooloo-dinosaur-dreaming-tracks/"
+            },
+            {
+              "label": "Broome Visitor Centre: Dinosaur footprints",
+              "url": "https://www.visitbroome.com.au/see-and-do/dinosaurfootprints"
+            }
+          ],
+          "mapsQuery": "Gantheaume Point, Broome WA"
+        },
+        {
+          "id": "wolfe-creek",
+          "sort": "-120000",
+          "dateLabel": "Deep Time",
+          "title": "Kandimalal, the Wolfe Creek Crater",
+          "place": "Wolfe Creek Meteorite Crater National Park",
+          "hook": "A huge meteorite hit the ground here and left a crater. A 2019 dating study found it most likely happened around 120,000 years ago. The earlier estimate was 300,000 years.",
+          "more": [
+            "Aboriginal people have always known the crater. Kandimalal is the Jaru name. Europeans only came across it in 1947. The park describes it as a place of cultural significance, woven into Aboriginal creation stories.",
+            "Climbing down into the crater is not allowed, because the slopes are steep and the rocks are loose."
+          ],
+          "image": {
+            "src": "images/wolfe-creek-meteorite-crater-at-sunset.jpg",
+            "alt": "A wide round crater in red desert country under a purple sky",
+            "caption": "The Wolfe Creek Crater at sunset.",
+            "credit": "Photograph: JAMO B, 27 April 2017.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolfe_Creek_Meteorite_Crater_at_Sunset.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Parks and Wildlife: Wolfe Creek Meteorite Crater National Park",
+              "url": "https://exploreparks.dbca.wa.gov.au/park/wolfe-creek-meteorite-crater-national-park"
+            },
+            {
+              "label": "University of Wollongong: New study reveals secrets of Wolfe Creek Crater",
+              "url": "https://www.uow.edu.au/media/2019/new-study-reveals-secrets-of-wolfe-creek-crater.php"
+            }
+          ],
+          "mapsQuery": "Wolfe Creek Meteorite Crater National Park, WA"
+        },
+        {
           "id": "rubibi",
           "sort": "-1000",
           "dateLabel": "Deep Time",
           "title": "Shell and boab",
           "place": "Rubibi, Broome",
-          "hook": "Broome is on Rubibi, where pearlshell was valuable to the local Aboriginal people for thousands of years, carved and traded far inland. Around Kununurra, boab nut engraving is an old art.",
+          "hook": "Broome stands on the country of the Yawuru people, and pearl shell has long been highly valued by the saltwater people of this coast. Far inland at Kununurra, boab nut engraving is a traditional art form found only in the Kimberley.",
           "more": [],
           "image": {
             "src": "images/town-beach-and-environs-at-high-tide-broome-wa-australia-02.jpg",
@@ -26,7 +87,36 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Town_Beach_and_environs_at_high_tide,_Broome,_WA,_Australia_02.jpg",
             "licence": "CC0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Waringarri Aboriginal Arts: About",
+              "url": "https://www.waringarriarts.com.au/about-us"
+            },
+            {
+              "label": "Broome Visitor Centre: Chinatown and the traditional lands of the Yawuru",
+              "url": "https://www.visitbroome.com.au/blog/2026/chinatown-broome-the-heart-of-broomes-multicultural-heritage"
+            }
+          ],
+          "mapsQuery": "Town Beach, Broome WA"
+        },
+        {
+          "id": "lurujarri",
+          "sort": "-800",
+          "dateLabel": "Deep Time",
+          "title": "The Lurujarri Heritage Trail",
+          "place": "Gantheaume Point to Coulomb Point",
+          "hook": "The Lurujarri Heritage Trail runs along the coast north of Broome, following a traditional song cycle. The Goolarabooloo say the Law in that song cycle has been passed down unbroken since creation.",
+          "more": [
+            "In 1987 a Goolarabooloo elder started the walk to bring his people back to walking their Country, and invited outsiders to join for the first time. Three years later he was awarded the Order of Australia Medal for helping people understand each other across cultures."
+          ],
+          "noPhoto": "This app shows no photographs of the trail or its song cycle. They belong to the Goolarabooloo.",
+          "links": [
+            {
+              "label": "Goolarabooloo: The Lurujarri Dreaming Trail",
+              "url": "https://goolarabooloo.org.au/lurujarri.html"
+            }
+          ],
+          "culturalNote": true
         }
       ]
     },
@@ -35,14 +125,37 @@
       "title": "Quick Time",
       "points": [
         {
+          "id": "durack-trek",
+          "sort": "1883-06-01",
+          "dateLabel": "1883 to 1885",
+          "title": "The Durack overlanders",
+          "place": "Thylungra, Queensland, to the Ord River",
+          "hook": "Patsy Durack's family drove about 7,250 breeding cattle and 200 horses from Thylungra station, on a tributary of Cooper's Creek in south-west Queensland, to the Ord River in the Kimberley. It took two years and four months and covered about 3,000 miles. Half the cattle and several men were lost.",
+          "more": [
+            "At the time it was the longest cattle drive Australian drovers had made. The Duracks took up land on the Ord, and Solomon Emanuel's family took up land on the Fitzroy. The Argyle Homestead Museum says the Duracks succeeded because of the trust and cooperation of the Miriuwung and Gajerrong people, whose land it was."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Australian Dictionary of Biography: Patrick Durack",
+              "url": "https://adb.anu.edu.au/biography/durack-patrick-3457"
+            },
+            {
+              "label": "Argyle Homestead Museum",
+              "url": "https://argylehomesteadmuseum.com.au/"
+            }
+          ],
+          "noMap": true
+        },
+        {
           "id": "pearling",
-          "sort": "1883-01-01",
-          "dateLabel": "1883",
+          "sort": "1883-11-21",
+          "dateLabel": "21 November 1883",
           "title": "The pearling town",
           "place": "Broome",
-          "hook": "By the early 1900s Broome supplied about eighty per cent of the world's mother-of-pearl. The work was done in hard-hat diving suits by Aboriginal, Japanese, Malay, Chinese, Koepanger and European divers.",
+          "hook": "Broome was gazetted on 21 November 1883, when the settlement on Roebuck Bay was a few pearling camps on the sand hills. By the early 1900s it supplied about eighty per cent of the world's mother-of-pearl. The work was done in hard-hat diving suits by Aboriginal, Japanese, Malay, Chinese, Koepanger and European divers.",
           "more": [
-            "The Memorial to the Hard-hat Divers, by Joan Walsh-Smith and Charles Smith, was unveiled on 27 August 1999."
+            "Many Aboriginal men and women worked on the luggers as divers. In the early years many were brought to the work by force."
           ],
           "image": {
             "src": "images/ancel-lugger-fremantle-western-australia.jpg",
@@ -52,52 +165,210 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancel_Lugger,_Fremantle,_Western_Australia.jpg",
             "licence": "CC BY-SA 3.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Western Australian Museum: Growing pearls",
+              "url": "https://museum.wa.gov.au/explore/lustre-online-text-panels/growing-pearls/index.html"
+            },
+            {
+              "label": "Broome Visitor Centre: Chinatown and its pearling history",
+              "url": "https://www.visitbroome.com.au/blog/2026/chinatown-broome-the-heart-of-broomes-multicultural-heritage"
+            }
+          ],
+          "mapsQuery": "Chinatown, Broome WA"
         },
         {
           "id": "halls-creek",
-          "sort": "1885-01-01",
-          "dateLabel": "1885",
+          "sort": "1885-07-14",
+          "dateLabel": "14 July 1885",
           "title": "The first gold",
           "place": "Halls Creek",
-          "hook": "Charles Hall and Jack Slattery found payable gold at Halls Creek, the first in Western Australia. About ten thousand men came between 1885 and 1887 for a rush that ended quickly.",
-          "more": [],
+          "hook": "On 14 July 1885 Charles Hall's party found payable gold at a place they named Halls Creek. The party was Hall, John Slattery, Alexander Nicholson, Joseph McCague, John Campbell and August Pontt. The news set off the Kimberley gold rush.",
+          "more": [
+            "Many thousands of men came, walking 600 kilometres from Derby or 400 from Wyndham. When the first warden arrived in September 1886 he found about 2,000 men at the diggings, many of them sick. By the end of 1886 the rush was over, and in February 1887 only about 600 men were left."
+          ],
           "image": {
-            "src": "images/00-2128-halls-creek-western-australia.jpg",
-            "alt": "A small outback town under a wide sky",
-            "caption": "Halls Creek.",
-            "credit": "Photograph: W. Bulach, 5 April 2009.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_2128_Halls_Creek_-_Western_Australia.jpg",
-            "licence": "CC BY-SA 4.0"
+            "src": "images/oldhallscreek-ruins.jpg",
+            "alt": "A shade shelter and stone remains in dry bush under a blue sky",
+            "caption": "The ruins of Old Halls Creek.",
+            "credit": "Photograph: Martin Kraft, 6 August 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OldHallsCreek_Ruins.jpg",
+            "licence": "CC BY-SA 3.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Geological Survey of Western Australia: The Kimberley gold rush of 1885-86 (PDF)",
+              "url": "https://warmelpdstageodocspub.blob.core.windows.net/gswa-publications/gsdar2004-05_kimberley_gold_rush_1885-86.pdf"
+            },
+            {
+              "label": "Halls Creek Tourism: Halls Creek history",
+              "url": "https://www.hallscreektourism.com.au/information/halls-creek-history"
+            }
+          ],
+          "mapsQuery": "Old Halls Creek, Halls Creek WA"
         },
         {
-          "id": "sun-pictures",
-          "sort": "1916-12-09",
-          "dateLabel": "December 1916",
-          "title": "Sun Pictures",
-          "place": "Carnarvon Street, Broome",
-          "hook": "Built for master pearler Ted Hunter on the site of the Yamasaki family's store and Noh theatre, Sun Pictures seats people under the stars. Seating was divided by nationality until 1967. It still shows films.",
+          "id": "wyndham-port",
+          "sort": "1886-01-01",
+          "dateLabel": "1886",
+          "title": "Wyndham, the gold rush port",
+          "place": "Wyndham",
+          "hook": "The Port of Wyndham was gazetted in 1886 to serve the cattle stations and the gold prospectors heading for Halls Creek. The government gazetted a townsite, but only part of the Resident Magistrate's house was ever built there. The settlement grew up around the jetty at Anthon's Landing instead.",
           "more": [],
           "image": {
-            "src": "images/broome-sun-pictures-01.jpg",
-            "alt": "The front of an old corrugated-iron open-air cinema",
-            "caption": "Sun Pictures, Broome.",
-            "credit": "Photograph: Dan arndt, 30 September 2021.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broome_-_Sun_Pictures_01.jpg",
+            "src": "images/five-rivers-lookout.jpg",
+            "alt": "A wide flat plain and tidal flats seen from a hilltop through trees",
+            "caption": "The view over Wyndham from Five Rivers Lookout.",
+            "credit": "Photograph: Haukanin, 23 June 2017.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Five_Rivers_Lookout.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Kimberley Ports Authority: Port of Wyndham",
+              "url": "https://kimberleyports.wa.gov.au/about-kimberley-ports/port-of-wyndham"
+            },
+            {
+              "label": "Shire of Wyndham-East Kimberley: Local Heritage Survey (PDF)",
+              "url": "https://www.swek.wa.gov.au/Profiles/swek/Assets/ClientData/APPENDIX_2_-_Heritage_List_-_March_2023.pdf"
+            }
+          ],
+          "mapsQuery": "Five Rivers Lookout, Wyndham WA"
+        },
+        {
+          "id": "cable-beach",
+          "sort": "1889-02-26",
+          "dateLabel": "26 February 1889",
+          "title": "How Cable Beach got its name",
+          "place": "Cable Beach, Broome",
+          "hook": "A telegraph cable 1,650 kilometres long was laid from Banjoewangie, in Java, to Broome. It took ten days, and the cable came ashore on 26 February 1889. That is why the beach is called Cable Beach.",
+          "more": [
+            "The link to Europe helped the Broome and Kimberley regions grow. Cable House was built in 1889 for the staff who operated the line."
+          ],
+          "image": {
+            "src": "images/dusk-at-cable-beach-broome-wa-australia-07.jpg",
+            "alt": "A sandy beach and calm sea at sunset with a palm tree",
+            "caption": "Cable Beach at dusk.",
+            "credit": "Photograph: Ridiculopathy.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dusk_at_Cable_Beach,_Broome,_WA,_Australia_07.jpg",
+            "licence": "CC0"
+          },
+          "links": [
+            {
+              "label": "Engineers Australia: Broome to Java Telegraph Cable, 1889",
+              "url": "https://portal.engineersaustralia.org.au/heritage/broome-java-telegraph-cable-1889"
+            }
+          ],
+          "mapsQuery": "Cable Beach, Broome WA"
+        },
+        {
+          "id": "roebuck-plains",
+          "sort": "1889-06-01",
+          "dateLabel": "1880s and 1890s",
+          "title": "Who fed Broome",
+          "place": "Roebuck Plains Station and Broome",
+          "hook": "Streeter & Co, the pearl dealers, bought Roebuck Plains Station to supply the town with meat, and built the Roebuck Hotel to keep the pearling crews content at Roebuck Bay. Market gardens, mostly worked by Chinese and Japanese gardeners, supplied the vegetables.",
+          "more": [
+            "The University of Western Australia's Collected records list Sun Chang Sing's market garden in Broome, and the men who worked there."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "UWA Collected: Sun Chang Sing's Market Garden, Broome",
+              "url": "https://collected.uwa.edu.au/nodes/view/48258"
+            },
+            {
+              "label": "Broome Visitor Centre: Streeter's Jetty",
+              "url": "https://www.visitbroome.com.au/activities/streeters-jetty"
+            }
+          ],
+          "noMap": true
+        },
+        {
+          "id": "jandamarra",
+          "sort": "1894-01-01",
+          "dateLabel": "1894 to 1897",
+          "title": "Jandamarra and the Bunuba resistance",
+          "place": "Bunuba Country, Fitzroy Valley",
+          "hook": "In the 1890s a young Bunuba leader, Jandamarra, led three years of resistance against the pastoralists who had taken Bunuba Country. He worked from the safety of the limestone ranges. He was shot dead at Tunnel Creek on 1 April 1897, and the Bunuba say that was effectively the end of the resistance.",
+          "more": [
+            "The Bunuba tell this story themselves. Their history says that while Jandamarra was hunted, armed pastoralists shot or arrested Bunuba people they came across, and that Bunuba people were marched in neck chains to Derby for spearing livestock.",
+            "Windjana Gorge National Park is on Bunuba Country and is jointly managed by the Bunuba and the State Government."
+          ],
+          "noPhoto": "This app shows no pictures and no places connected with these events. The story is told in the Bunuba people's own words, on their website.",
+          "links": [
+            {
+              "label": "Bunuba Country: History",
+              "url": "https://www.bunuba.com/history"
+            },
+            {
+              "label": "Parks and Wildlife: Joint management partner profiles",
+              "url": "https://www.dbca.wa.gov.au/management/aboriginal-engagement/joint-management/joint-management-partner-profiles"
+            }
+          ],
+          "culturalNote": true
+        },
+        {
+          "id": "cemeteries",
+          "sort": "1896-01-01",
+          "dateLabel": "1896 onwards",
+          "title": "Broome's Japanese and Chinese cemeteries",
+          "place": "Port Drive, Broome",
+          "hook": "The Japanese Cemetery in Broome dates from 1896 and is the largest Japanese cemetery in Australia. The Chinese Cemetery is next to it, and there is also a Muslim cemetery with the graves of Malay divers. Pearl diving was dangerous, and most of the deaths recorded here were from the bends or drowning.",
+          "more": [
+            "A stone obelisk remembers those drowned in the 1908 cyclone. The cyclones of 1887 and 1935 each killed at least 140 men. Many headstones are carved from coloured beach rock.",
+            "This app shows no photographs of the graves."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Broome Visitor Centre: Broome's Japanese and Chinese Cemeteries",
+              "url": "https://www.visitbroome.com.au/activities/japanesecemetarybroome"
+            }
+          ],
+          "mapsQuery": "Japanese Cemetery, Port Drive, Broome WA"
+        },
+        {
+          "id": "streeters-jetty",
+          "sort": "1897-01-01",
+          "dateLabel": "1897",
+          "title": "Streeter's Jetty",
+          "place": "Dampier Terrace, Broome",
+          "hook": "Streeter's Jetty was built for the pearl dealers E. W. Streeter & Co and was in use by 1897. Luggers reached it along a channel cut through the mangroves to Dampier Creek.",
+          "more": [
+            "In 1897 the government built a town jetty at Mangrove Point, and a tramway linked the two jetties with Chinatown. The tramway ran until 1948. Today a 1.2-kilometre heritage trail starts at the jetty and loops through Chinatown, past Sun Pictures, Captain Gregory's House and Johnny Chi Lane."
+          ],
+          "image": {
+            "src": "images/streeter-s-jetty-2019-02.jpg",
+            "alt": "A timber walkway running between green mangroves",
+            "caption": "The walkway to Streeter's Jetty through the mangroves.",
+            "credit": "Photograph: Bahnfrend, 11 January 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streeter%27s_Jetty,_2019_(02).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Broome Visitor Centre: Streeter's Jetty",
+              "url": "https://www.visitbroome.com.au/activities/streeters-jetty"
+            },
+            {
+              "label": "Trails WA: Heritage Trail, Broome",
+              "url": "https://trailswa.com.au/trails/trail/heritage-trail-broome"
+            }
+          ],
+          "mapsQuery": "Streeter's Jetty, Dampier Terrace, Broome WA"
         },
         {
           "id": "beagle-bay",
-          "sort": "1917-01-01",
-          "dateLabel": "1917",
+          "sort": "1915-06-01",
+          "dateLabel": "1915 to 1918",
           "title": "The pearl-shell church",
           "place": "Beagle Bay",
-          "hook": "The Sacred Heart Church was built during the First World War from bricks made by hand and fired on site, with mortar of burnt shell lime. Its altar is set with pearl shell.",
-          "more": [],
+          "hook": "Work on the Sacred Heart Church began in 1915, when the German priests and brothers who ran the Beagle Bay mission were under house arrest in the First World War. Major construction was finished in 1917, and the church was opened on 15 August 1918. Its bricks were made by hand and fired on site, with mortar of burnt shell lime.",
+          "more": [
+            "A team of local women made the shell decorations with Fr Wilhelm Droste, using mother of pearl, cowries, volutes and olive shells. The design joins local Aboriginal symbols with Christian symbols and European mosaic work.",
+            "The church is precious to the Stolen Generations, who are part of Beagle Bay's history."
+          ],
           "image": {
             "src": "images/beagle-bay-mother-of-pearl-church.jpg",
             "alt": "A white church with a pointed gable",
@@ -106,7 +377,96 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beagle_Bay_%E2%80%98Mother_of_Pearl%E2%80%99_church.jpg",
             "licence": "CC0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Archdiocese of Perth: Beagle Bay celebrates 100 years of the Mother of Pearl church",
+              "url": "https://www.perthcatholic.org.au/News__Events-News-2018-August-Week_4-Beagle_Bay_celebrates_Centenary_Year_of_Mother_of_Pearl_Church.htm"
+            }
+          ],
+          "mapsQuery": "Sacred Heart Church, Beagle Bay WA"
+        },
+        {
+          "id": "sun-pictures",
+          "sort": "1916-12-09",
+          "dateLabel": "9 December 1916",
+          "title": "Sun Pictures",
+          "place": "Carnarvon Street, Broome",
+          "hook": "Master pearler Ted Hunter had Sun Pictures built on the site of the Yamasaki family's store and Noh theatre. It opened on 9 December 1916 with a silent film, and it still shows films under the stars.",
+          "more": [
+            "Until 1967 the seating was divided by race. Lugger crews, Malay, Koepanger, Filipino and Aboriginal, came in through a separate door. A levee bank built across the marsh in 1974 stopped the tides flooding the garden."
+          ],
+          "image": {
+            "src": "images/broome-sun-pictures-01.jpg",
+            "alt": "The front of an old corrugated-iron open-air cinema",
+            "caption": "Sun Pictures, Broome.",
+            "credit": "Photograph: Dan arndt, 30 September 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broome_-_Sun_Pictures_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Sun Pictures: History of Sun Pictures",
+              "url": "https://www.broomemovies.com.au/history-of-sun-pictures"
+            }
+          ],
+          "mapsQuery": "Sun Pictures, 8 Carnarvon Street, Broome WA"
+        },
+        {
+          "id": "darcy",
+          "sort": "1917-07-29",
+          "dateLabel": "29 July 1917",
+          "title": "Jim Darcy's accident at Halls Creek",
+          "place": "Halls Creek",
+          "hook": "On 29 July 1917 the stockman Jim Darcy was thrown from his horse at Ruby Plains Station and pinned under it. The nearest help was at Halls Creek, where the postmaster, Fred Tuckett, had only first-aid training. Taking instructions by telegraph from a Perth doctor, he operated on Darcy with a pocket-knife and a razor.",
+          "more": [
+            "Dr Joe Holland took two weeks to reach Halls Creek, over 3,700 kilometres by cattle boat, Model T Ford, sulky and on foot. Darcy had died the day before he arrived.",
+            "The case caught the attention of John Flynn, a Presbyterian minister. Halls Creek Tourism says it began the chain of events that led to the Royal Flying Doctor Service."
+          ],
+          "image": {
+            "src": "images/00-2128-halls-creek-western-australia.jpg",
+            "alt": "A small outback town under a wide sky",
+            "caption": "Halls Creek.",
+            "credit": "Photograph: W. Bulach, 5 April 2009.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_2128_Halls_Creek_-_Western_Australia.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Halls Creek Tourism: Halls Creek history",
+              "url": "https://www.hallscreektourism.com.au/information/halls-creek-history"
+            }
+          ],
+          "mapsQuery": "Halls Creek WA"
+        },
+        {
+          "id": "ord-station",
+          "sort": "1941-03-01",
+          "dateLabel": "1941 to 1946",
+          "title": "Kim Durack's research station",
+          "place": "Carlton Reach and Ivanhoe Plain, Kununurra",
+          "hook": "In March 1941 the 24-year-old Kim Durack wrote a paper asking for a research station in the Kimberley. Before the year ended it was running on the Ord River at Carlton Reach. In August 1946 the Kimberley Research Station was set up on Ivanhoe Plain as a joint venture between the Commonwealth and Western Australian governments.",
+          "more": [
+            "Carlton Reach was a long waterhole on the Ord that the Kununurra Historical Society says was reputed to be the biggest in the Kimberley. The local Aboriginal people knew it as Thethebeleng. It now lies under Lake Kununurra."
+          ],
+          "image": {
+            "src": "images/sleeping-buddha-view.jpg",
+            "alt": "A rocky peak above green bush with a river in the distance",
+            "caption": "Ranges beside the Ord River near Kununurra.",
+            "credit": "Photograph: Steven Marshall /  (WT-shared) Cardboardbird at wts wikivoyage, 23 December 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sleeping_Buddha_view.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Kununurra Historical Society: Ord River Irrigation Area history",
+              "url": "https://www.kununurra.org.au/research/ord-river-irrigation-area-history"
+            },
+            {
+              "label": "Encyclopedia of Australian Science and Innovation: Kimberley Research Station",
+              "url": "https://www.eoas.info/biogs/A001185b.htm"
+            }
+          ],
+          "mapsQuery": "Kimberley Research Station, Kununurra WA"
         },
         {
           "id": "raid",
@@ -114,9 +474,9 @@
           "dateLabel": "3 March 1942",
           "title": "The raid on Roebuck Bay",
           "place": "Broome",
-          "hook": "Japanese aircraft destroyed the flying boats on the bay, full of Dutch refugees from Java. At low tide six of the wrecks still appear.",
+          "hook": "On 3 March 1942 nine Japanese Zero fighters attacked Broome. Flying boats full of Dutch refugees from Java were moored on Roebuck Bay. In about twenty minutes twenty-three Allied aircraft were burning on the airstrip or sinking in the bay.",
           "more": [
-            "For the eightieth anniversary, Paula Hart and Chris Maher made 9 Zeros – 9 Stories at Town Beach: nine figures laser-cut with first-person stories."
+            "The Dutch pilot Lieutenant Gus Winckel took a machine-gun and fired back, and damaged a raider so badly that it crashed into the sea. For the eightieth anniversary, Paula Hart and Chris Maher made 9 Zeros – 9 Stories at Town Beach: nine figures laser-cut with first-person stories."
           ],
           "image": {
             "src": "images/town-beach-and-environs-at-high-tide-broome-wa-australia-07.jpg",
@@ -126,16 +486,108 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Town_Beach_and_environs_at_high_tide,_Broome,_WA,_Australia_07.jpg",
             "licence": "CC0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Western Australian Museum: Zero Hour and Carnot Bay",
+              "url": "https://museum.wa.gov.au/research/research-areas/maritime-archaeology/treasures-from-the-deep/broome/zero-hour/index.html"
+            },
+            {
+              "label": "Australian War Memorial: Lieutenant Gus Winckel",
+              "url": "https://www.awm.gov.au/visit/exhibitions/underattack/end/winckel"
+            }
+          ],
+          "mapsQuery": "Town Beach, Broome WA"
+        },
+        {
+          "id": "prison-boab",
+          "sort": "1949-01-01",
+          "dateLabel": "1949",
+          "title": "The prison tree that wasn't",
+          "place": "Derby",
+          "hook": "The big hollow boab south of Derby has been called the Prison Boab Tree since the 1940s. The story is that Aboriginal prisoners were locked inside it in the 1890s on their way to Derby. Researchers say there is no evidence the tree was ever used that way.",
+          "more": [
+            "The ABC reported in 2017 that researchers have found some evidence the story began when details about a well-known prison boab at Wyndham were mixed up with the Derby tree, in a 1949 newspaper article about a painter's exhibition. The tree is on the State Heritage Register as the prison boab tree, and the researchers want it respected as a sacred site.",
+            "Aboriginal prisoners really were marched to Derby in neck chains. The Bunuba tell that history on their own website."
+          ],
+          "image": {
+            "src": "images/derby-boab-western-australia.jpg",
+            "alt": "A huge hollow boab tree with a rail fence around it",
+            "caption": "The Prison Boab Tree near Derby.",
+            "credit": "Photograph: Nachoman-au, 9 August 2003.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Derby_boab,_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "ABC News: Kimberley prison tree never used as a holding cell for Aboriginal prisoners",
+              "url": "https://www.abc.net.au/news/2017-03-23/derby-boab-prison-tree-a-myth/8380802"
+            },
+            {
+              "label": "Bunuba Country: History",
+              "url": "https://www.bunuba.com/history"
+            }
+          ],
+          "mapsQuery": "Prison Boab Tree, Derby WA"
+        },
+        {
+          "id": "kuri-bay",
+          "sort": "1956-01-01",
+          "dateLabel": "1956",
+          "title": "Kuri Bay and the first cultured pearls",
+          "place": "Kuri Bay and Chinatown, Broome",
+          "hook": "Australia's first cultured pearl farm opened at Kuri Bay in 1956. Pearls Proprietary Limited ran it, a partnership of American, Australian and Japanese pearlers, with Japanese technicians who knew how to grow pearls. The bay is named after Tokuichi Kuribayashi of Nippo Pearls.",
+          "more": [
+            "In Chinatown, three life-size bronze figures honour Kuribayashi, Hiroshi Iwaki and Keith Dureau. Plaques beside them pay tribute to everyone who sailed and dived for pearl, and to Indigenous pearl divers."
+          ],
+          "image": {
+            "src": "images/chinatown-statues-broome-western-australia-01.jpg",
+            "alt": "Three bronze men standing on red stone plinths with plaques",
+            "caption": "The Cultured Pearl Memorial in Chinatown, Broome.",
+            "credit": "Photograph: Rocket910, 26 September 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinatown_statues,_Broome,_Western_Australia_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Western Australian Museum: Growing pearls",
+              "url": "https://museum.wa.gov.au/explore/lustre-online-text-panels/growing-pearls/index.html"
+            }
+          ],
+          "mapsQuery": "Cultured Pearl Memorial, Carnarvon Street, Broome WA"
+        },
+        {
+          "id": "mowanjum",
+          "sort": "1956-06-01",
+          "dateLabel": "1956",
+          "title": "Mowanjum",
+          "place": "Near Derby",
+          "hook": "Mowanjum was set up in 1956 when the Presbyterian Church moved people from Wotjulum to a new site near Derby. Worrorra, Ngarinyin and Wunambal people had been moved from their northern homelands in the early 1900s, first to Kunmunya mission and then to Wotjulum. They were settled far from their own country.",
+          "more": [
+            "In 1975 the community moved again, to its present site east of Derby off the Gibb River Road. The Mowanjum Aboriginal Art and Culture Centre now runs programs that keep all three language groups connected to their homelands."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Mowanjum Aboriginal Art and Culture Centre: History",
+              "url": "https://mowanjumarts.com/about/history"
+            },
+            {
+              "label": "Find and Connect: Mowanjum",
+              "url": "https://www.findandconnect.gov.au/entity/mowanjum/"
+            }
+          ],
+          "mapsQuery": "Mowanjum Aboriginal Art and Culture Centre, Derby WA"
         },
         {
           "id": "ord",
-          "sort": "1963-01-01",
-          "dateLabel": "1963",
-          "title": "The Ord",
+          "sort": "1963-07-20",
+          "dateLabel": "20 July 1963",
+          "title": "The Ord River Diversion Dam",
           "place": "Kununurra",
-          "hook": "Kununurra was founded in 1961 for the Ord River Irrigation Scheme, to dam the river, tame its wet-season floods and farm the black plains. The Diversion Dam was built in 1963, and by the early 1970s Lake Argyle had formed, a freshwater sea in the ranges.",
-          "more": [],
+          "hook": "The Ord River Diversion Dam, built from 1960, was officially opened by Prime Minister Robert Menzies on 20 July 1963. The Queen and Prince Philip had visited the site on 17 March 1963 for a first ceremony. The dam holds back Lake Kununurra and sends water to the farms of the Ord scheme.",
+          "more": [
+            "The contractors were a Danish firm, Christiani & Nielsen, with the Perth firm Clough Engineering. They had just finished the Narrows Bridge in Perth."
+          ],
           "image": {
             "src": "images/ord-div-ewd-1-restored.jpg",
             "alt": "Construction machinery across a river",
@@ -144,7 +596,109 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ord_div_EWD_1_restored.jpg",
             "licence": "CC BY-SA 2.5 au"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Engineers Australia: Ord River Diversion Dam nomination (PDF)",
+              "url": "https://portal.engineersaustralia.org.au/system/files/engineering-heritage-australia/nomination-title/HRP.Ord%20River%20Diversion%20Dam.Nomination.V3.Sept%202013.pdf"
+            },
+            {
+              "label": "Kununurra Historical Society: 1960-1963, Ord Stage 1",
+              "url": "https://www.kununurra.org.au/research/1960-1963-ord-stage-1"
+            }
+          ],
+          "mapsQuery": "Ord River Diversion Dam, Kununurra WA"
+        },
+        {
+          "id": "ord-cairn",
+          "sort": "1963-07-21",
+          "dateLabel": "20 July 1963",
+          "title": "The commemoration cairn at the dam",
+          "place": "Ord River Diversion Dam, Kununurra",
+          "hook": "A cairn at the entrance to the Diversion Dam carries the plaque that records the opening of the Ord River Irrigation Area on 20 July 1963. The plaque is set in a mosaic of river stones arranged by the artist Elizabeth Durack, who came from a Kimberley pastoral family. The monument also names the main people who oversaw the funding, organising and planning of the project.",
+          "more": [
+            "The mosaic uses designs derived from Aboriginal rock art. This app does not show or describe them."
+          ],
+          "noPhoto": "This app shows no photograph of the mosaic. Its designs come from Aboriginal rock art.",
+          "links": [
+            {
+              "label": "Shire of Wyndham-East Kimberley: Local Heritage Survey (PDF)",
+              "url": "https://www.swek.wa.gov.au/Profiles/swek/Assets/ClientData/Local_Heritage_Survey_.pdf"
+            }
+          ],
+          "culturalNote": true
+        },
+        {
+          "id": "argyle-lake",
+          "sort": "1972-06-30",
+          "dateLabel": "30 June 1972",
+          "title": "Lake Argyle",
+          "place": "Ord River Dam, Lake Argyle",
+          "hook": "Prime Minister William McMahon opened the Ord River Dam on 30 June 1972. He told the crowd: \"Before us as you can see stretch the waters of the greatest man-made lake that has ever been built in Australia.\"",
+          "more": [
+            "The Western Australian Government named the lake Argyle after the Durack homestead that lay beneath it."
+          ],
+          "image": {
+            "src": "images/lake-argyle-dam-01.jpg",
+            "alt": "A long earth dam wall beside a rock gorge and green water",
+            "caption": "The Ord River Dam at Lake Argyle.",
+            "credit": "Photograph: Dan arndt, 29 May 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Argyle_dam_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Prime Ministerial Transcripts: McMahon, Opening of the Ord River Dam, 1972 (PDF)",
+              "url": "https://pmtranscripts.pmc.gov.au/sites/default/files/original/00002637.pdf"
+            }
+          ],
+          "mapsQuery": "Lake Argyle Dam, Lake Argyle WA"
+        },
+        {
+          "id": "noonkanbah",
+          "sort": "1978-03-01",
+          "dateLabel": "1978 to 1980",
+          "title": "Noonkanbah",
+          "place": "Noonkanbah Station, near Fitzroy Crossing",
+          "hook": "In 1976 the Aboriginal Land Fund Commission bought Noonkanbah Station for the Yungngora people, and about 200 people moved back to rebuild it. In 1978 the oil company Amax said it wanted to drill on their land. The Yungngora said no, because the drilling was on a sacred site.",
+          "more": [
+            "On 27 June 1979 the Supreme Court of Western Australia overturned an injunction the community had taken out against the drilling. The dispute went on into 1980, when the State Government sent a convoy of about 45 drilling rigs and trucks north from Perth. Protesters met it all along the way.",
+            "Noonkanbah became a famous land rights issue."
+          ],
+          "noPhoto": "This app shows no pictures of Noonkanbah and no places on the station. The story is told in words.",
+          "links": [
+            {
+              "label": "AIATSIS Collection: Supreme Court of Western Australia, Noonkanbah Pastoral Company v Amax, 1979",
+              "url": "https://aiatsis.gov.au/collections/item/M0066502"
+            },
+            {
+              "label": "Australian Geographic: Noonkanbah, the fight for Aboriginal land rights",
+              "url": "https://www.australiangeographic.com.au/history-culture/2010/09/noonkanbah-fight-for-aboriginal-land-rights/"
+            }
+          ],
+          "culturalNote": true
+        },
+        {
+          "id": "waringarri",
+          "sort": "1978-09-01",
+          "dateLabel": "Late 1970s",
+          "title": "Waringarri Aboriginal Arts",
+          "place": "Kununurra",
+          "hook": "Waringarri Aboriginal Arts was set up in Kununurra in the late 1970s, on Miriwoong Country. It is the first wholly Indigenous-owned art centre in the Kimberley and one of the oldest art centres in Australia still running.",
+          "more": [
+            "Its artists are painters, printmakers, wood carvers, boab nut engravers, sculptors and textile artists. The BOAB Project turned boab nut engraving into large sculptures, a public artwork at the entrance to a new housing development in Kununurra."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Waringarri Aboriginal Arts: About",
+              "url": "https://www.waringarriarts.com.au/about-us"
+            },
+            {
+              "label": "Waringarri Aboriginal Arts: Public art, the BOAB Project",
+              "url": "https://www.waringarriarts.com.au/our-projects/boab-project-waringarri-artsource-landcorp"
+            }
+          ],
+          "mapsQuery": "Waringarri Aboriginal Arts, Kununurra WA"
         },
         {
           "id": "argyle",
@@ -152,8 +706,10 @@
           "dateLabel": "23 June 1979",
           "title": "A homestead numbered stone by stone",
           "place": "Lake Argyle",
-          "hook": "Argyle Downs homestead stood in the path of the new lake. It was taken apart stone by stone, each one numbered, and rebuilt sixteen kilometres away.",
-          "more": [],
+          "hook": "Argyle Downs homestead stood in the path of the new lake. It was taken apart stone by stone, each stone numbered, and rebuilt sixteen kilometres away. It opened as the Argyle Homestead Museum on 23 June 1979, and the key was given to Dame Mary Durack, granddaughter of Patsy and Mary Durack.",
+          "more": [
+            "Patsy Durack had built the homestead on the Behn River in 1894 and 1895, from local stone, with mortar made from crushed termite mounds."
+          ],
           "image": {
             "src": "images/00-2098-western-australia-lake-argyle.jpg",
             "alt": "A wide lake among rocky ranges",
@@ -162,7 +718,17 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_2098_Western_Australia_-_Lake_Argyle.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Visit Kununurra: Argyle Homestead Museum",
+              "url": "https://www.visitkununurra.com/about-us/argyle-homestead-museum"
+            },
+            {
+              "label": "Argyle Homestead Museum",
+              "url": "https://argylehomesteadmuseum.com.au/"
+            }
+          ],
+          "mapsQuery": "Argyle Homestead Museum, Lake Argyle WA"
         },
         {
           "id": "crocodile",
@@ -182,7 +748,36 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_2150_Wyndham_-_Western_Australia.jpg",
             "licence": "CC BY-SA 4.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "Tourism Western Australia: Big Croc",
+              "url": "https://www.westernaustralia.com/en/attraction/big-croc/56b266f1aeeeaaf773cf9b1e"
+            }
+          ],
+          "mapsQuery": "Big Crocodile, Wyndham WA"
+        },
+        {
+          "id": "hard-hat-diver",
+          "sort": "1999-08-27",
+          "dateLabel": "27 August 1999",
+          "title": "Memorial to the Hard-hat Divers",
+          "place": "Dampier Terrace, Broome",
+          "hook": "The bronze diver in Broome's Chinatown is shown straightening up and putting pearl shell into his bag. Joan Walsh-Smith and Charles Smith gave his helmet no glass portholes, so no face can be seen. That way he stands for every diver, of every nationality, who worked the pearling grounds.",
+          "more": [
+            "The Minister for Citizenship and Multicultural Interests, Mike Board, unveiled the statue on 27 August 1999, at the start of the 30th Shinju Matsuri."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Smith Sculptors: Memorial to the Pearl Diver, concept",
+              "url": "https://www.smithsculptors.com/Memorial_to_the_Pearl_Diver_Artists_Concept.html"
+            },
+            {
+              "label": "WA Government media statement, 27 August 1999",
+              "url": "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Bronze-statue-of-hard-hat-pearl-diver-unveiled-in-Broome-19990827"
+            }
+          ],
+          "mapsQuery": "Pearl Diver Memorial, Dampier Terrace, Broome WA"
         }
       ]
     },
@@ -191,13 +786,140 @@
       "title": "Our Time",
       "points": [
         {
+          "id": "women-pearling",
+          "sort": "2010-11-26",
+          "dateLabel": "26 November 2010",
+          "title": "Women of Pearling",
+          "place": "Conti Foreshore, Broome",
+          "hook": "This three-metre bronze by Joan Walsh-Smith and Charles Smith shows an Indigenous woman diver coming out of the water with a pearl shell in her hand. It was dedicated on 26 November 2010. It honours the women who have shaped Broome's pearling history for over a century.",
+          "more": [
+            "The artists say it also remembers the Aboriginal women who were taken by force and made to dive for pearl shell along the coast south of Broome, often without breathing gear. Many drowned."
+          ],
+          "image": {
+            "src": "images/women-of-pearling-monument-bedford-park-broome-wa-australia.jpg",
+            "alt": "A bronze woman rising from a pedestal with a shell held high",
+            "caption": "The Women of Pearling statue, Broome.",
+            "credit": "Photograph: Ridiculopathy.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women_of_Pearling_monument,_Bedford_Park,_Broome,_WA,_Australia.jpg",
+            "licence": "CC0"
+          },
+          "links": [
+            {
+              "label": "Smith Sculptors: Memorial to the Indigenous Female Pearl Divers, project background",
+              "url": "https://smithsculptors.com.au/Memorial_to_the_Indigenous_Female_Pearl_Divers_Broome_Project_Background.html"
+            },
+            {
+              "label": "ABC News: Statue celebrates female pearl divers",
+              "url": "https://www.abc.net.au/news/2010-11-26/statue-celebrates-female-pearl-divers/2352260"
+            }
+          ],
+          "mapsQuery": "Women of Pearling Monument, Conti Foreshore, Broome WA"
+        },
+        {
+          "id": "warmun-flood",
+          "sort": "2011-03-01",
+          "dateLabel": "March 2011",
+          "title": "The Warmun flood",
+          "place": "Warmun, Turkey Creek",
+          "hook": "Warmun Art Centre was registered on 26 October 1998. In March 2011 Turkey Creek burst its banks and the flood destroyed the community. Everyone was evacuated, and many paintings were destroyed, damaged or lost.",
+          "more": [
+            "The artists kept painting with help from Waringarri Arts in Kununurra. In 2014 the art centre began a partnership with the University of Melbourne to restore the damaged artworks."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Warmun Art Centre: Timeline",
+              "url": "https://warmunart.com.au/about/timeline/"
+            },
+            {
+              "label": "Warmun Art Centre: History",
+              "url": "https://warmunart.com.au/about/history/"
+            }
+          ],
+          "mapsQuery": "Warmun Art Centre, Warmun WA"
+        },
+        {
+          "id": "west-kimberley",
+          "sort": "2011-08-31",
+          "dateLabel": "31 August 2011",
+          "title": "The West Kimberley on the National Heritage List",
+          "place": "West Kimberley",
+          "hook": "On 31 August 2011 the West Kimberley was added to the National Heritage List. The listing recognises its landscapes and wildlife, more than 40,000 years of Aboriginal occupation, and the story of European exploration, pastoralism and pearling.",
+          "more": [],
+          "noPhoto": "This app shows no pictures of the sacred places and rock art of the West Kimberley. They belong to their custodians.",
+          "links": [
+            {
+              "label": "Australian Government: West Kimberley, National Heritage List",
+              "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/west-kimberley"
+            }
+          ],
+          "culturalNote": true
+        },
+        {
+          "id": "paris-roof",
+          "sort": "2013-06-01",
+          "dateLabel": "2013",
+          "title": "A Kimberley painting on a Paris roof",
+          "place": "Warmun, and the Musée du quai Branly, Paris",
+          "hook": "In 2013 the Musée du quai Branly in Paris commissioned a Warmun artist to paint her barramundi Dreaming, Dayiwul Ngarranggarni, on the museum's roof. You can see it from the top of the Eiffel Tower.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Warmun Art Centre: Timeline",
+              "url": "https://warmunart.com.au/about/timeline/"
+            }
+          ],
+          "mapsQuery": "Warmun Art Centre, Warmun WA"
+        },
+        {
+          "id": "derby-marsh",
+          "sort": "2019-05-01",
+          "dateLabel": "May 2019",
+          "title": "Sculptures on the Marsh",
+          "place": "Derby",
+          "hook": "The first sculpture, Contemplation, went up on the Derby marsh in May 2019, placed to line up with the sunset. In October 2021 the Shire won a grant for four more. The eight locally designed and made sculptures include Outback Football, Kimberley Ringer, Brolgas and Mud Crab.",
+          "more": [
+            "The idea came from the Derby artist Mark Norval. The Shire says the marsh art is best seen at sunrise or sunset."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Derby/West Kimberley: Sculptures on the Marsh",
+              "url": "https://www.sdwk.wa.gov.au/visitors/explore/sculptures-on-the-marsh.aspx"
+            }
+          ],
+          "mapsQuery": "Sculptures on the Marsh, Derby WA"
+        },
+        {
+          "id": "munumburra",
+          "sort": "2019-07-19",
+          "dateLabel": "July 2019",
+          "title": "The Munumburra mural",
+          "place": "Wyndham",
+          "hook": "During the school holidays in July 2019 people of all ages in Wyndham painted a seven-metre mural of the town's five rivers and people coming together to celebrate. Six smaller paintings went on flagpoles at the entrance to town. Local artist Bianca Crake guided the project.",
+          "more": [
+            "The word Munumburra describes that coming together."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "ABC Kimberley Breakfast: Wyndham mural brightens community",
+              "url": "https://www.abc.net.au/listen/programs/kimberley-breakfast/wyndham-mural/11324946"
+            }
+          ],
+          "noMap": true
+        },
+        {
           "id": "derby",
-          "sort": "2020-07-01",
-          "dateLabel": "1 July 2020",
+          "sort": "2020-07-03",
+          "dateLabel": "3 July 2020",
           "title": "The ranges get their names back",
           "place": "Derby",
-          "hook": "The King Leopold Ranges were renamed the Wunaamin Miliwundi Ranges after consulting the Traditional Owners' corporations. The surrounding area followed in February 2026.",
-          "more": [],
+          "hook": "Alexander Forrest named the King Leopold Ranges in 1879 after King Leopold II of Belgium. In July 2020 they were officially renamed the Wunaamin Miliwundi Ranges. The new name joins the Ngarinyin name, Wunaamin, and the Bunuba name, Miliwundi.",
+          "more": [
+            "The name was chosen after talks with the Wilinggin Aboriginal Corporation and the Bunuba Native Title Corporation. In February 2026 the surrounding locality was renamed Bularl di Wunami."
+          ],
           "image": {
             "src": "images/derby-jetty-king-sound.jpg",
             "alt": "A wharf over brown tidal water",
@@ -206,7 +928,105 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Derby_jetty_King_Sound.JPG",
             "licence": "CC BY-SA 3.0"
           },
-          "links": []
+          "links": [
+            {
+              "label": "WA Government: King Leopold Ranges renamed to honour Aboriginal culture",
+              "url": "https://www.wa.gov.au/government/media-statements/McGowan%20Labor%20Government/King-Leopold-Ranges-renamed-to-honour-Aboriginal-culture-20200703"
+            },
+            {
+              "label": "WA Government: Bularl di Wunami locality renaming complete",
+              "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Bularl-di-Wunami-locality-renaming-complete--20260211"
+            }
+          ],
+          "mapsQuery": "Derby Jetty, Derby WA"
+        },
+        {
+          "id": "argyle-mine",
+          "sort": "2020-11-03",
+          "dateLabel": "3 November 2020",
+          "title": "The last day at Argyle",
+          "place": "Argyle diamond mine, East Kimberley",
+          "hook": "The Argyle mine delivered its final production on 3 November 2020, after 37 years. The ore body was found in October 1979. Alluvial mining began in 1983, open-pit mining in 1985, and the mine went underground in 2013. It produced more than 865 million carats and was virtually the only source of rare pink diamonds.",
+          "more": [
+            "The mine is on the country of the Gija and Miriuwung peoples. In 2004 Argyle signed a participation agreement with the Traditional Owners, after four years of talks."
+          ],
+          "image": {
+            "src": "images/00-2192-argyle-diamond-mine-australien.jpg",
+            "alt": "A huge terraced open pit in red and purple rock",
+            "caption": "The Argyle diamond mine pit seen from the air.",
+            "credit": "Photograph: W. Bulach, 21 May 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_2192_Argyle_Diamond_Mine_-_Australien.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Rio Tinto: The iconic Argyle diamond mine delivers its final production",
+              "url": "https://www.riotinto.com/en/news/releases/2020/the-iconic-argyle-diamond-mine-delivers-its-final-production"
+            },
+            {
+              "label": "Gelganyem: Argyle diamond mine",
+              "url": "https://gelganyem.com.au/argyle-diamond-mine/"
+            }
+          ],
+          "mapsQuery": "Argyle Diamond Mine, WA"
+        },
+        {
+          "id": "fusion",
+          "sort": "2021-08-01",
+          "dateLabel": "August 2021",
+          "title": "Fusion",
+          "place": "Napier Terrace and Carnarvon Street, Broome",
+          "hook": "Fusion is a steel and wood sculpture shaped like the hull of a pearling lugger. It stands on the roundabout at the entrance to Chinatown. It weighs about three tonnes and holds 200 kilograms of pearl shell, and its jarrah came from an old bridge near Boddington. It went in during May 2021 and was unveiled in August.",
+          "more": [
+            "The artists are Alex and Nicole Mikle of Safehaven Studios. Twice a year the symbol on top lines up with the moon.",
+            "Chinatown has more public art, among them Divers Quarters, the Sam Male statue, a Yawuru artwork and the Pearling Timeline."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Chinatown Broome: May 2021 newsletter",
+              "url": "https://chinatownbroome.com.au/news/newsletter-may-2021-chinatown-broome"
+            },
+            {
+              "label": "Willie Creek Pearls: Fusion, interwoven cultures",
+              "url": "https://www.williecreekpearls.com.au/blogs/news/fusion-interwolven-cultures"
+            },
+            {
+              "label": "Broome Visitor Centre: Public art in Chinatown",
+              "url": "https://www.visitbroome.com.au/blog/2026/chinatown-broome-the-heart-of-broomes-multicultural-heritage"
+            }
+          ],
+          "mapsQuery": "Fusion sculpture, Carnarvon Street and Napier Terrace, Broome WA"
+        },
+        {
+          "id": "fitzroy-flood",
+          "sort": "2023-01-04",
+          "dateLabel": "4 January 2023",
+          "title": "The Fitzroy River flood",
+          "place": "Fitzroy Crossing",
+          "hook": "On 4 January 2023 the Fitzroy River peaked at 15.81 metres at the Fitzroy Crossing bridge, a record in more than sixty years of readings. The old Fitzroy River Bridge was damaged beyond repair, and East and West Kimberley were cut apart.",
+          "more": [
+            "A new bridge opened to traffic on 10 December 2023, more than six months ahead of schedule."
+          ],
+          "image": {
+            "src": "images/fitzroy-river-western-australia-02.jpg",
+            "alt": "A long low road bridge over a river with rocks in front",
+            "caption": "The old Fitzroy River Bridge at Fitzroy Crossing, in 2021.",
+            "credit": "Photograph: Dan arndt, 2 August 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroy_River,_Western_Australia_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Government: Network data supporting Kimberley flood response",
+              "url": "https://www.wa.gov.au/government/announcements/network-data-supporting-kimberley-flood-response"
+            },
+            {
+              "label": "WA Government: New Fitzroy River Bridge opens",
+              "url": "https://www.wa.gov.au/government/media-statements/Cook-Labor-Government/Joint-Media-Release---New-Fitzroy-River-Bridge-opens-six-months-ahead-of-schedule-20231210"
+            }
+          ],
+          "mapsQuery": "Fitzroy River Bridge, Fitzroy Crossing WA"
         }
       ]
     }

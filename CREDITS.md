@@ -1284,3 +1284,94 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: Calistemon, 14 January 2023.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Cow_on_the_Corner,_Brunswick_Junction,_January_2023.jpg
+
+## The Kimberley: Dinosaur footprints in the rock at Broome.
+
+- File: `images/dinosaur-footprints-broome-australia.jpg`
+- Credit: Photograph: Sixcherries, 26 May 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Dinosaur_footprints_Broome_Australia.jpg
+
+## The Kimberley: The Wolfe Creek Crater at sunset.
+
+- File: `images/wolfe-creek-meteorite-crater-at-sunset.jpg`
+- Credit: Photograph: JAMO B, 27 April 2017.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Wolfe_Creek_Meteorite_Crater_at_Sunset.jpg
+
+## The Kimberley: The ruins of Old Halls Creek.
+
+- File: `images/oldhallscreek-ruins.jpg`
+- Credit: Photograph: Martin Kraft, 6 August 2008.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OldHallsCreek_Ruins.jpg
+
+## The Kimberley: The view over Wyndham from Five Rivers Lookout.
+
+- File: `images/five-rivers-lookout.jpg`
+- Credit: Photograph: Haukanin, 23 June 2017.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Five_Rivers_Lookout.jpg
+
+## The Kimberley: Cable Beach at dusk.
+
+- File: `images/dusk-at-cable-beach-broome-wa-australia-07.jpg`
+- Credit: Photograph: Ridiculopathy.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Dusk_at_Cable_Beach,_Broome,_WA,_Australia_07.jpg
+
+## The Kimberley: The walkway to Streeter's Jetty through the mangroves.
+
+- File: `images/streeter-s-jetty-2019-02.jpg`
+- Credit: Photograph: Bahnfrend, 11 January 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Streeter%27s_Jetty,_2019_(02).jpg
+
+## The Kimberley: Ranges beside the Ord River near Kununurra.
+
+- File: `images/sleeping-buddha-view.jpg`
+- Credit: Photograph: Steven Marshall /  (WT-shared) Cardboardbird at wts wikivoyage, 23 December 2008.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Sleeping_Buddha_view.JPG
+
+## The Kimberley: The Prison Boab Tree near Derby.
+
+- File: `images/derby-boab-western-australia.jpg`
+- Credit: Photograph: Nachoman-au, 9 August 2003.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Derby_boab,_Western_Australia.jpg
+
+## The Kimberley: The Cultured Pearl Memorial in Chinatown, Broome.
+
+- File: `images/chinatown-statues-broome-western-australia-01.jpg`
+- Credit: Photograph: Rocket910, 26 September 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Chinatown_statues,_Broome,_Western_Australia_01.jpg
+
+## The Kimberley: The Ord River Dam at Lake Argyle.
+
+- File: `images/lake-argyle-dam-01.jpg`
+- Credit: Photograph: Dan arndt, 29 May 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Lake_Argyle_dam_01.jpg
+
+## The Kimberley: The Women of Pearling statue, Broome.
+
+- File: `images/women-of-pearling-monument-bedford-park-broome-wa-australia.jpg`
+- Credit: Photograph: Ridiculopathy.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Women_of_Pearling_monument,_Bedford_Park,_Broome,_WA,_Australia.jpg
+
+## The Kimberley: The Argyle diamond mine pit seen from the air.
+
+- File: `images/00-2192-argyle-diamond-mine-australien.jpg`
+- Credit: Photograph: W. Bulach, 21 May 2007.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:00_2192_Argyle_Diamond_Mine_-_Australien.jpg
+
+## The Kimberley: The old Fitzroy River Bridge at Fitzroy Crossing, in 2021.
+
+- File: `images/fitzroy-river-western-australia-02.jpg`
+- Credit: Photograph: Dan arndt, 2 August 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Fitzroy_River,_Western_Australia_02.jpg

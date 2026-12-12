@@ -172,7 +172,7 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Collie_River_in_Collie,_April_2022_01.jpg
 
-## Collie: The Coal Mining Memorial, Collie.
+## Collie: The bronze pit pony under the old Western Collieries No. 1 Mine entrance, Collie.
 
 - File: `images/coal-mining-memorial-collie-april-2022.jpg`
 - Credit: Photograph: Calistemon, 11 April 2022.
@@ -1417,3 +1417,59 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: JarrahTree, 27 April 2017.
 - Licence: CC BY 2.5 au
 - Source: https://commons.wikimedia.org/wiki/File:Kalgoorlie_Museum_of_the_Goldfields_mine_headframe.jpg
+
+## A narrow-gauge steam locomotive and its train at the Moira coal mine, Collie, about 1910.
+
+- File: `images/orenstein-koppel-2-foot-gauge-loco-at-the-moira-coal-mine-co.jpg`
+- Credit: Photograph: Unknown photographer, about 1910. E. Woodland Collection.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Orenstein_%26_Koppel_2_foot_gauge_loco_at_the_Moira_coal_mine,_Collie.jpg
+
+## Old buildings along Throssell Street, Collie, photographed on 11 April 2022.
+
+- File: `images/heritage-listed-buildings-on-throssell-street-collie-april-2.jpg`
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Heritage_listed_buildings_on_Throssell_Street,_Collie,_April_2022_01.jpg
+
+## The Collie War Memorial in Soldiers' Park, photographed on 11 April 2022.
+
+- File: `images/soldiers-park-collie-april-2022-08.jpg`
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Soldiers%27_Park,_Collie,_April_2022_08.jpg
+
+## The Railway Goods Shed in Collie, photographed on 11 April 2022.
+
+- File: `images/railway-goods-shed-collie-april-2022-04.jpg`
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Railway_Goods_Shed,_Collie,_April_2022_04.jpg
+
+## The Collie Mineworkers Institute in Throssell Street, photographed on 11 April 2022.
+
+- File: `images/collie-mineworkers-institute-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Collie_Mineworkers_Institute,_April_2022_01.jpg
+
+## Lake Kepwari, a flooded open-cut mine, photographed on 28 January 2026.
+
+- File: `images/lake-kepwari-western-australia-january-2026-05.jpg`
+- Credit: Photograph: Calistemon, 28 January 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Lake_Kepwari,_Western_Australia,_January_2026_05.jpg
+
+## The middle of Collie at Forrest and Steere Streets, photographed in January 2026.
+
+- File: `images/intersection-of-forrest-and-steere-street-collie-western-aus.jpg`
+- Credit: Photograph: Calistemon, 28 January 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Intersection_of_Forrest_and_Steere_Street,_Collie,_Western_Australia,_January_2026.jpg
+
+## A loaded coal train passing through Collie, photographed on 11 April 2022.
+
+- File: `images/loaded-coal-train-passing-through-collie-april-2022-01.jpg`
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Loaded_coal_train_passing_through_Collie,_April_2022_01.jpg

@@ -1137,3 +1137,45 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: Calistemon, 6 September 2026.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Yarloop_War_Memorial,_September_2026_01.jpg
+
+## The beach at Koombana Bay.
+
+- File: `images/beach-at-koombana-bay-bunbury-october-2023-01.jpg`
+- Credit: Photograph: Calistemon, 2 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Beach_at_Koombana_Bay,_Bunbury,_October_2023_01.jpg
+
+## Cape Leeuwin Lighthouse.
+
+- File: `images/cape-leeuwin-lighthouse-2015-06.jpg`
+- Credit: Photograph: Bahnfrend, 27 September 2015.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Cape_Leeuwin_Lighthouse,_2015_(06).JPG
+
+## One of the Apple Lights in the main street of Donnybrook.
+
+- File: `images/donnybrook-apple-decorations.jpg`
+- Credit: Photograph: Inez from Perth, Western Australia, Australia, 12 January 2008.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Donnybrook_apple_decorations.jpg
+
+## Hamelin Bay jetty in 1899.
+
+- File: `images/hamelin-bay-jetty-1899.jpg`
+- Credit: Photograph: M C Davies Karri and Jarrah Company.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Hamelin_Bay_Jetty_1899.jpg
+
+## Pemberton in 1919.
+
+- File: `images/pemberton-1919.jpg`
+- Credit: Photograph: Unknown author.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Pemberton_1919.jpg
+
+## The Georgette memorial above Redgate Beach.
+
+- File: `images/ss-georgette-memorial-redgate-beach-western-australia-februa.jpg`
+- Credit: Photograph: Calistemon, 27 February 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:SS_Georgette_memorial,_Redgate_Beach,_Western_Australia,_February_2021_01.jpg

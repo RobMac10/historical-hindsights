@@ -765,29 +765,6 @@
           "mapsQuery": "Red Earth Arts Precinct, Karratha WA"
         },
         {
-          "id": "whyoulter",
-          "sort": "2021-06-01",
-          "dateLabel": "2021",
-          "title": "Bugai Whyoulter's Wantili",
-          "place": "Kunawarritji",
-          "hook": "Bugai Whyoulter, a senior Aboriginal woman from Kunawarritji, won the 2021 Telstra General Painting Award with Wantili, a painting of a large soak and claypan on the Canning Stock Route.",
-          "more": [
-            "As a young woman she walked long stretches of the Canning Stock Route with her family. In 1963 they came into Jigalong Mission after a long drought, among the last of her people to leave the desert. She learned to paint at Kunawarritji, after years of weaving baskets."
-          ],
-          "noPhoto": "",
-          "links": [
-            {
-              "label": "Indigenous.gov.au: Bugai Whyoulter, Telstra General Painting Award",
-              "url": "https://www.indigenous.gov.au/stories/bugai-whyoulter-telstra-general-painting-award"
-            },
-            {
-              "label": "Alcaston Gallery: Bugai Whyoulter",
-              "url": "https://www.alcastongallery.com.au/artist/read/1417-bugai-whyoulter"
-            }
-          ],
-          "noMap": true
-        },
-        {
           "id": "tracks-we-share",
           "sort": "2022-03-11",
           "dateLabel": "11 March to 28 August 2022",

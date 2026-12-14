@@ -149,6 +149,10 @@ function renderHome() {
     </div>
     <ol class="region-list">${list}</ol>
     <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
+    <section class="about-app" aria-labelledby="about-app-h">
+      <h2 id="about-app-h">About this app</h2>
+      <p>The author, a former teacher and WA Digital Technologies Project Officer, grew Historical Hindsights from fifty years of school camps, school excursions and work trips, from the Kimberley in the north to the Great Southern, and from attending half a century of Western Australian ANZAC services, including local services at the Coolup Hall.</p>
+    </section>
   </div>
   <div class="dock">
     <a class="primary" href="#/whole">Whole State timeline</a>

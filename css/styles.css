@@ -693,3 +693,8 @@ a.rwk-button:focus-visible { outline: 3px solid var(--accent-dark); outline-offs
 .filter-bar a svg { width: 1.3rem; height: 1.3rem; flex: none; }
 .filter-count { flex-basis: 100%; font-size: 0.9rem; color: #5a4a3c; }
 .tag.tag-books { background: #2f5d50; color: #fff; }
+
+/* About this app */
+.about-app { margin: 1.4rem 0 0.5rem; padding: 0.9rem 1rem; background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--gold); border-radius: 12px; }
+.about-app h2 { margin: 0 0 0.4rem; font-family: var(--serif); font-size: 1.25rem; }
+.about-app p { margin: 0; }

@@ -1627,3 +1627,31 @@ The Western Australian outline is derived from Natural Earth 1:50m admin-1, publ
 - Credit: Photograph: christophe mallet, 1 October 2005.
 - Licence: CC BY-SA 2.0
 - Source: https://commons.wikimedia.org/wiki/File:Broome_Courthouse.jpg
+
+# Read with kids: books and cover images
+
+The Read with kids cards show the front cover of each book so readers can recognise it. Each cover belongs to its publisher.
+
+## Red Dog, by Louis de Bernières (Secker & Warburg, 2001, ISBN 9780436256177)
+
+- File: `images/covers/red-dog-de-bernieres-2001.jpg`
+- Credit: Front cover of Red Dog by Louis de Bernières. Cover image © the publisher.
+- Source: Open Library cover, https://covers.openlibrary.org/b/id/14840618-L.jpg
+
+## Red Dog, by Louis de Bernières, retold by Jennifer Bassett, illustrated by Lachlan Creagh (Oxford University Press, 2010, Oxford Bookworms Library Stage 2, ISBN 9780194790833)
+
+- File: `images/covers/red-dog-bassett-2010.jpg`
+- Credit: Front cover of the Oxford Bookworms Library edition of Red Dog. Cover image © Oxford University Press.
+- Source: Google Books cover for ISBN 9780194790833
+
+## The Catalpa Escape, by Joy and Mike Lefroy, illustrated by Marion Duke (Fremantle Arts Centre Press, 2006, ISBN 9781921064609)
+
+- File: `images/covers/the-catalpa-escape-2006.jpg`
+- Credit: Front cover of The Catalpa Escape by Joy and Mike Lefroy, illustrated by Marion Duke. Cover image © Fremantle Press.
+- Source: Open Library cover, https://covers.openlibrary.org/b/id/3050331-L.jpg
+
+## Catalpa: Escape to Freedom, by Mike and Joy Lefroy, illustrated by Marion Duke (Fremantle Press, 2026, ISBN 9781760996673)
+
+- File: `images/covers/catalpa-escape-to-freedom-2026.jpg`
+- Credit: Front cover of Catalpa: Escape to Freedom by Mike and Joy Lefroy, illustrated by Marion Duke. Cover image © Fremantle Press.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/catalpa/

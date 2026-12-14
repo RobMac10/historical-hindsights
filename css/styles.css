@@ -618,3 +618,70 @@ a.stereo:focus-visible { outline: 3px solid var(--accent-dark, #8c3d2f); outline
 .stereo.static { cursor: default; }
 .cultural-note { color: var(--muted, #6b5d4d); font-size: 0.95rem; }
 @media (min-width: 700px) { .stereo-title { font-size: 1.2rem; } .stereo-panel { max-width: 12rem; } }
+
+/* Read with kids strip (local mockup only) */
+.read-with-kids {
+  display: flex; align-items: flex-start; gap: 1.1rem;
+  margin: 1.4rem 0 0; padding: 1.1rem 1.2rem 1.15rem;
+  background: #f7e7bf;
+  border: 1px solid #dcc184;
+  border-left: 6px solid #8a6230;
+  border-radius: 14px;
+}
+.rwk-icon { flex: 0 0 auto; width: 4.6rem; height: 4.6rem; margin-top: 0.1rem; }
+.rwk-text { min-width: 0; }
+.rwk-heading {
+  margin: 0 0 0.45rem; font-family: var(--serif); font-weight: 700;
+  font-size: 1.75rem; line-height: 1.1; color: #6a2c22;
+}
+.rwk-book { margin: 0 0 0.25rem; font-size: 1.05rem; }
+.rwk-book cite { font-style: italic; font-weight: 600; }
+.rwk-note { margin: 0 0 0.5rem; font-size: 1rem; }
+.rwk-link { margin: 0; }
+.rwk-link a { color: var(--accent-dark); font-weight: 600; text-underline-offset: 3px; }
+.story-card .read-with-kids { margin: 0.9rem 0 0.9rem; }
+@media (max-width: 420px) {
+  .read-with-kids { gap: 0.8rem; padding: 0.95rem 0.9rem 1rem; }
+  .rwk-icon { width: 3.6rem; height: 3.6rem; }
+  .rwk-heading { font-size: 1.5rem; }
+}
+
+/* Read with kids: strip as a link to the book card (local mockup only) */
+a.read-with-kids.rwk-button {
+  align-items: center; text-decoration: none; color: var(--ink); cursor: pointer;
+}
+a.rwk-button .rwk-text { display: flex; flex-direction: column; gap: 0.2rem; flex: 1 1 auto; }
+a.rwk-button .rwk-heading { display: block; margin: 0; }
+.rwk-count { display: block; font-size: 1.08rem; font-weight: 600; color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+.rwk-arrow { flex: 0 0 auto; font-size: 2.4rem; line-height: 1; color: #6a2c22; }
+a.rwk-button:hover, a.rwk-button:focus-visible { background: #f3dfae; }
+a.rwk-button:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
+
+/* Book card */
+.book-list { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.book-tile {
+  display: flex; gap: 1.1rem; align-items: flex-start;
+  padding: 1rem; background: #f7e7bf; border: 1px solid #dcc184; border-left: 6px solid #8a6230; border-radius: 14px;
+}
+.book-cover-wrap { flex: 0 0 auto; }
+.book-cover {
+  display: block; width: 7.5rem; height: auto; border-radius: 4px;
+  box-shadow: 0 3px 10px rgba(36, 28, 22, 0.28);
+}
+.book-cover-plain {
+  width: 7.5rem; aspect-ratio: 2 / 3; display: grid; place-items: center; text-align: center; padding: 0.5rem;
+  box-sizing: border-box; background: #fffaf0; border: 2px solid #6a2c22; font-family: var(--serif); font-weight: 600;
+}
+.book-info { min-width: 0; }
+.book-title { margin: 0 0 0.2rem; font-family: var(--serif); font-size: 1.35rem; line-height: 1.2; }
+.book-title cite { font-style: italic; }
+.book-by { margin: 0 0 0.45rem; color: var(--muted); font-size: 0.95rem; }
+.book-note { margin: 0 0 0.55rem; font-size: 1rem; }
+.book-link { margin: 0; }
+.book-link a { color: var(--accent-dark); font-weight: 600; text-underline-offset: 3px; }
+.books-back { margin: 1.4rem 0 0; }
+@media (max-width: 420px) {
+  .book-tile { gap: 0.85rem; padding: 0.85rem; }
+  .book-cover, .book-cover-plain { width: 5.6rem; }
+  .book-title { font-size: 1.22rem; }
+}

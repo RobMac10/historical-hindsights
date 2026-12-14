@@ -456,7 +456,27 @@
               "url": "https://www.wapublicartinventory.com/wa-artist/meri-forrest"
             }
           ],
-          "mapsQuery": "Red Dog Statue, Dampier Highway, Dampier WA"
+          "mapsQuery": "Red Dog Statue, Dampier Highway, Dampier WA",
+          "readWithKids": [
+            {
+              "title": "Red Dog",
+              "author": "Louis de Bernières",
+              "year": "2001",
+              "note": "A novel based on the real Red Dog of the Pilbara.",
+              "cover": "images/covers/red-dog-de-bernieres-2001.jpg",
+              "coverAlt": "Front cover of Red Dog by Louis de Bernières",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Red%20Dog%20de%20Berni%C3%A8res"
+            },
+            {
+              "title": "Red Dog",
+              "author": "Louis de Bernières, retold by Jennifer Bassett",
+              "year": "2010",
+              "note": "A simplified retelling for young readers, Oxford Bookworms Library, Stage 2.",
+              "cover": "images/covers/red-dog-bassett-2010.jpg",
+              "coverAlt": "Front cover of the Oxford Bookworms edition of Red Dog",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=0194790835"
+            }
+          ]
         },
         {
           "id": "cossack-art",

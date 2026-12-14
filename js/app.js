@@ -107,6 +107,7 @@ function render() {
   if (!location.hash || head === "cover") return renderCover();
   if (!head || head === "south" || head === "metro") return renderHome();
   if (head === "region" && a && b === "gallery") return renderGallery(a);
+  if (head === "region" && a && b && parts[3] === "books") return renderBooks(a, b);
   if (head === "region" && a && b) return renderStory(a, b);
   if (head === "region" && a) return renderRegion(a);
   if (head === "whole") return renderWhole();
@@ -322,6 +323,81 @@ function bindTimeline() {
   });
 }
 
+/* ---------- Read with kids (local mockup only) ---------- */
+const BOOK_ICON = `<svg class="rwk-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 16C26 11 17 10 6 12v38c11-2 20-1 26 4 6-5 15-6 26-4V12c-11-2-20-1-26 4Z" fill="#fffaf0" stroke="#6a2c22" stroke-width="3" stroke-linejoin="round"/><path d="M32 16v38" stroke="#6a2c22" stroke-width="3"/><path d="M12 22c6-1 11 0 15 2M12 29c6-1 11 0 15 2M12 36c6-1 11 0 15 2M37 24c4-2 9-3 15-2M37 31c4-2 9-3 15-2M37 38c4-2 9-3 15-2" stroke="#c9a35f" stroke-width="2.4" stroke-linecap="round"/><path d="M44 8v14l4-3 4 3V8Z" fill="#8c3d2f"/></svg>`;
+
+function readWithKidsBooks(point) {
+  const b = point.readWithKids;
+  if (!b) return [];
+  return Array.isArray(b) ? b : [b];
+}
+
+function libraryLink(b) {
+  return '<a href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer">Find it in a library</a>';
+}
+
+/* One book: the strip shows the book inline. Two or more books: the strip becomes a link to a separate book card. */
+function readWithKidsHTML(point, regionId) {
+  const books = readWithKidsBooks(point);
+  if (!books.length) return "";
+  if (books.length === 1) {
+    const b = books[0];
+    return '<aside class="read-with-kids" aria-label="Read with kids">' + BOOK_ICON +
+      '<div class="rwk-text">' +
+      '<p class="rwk-heading">Read with kids</p>' +
+      '<p class="rwk-book"><cite>' + esc(b.title) + '</cite> by ' + esc(b.author) + '</p>' +
+      '<p class="rwk-note">' + esc(b.note) + '</p>' +
+      '<p class="rwk-link">' + libraryLink(b) + '</p>' +
+      '</div></aside>';
+  }
+  const href = "#/region/" + esc(regionId) + "/" + esc(point.id) + "/books";
+  return '<a class="read-with-kids rwk-button" href="' + href + '" aria-label="Read with kids: ' + books.length + ' books to read with kids">' +
+    BOOK_ICON +
+    '<span class="rwk-text">' +
+      '<span class="rwk-heading">Read with kids</span>' +
+      '<span class="rwk-count">' + books.length + ' books to read with kids</span>' +
+    '</span>' +
+    '<span class="rwk-arrow" aria-hidden="true">&#8250;</span>' +
+  '</a>';
+}
+
+function bookCoverHTML(b) {
+  if (b.cover) return '<img class="book-cover" src="' + esc(b.cover) + '" alt="' + esc(b.coverAlt || ("Front cover of " + b.title)) + '" loading="lazy">';
+  return '<div class="book-cover book-cover-plain"><span>' + esc(b.title) + '</span></div>';
+}
+
+function renderBooks(regionId, pointId) {
+  const region = regions[regionId];
+  const point = region && findPoint(region, pointId);
+  const books = point ? readWithKidsBooks(point) : [];
+  if (!books.length) {
+    location.hash = "#/region/" + regionId;
+    return;
+  }
+  document.title = "Read with kids: " + point.title + " — Historical Hindsights";
+  const storyHref = "#/region/" + esc(regionId) + "/" + esc(pointId);
+  const tiles = books.map((b) => '<li class="book-tile">' +
+      '<div class="book-cover-wrap">' + bookCoverHTML(b) + '</div>' +
+      '<div class="book-info">' +
+        '<p class="book-title"><cite>' + esc(b.title) + '</cite></p>' +
+        '<p class="book-by">' + esc(b.author) + (b.year ? " · " + esc(b.year) : "") + '</p>' +
+        (b.note ? '<p class="book-note">' + esc(b.note) + '</p>' : "") +
+        '<p class="book-link">' + libraryLink(b) + '</p>' +
+      '</div></li>').join("");
+  app.innerHTML = '<article class="story books-page">' +
+    '<div class="story-top">' +
+      '<a class="back" href="' + storyHref + '">Back to the story' + '</a>' +
+    '</div>' +
+    '<div class="story-body">' +
+      '<p class="eyebrow">Arty Facts</p>' +
+      '<h1>Read with kids</h1>' +
+      '<p class="when">' + esc(point.title) + (point.place ? " · " + esc(point.place) : "") + '</p>' +
+      '<ul class="book-list">' + tiles + '</ul>' +
+      '<p class="books-back"><a class="text-link" href="' + storyHref + '">Back to the story' + '</a></p>' +
+    '</div></article>';
+  window.scrollTo(0, 0);
+}
+
 /* ---------- Cards with no photograph: a stereograph link card ---------- */
 function primaryLink(point) {
   const links = point.links || [];
@@ -387,6 +463,7 @@ function renderStory(regionId, pointId) {
       ${more ? `<div class="more"><h2>More</h2>${more}</div>` : ""}
       ${mapsButton(point)}
       ${links ? `<h2>Sources</h2><ul class="sources">${links}</ul>` : ""}
+      ${readWithKidsHTML(point, regionId)}
     </div>
   </article>`;
   document.getElementById("closeStory").addEventListener("click", () => {
@@ -793,6 +870,7 @@ function renderGallery(id) {
         ${(point.more || []).map((para) => `<p class="more-line">${esc(para)}</p>`).join("")}
         ${mapsButton(point)}
         ${(point.links || []).length ? `<p class="card-links"><span>Sources:</span> ${point.links.map((link) => `<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>`).join(" · ")}</p>` : ""}
+        ${readWithKidsHTML(point, region.id)}
         <p class="tag-row"><span class="tag">Arty Facts</span> <a class="text-link" href="${href}">Open this story on its own page</a></p>
       </div>
     </article>`;

@@ -340,7 +340,27 @@
               "url": "https://visit.museum.wa.gov.au/hougoumont"
             }
           ],
-          "mapsQuery": "Catalpa Rescue Monument, Rockingham WA"
+          "mapsQuery": "Catalpa Rescue Monument, Rockingham WA",
+          "readWithKids": [
+            {
+              "title": "The Catalpa Escape",
+              "author": "Joy and Mike Lefroy, illustrated by Marion Duke",
+              "year": "2006",
+              "note": "A children's picture book about the 1876 escape.",
+              "cover": "images/covers/the-catalpa-escape-2006.jpg",
+              "coverAlt": "Front cover of The Catalpa Escape by Joy and Mike Lefroy",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=1921064609"
+            },
+            {
+              "title": "Catalpa: Escape to Freedom",
+              "author": "Mike and Joy Lefroy, illustrated by Marion Duke",
+              "year": "2026",
+              "note": "A true story for children aged 7 to 12, with illustrations, maps and historical documents.",
+              "cover": "images/covers/catalpa-escape-to-freedom-2026.jpg",
+              "coverAlt": "Front cover of Catalpa: Escape to Freedom by Mike and Joy Lefroy",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Catalpa%20Escape%20to%20Freedom%20Lefroy"
+            }
+          ]
         },
         {
           "id": "oconnor",

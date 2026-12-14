@@ -127,7 +127,18 @@
               "url": "https://artsandculture.albany.wa.gov.au/Profiles/arts/Assets/ClientData/A4_Public_Art_Trail_Map.pdf"
             }
           ],
-          "mapsQuery": "Albany Library, York Street, Albany WA"
+          "mapsQuery": "Albany Library, York Street, Albany WA",
+          "readWithKids": [
+            {
+              "title": "Djinang Bonar: Seeing Seasons",
+              "author": "Ebony Froome, illustrated by Leanne Zilm",
+              "year": "2024",
+              "note": "The six Noongar seasons, in English and Noongar.",
+              "cover": "images/covers/djinang-bonar-2024.jpg",
+              "coverAlt": "Front cover of Djinang Bonar: Seeing Seasons by Ebony Froome",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Djinang%20Bonar%20Seeing%20Seasons%20Froome"
+            }
+          ]
         },
         {
           "id": "kodja-axe",
@@ -661,7 +672,27 @@
               "url": "https://www.nationalanzaccentre.com.au/albany-heritage-park"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "readWithKids": [
+            {
+              "title": "Lighthouse Girl",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2010",
+              "note": "Based on the true story of Fay Howe on Breaksea Island as the first convoy gathered in 1914.",
+              "cover": "images/covers/lighthouse-girl-2010.jpg",
+              "coverAlt": "Front cover of Lighthouse Girl by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Lighthouse%20Girl%20Wolfer"
+            },
+            {
+              "title": "Light Horse Boy",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2013",
+              "note": "A novel about two young men who join the Light Horse in 1914.",
+              "cover": "images/covers/light-horse-boy-2013.jpg",
+              "coverAlt": "Front cover of Light Horse Boy by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Light%20Horse%20Boy%20Wolfer"
+            }
+          ]
         },
         {
           "id": "carrolup",
@@ -841,7 +872,36 @@
               "url": "https://www.awm.gov.au/collection/135383"
             }
           ],
-          "mapsQuery": "Desert Mounted Corps Memorial, Mount Clarence, Albany WA"
+          "mapsQuery": "Desert Mounted Corps Memorial, Mount Clarence, Albany WA",
+          "readWithKids": [
+            {
+              "title": "Light Horse Boy",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2013",
+              "note": "A novel about two young men who join the Light Horse in 1914.",
+              "cover": "images/covers/light-horse-boy-2013.jpg",
+              "coverAlt": "Front cover of Light Horse Boy by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Light%20Horse%20Boy%20Wolfer"
+            },
+            {
+              "title": "The Last Light Horse",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2024",
+              "note": "The story of Sandy, the only Australian warhorse to come home from the First World War.",
+              "cover": "images/covers/last-light-horse-2024.jpg",
+              "coverAlt": "Front cover of The Last Light Horse by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=The%20Last%20Light%20Horse%20Wolfer"
+            },
+            {
+              "title": "Midnight",
+              "author": "Mark Greenwood, illustrated by Frané Lessac",
+              "year": "2025",
+              "note": "A picture book about the Light Horse charge at Beersheba in 1917.",
+              "cover": "images/covers/midnight-2025.jpg",
+              "coverAlt": "Front cover of Midnight by Mark Greenwood",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Midnight%20Greenwood%20Lessac"
+            }
+          ]
         },
         {
           "id": "cheynes",

@@ -208,7 +208,18 @@
               "url": "https://www.monumentaustralia.org/themes/disaster/maritime/display/60764-%22s.s.-georgette%22-"
             }
           ],
-          "mapsQuery": "SS Georgette memorial, Redgate Beach, Margaret River WA"
+          "mapsQuery": "SS Georgette memorial, Redgate Beach, Margaret River WA",
+          "readWithKids": [
+            {
+              "title": "Sam, Grace and the Shipwreck",
+              "author": "Michelle Gillespie, illustrated by Sonia Martinez",
+              "year": "2023",
+              "note": "The story of Sam Isaacs and Grace Bussell and the Georgette rescue of 1876.",
+              "cover": "images/covers/sam-grace-shipwreck-2023.jpg",
+              "coverAlt": "Front cover of Sam, Grace and the Shipwreck by Michelle Gillespie",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Sam%20Grace%20and%20the%20Shipwreck%20Gillespie"
+            }
+          ]
         },
         {
           "id": "hamelin",
@@ -574,7 +585,18 @@
               "url": "https://southernforestsandvalleys.com/trail/nannup-sculpture-walk-trail/"
             }
           ],
-          "mapsQuery": "Nannup Tiger sculpture, Nannup WA"
+          "mapsQuery": "Nannup Tiger sculpture, Nannup WA",
+          "readWithKids": [
+            {
+              "title": "The Last Tiger",
+              "author": "Mark Greenwood",
+              "year": "2017",
+              "note": "A History Mysteries book about the thylacine and the search for it.",
+              "cover": "images/covers/last-tiger-2017.jpg",
+              "coverAlt": "Front cover of The Last Tiger by Mark Greenwood",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=The%20Last%20Tiger%20Greenwood"
+            }
+          ]
         },
         {
           "id": "understory",

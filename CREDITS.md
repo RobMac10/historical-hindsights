@@ -1655,3 +1655,258 @@ The Read with kids cards show the front cover of each book so readers can recogn
 - File: `images/covers/catalpa-escape-to-freedom-2026.jpg`
 - Credit: Front cover of Catalpa: Escape to Freedom by Mike and Joy Lefroy, illustrated by Marion Duke. Cover image © Fremantle Press.
 - Source: Fremantle Press, https://fremantlepress.com.au/books/catalpa/
+
+## A Fortunate Life for Younger Readers, by A.B. Facey (Fremantle Press, 2018, ISBN 9781925591446)
+
+- Audience: young readers
+- File: `images/covers/fortunate-life-younger-readers-2018.jpg`
+- Credit: Front cover of A Fortunate Life for Younger Readers. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/a-fortunate-life-for-younger-readers/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=A%20Fortunate%20Life%20for%20Younger%20Readers%20Facey
+
+## Goldfields Girl, by Elaine Forrestal (Fremantle Press, 2020, ISBN 9781925816495)
+
+- Audience: young readers
+- File: `images/covers/goldfields-girl-2020.jpg`
+- Credit: Front cover of Goldfields Girl. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/goldfields-girl/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Goldfields%20Girl%20Forrestal
+
+## Trapped!, by Julia Lawrinson (Fremantle Press, 2025, ISBN 9781760994990)
+
+- Audience: young readers
+- File: `images/covers/trapped-2025.jpg`
+- Credit: Front cover of Trapped!. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/trapped/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Trapped%20Lawrinson
+
+## No One Owns Me, by Ron Bunney (Fremantle Arts Centre Press, 2004, ISBN 9781920731861)
+
+- Audience: young adult
+- File: `images/covers/no-one-owns-me-2004.jpg`
+- Credit: Front cover of No One Owns Me. Cover image © the publisher.
+- Source: Open Library cover, https://covers.openlibrary.org/b/isbn/9781920731861-L.jpg
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=No%20One%20Owns%20Me%20Bunney
+
+## The Story of Paddy Hannan, by Esme Kent, illustrated by Warren Gundry (loveamore, 2021, ISBN 9780645175929)
+
+- Audience: children
+- File: `images/covers/story-of-paddy-hannan-2021.jpg`
+- Credit: Front cover of The Story of Paddy Hannan. Cover image © the publisher.
+- Source: Booktopia cover, https://www.booktopia.com.au/covers/big/9780645175929/0105/the-story-of-paddy-hannan.jpg
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=The%20Story%20of%20Paddy%20Hannan%20Kent
+
+## The Pipeline C Y O'Connor Built, by Joy Lefroy and Diana Frylinck, illustrated by Marion Duke (Fremantle Arts Centre Press, 2003, ISBN 9781920731601)
+
+- Audience: children
+- File: `images/covers/pipeline-cy-oconnor-built-2003.jpg`
+- Credit: Front cover of The Pipeline C Y O'Connor Built. Cover image © the publisher.
+- Source: Google Books cover for ISBN 9781920731601
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Pipeline%20C%20Y%20O%27Connor%20Built%20Lefroy
+
+## Catch a Falling Star, by Meg McKinlay (Walker Books Australia, 2019, ISBN 9781925381207)
+
+- Audience: young readers
+- File: `images/covers/catch-a-falling-star-2019.jpg`
+- Credit: Front cover of Catch a Falling Star. Cover image © the publisher.
+- Source: Angus & Robertson cover, https://www.angusrobertson.com.au/images/9781925381207.jpg
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Catch%20a%20Falling%20Star%20McKinlay
+
+## Lighthouse Girl, by Dianne Wolfer, illustrated by Brian Simmonds (Fremantle Press, 2010, ISBN 9781921696572)
+
+- Audience: young readers
+- File: `images/covers/lighthouse-girl-2010.jpg`
+- Credit: Front cover of Lighthouse Girl. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/lighthouse-girl-paperback-edition/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Lighthouse%20Girl%20Wolfer
+
+## Light Horse Boy, by Dianne Wolfer, illustrated by Brian Simmonds (Fremantle Press, 2013, ISBN 9781922089137)
+
+- Audience: young readers
+- File: `images/covers/light-horse-boy-2013.jpg`
+- Credit: Front cover of Light Horse Boy. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/light-horse-boy/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Light%20Horse%20Boy%20Wolfer
+
+## The Last Light Horse, by Dianne Wolfer, illustrated by Brian Simmonds (Fremantle Press, 2024, ISBN 9781760994372)
+
+- Audience: young readers
+- File: `images/covers/last-light-horse-2024.jpg`
+- Credit: Front cover of The Last Light Horse. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/the-last-light-horse-2/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=The%20Last%20Light%20Horse%20Wolfer
+
+## Midnight, by Mark Greenwood, illustrated by Frané Lessac (Fremantle Press, 2025, ISBN 9781760995584)
+
+- Audience: children
+- File: `images/covers/midnight-2025.jpg`
+- Credit: Front cover of Midnight. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/midnight/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Midnight%20Greenwood%20Lessac
+
+## Meet... the Flying Doctors, by George Ivanoff, illustrated by Ben Wood (Puffin Books (Penguin Random House Australia), 2017, ISBN 9780143780670)
+
+- Audience: children
+- File: `images/covers/meet-the-flying-doctors-2017.jpg`
+- Credit: Front cover of Meet... the Flying Doctors. Cover image © the publisher.
+- Source: Google Books cover for ISBN 9780143780670
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Meet%20the%20Flying%20Doctors%20Ivanoff
+
+## Sam, Grace and the Shipwreck, by Michelle Gillespie, illustrated by Sonia Martinez (Fremantle Press, 2023, ISBN 9781760992965)
+
+- Audience: children
+- File: `images/covers/sam-grace-shipwreck-2023.jpg`
+- Credit: Front cover of Sam, Grace and the Shipwreck. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/sam-grace-and-the-shipwreck/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Sam%20Grace%20and%20the%20Shipwreck%20Gillespie
+
+## The Last Tiger, by Mark Greenwood (Puffin Books (Penguin Random House Australia), History Mysteries, 2017, ISBN 9780143309253)
+
+- Audience: young readers
+- File: `images/covers/last-tiger-2017.jpg`
+- Credit: Front cover of The Last Tiger. Cover image © the publisher.
+- Source: Penguin Random House cover, https://images.penguinrandomhouse.com/cover/9780143309253
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=The%20Last%20Tiger%20Greenwood
+
+## Fremantle Prison Break, by Deborah Lisson (Scholastic Australia, My Australian Story, 2019, ISBN 9781760662493)
+
+- Audience: young readers
+- File: `images/covers/fremantle-prison-break-2019.jpg`
+- Credit: Front cover of Fremantle Prison Break. Cover image © the publisher.
+- Source: Angus & Robertson cover, https://www.angusrobertson.com.au/images/9781760662493.jpg
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Fremantle%20Prison%20Break%20Lisson
+
+## Jack's Island, by Norman Jorgensen (Fremantle Press, 2024, ISBN 9781760992958)
+
+- Audience: young readers
+- File: `images/covers/jacks-island-2024.jpg`
+- Credit: Front cover of Jack's Island. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/jacks-island/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Jack%27s%20Island%20Jorgensen
+
+## I Hope It's Pretty There, by Alex Kopp, illustrated by Kevin Vindeg (Western Australian Museum, 2021, ISBN 9781925040357)
+
+- Audience: children aged 9 to 12
+- File: `images/covers/i-hope-its-pretty-there-2021.jpg`
+- Credit: Front cover of I Hope It's Pretty There. Cover image © the publisher.
+- Source: Western Australian Museum store, https://store.museum.wa.gov.au/cdn/shop/products/PrettyThere_Covercopy_1024x.jpg
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=I%20Hope%20It%27s%20Pretty%20There%20Kopp
+
+## Football Stories: Kerr, by Simon Mugford, illustrated by Dan Green (Welbeck Children's Books, 2025, ISBN 9781804538234)
+
+- Audience: young readers
+- File: `images/covers/football-stories-kerr-2025.jpg`
+- Credit: Front cover of Football Stories: Kerr. Cover image © the publisher.
+- Source: Hachette Australia cover, https://cdn.hachette.com.au/books/1320/9781804538234.jpg
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Football%20Stories%20Kerr%20Mugford
+
+## Crunch! Kaboom!, by Conor Mills and Clodagh Starr, illustrated by Alison Mutton (Fremantle Press, 2025, ISBN 9781760995102)
+
+- Audience: children
+- File: `images/covers/crunch-kaboom-2025.jpg`
+- Credit: Front cover of Crunch! Kaboom!. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/crunch-kaboom/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Crunch%20Kaboom%20Mills%20Starr
+
+## Djinang Bonar: Seeing Seasons, by Ebony Froome, illustrated by Leanne Zilm (Fremantle Press, 2024, ISBN 9781760994211)
+
+- Audience: children
+- File: `images/covers/djinang-bonar-2024.jpg`
+- Credit: Front cover of Djinang Bonar: Seeing Seasons. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/djinang-bonar-seeing-seasons/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Djinang%20Bonar%20Seeing%20Seasons%20Froome
+
+## HMAS Sydney: The Mystery of Australia’s Greatest Naval Disaster, by Mike Lefroy (Black Dog Books, Our Stories, 2009, ISBN 9781742030791)
+
+- Audience: young readers
+- File: `images/covers/hmas-sydney-lefroy-2009.jpg`
+- Credit: Front cover of HMAS Sydney: The Mystery of Australia’s Greatest Naval Disaster. Cover image © the publisher.
+- Source: Boomerang Books cover, https://books.boomerangbooks.com.au/Large/791/9781742030791.jpg
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=HMAS%20Sydney%20Mystery%20Lefroy
+
+## Outback School, by Coreena Lucas and Nicky Cooper, illustrated by Norah Kersh (Boolarong Press, 2010, ISBN 9781921555374)
+
+- Audience: children
+- File: `images/covers/outback-school-2010.jpg`
+- Credit: Front cover of Outback School. Cover image © the publisher.
+- Source: Google Books cover for ISBN 9781921555374
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Outback%20School%20Lucas%20Cooper
+
+## Flute: A Dolphin’s Wild Journey Home, by Kasey Whitelaw, illustrated by Jenni Goodman (Wombat Books, 2025, ISBN 9781761112294)
+
+- Audience: children
+- File: `images/covers/flute-2025.jpg`
+- Credit: Front cover of Flute: A Dolphin’s Wild Journey Home. Cover image © the publisher.
+- Source: Reading Time (Children’s Book Council of Australia) review image, https://readingtime.cbca.org.au/wp-content/uploads/formidable/2/flute.png
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Flute%20Whitelaw
+
+## Diamond Jack, by Mark Greenwood (Puffin Books (Penguin Random House Australia), History Mysteries, 2017, ISBN 9780143309260)
+
+- Audience: young readers
+- File: `images/covers/diamond-jack-2017.jpg`
+- Credit: Front cover of Diamond Jack. Cover image © the publisher.
+- Source: Google Books cover for ISBN 9780143309260
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Diamond%20Jack%20Greenwood
+
+## Storm Pearl, by Kerry Anne Jordinson (Backroom Press, 2017, ISBN 9780648136408)
+
+- Audience: children
+- File: `images/covers/storm-pearl-2017.jpg`
+- Credit: Front cover of Storm Pearl. Cover image © the publisher.
+- Source: Backroom Press, https://shop.backroompress.com.au/products/storm-pearl
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Storm%20Pearl%20Jordinson
+
+## Free Diving, by Lorrae Coffin, illustrated by Bronwyn Houston (Magabala Books, 2017, ISBN 9781925360738)
+
+- Audience: children
+- File: `images/covers/free-diving-2017.jpg`
+- Credit: Front cover of Free Diving. Cover image © the publisher.
+- Source: Magabala Books, https://www.magabala.com/products/free-diving
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Free%20Diving%20Coffin
+
+## The Legend of Moondyne Joe, by Mark Greenwood, illustrated by Frané Lessac (Cygnet Books, 2002, ISBN 9781876268701)
+
+- Audience: children
+- File: `images/covers/legend-of-moondyne-joe-2002.jpg`
+- Credit: Front cover of The Legend of Moondyne Joe. Cover image © the publisher.
+- Source: Open Library cover, https://covers.openlibrary.org/b/id/2074727-L.jpg
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Legend%20of%20Moondyne%20Joe%20Greenwood
+
+## The Catalpa escape card, third book
+
+Fremantle Prison Break (Scholastic Australia, 2019) was added beside the two Catalpa books listed above.
+
+## Aboriginal-authored and community books, added 14 Dec 2026
+
+## Jandamarra, by Mark Greenwood, illustrated by Terry Denton (Allen & Unwin, 2013, ISBN 9781742375700)
+
+- Audience: ages 7 to 12 (publisher)
+- File: none. The app shows a plain text placeholder cover, because the card shows no pictures connected with these events.
+- Credit: Retold with the permission of the Bunuba people (author's statement, Readings Books, https://www.readings.com.au/news/jandamarra-a-story-for-all-australians).
+- Source: Allen & Unwin, https://www.allenandunwin.com/browse/book/Mark-Greenwood,-illustrated-by-Terry-Denton-Jandamarra-9781742375700
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Jandamarra%20Greenwood%20Denton
+
+## Follow the Rabbit-Proof Fence, by Doris Pilkington Garimara (University of Queensland Press, first published 1996, ISBN 9780702227097)
+
+- Audience: older readers, Year 9 and up (Reading Australia)
+- File: `images/covers/follow-the-rabbit-proof-fence-1996.jpg`. This is the cover of the 2023 UQP First Nations Classics edition (ISBN 9780702265976), a printed fence pattern with no photograph. Older editions were not used because some covers show photographs of real people.
+- Credit: Front cover of Follow the Rabbit-Proof Fence. Cover image © the publisher.
+- Source: UQP, https://www.uqp.com.au/books/follow-the-rabbit-proof-fence-first-nations-classic
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Follow%20the%20Rabbit-Proof%20Fence%20Pilkington
+
+## Wongutha Tales, by May O’Brien (Fremantle Press, 2024, ISBN 9781760993412)
+
+- Audience: Years 2 to 5 (Fremantle Press teaching notes). The Fremantle Press page gives 2023; the media release gives a publication date of 1 March 2024, as does Open Library.
+- File: `images/covers/wongutha-tales-2024.jpg` (illustration of two emus; no people)
+- Credit: Front cover of Wongutha Tales. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/wongutha-tales/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Wongutha%20Tales%20O%E2%80%99Brien
+
+## Bawoo Stories, by May O’Brien, illustrated by Angela Leaney and Sue Wyatt (Fremantle Press, 2008, ISBN 9781921361159)
+
+- Audience: children (Fremantle Press age bands 3 to 11)
+- File: `images/covers/bawoo-stories-2008.jpg` (illustration of birds and animals; no people)
+- Credit: Front cover of Bawoo Stories. Cover image © the publisher.
+- Source: Fremantle Press, https://fremantlepress.com.au/books/bawoo-stories/
+- Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Bawoo%20Stories%20O%E2%80%99Brien
+

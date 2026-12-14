@@ -548,7 +548,18 @@
               "url": "https://www.hmassydneymemorialgeraldton.com.au/dome-of-souls-symbolism/"
             }
           ],
-          "mapsQuery": "HMAS Sydney II Memorial, Gummer Avenue, Geraldton WA"
+          "mapsQuery": "HMAS Sydney II Memorial, Gummer Avenue, Geraldton WA",
+          "readWithKids": [
+            {
+              "title": "HMAS Sydney: The Mystery of Australia’s Greatest Naval Disaster",
+              "author": "Mike Lefroy",
+              "year": "2009",
+              "note": "A non-fiction book for young readers about the loss of HMAS Sydney in 1941.",
+              "cover": "images/covers/hmas-sydney-lefroy-2009.jpg",
+              "coverAlt": "Front cover of HMAS Sydney: The Mystery of Australia’s Greatest Naval Disaster by Mike Lefroy",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=HMAS%20Sydney%20Mystery%20Lefroy"
+            }
+          ]
         },
         {
           "id": "kormoran",
@@ -574,7 +585,18 @@
               "url": "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-mural-and-art-trail.aspx"
             }
           ],
-          "mapsQuery": "One Mile Jetty Interpretive Centre, Carnarvon WA"
+          "mapsQuery": "One Mile Jetty Interpretive Centre, Carnarvon WA",
+          "readWithKids": [
+            {
+              "title": "HMAS Sydney: The Mystery of Australia’s Greatest Naval Disaster",
+              "author": "Mike Lefroy",
+              "year": "2009",
+              "note": "A non-fiction book for young readers about the loss of HMAS Sydney in 1941.",
+              "cover": "images/covers/hmas-sydney-lefroy-2009.jpg",
+              "coverAlt": "Front cover of HMAS Sydney: The Mystery of Australia’s Greatest Naval Disaster by Mike Lefroy",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=HMAS%20Sydney%20Mystery%20Lefroy"
+            }
+          ]
         },
         {
           "id": "flying-doctor",
@@ -591,7 +613,18 @@
               "url": "https://www.flyingdoctor.org.au/"
             }
           ],
-          "mapsQuery": "Royal Flying Doctor Service base, Meekatharra WA"
+          "mapsQuery": "Royal Flying Doctor Service base, Meekatharra WA",
+          "readWithKids": [
+            {
+              "title": "Meet... the Flying Doctors",
+              "author": "George Ivanoff, illustrated by Ben Wood",
+              "year": "2017",
+              "note": "A picture book about how the Flying Doctor service began.",
+              "cover": "images/covers/meet-the-flying-doctors-2017.jpg",
+              "coverAlt": "Front cover of Meet... the Flying Doctors by George Ivanoff",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Meet%20the%20Flying%20Doctors%20Ivanoff"
+            }
+          ]
         },
         {
           "id": "meekatharra-sota",
@@ -611,7 +644,18 @@
               "url": "https://meekatharrasota.wa.edu.au/history/"
             }
           ],
-          "mapsQuery": "Meekatharra School of the Air, Meekatharra WA"
+          "mapsQuery": "Meekatharra School of the Air, Meekatharra WA",
+          "readWithKids": [
+            {
+              "title": "Outback School",
+              "author": "Coreena Lucas and Nicky Cooper, illustrated by Norah Kersh",
+              "year": "2010",
+              "note": "A picture book about two children on a cattle station who learn through School of the Air.",
+              "cover": "images/covers/outback-school-2010.jpg",
+              "coverAlt": "Front cover of Outback School by Coreena Lucas and Nicky Cooper",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Outback%20School%20Lucas%20Cooper"
+            }
+          ]
         },
         {
           "id": "monkey-mia",
@@ -630,7 +674,18 @@
               "url": "https://www.sharkbay.org/"
             }
           ],
-          "mapsQuery": "Monkey Mia Dolphin Resort, Shark Bay WA"
+          "mapsQuery": "Monkey Mia Dolphin Resort, Shark Bay WA",
+          "readWithKids": [
+            {
+              "title": "Flute: A Dolphin’s Wild Journey Home",
+              "author": "Kasey Whitelaw, illustrated by Jenni Goodman",
+              "year": "2025",
+              "note": "A picture book about a young dolphin at Monkey Mia finding her way home.",
+              "cover": "images/covers/flute-2025.jpg",
+              "coverAlt": "Front cover of Flute: A Dolphin’s Wild Journey Home by Kasey Whitelaw",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Flute%20Whitelaw"
+            }
+          ]
         },
         {
           "id": "exmouth",
@@ -825,7 +880,18 @@
               "url": "https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/HMAS-Sydney-II-Memorial-Wall-in-Denham-20120413"
             }
           ],
-          "mapsQuery": "HMAS Sydney II Memorial Wall, Denham WA"
+          "mapsQuery": "HMAS Sydney II Memorial Wall, Denham WA",
+          "readWithKids": [
+            {
+              "title": "HMAS Sydney: The Mystery of Australia’s Greatest Naval Disaster",
+              "author": "Mike Lefroy",
+              "year": "2009",
+              "note": "A non-fiction book for young readers about the loss of HMAS Sydney in 1941.",
+              "cover": "images/covers/hmas-sydney-lefroy-2009.jpg",
+              "coverAlt": "Front cover of HMAS Sydney: The Mystery of Australia’s Greatest Naval Disaster by Mike Lefroy",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=HMAS%20Sydney%20Mystery%20Lefroy"
+            }
+          ]
         },
         {
           "id": "windmill-clock",

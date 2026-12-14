@@ -420,7 +420,18 @@
               "url": "https://purl.slwa.wa.gov.au/slwa_b4972584"
             }
           ],
-          "mapsQuery": "Port Hedland Visitor Centre, Port Hedland WA"
+          "mapsQuery": "Port Hedland Visitor Centre, Port Hedland WA",
+          "readWithKids": [
+            {
+              "title": "Crunch! Kaboom!",
+              "author": "Conor Mills and Clodagh Starr, illustrated by Alison Mutton",
+              "year": "2025",
+              "note": "A picture book about the machines at an iron ore mine.",
+              "cover": "images/covers/crunch-kaboom-2025.jpg",
+              "coverAlt": "Front cover of Crunch! Kaboom! by Conor Mills and Clodagh Starr",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Crunch%20Kaboom%20Mills%20Starr"
+            }
+          ]
         },
         {
           "id": "red-dog",

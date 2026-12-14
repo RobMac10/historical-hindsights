@@ -685,3 +685,11 @@ a.rwk-button:focus-visible { outline: 3px solid var(--accent-dark); outline-offs
   .book-cover, .book-cover-plain { width: 5.6rem; }
   .book-title { font-size: 1.22rem; }
 }
+
+/* Filter: Has books to read with kids */
+.filter-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0 0 1.25rem; }
+.filter-bar a { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 0.9rem; border: 2px solid #241c16; border-radius: 999px; color: #241c16; text-decoration: none; font-weight: 700; background: #fffaf2; }
+.filter-bar a[aria-pressed="true"] { background: #241c16; color: #fffaf2; }
+.filter-bar a svg { width: 1.3rem; height: 1.3rem; flex: none; }
+.filter-count { flex-basis: 100%; font-size: 0.9rem; color: #5a4a3c; }
+.tag.tag-books { background: #2f5d50; color: #fff; }

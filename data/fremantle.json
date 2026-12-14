@@ -101,7 +101,18 @@
               "url": "https://navyhistory.au/naval-heritage-sites/garden-island-wa/"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "readWithKids": [
+            {
+              "title": "I Hope It's Pretty There",
+              "author": "Alex Kopp, illustrated by Kevin Vindeg",
+              "year": "2021",
+              "note": "A story of a family on the Parmelia voyage to the Swan River in 1829.",
+              "cover": "images/covers/i-hope-its-pretty-there-2021.jpg",
+              "coverAlt": "Front cover of I Hope It's Pretty There by Alex Kopp",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=I%20Hope%20It%27s%20Pretty%20There%20Kopp"
+            }
+          ]
         },
         {
           "id": "rous-head",
@@ -359,6 +370,15 @@
               "cover": "images/covers/catalpa-escape-to-freedom-2026.jpg",
               "coverAlt": "Front cover of Catalpa: Escape to Freedom by Mike and Joy Lefroy",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=Catalpa%20Escape%20to%20Freedom%20Lefroy"
+            },
+            {
+              "title": "Fremantle Prison Break",
+              "author": "Deborah Lisson",
+              "year": "2019",
+              "note": "A diary novel set at the time of the 1876 Catalpa escape.",
+              "cover": "images/covers/fremantle-prison-break-2019.jpg",
+              "coverAlt": "Front cover of Fremantle Prison Break by Deborah Lisson",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Fremantle%20Prison%20Break%20Lisson"
             }
           ]
         },
@@ -481,7 +501,18 @@
               "url": "https://www.ria.wa.gov.au/managing-the-island/cultural-heritage/military-and-maritime-heritage"
             }
           ],
-          "mapsQuery": "Oliver Hill Battery, Rottnest Island WA"
+          "mapsQuery": "Oliver Hill Battery, Rottnest Island WA",
+          "readWithKids": [
+            {
+              "title": "Jack's Island",
+              "author": "Norman Jorgensen",
+              "year": "2024",
+              "note": "A novel set on Rottnest Island during World War II.",
+              "cover": "images/covers/jacks-island-2024.jpg",
+              "coverAlt": "Front cover of Jack's Island by Norman Jorgensen",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Jack%27s%20Island%20Jorgensen"
+            }
+          ]
         },
         {
           "id": "submarines",
@@ -1025,7 +1056,18 @@
               "url": "https://www.visitfremantle.com.au/article/fremantle-street-art-trail"
             }
           ],
-          "mapsQuery": "Escape Artist mural, Hougoumont Hotel, Bannister Street, Fremantle WA"
+          "mapsQuery": "Escape Artist mural, Hougoumont Hotel, Bannister Street, Fremantle WA",
+          "readWithKids": [
+            {
+              "title": "Catalpa: Escape to Freedom",
+              "author": "Mike and Joy Lefroy, illustrated by Marion Duke",
+              "year": "2026",
+              "note": "The true story of the 1876 escape from Fremantle Prison on the whaling ship Catalpa.",
+              "cover": "images/covers/catalpa-escape-to-freedom-2026.jpg",
+              "coverAlt": "Front cover of Catalpa: Escape to Freedom by Mike and Joy Lefroy",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Catalpa%20Escape%20to%20Freedom%20Lefroy"
+            }
+          ]
         },
         {
           "id": "wadjemup-museum",
@@ -1071,7 +1113,18 @@
               "url": "https://www.fremantle.wa.gov.au/arts-and-culture/arts-in-fremantle/art-collection-and-public-art/murals-in-walyalup/"
             }
           ],
-          "mapsQuery": "Sam Kerr mural, 18 Norfolk Street, Fremantle WA"
+          "mapsQuery": "Sam Kerr mural, 18 Norfolk Street, Fremantle WA",
+          "readWithKids": [
+            {
+              "title": "Football Stories: Kerr",
+              "author": "Simon Mugford, illustrated by Dan Green",
+              "year": "2025",
+              "note": "Sam Kerr's football story, told for young readers.",
+              "cover": "images/covers/football-stories-kerr-2025.jpg",
+              "coverAlt": "Front cover of Football Stories: Kerr by Simon Mugford",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Football%20Stories%20Kerr%20Mugford"
+            }
+          ]
         },
         {
           "id": "bullhead",

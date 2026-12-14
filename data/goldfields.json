@@ -32,7 +32,27 @@
             "licence": "Public domain"
           },
           "links": [],
-          "noMap": true
+          "noMap": true,
+          "readWithKids": [
+            {
+              "title": "Wongutha Tales",
+              "author": "May O’Brien",
+              "year": "2024",
+              "note": "Traditional Wongutha teaching stories and stories of a Mission childhood, written by the Aboriginal teacher and storyteller May O’Brien.",
+              "cover": "images/covers/wongutha-tales-2024.jpg",
+              "coverAlt": "Front cover of Wongutha Tales by May O’Brien",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Wongutha%20Tales%20O%E2%80%99Brien"
+            },
+            {
+              "title": "Bawoo Stories",
+              "author": "May O’Brien, illustrated by Angela Leaney and Sue Wyatt",
+              "year": "2008",
+              "note": "Four traditional Wongutha teaching stories, written by May O’Brien in English and Wongutha.",
+              "cover": "images/covers/bawoo-stories-2008.jpg",
+              "coverAlt": "Front cover of Bawoo Stories by May O’Brien",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Bawoo%20Stories%20O%E2%80%99Brien"
+            }
+          ]
         },
         {
           "id": "bluff",
@@ -128,7 +148,18 @@
               "url": "https://adb.anu.edu.au/biography/bayley-arthur-wellesley-88"
             }
           ],
-          "mapsQuery": "Bayley's Reward Gold Mine, Coolgardie WA"
+          "mapsQuery": "Bayley's Reward Gold Mine, Coolgardie WA",
+          "readWithKids": [
+            {
+              "title": "Goldfields Girl",
+              "author": "Elaine Forrestal",
+              "year": "2020",
+              "note": "A novel about a fourteen-year-old girl in Coolgardie during the 1892 gold rush.",
+              "cover": "images/covers/goldfields-girl-2020.jpg",
+              "coverAlt": "Front cover of Goldfields Girl by Elaine Forrestal",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Goldfields%20Girl%20Forrestal"
+            }
+          ]
         },
         {
           "id": "hannan",
@@ -225,7 +256,18 @@
               "url": "https://kalgoorliehistory.org.au/goldfields-history/super-pit/"
             }
           ],
-          "mapsQuery": "Paddy Hannan statue, Hannan Street, Kalgoorlie WA"
+          "mapsQuery": "Paddy Hannan statue, Hannan Street, Kalgoorlie WA",
+          "readWithKids": [
+            {
+              "title": "The Story of Paddy Hannan",
+              "author": "Esme Kent, illustrated by Warren Gundry",
+              "year": "2021",
+              "note": "A picture book about Paddy Hannan and the gold find at Kalgoorlie.",
+              "cover": "images/covers/story-of-paddy-hannan-2021.jpg",
+              "coverAlt": "Front cover of The Story of Paddy Hannan by Esme Kent",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=The%20Story%20of%20Paddy%20Hannan%20Kent"
+            }
+          ]
         },
         {
           "id": "kanowna",
@@ -423,7 +465,18 @@
               "url": "https://www.abc.net.au/news/2020-02-02/descendents-remember-australias-cameleers/11890622"
             }
           ],
-          "mapsQuery": "Tommy Talbot Park, Bayley Street, Coolgardie WA"
+          "mapsQuery": "Tommy Talbot Park, Bayley Street, Coolgardie WA",
+          "readWithKids": [
+            {
+              "title": "No One Owns Me",
+              "author": "Ron Bunney",
+              "year": "2004",
+              "note": "A young adult novel about a cameleer's daughter on the Goldfields.",
+              "cover": "images/covers/no-one-owns-me-2004.jpg",
+              "coverAlt": "Front cover of No One Owns Me by Ron Bunney",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=No%20One%20Owns%20Me%20Bunney"
+            }
+          ]
         },
         {
           "id": "crescent",
@@ -767,7 +820,18 @@
               "url": "https://www.nationaltrustwa.com.au/things-to-do/golden-pipeline-heritage-trail/"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "readWithKids": [
+            {
+              "title": "The Pipeline C Y O'Connor Built",
+              "author": "Joy Lefroy and Diana Frylinck, illustrated by Marion Duke",
+              "year": "2003",
+              "note": "A picture book about building the Goldfields water pipeline.",
+              "cover": "images/covers/pipeline-cy-oconnor-built-2003.jpg",
+              "coverAlt": "Front cover of The Pipeline C Y O'Connor Built by Joy Lefroy and Diana Frylinck",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Pipeline%20C%20Y%20O%27Connor%20Built%20Lefroy"
+            }
+          ]
         },
         {
           "id": "auralia",
@@ -916,7 +980,18 @@
               "url": "https://www.coolgardie.wa.gov.au/news/miner-modesto-varischetti-defies-all-odds/20473"
             }
           ],
-          "mapsQuery": "Goldfields Exhibition Museum, Bayley Street, Coolgardie WA"
+          "mapsQuery": "Goldfields Exhibition Museum, Bayley Street, Coolgardie WA",
+          "readWithKids": [
+            {
+              "title": "Trapped!",
+              "author": "Julia Lawrinson",
+              "year": "2025",
+              "note": "A verse novel inspired by the 1907 flood that trapped a miner underground at Bonnie Vale.",
+              "cover": "images/covers/trapped-2025.jpg",
+              "coverAlt": "Front cover of Trapped! by Julia Lawrinson",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Trapped%20Lawrinson"
+            }
+          ]
         },
         {
           "id": "goatcher",
@@ -1118,7 +1193,18 @@
               "url": "https://www.guinnessworldrecords.com/world-records/114725-first-fine-for-littering-from-space"
             }
           ],
-          "mapsQuery": "Esperance Museum, Esperance WA"
+          "mapsQuery": "Esperance Museum, Esperance WA",
+          "readWithKids": [
+            {
+              "title": "Catch a Falling Star",
+              "author": "Meg McKinlay",
+              "year": "2019",
+              "note": "A novel about a girl in Western Australia in 1979, the year Skylab fell to Earth.",
+              "cover": "images/covers/catch-a-falling-star-2019.jpg",
+              "coverAlt": "Front cover of Catch a Falling Star by Meg McKinlay",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Catch%20a%20Falling%20Star%20McKinlay"
+            }
+          ]
         },
         {
           "id": "twoup",

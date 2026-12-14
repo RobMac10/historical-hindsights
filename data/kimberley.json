@@ -175,7 +175,27 @@
               "url": "https://www.visitbroome.com.au/blog/2026/chinatown-broome-the-heart-of-broomes-multicultural-heritage"
             }
           ],
-          "mapsQuery": "Chinatown, Broome WA"
+          "mapsQuery": "Chinatown, Broome WA",
+          "readWithKids": [
+            {
+              "title": "Storm Pearl",
+              "author": "Kerry Anne Jordinson",
+              "year": "2017",
+              "note": "A picture book about a girl in Broome who slips back in time onto her grandfather's pearling lugger.",
+              "cover": "images/covers/storm-pearl-2017.jpg",
+              "coverAlt": "Front cover of Storm Pearl by Kerry Anne Jordinson",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Storm%20Pearl%20Jordinson"
+            },
+            {
+              "title": "Free Diving",
+              "author": "Lorrae Coffin, illustrated by Bronwyn Houston",
+              "year": "2017",
+              "note": "A picture book about the Aboriginal free divers of the early pearling days.",
+              "cover": "images/covers/free-diving-2017.jpg",
+              "coverAlt": "Front cover of Free Diving by Lorrae Coffin",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Free%20Diving%20Coffin"
+            }
+          ]
         },
         {
           "id": "halls-creek",
@@ -336,7 +356,16 @@
               "url": "https://www.dbca.wa.gov.au/management/aboriginal-engagement/joint-management/joint-management-partner-profiles"
             }
           ],
-          "culturalNote": true
+          "culturalNote": true,
+          "readWithKids": [
+            {
+              "title": "Jandamarra",
+              "author": "Mark Greenwood, illustrated by Terry Denton",
+              "year": "2013",
+              "note": "Mark Greenwood and Terry Denton retold Jandamarra’s story with the permission of the Bunuba people.",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Jandamarra%20Greenwood%20Denton"
+            }
+          ]
         },
         {
           "id": "cemeteries",
@@ -526,7 +555,18 @@
               "url": "https://www.awm.gov.au/visit/exhibitions/underattack/end/winckel"
             }
           ],
-          "mapsQuery": "Town Beach, Broome WA"
+          "mapsQuery": "Town Beach, Broome WA",
+          "readWithKids": [
+            {
+              "title": "Diamond Jack",
+              "author": "Mark Greenwood",
+              "year": "2017",
+              "note": "A History Mysteries book about the diamonds lost near Broome in March 1942.",
+              "cover": "images/covers/diamond-jack-2017.jpg",
+              "coverAlt": "Front cover of Diamond Jack by Mark Greenwood",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Diamond%20Jack%20Greenwood"
+            }
+          ]
         },
         {
           "id": "prison-boab",
@@ -577,7 +617,18 @@
               "url": "https://www.broomead.com.au/news/regional/derby-base-to-close-after-six-decades-ng-b88631713z"
             }
           ],
-          "mapsQuery": "Derby Airport, Derby WA"
+          "mapsQuery": "Derby Airport, Derby WA",
+          "readWithKids": [
+            {
+              "title": "Meet... the Flying Doctors",
+              "author": "George Ivanoff, illustrated by Ben Wood",
+              "year": "2017",
+              "note": "A picture book about how the Flying Doctor service began.",
+              "cover": "images/covers/meet-the-flying-doctors-2017.jpg",
+              "coverAlt": "Front cover of Meet... the Flying Doctors by George Ivanoff",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Meet%20the%20Flying%20Doctors%20Ivanoff"
+            }
+          ]
         },
         {
           "id": "kuri-bay",
@@ -645,7 +696,18 @@
               "url": "https://www.ksota.wa.edu.au/about-us/"
             }
           ],
-          "mapsQuery": "Kimberley School of the Air, Marmion Street, Derby WA"
+          "mapsQuery": "Kimberley School of the Air, Marmion Street, Derby WA",
+          "readWithKids": [
+            {
+              "title": "Outback School",
+              "author": "Coreena Lucas and Nicky Cooper, illustrated by Norah Kersh",
+              "year": "2010",
+              "note": "A picture book about two children on a cattle station who learn through School of the Air.",
+              "cover": "images/covers/outback-school-2010.jpg",
+              "coverAlt": "Front cover of Outback School by Coreena Lucas and Nicky Cooper",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Outback%20School%20Lucas%20Cooper"
+            }
+          ]
         },
         {
           "id": "ord",

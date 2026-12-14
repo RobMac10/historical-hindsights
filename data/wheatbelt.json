@@ -187,7 +187,18 @@
               "url": "https://www.toodyay.wa.gov.au/community-visitors/museums/digital-museum-exhibitions/toodyay-convict-hiring-depot.aspx"
             }
           ],
-          "mapsQuery": "Newcastle Gaol Museum, Clinton Street, Toodyay WA"
+          "mapsQuery": "Newcastle Gaol Museum, Clinton Street, Toodyay WA",
+          "readWithKids": [
+            {
+              "title": "The Legend of Moondyne Joe",
+              "author": "Mark Greenwood, illustrated by Frané Lessac",
+              "year": "2002",
+              "note": "A picture book about the bushranger Moondyne Joe and his escapes.",
+              "cover": "images/covers/legend-of-moondyne-joe-2002.jpg",
+              "coverAlt": "Front cover of The Legend of Moondyne Joe by Mark Greenwood",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Legend%20of%20Moondyne%20Joe%20Greenwood"
+            }
+          ]
         },
         {
           "id": "southern-cross",
@@ -263,7 +274,18 @@
               "url": "https://slwa.wa.gov.au/dead_reckoning/private_archives/n-s/rabbit_proof_fence_-_employees"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "readWithKids": [
+            {
+              "title": "Follow the Rabbit-Proof Fence",
+              "author": "Doris Pilkington Garimara",
+              "year": "1996",
+              "note": "The true story of three girls who walked home along the rabbit-proof fence, written by the daughter of one of them, for readers in Year 9 and up.",
+              "cover": "images/covers/follow-the-rabbit-proof-fence-1996.jpg",
+              "coverAlt": "Front cover of Follow the Rabbit-Proof Fence by Doris Pilkington Garimara",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Follow%20the%20Rabbit-Proof%20Fence%20Pilkington"
+            }
+          ]
         },
         {
           "id": "moore-river",
@@ -283,7 +305,18 @@
               "url": "https://www.findandconnect.gov.au/entity/moore-river-native-settlement/"
             }
           ],
-          "culturalNote": true
+          "culturalNote": true,
+          "readWithKids": [
+            {
+              "title": "Follow the Rabbit-Proof Fence",
+              "author": "Doris Pilkington Garimara",
+              "year": "1996",
+              "note": "The true story of three girls who walked home along the rabbit-proof fence, written by the daughter of one of them, for readers in Year 9 and up.",
+              "cover": "images/covers/follow-the-rabbit-proof-fence-1996.jpg",
+              "coverAlt": "Front cover of Follow the Rabbit-Proof Fence by Doris Pilkington Garimara",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Follow%20the%20Rabbit-Proof%20Fence%20Pilkington"
+            }
+          ]
         },
         {
           "id": "popes-hill",
@@ -346,7 +379,18 @@
               "url": "https://fremantlepress.com.au/contributor/a-b-facey/"
             }
           ],
-          "mapsQuery": "Albert Facey Homestead, Wogolin Road, Wickepin WA"
+          "mapsQuery": "Albert Facey Homestead, Wogolin Road, Wickepin WA",
+          "readWithKids": [
+            {
+              "title": "A Fortunate Life for Younger Readers",
+              "author": "A.B. Facey",
+              "year": "2018",
+              "note": "Albert Facey's life story, adapted for younger readers.",
+              "cover": "images/covers/fortunate-life-younger-readers-2018.jpg",
+              "coverAlt": "Front cover of A Fortunate Life for Younger Readers by A.B. Facey",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=A%20Fortunate%20Life%20for%20Younger%20Readers%20Facey"
+            }
+          ]
         },
         {
           "id": "lake-grace",

@@ -709,7 +709,18 @@
               "url": "https://www.flyingdoctor.org.au/about-the-rfds/our-bases/"
             }
           ],
-          "mapsQuery": "Jandakot Airport WA"
+          "mapsQuery": "Jandakot Airport WA",
+          "readWithKids": [
+            {
+              "title": "Meet... the Flying Doctors",
+              "author": "George Ivanoff, illustrated by Ben Wood",
+              "year": "2017",
+              "note": "A picture book about how the Flying Doctor service began.",
+              "cover": "images/covers/meet-the-flying-doctors-2017.jpg",
+              "coverAlt": "Front cover of Meet... the Flying Doctors by George Ivanoff",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Meet%20the%20Flying%20Doctors%20Ivanoff"
+            }
+          ]
         },
         {
           "id": "pioneer-women",
@@ -1490,7 +1501,36 @@
               "url": "https://www.swanvalley.com.au/products/guildfords-10th-light-horse-statue"
             }
           ],
-          "mapsQuery": "Stirling Square, Guildford WA"
+          "mapsQuery": "Stirling Square, Guildford WA",
+          "readWithKids": [
+            {
+              "title": "Light Horse Boy",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2013",
+              "note": "A novel about two young men who join the Light Horse in 1914.",
+              "cover": "images/covers/light-horse-boy-2013.jpg",
+              "coverAlt": "Front cover of Light Horse Boy by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Light%20Horse%20Boy%20Wolfer"
+            },
+            {
+              "title": "The Last Light Horse",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2024",
+              "note": "The story of Sandy, the only Australian warhorse to come home from the First World War.",
+              "cover": "images/covers/last-light-horse-2024.jpg",
+              "coverAlt": "Front cover of The Last Light Horse by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=The%20Last%20Light%20Horse%20Wolfer"
+            },
+            {
+              "title": "Midnight",
+              "author": "Mark Greenwood, illustrated by Frané Lessac",
+              "year": "2025",
+              "note": "A picture book about the Light Horse charge at Beersheba in 1917.",
+              "cover": "images/covers/midnight-2025.jpg",
+              "coverAlt": "Front cover of Midnight by Mark Greenwood",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Midnight%20Greenwood%20Lessac"
+            }
+          ]
         },
         {
           "id": "boonji-spaceman",

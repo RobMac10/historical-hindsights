@@ -110,7 +110,7 @@ function render() {
   if (head === "region" && a && b && parts[3] === "books") return renderBooks(a, b);
   if (head === "region" && a && b) return renderStory(a, b);
   if (head === "region" && a) return renderRegion(a);
-  if (head === "whole") return renderWhole();
+  if (head === "whole") return renderWhole(a === "books");
   if (head === "ending") return renderEnding();
   if (head === "credits") return renderCredits();
   renderHome();
@@ -148,7 +148,7 @@ function renderHome() {
       <p class="map-note">Numbers follow the order of settlement. Region areas are approximate. Slide through time to light up the regions with stories up to that era.</p>
     </div>
     <ol class="region-list">${list}</ol>
-    <p class="fine"><a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
+    <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
   </div>
   <div class="dock">
     <a class="primary" href="#/whole">Whole State timeline</a>
@@ -311,7 +311,7 @@ function timelineButton(region, point) {
     <span class="when">${esc(point.dateLabel)}</span>
     <span class="what">${esc(point.title)}</span>
     <span class="where">${esc(point.place || "")}</span>
-    <span class="tag">Arty Facts</span>
+    <span class="tag">Arty Facts</span>${readWithKidsBooks(point).length ? ' <span class="tag tag-books">Books to read with kids</span>' : ""}
   </button></li>`;
 }
 
@@ -563,9 +563,19 @@ function allPoints() {
   return rows;
 }
 
-function renderWhole() {
-  document.title = "Whole State timeline — Historical Hindsights";
-  const rows = allPoints();
+/* Filter: show only the stories that have books to read with kids. */
+function filterBarHTML(booksOnly, shown, total) {
+  return '<nav class="filter-bar" aria-label="Filter the stories">' +
+    '<a href="#/whole" aria-pressed="' + (!booksOnly) + '">All stories</a>' +
+    '<a href="#/whole/books" aria-pressed="' + (!!booksOnly) + '">' + BOOK_ICON + 'Has books to read with kids</a>' +
+    '<span class="filter-count">' + (booksOnly ? shown + ' of ' + total + ' stories have books to read with kids' : total + ' stories') + '</span>' +
+  '</nav>';
+}
+
+function renderWhole(booksOnly) {
+  document.title = (booksOnly ? "Has books to read with kids" : "Whole State timeline") + " — Historical Hindsights";
+  const everyRow = allPoints();
+  const rows = booksOnly ? everyRow.filter((row) => readWithKidsBooks(row.point).length) : everyRow;
   const sections = [
     { id: "deep", title: "Deep Time" },
     { id: "quick", title: "Quick Time" },
@@ -591,6 +601,7 @@ function renderWhole() {
       <h1>Whole State timeline</h1>
       <p class="deck">Stories from every region, in date order inside each section.</p>
     </header>
+    ${filterBarHTML(booksOnly, rows.length, everyRow.length)}
     ${blocks}
     <p><a href="#/ending">Ending</a></p>
   </div>`;

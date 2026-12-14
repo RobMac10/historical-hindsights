@@ -698,3 +698,14 @@ a.rwk-button:focus-visible { outline: 3px solid var(--accent-dark); outline-offs
 .about-app { margin: 1.4rem 0 0.5rem; padding: 0.9rem 1rem; background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--gold); border-radius: 12px; }
 .about-app h2 { margin: 0 0 0.4rem; font-family: var(--serif); font-size: 1.25rem; }
 .about-app p { margin: 0; }
+
+/* Classroom button and page */
+.classroom-cta { margin: 0.9rem 0 0; }
+.classroom-button { display: inline-flex; align-items: center; justify-content: center; text-align: center; text-decoration: none; font-weight: 700; padding: 0.6rem 1.2rem; box-shadow: 0 3px 10px rgba(36, 28, 22, 0.18); }
+.classroom-page h2 { margin: 1.4rem 0 0.35rem; font-family: var(--serif); font-size: 1.25rem; color: var(--accent-dark); }
+.classroom-page p { margin: 0 0 0.6rem; }
+.classroom-page a:not(.classroom-button):not(.back) { color: var(--accent-dark); }
+.classroom-back { margin-top: 1.6rem !important; }
+@media (max-width: 420px) {
+  .classroom-cta .classroom-button { display: flex; width: 100%; }
+}

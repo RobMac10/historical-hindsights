@@ -113,6 +113,7 @@ function render() {
   if (head === "whole") return renderWhole(a === "books");
   if (head === "ending") return renderEnding();
   if (head === "credits") return renderCredits();
+  if (head === "classroom") return renderClassroom();
   renderHome();
 }
 
@@ -135,6 +136,7 @@ function renderHome() {
       <h1>Historical Hindsights</h1>
       <p class="deck">Settlement from Deep Time to Quick Time. A companion to the public art and memorials, region by region.</p>
       <p class="deck arty-facts-line">Arty Facts are the statues, murals, museums and buildings that hold each story.</p>
+      <p class="classroom-cta"><a class="primary classroom-button" href="#/classroom">How to use me in the classroom</a></p>
     </header>
     <div class="map-block">
       <div class="map-tools">
@@ -668,6 +670,29 @@ function renderCredits() {
     <p class="deck">Every picture is public domain or openly licensed. The state outline is derived from Natural Earth 1:50m admin-1, public domain.</p>
     <ul class="credits-list">${items}</ul>
   </div>`;
+}
+
+function renderClassroom() {
+  document.title = "How to use me in the classroom — Historical Hindsights";
+  app.innerHTML = `<div class="shell classroom-page">
+    <a class="back" href="#/">Map</a>
+    <h1>How to use me in the classroom</h1>
+    <p>I was a teacher, and I spent fifty years on school camps, school excursions and work trips, so I wrote this part with a class in mind. This app works on a computer, a tablet or a phone.</p>
+    <h2>Planning an excursion or a school camp stop</h2>
+    <p>To plan an excursion or a school camp stop, open the region you are visiting and look through its cards in time order. Each card gives the date, the place and a short account of the story. Where a place can be found, the card links to photos on Google Maps, so you can see where the artwork stands and plan the stops in the order you will walk them.</p>
+    <h2>Following the history in order</h2>
+    <p>To follow the history in order, use the <a href="#/whole">Whole State timeline</a>, which puts the stories from every region together in date order. The time slider on the map does the same job in pictures. Move it from Deep Time to 2000 to 2026, and watch the regions with stories light up as the years pass.</p>
+    <h2>Looking closely at a primary source</h2>
+    <p>To look closely at a primary source, open one of the two document cards, Paddy Hannan's miner's right or the poem at the Palace Hotel in Kalgoorlie, and show the words one line at a time. For any card with a photograph, show the picture full screen and zoom in, so the class can look at the details. Then open the sources listed on the card, and let the students check the story against the public records.</p>
+    <h2>Comparing two regions</h2>
+    <p>To compare two regions, open one region's cards, then the other region's cards, and put them side by side. Ask which stories both regions share, such as the railways or the wars, and which stories belong to only one of them.</p>
+    <h2>Reading together</h2>
+    <p>For reading together, look for the Read with kids strip at the bottom of a card. Read the book it names with the class, then open the card and look at the artwork the book is about.</p>
+    <h2>Using the book and the app together</h2>
+    <p>The book and this app can be used together in class. Read the chapter first, then open the same region in this app and look at the artworks in pictures.</p>
+    <p class="classroom-back"><a class="primary classroom-button" href="#/">Back to the map</a></p>
+  </div>`;
+  window.scrollTo(0, 0);
 }
 
 renderRegion = (function (original) {

@@ -149,6 +149,12 @@ function renderHome() {
       ${sliderHTML()}
       <p class="map-note">Numbers follow the order of settlement. Region areas are approximate. Slide through time to light up the regions with stories up to that era.</p>
     </div>
+    <section class="real-map" aria-labelledby="real-map-h">
+      <h2 id="real-map-h">Zoom into Western Australia</h2>
+      <div class="real-map-frame" id="realMap" role="region" aria-label="Zoomable street map of Western Australia" tabindex="0"></div>
+      <div class="real-map-tools"><button type="button" id="realMapReset">Show all of WA</button></div>
+      <p class="map-note">Pinch or use the plus and minus buttons to zoom, and drag to move. On a computer, click the map first, then use the scroll wheel to zoom.</p>
+    </section>
     <ol class="region-list">${list}</ol>
     <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
     <section class="about-app" aria-labelledby="about-app-h">
@@ -162,6 +168,7 @@ function renderHome() {
   </div>`;
 
   drawMap(view);
+  drawRealMap();
   bindMapPick();
   showRegionPanel();
   bindSlider(zoomed);
@@ -171,6 +178,41 @@ function renderHome() {
       location.hash = v === "all" ? "#/" : "#/" + v;
     });
   });
+}
+
+// A real, zoomable street map of Western Australia (Leaflet and OpenStreetMap tiles).
+const WA_BOUNDS = [[-35.2, 112.9], [-13.6, 129.0]];
+function drawRealMap() {
+  const el = document.getElementById("realMap");
+  if (!el) return;
+  if (typeof L === "undefined") {
+    el.innerHTML = '<p class="real-map-fallback">The zoomable map needs an internet connection.</p>';
+    return;
+  }
+  const map = L.map(el, {
+    zoomSnap: 0.25,
+    maxBounds: [[-42, 104], [-6, 138]],
+    maxBoundsViscosity: 0.8,
+    scrollWheelZoom: false,
+    worldCopyJump: false
+  });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 18,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+  }).addTo(map);
+  L.control.scale({ imperial: false }).addTo(map);
+  const fit = () => {
+    map.invalidateSize();
+    map.fitBounds(WA_BOUNDS, { padding: [8, 8] });
+  };
+  fit();
+  map.setMinZoom(Math.max(map.getBoundsZoom(WA_BOUNDS) - 1, 3));
+  // The scroll wheel only zooms the map after you click it, so the page still scrolls.
+  map.on("focus click", () => map.scrollWheelZoom.enable());
+  map.on("blur", () => map.scrollWheelZoom.disable());
+  const reset = document.getElementById("realMapReset");
+  if (reset) reset.addEventListener("click", fit);
+  window.addEventListener("resize", () => { if (document.body.contains(el)) map.invalidateSize(); });
 }
 
 function drawMap(view) {

@@ -115,6 +115,7 @@ function render() {
   if (head === "credits") return renderCredits();
   if (head === "classroom") return renderClassroom();
   if (head === "teaching") return renderTeaching();
+  if (head === "didyouknow") return renderFunFacts();
   renderHome();
 }
 
@@ -137,7 +138,7 @@ function renderHome() {
       <h1>Historical Hindsights</h1>
       <p class="deck">Settlement from Deep Time to Quick Time. A companion to the public art and memorials, region by region.</p>
       <p class="deck arty-facts-line">Arty Facts are the statues, murals, museums and buildings that hold each story.</p>
-      <p class="classroom-cta"><a class="primary classroom-button" href="#/classroom">How to use me in the classroom</a></p>
+      <p class="classroom-cta"><a class="primary classroom-button" href="#/classroom">How to use me in the classroom</a> <a class="primary classroom-button" href="#/teaching">Ways of teaching</a> <a class="primary classroom-button funfacts-button" href="#/didyouknow">${FUNFACTS_ICON}<span>Did You Know?</span></a></p>
     </header>
     <div class="map-block">
       <div class="map-tools">
@@ -157,7 +158,7 @@ function renderHome() {
       <p class="map-note">Pinch or use the plus and minus buttons to zoom, and drag to move. On a computer, click the map first, then use the scroll wheel to zoom.</p>
     </section>
     <ol class="region-list">${list}</ol>
-    <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
+    <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/teaching">Ways of teaching</a> · <a href="#/didyouknow">Did You Know?</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
     <section class="about-app" aria-labelledby="about-app-h">
       <h2 id="about-app-h">About this app</h2>
       <p>The author, a former teacher and WA Digital Technologies Project Officer, grew Historical Hindsights from fifty years of school camps, school excursions and work trips, from the Kimberley in the north to the Great Southern, and from attending half a century of Western Australian ANZAC services, including local services at the Coolup Hall.</p>
@@ -867,7 +868,7 @@ function extLink(url, label) {
   return '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(label) + '</a>';
 }
 
-// Story page buttons: "For the classroom" and "Anecdotes".
+// Story page buttons: "For the classroom" and "Did You Know?" (data key: anecdotes).
 // Each button only appears when the story has something behind it.
 function storyExtrasHTML(regionId, pointId, point) {
   const keys = STORY_TEACHING[regionId + "/" + pointId] || [];
@@ -889,8 +890,8 @@ function storyExtrasHTML(regionId, pointId, point) {
         '<figcaption><span>' + esc(im.caption) + '</span><span class="credit">' + esc(im.credit) + (im.licence ? ' ' + esc(im.licence) + '.' : "") + ' <a href="' + esc(im.sourceUrl) + '" target="_blank" rel="noopener noreferrer">Source</a></span></figcaption></figure>').join("") +
       (a.sources ? '<p class="anecdote-source">Sources: ' + a.sources.map((sr) => sr.url ? '<a href="' + esc(sr.url) + '" target="_blank" rel="noopener noreferrer">' + esc(sr.label) + '</a>' : esc(sr.label)).join(' · ') + '</p>' : (a.source ? '<p class="anecdote-source">' + esc(a.source) + '</p>' : "")) +
       '</section>').join("");
-    buttons += '<button type="button" class="extra-button extra-anecdotes" aria-expanded="false" aria-controls="anecdotesPanel"><span>Anecdotes</span><span class="extra-chevron" aria-hidden="true"></span></button>';
-    panels += '<div class="extra-panel extra-panel-anecdotes" id="anecdotesPanel" hidden>' + body + '</div>';
+    buttons += '<button type="button" class="extra-button extra-anecdotes" aria-expanded="false" aria-controls="anecdotesPanel">' + FUNFACTS_ICON + '<span>Did You Know?</span><span class="extra-chevron" aria-hidden="true"></span></button>';
+    panels += '<div class="extra-panel extra-panel-anecdotes" id="anecdotesPanel" hidden><p class="extra-panel-heading extra-panel-heading-funfacts">' + FUNFACTS_ICON + '<span>Did You Know?</span></p>' + body + '</div>';
   }
   return '<div class="story-extras"><div class="extra-buttons">' + buttons + '</div>' + panels + '</div>';
 }
@@ -927,6 +928,38 @@ function renderTeaching() {
     '<ol class="teaching-years">' + years + '</ol>' +
     '<p>Some story pages in this app have a short Ways of teaching line near the bottom. It links to the exemplar for the year that studies that story.</p>' +
     '<p class="classroom-back"><a class="primary classroom-button" href="#/classroom">Back to How to use me in the classroom</a></p>' +
+  '</div>';
+  window.scrollTo(0, 0);
+}
+
+
+// Did You Know?: a small star icon, inline SVG so it shows on every phone.
+const FUNFACTS_ICON = '<svg class="funfacts-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>';
+
+function renderFunFacts() {
+  document.title = "Did You Know? — Historical Hindsights";
+  let total = 0;
+  const groups = REGION_ORDER.map((id) => {
+    const region = regions[id];
+    if (!region || !region.sections) return "";
+    const items = [];
+    region.sections.forEach((section) => {
+      section.points.forEach((point) => {
+        (point.anecdotes || []).forEach((a) => {
+          total += 1;
+          items.push('<li><a href="#/region/' + esc(id) + '/' + esc(point.id) + '">' + esc(a.title || point.title) + '</a><span class="funfacts-story">' + esc(point.title) + '</span></li>');
+        });
+      });
+    });
+    if (!items.length) return "";
+    return '<section class="funfacts-region"><h2>' + esc(region.shortName || region.name) + '</h2><ul>' + items.join("") + '</ul></section>';
+  }).join("");
+  app.innerHTML = '<div class="shell classroom-page funfacts-page">' +
+    '<a class="back" href="#/">Map</a>' +
+    '<h1>' + FUNFACTS_ICON + '<span>Did You Know?</span></h1>' +
+    '<p>This list shows every Did You Know? in the app, grouped by region. Tap a heading to open its story, then tap the Did You Know? button there to read it.</p>' +
+    groups +
+    '<p class="classroom-back"><a class="primary classroom-button" href="#/">Back to the map</a></p>' +
   '</div>';
   window.scrollTo(0, 0);
 }

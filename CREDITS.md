@@ -1910,21 +1910,21 @@ Fremantle Prison Break (Scholastic Australia, 2019) was added beside the two Cat
 - Source: Fremantle Press, https://fremantlepress.com.au/books/bawoo-stories/
 - Library link: Trove search, https://trove.nla.gov.au/search/category/books?keyword=Bawoo%20Stories%20O%E2%80%99Brien
 
-## Geraldton and Carnarvon: anecdote "The Day the Moon Came to Carnarvon": The NASA Carnarvon Tracking Station, about 1969.
+## Geraldton and Carnarvon: Did You Know? "The Day the Moon Came to Carnarvon": The NASA Carnarvon Tracking Station, about 1969.
 
 - File: `images/carnarvon-tracking-station-usb-antenna-c1969.jpg`
 - Credit: Photograph: Terence Kierans, circa 1969.
 - Licence: Attribution licence (free use with attribution)
 - Source: https://commons.wikimedia.org/wiki/File:Carnarvon_USB_Antenna.jpg
 
-## Geraldton and Carnarvon: anecdote "The Day the Moon Came to Carnarvon": The Casshorn sugar scoop antenna at the OTC Satellite Earth Station, Carnarvon.
+## Geraldton and Carnarvon: Did You Know? "The Day the Moon Came to Carnarvon": The Casshorn sugar scoop antenna at the OTC Satellite Earth Station, Carnarvon.
 
 - File: `images/carnarvon-casshorn-sugar-scoop-antenna-2020.jpg`
 - Credit: Photograph: Calistemon, 10 July 2020.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Sugar_Scoop_Antenna,_OTC_Satellite_Earth_Station_Carnarvon,_July_2020_03.jpg
 
-## Geraldton and Carnarvon: anecdote "The Day the Moon Came to Carnarvon": A television picture of Neil Armstrong coming down the ladder of the lunar module, 21 July 1969.
+## Geraldton and Carnarvon: Did You Know? "The Day the Moon Came to Carnarvon": A television picture of Neil Armstrong coming down the ladder of the lunar module, 21 July 1969.
 
 - File: `images/apollo-11-tv-armstrong-ladder.jpg`
 - Credit: NASA.

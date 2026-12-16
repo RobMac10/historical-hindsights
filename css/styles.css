@@ -735,7 +735,7 @@ a.rwk-button:focus-visible { outline: 3px solid var(--accent-dark); outline-offs
 .teaching-year { margin: 0 0 1rem; padding: 0.6rem 0.8rem; border-left: 4px solid var(--accent-dark); background: rgba(255, 250, 240, 0.6); }
 .teaching-year p { margin: 0 0 0.3rem; }
 
-/* Story page buttons: For the classroom, and Anecdotes */
+/* Story page buttons: For the classroom, and Did You Know? */
 .story-extras { margin: 1.3rem 0 0; }
 .extra-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .extra-button {
@@ -770,3 +770,20 @@ a.rwk-button:focus-visible { outline: 3px solid var(--accent-dark); outline-offs
 .anecdote-figure figcaption { display: flex; flex-direction: column; gap: 0.15rem; margin-top: 0.35rem; font-size: 0.95rem; }
 .anecdote-figure .credit { color: var(--muted); font-size: 0.88rem; }
 .anecdote-figure .credit a { color: var(--accent-dark); }
+.classroom-cta { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+/* Did You Know? */
+.funfacts-icon { width: 1.15em; height: 1.15em; flex: 0 0 auto; display: inline-block; vertical-align: -0.15em; }
+.funfacts-button { gap: 0.45rem; }
+.extra-anecdotes .funfacts-icon { margin-right: 0.1rem; }
+.extra-anecdotes { justify-content: flex-start; }
+.extra-anecdotes .extra-chevron { margin-left: auto; }
+.extra-panel-heading-funfacts { display: flex; align-items: center; gap: 0.4rem; margin: 0 0 0.6rem; font-weight: 700; color: #5a3a12; }
+.funfacts-page h1 { display: flex; align-items: center; gap: 0.5rem; }
+.funfacts-page h1 .funfacts-icon { color: #8a6230; }
+.funfacts-region { margin: 1.2rem 0 0; }
+.funfacts-region h2 { margin: 0 0 0.35rem; font-family: var(--serif); font-size: 1.25rem; color: var(--accent-dark); }
+.funfacts-region ul { list-style: none; margin: 0; padding: 0; }
+.funfacts-region li { padding: 0.45rem 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 0.1rem; }
+.funfacts-region li a { font-weight: 600; }
+.funfacts-story { font-size: 0.9rem; color: var(--muted); }

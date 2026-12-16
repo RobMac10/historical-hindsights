@@ -262,7 +262,35 @@
               "url": "https://fremantleprison.com.au/"
             }
           ],
-          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA"
+          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA",
+          "anecdotes": [
+            {
+              "title": "A chip heater and $1.53 a week",
+              "paragraphs": [
+                "Prison officer Ron Baker worked at Fremantle Prison for 25 years, and he and his family moved into one of the warders' cottages in Henderson Street in 1967. \"We had a chip heater — you put wood in it to get a shower, and you had to watch it didn't get too hot or you'd get scalded,\" he said.",
+                "The rent was only $1.53 a week. \"Later someone realised they hadn't altered the rent since about 1855 and they gradually increased the rents after we left here,\" he said."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Former residents of Fremantle prison warders' cottages reflect on life before redevelopment",
+                  "url": "https://www.abc.net.au/news/2016-11-18/life-at-the-fremantle-prison-warder-cottages/8034266"
+                }
+              ]
+            },
+            {
+              "title": "Bunk beds for a big family",
+              "paragraphs": [
+                "Doreen Taylor lived in one of the warders' cottages in the 1960s and 1970s with her husband, seven children and one grandchild. Asked how they all fitted in, she laughed and said, \"We had bunk beds.\"",
+                "Her daughter Sue Radford was 13 when the family moved in. \"We just loved it. We used to create havoc on the balconies with all the passers-by,\" she said."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Former residents of Fremantle prison warders' cottages reflect on life before redevelopment",
+                  "url": "https://www.abc.net.au/news/2016-11-18/life-at-the-fremantle-prison-warder-cottages/8034266"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "walsh-e33",
@@ -379,6 +407,21 @@
               "cover": "images/covers/fremantle-prison-break-2019.jpg",
               "coverAlt": "Front cover of Fremantle Prison Break by Deborah Lisson",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=Fremantle%20Prison%20Break%20Lisson"
+            }
+          ],
+          "anecdotes": [
+            {
+              "title": "A sovereign for the carts",
+              "paragraphs": [
+                "On the morning of the escape, a Rockingham man named Bell saw a whaleboat come in and tie up at the landing place of the Rockingham Jarrah Timber Company. About two hours later a man on horseback, followed by eight or ten men in carts, arrived, and they all went aboard and made ready to put out to sea.",
+                "Bell asked what was to be done with the carts. One of the men replied, ‘Let them go to hell’, and gave him a sovereign. The unexpected generosity made Bell suspicious, and he drove straight to Fremantle to tell the police."
+              ],
+              "sources": [
+                {
+                  "label": "Freopedia: The Western Gateway, Chapter 8",
+                  "url": "https://freopedia.org/The_Western_Gateway/Chapter_8"
+                }
+              ]
             }
           ]
         },
@@ -538,7 +581,22 @@
               "url": "https://visit.museum.wa.gov.au/maritime/hmas-ovens"
             }
           ],
-          "mapsQuery": "HMAS Ovens, Western Australian Maritime Museum, Victoria Quay, Fremantle WA"
+          "mapsQuery": "HMAS Ovens, Western Australian Maritime Museum, Victoria Quay, Fremantle WA",
+          "anecdotes": [
+            {
+              "title": "Walking home from the kiosk",
+              "paragraphs": [
+                "Wilma Baroy was a teenager in Fremantle during the war. She worked as a volunteer at a kiosk near the Fremantle Gas Works, selling milkshakes, ice cream and chocolates. At closing time, several American servicemen were always there to walk her home in the dark.",
+                "Her family was asked to host two young American sailors. Wilma remembered the brother-and-sister feeling between them, and the practical jokes they played on each other."
+              ],
+              "sources": [
+                {
+                  "label": "Fremantle History Society: Homefront heroines and Hollywood heroes?",
+                  "url": "https://www.freotopia.org/fhs/fs/7/LloydJones.html"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "blessing",
@@ -698,7 +756,22 @@
               "url": "https://visit.museum.wa.gov.au/maritime/tin-canoe-australia-ii-gallery"
             }
           ],
-          "mapsQuery": "Australia II, Western Australian Maritime Museum, Victoria Quay, Fremantle WA"
+          "mapsQuery": "Australia II, Western Australian Maritime Museum, Victoria Quay, Fremantle WA",
+          "anecdotes": [
+            {
+              "title": "A carnival that lasted four years",
+              "paragraphs": [
+                "John Alberti, who owns a real estate business in Fremantle, remembers how the town changed after Australia II won the America's Cup in 1983. \"Almost a day after I think things changed straight away. There was a different atmosphere in Freemantle. It was a real carnival atmosphere for four years, would you believe?\" he said.",
+                "After Australia lost the Cup in 1987, he said, \"It was almost as if someone turned the tap off.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC The World Today: America's Cup rekindles glory days for Freo",
+                  "url": "https://www.abc.net.au/worldtoday/archive/articles/2013/09/24/s3855118.htm"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "cell-art",

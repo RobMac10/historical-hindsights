@@ -339,7 +339,22 @@
               "url": "https://www.monumentaustralia.org/themes/government/foreign/display/101712-first-british-atomic-test"
             }
           ],
-          "mapsQuery": "Trimouille Island, Montebello Islands WA"
+          "mapsQuery": "Trimouille Island, Montebello Islands WA",
+          "anecdotes": [
+            {
+              "title": "Something thrown at the window",
+              "paragraphs": [
+                "On the morning of 3 October 1952, Mrs Margaret Gazzard of Onslow was in her kitchen with her four-year-old daughter Glenys when she heard a window rattle. A crack in the window that had been puttied slipped open again.",
+                "She turned to tell the child off for throwing something at the window, then felt the whole house begin to vibrate. Her ears began to drum, \"just as though flying in an aircraft,\" and for at least ten minutes afterwards she was still temporarily deaf."
+              ],
+              "sources": [
+                {
+                  "label": "WA Today, From the Archives: British atomic bomb test shakes WA town (The Age, 4 October 1952)",
+                  "url": "https://www.watoday.com.au/national/western-australia/from-the-archives-1952-british-atomic-bomb-test-shakes-wa-town-20220929-p5blxd.html"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "hilditch",
@@ -362,7 +377,22 @@
               "url": "https://www.australianpublictart.com/2021/07/Stan-and-Ella-Hilditch-Statues-Newman.html"
             }
           ],
-          "mapsQuery": "Stan and Ella Hilditch Statues, Newman WA"
+          "mapsQuery": "Stan and Ella Hilditch Statues, Newman WA",
+          "anecdotes": [
+            {
+              "title": "A pact to tell nobody",
+              "paragraphs": [
+                "In 1957 Stan Hilditch was prospecting for manganese when he climbed the hill now called Mount Whaleback. He realised at once that under his feet was a huge deposit of iron ore. That night he said to his wife Ella: \"That deposit is going to be enormous.\"",
+                "Exporting iron ore was banned at the time, so Stan said to her, \"We probably won't have a chance to do anything in our lifetime, but we may, so let's make a pact just you and me – to tell nobody.\" They kept their secret until the ban was lifted in 1961."
+              ],
+              "sources": [
+                {
+                  "label": "Newman History: Stan Hilditch (from Mine Life, September 1991)",
+                  "url": "https://newmanhistory6753.com/?page_id=3772"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "tom-price",
@@ -486,6 +516,34 @@
               "cover": "images/covers/red-dog-bassett-2010.jpg",
               "coverAlt": "Front cover of the Oxford Bookworms edition of Red Dog",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=0194790835"
+            }
+          ],
+          "anecdotes": [
+            {
+              "title": "Red Dog on the shuttle bus",
+              "paragraphs": [
+                "Ian Waterstrom rode the workers' shuttle bus that Red Dog liked to travel on. His strongest memory of the dog was its smell and the way it guarded its seat. \"He smelt terrible. I don't think anyone ever washed him … you couldn't get near him,\" he said. \"You could not sit next to him. He'd bite you.\"",
+                "The workers let Red Dog sleep in the workshop. \"He knew where all the air-conditioned areas were,\" Ian said. \"He'd just curl up on the floor and sleep. We'd bust open a bag of rags, and he'd make a nest, and he'd sleep for a couple of hours.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Pilbara stalwart remembers famous furry friend Red Dog",
+                  "url": "https://www.abc.net.au/news/2022-06-19/pilbara-stalwart-remembers-friend-red-dog/101164380"
+                }
+              ]
+            },
+            {
+              "title": "Ticks and a feed",
+              "paragraphs": [
+                "Ms Sharvin of Dampier remembered that Red Dog was popular, even though he tested her patience. \"I remember him coming to our house and just not leaving because he wanted us to get the ticks off him [and to] have a feed,\" she said. \"Then he would wander off.\"",
+                "\"He was a lovable rogue though.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Dampier's old boys recall laidback life in remote Pilbara port town",
+                  "url": "https://www.abc.net.au/news/2018-09-23/dampier-old-boys-the-real-characters-of-red-dog/10294572"
+                }
+              ]
             }
           ]
         },

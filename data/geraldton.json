@@ -448,7 +448,22 @@
               "url": "https://www.midwesttimes.com.au/news/midwest-times/carnarvon-italian-festival-a-huge-success--c-8437739"
             }
           ],
-          "mapsQuery": "Carnarvon WA"
+          "mapsQuery": "Carnarvon WA",
+          "anecdotes": [
+            {
+              "title": "The Country Hour at harvest time",
+              "paragraphs": [
+                "Amanda Allanson grew up on a banana plantation in Carnarvon. She loved playing among the palms \"in the cool green light, heedless of the warnings to watch out for snakes.\"",
+                "At harvest time she watched the men chop down the heavy bunches with machetes and carry them on their shoulders to the packing shed. Everyone rushed to pack the fruit in time for the afternoon collection. \"We listened to the Country Hour on the radio, hoping to hear that all the hard work netted a decent price,\" she wrote."
+              ],
+              "sources": [
+                {
+                  "label": "Slow Food Swan Valley: My memory of my childhood on a banana plantation",
+                  "url": "https://www.slowfoodswanvalley.com.au/project/my-memory-of-my-childhood-on-a-banana-plantation/"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "northampton-churches",
@@ -558,6 +573,21 @@
               "cover": "images/covers/hmas-sydney-lefroy-2009.jpg",
               "coverAlt": "Front cover of HMAS Sydney: The Mystery of Australia’s Greatest Naval Disaster by Mike Lefroy",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=HMAS%20Sydney%20Mystery%20Lefroy"
+            }
+          ],
+          "anecdotes": [
+            {
+              "title": "The telegram at sunset",
+              "paragraphs": [
+                "Baden Pascoe was with his parents when the news came that his older brother Percival, a stoker on HMAS Sydney, was missing in action. \"My mother and father were sitting out back in the garden, together with me, at about sunset, just after the evening meal, when the telegram arrived,\" he said.",
+                "\"I saw the look of shock in their eyes when they read it.\" Baden was only 10 years old. \"From that point, they just sat in silence for some time.\""
+              ],
+              "sources": [
+                {
+                  "label": "Australian War Memorial: 'I saw the look of shock in their eyes'",
+                  "url": "https://www.awm.gov.au/articles/blog/percival-pascoe-and-hmas-sydney"
+                }
+              ]
             }
           ]
         },
@@ -736,9 +766,68 @@
             {
               "label": "ABC News: How Carnarvon Tracking Station helped Apollo 11",
               "url": "https://www.abc.net.au/news/2019-07-14/the-vital-role-played-by-carnarvon-in-the-apollo-11-moon-landing/11261800"
+            },
+            {
+              "label": "Personal recollection of Julie Quansing, shared with the author"
+            },
+            {
+              "label": "Cinema Treasures: Memorial Theatre, Carnarvon",
+              "url": "https://cinematreasures.org/theaters/53697"
+            },
+            {
+              "label": "Honeysuckle Creek: TV seen in Western Australia (summarising The Northern Times, 24 July 1969)",
+              "url": "https://www.honeysucklecreek.net/Apollo_11/A11_TV_Perth.html"
             }
           ],
-          "mapsQuery": "Carnarvon Space and Technology Museum, Mahony Avenue, Carnarvon WA"
+          "mapsQuery": "Carnarvon Space and Technology Museum, Mahony Avenue, Carnarvon WA",
+          "anecdotes": [
+            {
+              "title": "The Day the Moon Came to Carnarvon",
+              "paragraphs": [
+                "In July 1969 Carnarvon had no television at all, even though the NASA tracking station just outside town was helping to run the Apollo 11 mission. The Overseas Telecommunications Commission set up its equipment on the red sand dune near the station so the town could watch the Moon landing live.",
+                "On the morning of 21 July 1969, Julie Quansing was in Year 9 at Carnarvon High School. She had been busy before school doing jobs for her teacher. When she got back, her classroom was empty. Everyone in town had been told to gather at the Memorial Theatre in Robinson Street.",
+                "Julie arrived to find the whole school sitting down the front. She watched from the back with the rest of the town. On the stage, in front of the big picture screen, an ordinary household television sat on a small table. The pictures came through as a series of very grainy, still black-and-white images.",
+                "The set was so small that many people brought binoculars, and one man even watched it through the telescopic sight on his rifle. For most of the children, and plenty of the adults, it was the first television they had ever seen. Their first TV program was men walking on the Moon.",
+                "That day the station's Casshorn \"sugar scoop\" antenna relayed Neil Armstrong's first steps to Perth. It was the first live telecast into Western Australia."
+              ],
+              "source": "Personal recollection of Julie Quansing, shared with the author",
+              "images": [
+                {
+                  "src": "images/carnarvon-tracking-station-usb-antenna-c1969.jpg",
+                  "alt": "The Carnarvon Tracking Station antenna and buildings under a blue sky, about 1969",
+                  "caption": "The NASA Carnarvon Tracking Station, about 1969.",
+                  "credit": "Photograph: Terence Kierans, circa 1969.",
+                  "licence": "Attribution licence",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnarvon_USB_Antenna.jpg"
+                },
+                {
+                  "src": "images/carnarvon-casshorn-sugar-scoop-antenna-2020.jpg",
+                  "alt": "The large cream-coloured Casshorn sugar scoop antenna at the OTC Satellite Earth Station, Carnarvon",
+                  "caption": "The Casshorn sugar scoop antenna at the OTC Satellite Earth Station, Carnarvon.",
+                  "credit": "Photograph: Calistemon, 10 July 2020.",
+                  "licence": "CC BY-SA 4.0",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sugar_Scoop_Antenna,_OTC_Satellite_Earth_Station_Carnarvon,_July_2020_03.jpg"
+                },
+                {
+                  "src": "images/apollo-11-tv-armstrong-ladder.jpg",
+                  "alt": "A grainy black-and-white television picture of Neil Armstrong on the ladder of the lunar module",
+                  "caption": "A television picture of Neil Armstrong coming down the ladder of the lunar module, 21 July 1969.",
+                  "credit": "NASA.",
+                  "licence": "Public domain",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11,_Onto_a_New_World_-_Flickr_-_NASA_on_The_Commons.jpg"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "Personal recollection of Julie Quansing, shared with the author"
+                },
+                {
+                  "label": "Honeysuckle Creek: TV seen in Western Australia (summarising The Northern Times, 24 July 1969)",
+                  "url": "https://www.honeysucklecreek.net/Apollo_11/A11_TV_Perth.html"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "leaning-trees",

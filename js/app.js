@@ -114,6 +114,7 @@ function render() {
   if (head === "ending") return renderEnding();
   if (head === "credits") return renderCredits();
   if (head === "classroom") return renderClassroom();
+  if (head === "teaching") return renderTeaching();
   renderHome();
 }
 
@@ -494,7 +495,7 @@ function renderStory(regionId, pointId) {
   document.title = `${point.title} — Historical Hindsights`;
   const image = point.image ? figureHTML(point.image) : placeholderHTML(point, "story");
   const more = (point.more || []).map((para) => `<p>${esc(para)}</p>`).join("");
-  const links = (point.links || []).map((link) => `<li><a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a></li>`).join("");
+  const links = (point.links || []).map((link) => link.url ? `<li><a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a></li>` : `<li>${esc(link.label)}</li>`).join("");
   const doc = point.document ? documentHTML(point.document) : "";
   app.innerHTML = `<article class="story">
     <div class="story-top">
@@ -511,6 +512,7 @@ function renderStory(regionId, pointId) {
       ${more ? `<div class="more"><h2>More</h2>${more}</div>` : ""}
       ${mapsButton(point)}
       ${links ? `<h2>Sources</h2><ul class="sources">${links}</ul>` : ""}
+      ${storyExtrasHTML(regionId, pointId, point)}
       ${readWithKidsHTML(point, regionId)}
     </div>
   </article>`;
@@ -518,6 +520,7 @@ function renderStory(regionId, pointId) {
     location.hash = `#/region/${regionId}`;
   });
   if (point.document) bindDocument(point.document);
+  bindStoryExtras();
   window.scrollTo(0, 0);
 }
 
@@ -689,6 +692,7 @@ function renderCredits() {
       section.points.forEach((point) => {
         add(point.image);
         if (point.document && point.document.image) add(point.document.image);
+        (point.anecdotes || []).forEach((a) => (a.images || []).forEach(add));
       });
     });
   });
@@ -732,8 +736,198 @@ function renderClassroom() {
     <p>For reading together, look for the Read with kids strip at the bottom of a card. Read the book it names with the class, then open the card and look at the artwork the book is about.</p>
     <h2>Using the book and the app together</h2>
     <p>The book and this app can be used together in class. Read the chapter first, then open the same region in this app and look at the artworks in pictures.</p>
+    <h2>Ways of teaching</h2>
+    <p>The School Curriculum and Standards Authority publishes ways of teaching for Humanities and Social Sciences, with sample lessons for each year from Pre-primary to Year 10. The <a href="#/teaching">Ways of teaching</a> page links to them.</p>
     <p class="classroom-back"><a class="primary classroom-button" href="#/">Back to the map</a></p>
   </div>`;
+  window.scrollTo(0, 0);
+}
+
+
+// Ways of teaching: links to the School Curriculum and Standards Authority (SCSA)
+// HASS teaching page and its year-level exemplars.
+const SCSA = "https://k10outline.scsa.wa.edu.au";
+const SCSA_TEACHING = {
+  page: SCSA + "/home/wa-curriculum/learning-areas/humanities-and-social-sciences/p-10-hass-teaching",
+  ways: SCSA + "/home/wa-curriculum/learning-areas/humanities-and-social-sciences/overview/humanities-and-social-sciences-ways-of-teaching",
+  principles: SCSA + "/home/wa-curriculum/teaching-and-learning-principles"
+};
+const SCSA_PDF = SCSA + "/__data/assets/pdf_file/";
+const SCSA_EXEMPLARS = {
+  y4: { label: "Year 4 Humanities and Social Sciences exemplar", url: SCSA_PDF + "0020/1234235/Updated-Humanities-and-Social-Sciences-Year-4-Teaching-learning-and-assessment-exemplar.PDF" },
+  y5: { label: "Year 5 Humanities and Social Sciences exemplar", url: SCSA_PDF + "0006/1235841/Updated-Humanities-and-Social-Sciences-Year-5_Teaching,-learning-and-assessment-exemplar.PDF" },
+  y6: { label: "Year 6 Humanities and Social Sciences exemplar", url: SCSA_PDF + "0005/1234823/Updated-HASS-Year-6-Teaching-learning-and-assessment-exemplar.PDF" },
+  y9h: { label: "Year 9 History exemplar", url: SCSA_PDF + "0020/1230185/Updated-Humanities-and-Social-Sciences-History-Year-9-Teaching-learning-and-assessment-exemplar.PDF" },
+  y10ww2: { label: "Year 10 History World War II exemplar", url: SCSA_PDF + "0008/1230398/Updated-Humanities-and-Social-Sciences-History-World-War-II-Year-10-Teaching-learning-and-assessmentexemplar.PDF" }
+};
+
+const TEACHING_YEARS = [
+  { year: "Pre-primary", items: [
+    ["Pre-primary exemplar, Term 1", SCSA_PDF + "0009/745965/Updated-Pre-primary-Teaching-and-learning-exemplar-Term-1.PDF"],
+    ["Pre-primary exemplar, Term 4", SCSA_PDF + "0003/1274709/Updated-Pre-primary-Teaching-and-learning-exemplar-Term-4.PDF"] ] },
+  { year: "Year 1", items: [
+    ["Year 1 exemplar, Term 1", SCSA_PDF + "0005/1248944/Updated-Year-1_Teaching-and-learning-exemplar-Term-1.PDF"],
+    ["Year 1 exemplar, Term 2", SCSA_PDF + "0007/1276828/Updated-Year-1-Teaching-and-learning-exemplar-Term-2.PDF"],
+    ["Year 1 exemplar, Term 3", SCSA_PDF + "0006/1276827/Updated-Year-1-Teaching-and-learning-exemplar-Term-3.PDF"],
+    ["Year 1 exemplar, Term 4", SCSA_PDF + "0005/1274711/Updated-Year-1-Teaching-and-learning-exemplar-Term-4.PDF"] ] },
+  { year: "Year 2", note: "In Year 2, students explore the history of their local area.", items: [
+    ["Year 2 exemplar, Term 1", SCSA_PDF + "0009/1276839/Updated-Year-2-Teaching-and-learning-exemplar-Term-1.PDF"],
+    ["Year 2 exemplar, Term 2", SCSA_PDF + "0003/1255341/Updated-Year-2_Teaching-and-learning-exemplar-Term-2.PDF"] ] },
+  { year: "Year 3", items: [
+    ["Year 3 Humanities and Social Sciences exemplar", SCSA_PDF + "0006/1230396/Updated_Humanities-and-Social-Sciences-Year3-Teaching-learning-and-assessment-exemplar.PDF"] ] },
+  { year: "Year 4", note: "In Year 4, History looks at European exploration and colonisation up to the early 1800s.", items: [
+    ["Year 4 Humanities and Social Sciences exemplar", SCSA_EXEMPLARS.y4.url] ] },
+  { year: "Year 5", note: "In Year 5, History looks at colonial Australia in the 1800s, including the Swan River Colony.", items: [
+    ["Year 5 Humanities and Social Sciences exemplar", SCSA_EXEMPLARS.y5.url] ] },
+  { year: "Year 6", note: "In Year 6, History looks at Australia as a nation, particularly after 1900, and includes stories of people who migrated to Australia.", items: [
+    ["Year 6 Humanities and Social Sciences exemplar", SCSA_EXEMPLARS.y6.url] ] },
+  { year: "Year 7", items: [
+    ["Year 7 History exemplar", SCSA_PDF + "0013/1230160/Updated-HASS-History-Year-7-Teaching,learning-and-assessment-exemplar.PDF"],
+    ["Year 7 Geography exemplar", SCSA_PDF + "0020/1230158/Updated-Humanities-and-Social-Sciences-Geography-Year-7-Teaching,-learning-and-assessment-exemplar.PDF"],
+    ["Year 7 Civics and Citizenship exemplar", SCSA_PDF + "0015/1230162/Updated_HASS-Civics-and-Citizenship-Year-7-Teaching-learning-and-assessment-exemplar.PDF"] ] },
+  { year: "Year 8", items: [
+    ["Year 8 History exemplar", SCSA_PDF + "0017/1230173/Updated-Humanities-and-Social-Sciences-History-Year-8-Teaching-learning-and-assessment-exemplar.PDF"],
+    ["Year 8 Geography exemplar", SCSA_PDF + "0015/1230171/Updated-HASS-Geography-Year-8-Teaching-learning-and-assessment-exemplar.PDF"],
+    ["Year 8 Civics and Citizenship exemplar", SCSA_PDF + "0020/1230167/Updated-Humanities-and-Social-Sciences-Civics-and-Citizenship-Year-8-Teaching,-learning-and-assessment-exemplar.PDF"] ] },
+  { year: "Year 9", note: "In Year 9, History looks at the modern world from 1750 to 1918, including World War I and the ANZAC legend.", items: [
+    ["Year 9 History exemplar", SCSA_EXEMPLARS.y9h.url],
+    ["Year 9 Geography exemplar", SCSA_PDF + "0018/1230183/Updated-Humanities-and-Social-Sciences-Geography-Year-9-Teaching-learning-and-assessment-exemplar.PDF"],
+    ["Year 9 Civics and Citizenship exemplar", SCSA_PDF + "0005/1230179/Updated-Humanities-and-Social-Sciences-Civics-and-Citizenship-Year-9-Teaching-learning-and-assessment-exemplar.PDF"] ] },
+  { year: "Year 10", note: "In Year 10, History looks at the modern world and Australia from 1918 to the present, including World War II.", items: [
+    ["Year 10 History exemplar", SCSA_PDF + "0003/1230195/Updated-Humanities-and-Social-Sciences-History-Year-10-Teaching-learning-and-assessment-exemplar.PDF"],
+    ["Year 10 History World War II exemplar", SCSA_EXEMPLARS.y10ww2.url],
+    ["Year 10 Geography exemplar", SCSA_PDF + "0019/1230193/Updated-Humanities-and-Social-Sciences-Geography-Year-10-Teaching-learning-and-assessment-exemplar.PDF"],
+    ["Year 10 Civics and Citizenship exemplar", SCSA_PDF + "0006/1230189/Updated-Humanities-and-Social-Sciences-Civics-and-Citizenship-Year-10-Teaching-learning-and-assessment-exemplar.PDF"] ] }
+];
+
+// Stories where a WA curriculum year level clearly fits.
+const STORY_TEACHING = {
+  // Year 4: European exploration before settlement
+  "geraldton/hartog": ["y4"],
+  "geraldton/batavia": ["y4"],
+  "geraldton/zuytdorp": ["y4"],
+  "geraldton/zeewijk": ["y4"],
+  "geraldton/saint-alouarn": ["y4"],
+  "perth/vlamingh": ["y4"],
+  "great-southern/possession-1791": ["y4"],
+  "perth/heirisson-chart": ["y4"],
+  "south-west/baudin-busselton": ["y4"],
+  "great-southern/two-peoples": ["y4"],
+  // Year 5: the colonies in the 1800s, including the Swan River Colony and gold
+  "great-southern/amity": ["y5"],
+  "great-southern/lockyer": ["y5"],
+  "fremantle/round-house": ["y5"],
+  "fremantle/parmelia": ["y5"],
+  "fremantle/rous-head": ["y5"],
+  "perth/stirling-tree": ["y5"],
+  "perth/stirling": ["y5"],
+  "south-west/augusta": ["y5"],
+  "fremantle/round-house-1831": ["y5"],
+  "wheatbelt/york": ["y5"],
+  "fremantle/prison": ["y5"],
+  "perth/the-strike": ["y5"],
+  "goldfields/bayley": ["y5"],
+  "goldfields/hannan": ["y5"],
+  "wheatbelt/southern-cross": ["y5"],
+  // Year 6: migration to Australia
+  "wheatbelt/northam-camp": ["y6"],
+  "perth/monument-migrants": ["y6"],
+  "south-west/migrant-tree": ["y6"],
+  // Year 9: World War I and ANZAC
+  "great-southern/convoy": ["y9h"],
+  "perth/anzac-cottage": ["y9h"],
+  "collie/omeara": ["y9h"],
+  "perth/honour-avenues": ["y9h"],
+  "great-southern/avenue-of-honour": ["y9h"],
+  "collie/soldiers": ["y9h"],
+  "murray/coolup": ["y9h"],
+  "perth/midland-peace": ["y9h"],
+  "perth/state-war-memorial": ["y9h"],
+  "great-southern/dawn": ["y9h"],
+  "great-southern/desert-mounted": ["y9h"],
+  "perth/light-horse": ["y9h"],
+  "great-southern/nac": ["y9h"],
+  // Year 10: World War II
+  "geraldton/sydney": ["y10ww2"],
+  "geraldton/kormoran": ["y10ww2"],
+  "kimberley/raid": ["y10ww2"],
+  "fremantle/submarines": ["y10ww2"],
+  "wheatbelt/merredin-hospital": ["y10ww2"],
+  "perth/double-sunrise": ["y10ww2"],
+  "murray/marrinup": ["y10ww2"],
+  "south-west/nizam": ["y10ww2"],
+  "fremantle/us-submariners": ["y10ww2"],
+  "perth/pow-memorials": ["y10ww2"],
+  "fremantle/periscope": ["y10ww2"],
+  "geraldton/denham-wall": ["y10ww2"],
+  "fremantle/bullhead": ["y10ww2"]
+};
+
+function extLink(url, label) {
+  return '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(label) + '</a>';
+}
+
+// Story page buttons: "For the classroom" and "Anecdotes".
+// Each button only appears when the story has something behind it.
+function storyExtrasHTML(regionId, pointId, point) {
+  const keys = STORY_TEACHING[regionId + "/" + pointId] || [];
+  const anecdotes = point.anecdotes || [];
+  if (!keys.length && !anecdotes.length) return "";
+  let buttons = "";
+  let panels = "";
+  if (keys.length) {
+    const items = keys.map((k) => '<li>' + extLink(SCSA_EXEMPLARS[k].url, SCSA_EXEMPLARS[k].label) + ' (PDF)</li>');
+    items.push('<li><a href="#/teaching">All ways of teaching</a></li>');
+    buttons += '<button type="button" class="extra-button extra-classroom" aria-expanded="false" aria-controls="classroomPanel"><span>For the classroom</span><span class="extra-chevron" aria-hidden="true"></span></button>';
+    panels += '<div class="extra-panel extra-panel-classroom" id="classroomPanel" hidden><p class="extra-panel-heading">Ways of teaching</p><ul>' + items.join("") + '</ul></div>';
+  }
+  if (anecdotes.length) {
+    const body = anecdotes.map((a) => '<section class="anecdote">' +
+      (a.title ? '<h3>' + esc(a.title) + '</h3>' : "") +
+      (a.paragraphs || []).map((para) => '<p>' + esc(para) + '</p>').join("") +
+      (a.images || []).map((im) => '<figure class="anecdote-figure"><img src="' + esc(im.src) + '" alt="' + esc(im.alt || "") + '" loading="lazy">' +
+        '<figcaption><span>' + esc(im.caption) + '</span><span class="credit">' + esc(im.credit) + (im.licence ? ' ' + esc(im.licence) + '.' : "") + ' <a href="' + esc(im.sourceUrl) + '" target="_blank" rel="noopener noreferrer">Source</a></span></figcaption></figure>').join("") +
+      (a.sources ? '<p class="anecdote-source">Sources: ' + a.sources.map((sr) => sr.url ? '<a href="' + esc(sr.url) + '" target="_blank" rel="noopener noreferrer">' + esc(sr.label) + '</a>' : esc(sr.label)).join(' · ') + '</p>' : (a.source ? '<p class="anecdote-source">' + esc(a.source) + '</p>' : "")) +
+      '</section>').join("");
+    buttons += '<button type="button" class="extra-button extra-anecdotes" aria-expanded="false" aria-controls="anecdotesPanel"><span>Anecdotes</span><span class="extra-chevron" aria-hidden="true"></span></button>';
+    panels += '<div class="extra-panel extra-panel-anecdotes" id="anecdotesPanel" hidden>' + body + '</div>';
+  }
+  return '<div class="story-extras"><div class="extra-buttons">' + buttons + '</div>' + panels + '</div>';
+}
+
+function bindStoryExtras() {
+  document.querySelectorAll(".extra-button").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const panel = document.getElementById(btn.getAttribute("aria-controls"));
+      if (!panel) return;
+      const open = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", open ? "false" : "true");
+      panel.hidden = open;
+    });
+  });
+}
+
+function renderTeaching() {
+  document.title = "Ways of teaching — Historical Hindsights";
+  const years = TEACHING_YEARS.map((y) => '<li class="teaching-year">' +
+      '<h3>' + esc(y.year) + '</h3>' +
+      (y.note ? '<p>' + esc(y.note) + '</p>' : "") +
+      '<ul>' + y.items.map(([label, url]) => '<li>' + extLink(url, label) + ' (PDF)</li>').join("") + '</ul>' +
+    '</li>').join("");
+  app.innerHTML = '<div class="shell classroom-page teaching-page">' +
+    '<a class="back" href="#/classroom">Classroom</a>' +
+    '<h1>Ways of teaching</h1>' +
+    '<p>The School Curriculum and Standards Authority of Western Australia publishes ways of teaching for Humanities and Social Sciences. It also publishes sample lessons, called exemplars, for each year from Pre-primary to Year 10. Each exemplar gives a sequence of lessons, with suggested assessment tasks and marking keys.</p>' +
+    '<ul class="teaching-main">' +
+      '<li>' + extLink(SCSA_TEACHING.ways, "Ways of teaching for Humanities and Social Sciences") + '</li>' +
+      '<li>' + extLink(SCSA_TEACHING.principles, "Teaching and Learning Principles") + '</li>' +
+      '<li>' + extLink(SCSA_TEACHING.page, "Humanities and Social Sciences teaching page, with every exemplar in PDF and Word") + '</li>' +
+    '</ul>' +
+    '<h2>Sample lessons by year</h2>' +
+    '<ol class="teaching-years">' + years + '</ol>' +
+    '<p>Some story pages in this app have a short Ways of teaching line near the bottom. It links to the exemplar for the year that studies that story.</p>' +
+    '<p class="classroom-back"><a class="primary classroom-button" href="#/classroom">Back to How to use me in the classroom</a></p>' +
+  '</div>';
   window.scrollTo(0, 0);
 }
 
@@ -951,7 +1145,7 @@ function renderGallery(id) {
         <p class="hook">${esc(point.hook)}</p>
         ${(point.more || []).map((para) => `<p class="more-line">${esc(para)}</p>`).join("")}
         ${mapsButton(point)}
-        ${(point.links || []).length ? `<p class="card-links"><span>Sources:</span> ${point.links.map((link) => `<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>`).join(" · ")}</p>` : ""}
+        ${(point.links || []).length ? `<p class="card-links"><span>Sources:</span> ${point.links.map((link) => link.url ? `<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>` : `<span>${esc(link.label)}</span>`).join(" · ")}</p>` : ""}
         ${readWithKidsHTML(point, region.id)}
         <p class="tag-row"><span class="tag">Arty Facts</span> <a class="text-link" href="${href}">Open this story on its own page</a></p>
       </div>

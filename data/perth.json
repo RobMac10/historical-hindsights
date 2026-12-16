@@ -447,7 +447,22 @@
               "url": "https://anzaccottage.com.au/"
             }
           ],
-          "mapsQuery": "ANZAC Cottage, 1 Walcott Street, Mount Hawthorn WA"
+          "mapsQuery": "ANZAC Cottage, 1 Walcott Street, Mount Hawthorn WA",
+          "anecdotes": [
+            {
+              "title": "A procession of 75 horses, carriages and cars",
+              "paragraphs": [
+                "John Porter was wounded on the first day at Gallipoli and was one of the first wounded soldiers to return to Mount Hawthorn. Because of his leg injury he could not work, and he worried that the family would lose their borrowed home.",
+                "A neighbour from the Mount Hawthorn Progress Society heard his story, and the society decided to build a home for him as a memorial. The land was still mostly forest, so a busy bee cleared it. Then a procession of 75 horses, carriages and cars brought the building materials to the site, and on 12 February 1916 the cottage went up in one day."
+              ],
+              "sources": [
+                {
+                  "label": "State Library of WA: Anne Chapple, Grandfather's WW1 Medals and Anzac Cottage",
+                  "url": "https://slwa.wa.gov.au/stories/anne-chapple-grandfathers-ww1-medals-and-anzac-cottage"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "honour-avenues",
@@ -663,7 +678,21 @@
               "url": "https://museum.wa.gov.au/city-lights/"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "anecdotes": [
+            {
+              "title": "Another John Glenn in Perth",
+              "paragraphs": [
+                "A photo caption in The West Australian shows a Perth resident named John Glenn and his son Terry. They set up an astrolight in their backyard in 1962, so the astronaut John Glenn could see it from space."
+              ],
+              "sources": [
+                {
+                  "label": "The West Australian: Remembering John Glenn and the City of Lights",
+                  "url": "https://thewest.com.au/news/wa/remembering-john-glenn-and-the-city-of-lights-ng-ya-125345"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "perry-lakes-scoreboard",

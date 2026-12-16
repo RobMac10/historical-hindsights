@@ -340,7 +340,22 @@
               "url": "https://dwellingup.destinationmurray.com.au/culture-history/our-stories/marrinup-pow-camp/"
             }
           ],
-          "mapsQuery": "Marrinup POW Camp Walk Trail, Marrinup State Forest, Dwellingup WA"
+          "mapsQuery": "Marrinup POW Camp Walk Trail, Marrinup State Forest, Dwellingup WA",
+          "anecdotes": [
+            {
+              "title": "A phone call and a hidden camera",
+              "paragraphs": [
+                "Historian Ernie Polis read a book that had one or two lines about the Marrinup prisoner of war camp and its commandant, Major Hector Stuart Foley. \"I looked up H.S. Foley in the phone book and gave him a call. I thought it'd be a three-minute call but we were still talking three hours later,\" he said.",
+                "One prisoner, Fritz Reimer, an Austrian gunner captured on Crete, had kept a little 35-millimetre camera hidden and brought it to Marrinup, where he took more than 50 photos. After Fritz died, a fellow prisoner posted the photos to Ernie."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: World War II Marrinup prisoner of war camp stories unearthed by amateur historian",
+                  "url": "https://www.abc.net.au/news/2023-02-05/world-war-ii-prisoner-of-war-camp-marrinup-history/101918080"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "dwellingup",
@@ -372,7 +387,36 @@
               "url": "https://visitwanderland.com.au/explore/south-west/dwellingup-trails-and-visitor-centre"
             }
           ],
-          "mapsQuery": "Dwellingup Trails and Visitor Centre, Marrinup Street, Dwellingup WA"
+          "mapsQuery": "Dwellingup Trails and Visitor Centre, Marrinup Street, Dwellingup WA",
+          "anecdotes": [
+            {
+              "title": "Isla waiting on the veranda",
+              "paragraphs": [
+                "Lionel Dobson, the engineer at the Dwellingup sawmill, and his wife Joy looked after their neighbour's 17-year-old daughter, Isla Eastcott, through the fire. They spent the night in their car on the football oval. Their own house survived, but the Eastcott house next door was gone, and there had been no word from Isla's father Mick, who was out with the fire crews.",
+                "Lionel remembered: \"I will never forget the scene later that day. Isla was sitting on our front veranda, inconsolable with anxiety, when a grimy forestry truck pulled up and Mick climbed down. There were tears all round, I can tell you.\""
+              ],
+              "sources": [
+                {
+                  "label": "Forest Leaves: The Dwellingup Fire, voices from Western Australia's worst bushfire disaster",
+                  "url": "https://www.forestleaves.blog/post/the-dwellingup-fire-voices-from-western-australia-s-worst-bushfire-disaster"
+                }
+              ]
+            },
+            {
+              "title": "Better nights in Tobruk",
+              "paragraphs": [
+                "A party of firefighters working east of Dwellingup was cut off when the cyclone struck. Arthur Ashcroft, who was in charge, gathered his crews and led them through burnt ground to a place where they could shelter for the night.",
+                "\"It was a long night. Smoke, ash and sparks were flying everywhere,\" he recalled. As dawn broke, one of the forestry men, a former soldier, was heard to say that he had spent ‘better nights in Tobruk!’",
+                "The crews reached Dwellingup late the next morning. Someone put a cold glass of beer in Arthur's hands, and he had a few more. With no sleep and no food for nearly 48 hours, he was soon called out for a Channel 7 television interview, and he admitted he appeared somewhat disjointed."
+              ],
+              "sources": [
+                {
+                  "label": "Forest Leaves: The Dwellingup Fire, voices from Western Australia's worst bushfire disaster",
+                  "url": "https://www.forestleaves.blog/post/the-dwellingup-fire-voices-from-western-australia-s-worst-bushfire-disaster"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "dawesville-channel",

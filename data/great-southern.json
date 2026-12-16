@@ -692,6 +692,34 @@
               "coverAlt": "Front cover of Light Horse Boy by Dianne Wolfer",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=Light%20Horse%20Boy%20Wolfer"
             }
+          ],
+          "anecdotes": [
+            {
+              "title": "Garlands of wildflowers",
+              "paragraphs": [
+                "While the first convoy waited in King George Sound, men of the 8th Battalion came ashore at the jetty in Albany to stretch their legs on a route march. On the way back to the jetty, many of them picked wildflowers and made them into garlands to hang around their necks.",
+                "No photograph was taken of the 8th Battalion arriving back at the pier wearing the flowers."
+              ],
+              "sources": [
+                {
+                  "label": "Anzac Portal: King George Sound at Albany",
+                  "url": "https://anzacportal.dva.gov.au/stories/great-war-memories/king-george-sound-albany"
+                }
+              ]
+            },
+            {
+              "title": "Watching the coast fade away",
+              "paragraphs": [
+                "Archie Barwick was a 24-year-old farmer from Tasmania who sailed with the first convoy. In his diary he wrote: \"All that day we watched the Australian coast fading away, till darkness shut it out.\"",
+                "He went on: \"When we got up in the morning we were out of sight of land and nothing but the calm blue sea all round us like a sheet of shimmering glass.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: World War I digger Archie Barwick's diaries",
+                  "url": "https://www.abc.net.au/news/2014-10-31/sergeant-archie-barwick-story-from-ww1/5851774"
+                }
+              ]
+            }
           ]
         },
         {
@@ -841,7 +869,22 @@
               "url": "https://www.abc.net.au/news/2018-11-20/40-years-since-whaling-stopped-in-australia-cheynes-beach-closes/10384120"
             }
           ],
-          "mapsQuery": "Albany's Historic Whaling Station, Whaling Station Road, Torndirrup WA"
+          "mapsQuery": "Albany's Historic Whaling Station, Whaling Station Road, Torndirrup WA",
+          "anecdotes": [
+            {
+              "title": "Bags of whale teeth",
+              "paragraphs": [
+                "John Rowe ran a cartage company that delivered building materials to the Cheynes Beach whaling station, then carried its products away. He remembered a phone call from the station: \"John, we want you to take humpback whale meat to Perth. There's a fellow there making pet food.\"",
+                "He also carted bags of whale teeth. \"Anyone that ever experienced a bag of whale's ivory, it weighed about 400 pounds and took two strong men to lift it,\" he said. \"There would be teeth falling around everywhere, dropping out of the bag. I was honest, and put them back in but today they're worth hundreds of dollars.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Remembering Australia's whaling industry 40 years after last whaling station closes",
+                  "url": "https://www.abc.net.au/news/2018-11-20/40-years-since-whaling-stopped-in-australia-cheynes-beach-closes/10384120"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "desert-mounted",
@@ -932,7 +975,22 @@
               "url": "https://discoverybay.com.au/blog/historic-whaling-station/whaling-history/"
             }
           ],
-          "mapsQuery": "Albany Historic Whaling Station, Frenchman Bay Road, Albany WA"
+          "mapsQuery": "Albany Historic Whaling Station, Frenchman Bay Road, Albany WA",
+          "anecdotes": [
+            {
+              "title": "Bags of whale teeth",
+              "paragraphs": [
+                "John Rowe ran a cartage company that delivered building materials to the Cheynes Beach whaling station, then carried its products away. He remembered a phone call from the station: \"John, we want you to take humpback whale meat to Perth. There's a fellow there making pet food.\"",
+                "He also carted bags of whale teeth. \"Anyone that ever experienced a bag of whale's ivory, it weighed about 400 pounds and took two strong men to lift it,\" he said. \"There would be teeth falling around everywhere, dropping out of the bag. I was honest, and put them back in but today they're worth hundreds of dollars.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Remembering Australia's whaling industry 40 years after last whaling station closes",
+                  "url": "https://www.abc.net.au/news/2018-11-20/40-years-since-whaling-stopped-in-australia-cheynes-beach-closes/10384120"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "katanning-mosque",
@@ -1010,7 +1068,22 @@
               "url": "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Opening-of-Valley-of-the-Giants-in-Walpole-19960914"
             }
           ],
-          "mapsQuery": "Valley of the Giants Tree Top Walk, Nornalup WA"
+          "mapsQuery": "Valley of the Giants Tree Top Walk, Nornalup WA",
+          "anecdotes": [
+            {
+              "title": "The giant tingle that fell",
+              "paragraphs": [
+                "For generations, families and tourists came to Walpole to visit a famous giant tingle tree, park their car inside it and have a picnic. Tour guide Gary Muir told how, in 1990, that tree collapsed in the middle of a photo, with an English couple inside running to escape.",
+                "The loss of the tree was the reason the Tree Top Walk was built, so visitors could see the forest from above without harming the trees."
+              ],
+              "sources": [
+                {
+                  "label": "Albany Advertiser: Walpole's Valley of the Giants Tree Top Walk celebrates 25 years",
+                  "url": "https://www.albanyadvertiser.com.au/news/albany-advertiser/walpoles-valley-of-the-giants-tree-top-walk-celebrates-25-years-ng-b882012697z"
+                }
+              ]
+            }
+          ]
         }
       ]
     },

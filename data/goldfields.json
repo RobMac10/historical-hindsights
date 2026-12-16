@@ -417,7 +417,22 @@
               "url": "https://visitwanderland.com.au/explore/golden-outback/warden-finnertys-residence/coolgardie-safe"
             }
           ],
-          "mapsQuery": "Warden Finnerty's Residence, Coolgardie WA"
+          "mapsQuery": "Warden Finnerty's Residence, Coolgardie WA",
+          "anecdotes": [
+            {
+              "title": "A revelation for children with Meccano",
+              "paragraphs": [
+                "Peter Leith and his family arrived in Perth from India late in 1938. The furnished house his mother had rented in Coode Street, South Perth, came with a Coolgardie safe.",
+                "\"To kids like us, brought up on Meccano and Minibrix sets, this was a revelation!\" he wrote. The safe kept its food cool with wet hessian, and he has stayed fond of it ever since."
+              ],
+              "sources": [
+                {
+                  "label": "YourLifeChoices: Ode to the Coolgardie safe",
+                  "url": "https://www.yourlifechoices.com.au/life/ode-to-the-coolgardie-safe/"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "coolgardie-synagogue",
@@ -965,7 +980,7 @@
           "hook": "On 19 March 1907 a storm flooded the Westralia mine at Bonnievale, near Coolgardie. All but one of the 160 men underground got out. Modesto Varischetti, working on the No. 10 level, was trapped under about 50 feet of water, in an air pocket where he could still breathe.",
           "more": [
             "His workmates thought he was dead until they heard him tapping from below the waterline.",
-            "A special train brought an air hose and two divers, Jack Curtis and Tom Hearne, from Fremantle. Two Kalgoorlie miners, Frank Hughes and Fox, offered their diving and mining skills too. The divers reached him on the sixth day with a strong lamp, food and candles, and visited every day while the water was pumped down.",
+            "A special train brought an air hose and two divers, Jack Curtis and Tom Hearne, from Fremantle. Two Kalgoorlie miners, Frank Hughes and Fox, offered their diving and mining skills too. The divers reached him on the fourth day with food and candles, and visited every day while the water was pumped down.",
             "On day nine they tied a rope around his waist and led him back through deep water and sludge. He came up on 28 March, recovered, and went back to work underground.",
             "The Goldfields Exhibition Museum at Coolgardie has a display on the rescue."
           ],
@@ -990,6 +1005,22 @@
               "cover": "images/covers/trapped-2025.jpg",
               "coverAlt": "Front cover of Trapped! by Julia Lawrinson",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=Trapped%20Lawrinson"
+            }
+          ],
+          "anecdotes": [
+            {
+              "title": "The men in the funny helmets",
+              "paragraphs": [
+                "On the second day of the rescue, mine manager Crab went home to rest after 30 hours awake. There his son asked if the men in the funny helmets were going to help. The idea of using divers came from that question.",
+                "When diver Hughes first reached Varischetti in the flooded mine, Varischetti turned away, trying to hide from the \"monster\" coming out of the flood water.",
+                "Over the following days the divers brought him food and supplies, including roast beef, boiled ham, roast potato and watered-down claret."
+              ],
+              "sources": [
+                {
+                  "label": "Coolgardie Shire Council: Miner Modesto Varischetti defies all odds",
+                  "url": "https://www.coolgardie.wa.gov.au/news/miner-modesto-varischetti-defies-all-odds/20473"
+                }
+              ]
             }
           ]
         },
@@ -1067,7 +1098,23 @@
               "url": "https://www.abc.net.au/news/2021-06-08/perth-mint-buys-king-henry-gold-specimen/100196356"
             }
           ],
-          "mapsQuery": "Widgiemooltha Roadhouse, Widgiemooltha WA"
+          "mapsQuery": "Widgiemooltha Roadhouse, Widgiemooltha WA",
+          "anecdotes": [
+            {
+              "title": "A yell and a bag of sugar",
+              "paragraphs": [
+                "As told on Goldfield Stories, on the afternoon of 15 January 1931, Jimmy Larcombe, the seventeen-year-old son of Jim Larcombe, was digging down about 45 centimetres into the red loam when his pick hit something hard.",
+                "When he prised it out and saw what it was, ‘he let out a terrific yell, and the diggers nearby quickly ran to the spot to see the lad staggering about with the massive slab of gold in his arms’.",
+                "The men weighed it on a pole against a 27-kilogram bag of sugar, and the gold was heavier."
+              ],
+              "sources": [
+                {
+                  "label": "Goldfield Stories: 1930's Larkinville & The Golden Eagle",
+                  "url": "https://www.goldfieldstories.com/2019/07/1930s-larkinville-golden-eagle.html"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "riots-1934",
@@ -1131,7 +1178,35 @@
               "url": "https://inherit.dplh.wa.gov.au/Public/Inventory/Details/49e2f3b3-dc68-4677-b684-4c966863ccd8"
             }
           ],
-          "mapsQuery": "Gwalia Ghost Town and Museum, Leonora WA"
+          "mapsQuery": "Gwalia Ghost Town and Museum, Leonora WA",
+          "anecdotes": [
+            {
+              "title": "The apprentice who blew the last whistle",
+              "paragraphs": [
+                "Terry Demasson was the last serving apprentice at the Sons of Gwalia mine, and he blew the whistle for the very last time when the mine closed in 1963.",
+                "\"That was in 1963 and I still have the whistle for that,\" he said. He keeps it in his collection of local history, and thinks it will go back to the Gwalia Museum one day."
+              ],
+              "sources": [
+                {
+                  "label": "Kalgoorlie Miner: Inside Leonora legend Terry Demasson's childhood bedroom",
+                  "url": "https://www.kalminer.com.au/news/regional/inside-leonora-legend-terry-demassons-childhood-bedroom-lie-relics-from-the-outback-town-c-9711147"
+                }
+              ]
+            },
+            {
+              "title": "A boy growing up in Gwalia",
+              "paragraphs": [
+                "Bob Mazza was born in 1923 and lived in Gwalia until the mine closed. As a boy, the streets of the town were dotted with native everlasting flowers, and he sold them to the bachelors by the bunch.",
+                "He and the other boys were free to roam the mine. They went into the winder room and dared each other to see who could get the closest to the pistons without getting their heads knocked off."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Bob Mazza recalls WA ghost town Gwalia before mine closed",
+                  "url": "https://www.abc.net.au/news/2023-03-25/bob-mazza-century-memories-wa-mining-ghost-town-gwalia/102111268"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "nickel",
@@ -1204,6 +1279,34 @@
               "coverAlt": "Front cover of Catch a Falling Star by Meg McKinlay",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=Catch%20a%20Falling%20Star%20McKinlay"
             }
+          ],
+          "anecdotes": [
+            {
+              "title": "A tank in the scrub",
+              "paragraphs": [
+                "One morning in 1993, Geoff Grewar and his wife Pauline were flying a small plane over their farm when they spotted a gleaming object in the scrub below. At first it looked like a parked car.",
+                "It was an oxygen tank from Skylab, which had lain there since 1979. \"It was so eerie,\" Mrs Grewar said. \"To find this oxygen tank that had come out of the sky, in the middle of vast open paddocks.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: A space station crash landed over Esperance 40 years ago",
+                  "url": "https://www.abc.net.au/news/2019-07-12/four-decades-on-from-skylabs-descent-from-space/11249626"
+                }
+              ]
+            },
+            {
+              "title": "The best fireworks display",
+              "paragraphs": [
+                "Retired farmer Brendan Freeman and a group of others had stayed up to watch for Skylab. \"We were just sipping the last of our coffee and we were startled by some sonic booms,\" he said, and he rushed onto his verandah.",
+                "\"We watched this fiery apparition rocketing through the sky,\" he said. \"It was the best fireworks display you would ever see.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: A space station crash landed over Esperance 40 years ago",
+                  "url": "https://www.abc.net.au/news/2019-07-12/four-decades-on-from-skylabs-descent-from-space/11249626"
+                }
+              ]
+            }
           ]
         },
         {
@@ -1236,7 +1339,22 @@
               "url": "https://www.kalgoorlietourism.com/two-up-ring"
             }
           ],
-          "mapsQuery": "Kalgoorlie Two Up School, Kalgoorlie WA"
+          "mapsQuery": "Kalgoorlie Two Up School, Kalgoorlie WA",
+          "anecdotes": [
+            {
+              "title": "The police chief and the Governor's Rolls Royce",
+              "paragraphs": [
+                "Before the two-up shed was built in 1958, the games moved from place to place in the bush. Dave Sheehan said the policeman in charge called his father in and told him, \"My boys have got better things to do than chase you through the bush every weekend.\" That was when the site of the shed was agreed.",
+                "After the 1982 police raid, Dave and Danny Sheehan went into town to have their fingerprints taken. On the drive back to Kalgoorlie, the Governor of Western Australia's Rolls Royce, with flags flying, passed them going the other way. Dave said that if the police had raided half an hour later, \"the police would have got the governor of Western Australia.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Family ties keep local two-up tradition alive",
+                  "url": "https://www.abc.net.au/news/2023-07-23/family-ties-keep-kalgoorlie-two-up-tradition-alive/102627408"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "museum-goldfields",

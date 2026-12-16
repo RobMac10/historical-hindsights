@@ -468,7 +468,23 @@
               "url": "https://www.broomemovies.com.au/history-of-sun-pictures"
             }
           ],
-          "mapsQuery": "Sun Pictures, 8 Carnarvon Street, Broome WA"
+          "mapsQuery": "Sun Pictures, 8 Carnarvon Street, Broome WA",
+          "anecdotes": [
+            {
+              "title": "Wading out of the pictures",
+              "paragraphs": [
+                "Until 1974, high tides regularly flooded Sun Pictures. Local man Doug Fong remembered patrons walking through ankle-deep water to get to the bathrooms.",
+                "\"The tides would usually bring out all the nasties from underneath the buildings so you would get mice swimming in the water, scorpions, centipedes, cockroaches and the occasional snake,\" he said. \"So when you went to the toilet you had to take a torch, and look down.\"",
+                "At the end of a film, the men would often roll up their trousers, throw their dates over their shoulders and wade across the street."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Sun Pictures celebrates 100 years in the Kimberley",
+                  "url": "https://www.abc.net.au/news/2016-12-02/outback-cinema-turns-100/8088844"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "darcy",
@@ -495,7 +511,22 @@
               "url": "https://www.hallscreektourism.com.au/information/halls-creek-history"
             }
           ],
-          "mapsQuery": "Halls Creek WA"
+          "mapsQuery": "Halls Creek WA",
+          "anecdotes": [
+            {
+              "title": "Gauze on the penknife",
+              "paragraphs": [
+                "There was no scalpel in the first-aid kit at Halls Creek, so postmaster Fred Tuckett had to operate on Jim Darcy with a penknife. Dr Joe Holland, sending instructions by telegraph from Perth, told him to tape a piece of gauze onto the blade so the cut would not go too deep.",
+                "On the day of the operation, all other news on the Western Australian telegraph lines was stopped, and the lines were kept open for the messages between Perth and Halls Creek."
+              ],
+              "sources": [
+                {
+                  "label": "Royal Flying Doctor Service: A postmaster's pocketknife and a doctor's outback dash",
+                  "url": "https://www.flyingdoctor.org.au/news/a-postmaster-pocket-knife-and-a-doctors-outback-dash-to-save-jimmy-darcy/"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ord-station",
@@ -565,6 +596,21 @@
               "cover": "images/covers/diamond-jack-2017.jpg",
               "coverAlt": "Front cover of Diamond Jack by Mark Greenwood",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=Diamond%20Jack%20Greenwood"
+            }
+          ],
+          "anecdotes": [
+            {
+              "title": "A witness to the raid",
+              "paragraphs": [
+                "Marjory ‘Biddy’ Bardwell saw the Japanese air raid on Broome on 3 March 1942. \"It was all incredibly quick,\" she wrote. \"I suppose the whole attack was over in 20 minutes.\"",
+                "She described the fighters diving one by one, and the machine-gun fire followed by \"a spectacular display of fireworks\". \"In a few minutes the whole harbour was covered by a pall of thick, black smoke, through which it was impossible to observe what was going on.\""
+              ],
+              "sources": [
+                {
+                  "label": "Broome Historical Society: Broome Attacked",
+                  "url": "https://broomemuseum.org.au/broome-during-world-war-ii/broome-attacked/"
+                }
+              ]
             }
           ]
         },

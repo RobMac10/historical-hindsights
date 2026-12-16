@@ -177,7 +177,22 @@
               "url": "https://busseltonjetty.com.au/underwatersculptures/"
             }
           ],
-          "mapsQuery": "Busselton Jetty, Busselton WA"
+          "mapsQuery": "Busselton Jetty, Busselton WA",
+          "anecdotes": [
+            {
+              "title": "Born on the jetty",
+              "paragraphs": [
+                "Roy Morris grew up fishing on the Busselton jetty with his mum. \"I lived on the jetty when I fishing when I was a kid, I grew up on the jetty,\" he said.",
+                "\"I was telling them down there that I was born on the jetty. I was carried out the jetty that many times, fishing. Mum used to fish.\""
+              ],
+              "sources": [
+                {
+                  "label": "Busselton Oral History Group: Saving the Jetty transcript",
+                  "url": "https://collectionswa.net.au/sites/default/files/2026-08/SAVING-THE-JETTY---Transcript.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "georgette",
@@ -455,7 +470,22 @@
               "url": "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections/cream-truck"
             }
           ],
-          "mapsQuery": "Cream Truck Heritage Connections icon, South Western Highway, Walpole WA"
+          "mapsQuery": "Cream Truck Heritage Connections icon, South Western Highway, Walpole WA",
+          "anecdotes": [
+            {
+              "title": "Shouting over the cream cans",
+              "paragraphs": [
+                "The Walpole cream truck first ran in 1946, taking the district's cream on a three-hour trip to the butter factory in Manjimup. It also carried the mail and passengers, and brought back meat, bread, stores, shoes and clothing.",
+                "One passenger remembered: \"I had many trips to Manjimup in the old truck, Buster loved to chat so I would finish up with a sore throat shouting above the noise of the corrugations, the motor and rattling of the cream cans, but they were most enjoyable days.\""
+              ],
+              "sources": [
+                {
+                  "label": "Shire of Manjimup: Cream Truck",
+                  "url": "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections/cream-truck"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "gloucester-tree",

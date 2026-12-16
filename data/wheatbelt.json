@@ -539,7 +539,35 @@
               "url": "https://northamarmycamp.org.au/resources/camp-timeline/"
             }
           ],
-          "mapsQuery": "Northam Army Camp, Northam WA"
+          "mapsQuery": "Northam Army Camp, Northam WA",
+          "anecdotes": [
+            {
+              "title": "Frost on the third night",
+              "paragraphs": [
+                "Frank Budas came from Poland and was among the first migrants housed at the Northam Army Camp in August 1949. He was told Australia was a warm country, but not told about the flies.",
+                "On the third night a heavy frost came. The men had been given two blankets, and most had put one under them to stop the straw in the mattress poking through. \"There was a commotion in the camp,\" Mr Budas said. \"Everyone was up putting their blankets on the bed, our hands were frozen and shaking.\""
+              ],
+              "sources": [
+                {
+                  "label": "The West Australian: Migrants recall Northam culture shock",
+                  "url": "https://thewest.com.au/news/human-interest/migrants-recall-northam-culture-shock-ng-ya-193887"
+                }
+              ]
+            },
+            {
+              "title": "Hide and seek between the blankets",
+              "paragraphs": [
+                "Families with children were given space in the large barracks, divided up by hanging army issue blankets. The blanket walls were moved to suit changing needs.",
+                "There was no privacy, because every word could be heard through the whole building. The children had great fun playing hide and seek, running between the blankets, which were held together with safety pins."
+              ],
+              "sources": [
+                {
+                  "label": "Northam Army Camp Heritage Association: Living at Northam Camp",
+                  "url": "https://northamarmycamp.org.au/storylines/migrant/living/"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "bluebird",
@@ -574,7 +602,22 @@
               "url": "https://www.abc.net.au/news/2014-12-16/bluebird-remembered-in-dumbleyung/5956920"
             }
           ],
-          "mapsQuery": "Donald Campbell Bluebird Replica, Dumbleyung WA"
+          "mapsQuery": "Donald Campbell Bluebird Replica, Dumbleyung WA",
+          "anecdotes": [
+            {
+              "title": "The noise of the jet motor",
+              "paragraphs": [
+                "Gordon Davidson, later president of the Shire of Dumbleyung, was a teenager when Donald Campbell raced across Lake Dumbleyung in Bluebird.",
+                "\"The two things that stick in my mind are the noise of the jet motor [and] the speck across the lake as it belted out that world record,\" he said."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: World water speed record remembered in WA town of Dumbleyung",
+                  "url": "https://www.abc.net.au/news/2017-01-18/donald-campbell-bluebird-world-water-speed-record-1964/8188994"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "meckering",
@@ -582,7 +625,7 @@
           "dateLabel": "14 October 1968",
           "title": "The Meckering earthquake",
           "place": "Meckering",
-          "hook": "At 10.59 am on 14 October 1968 an earthquake measuring 6.9 on the Richter scale struck Meckering. It lasted 40 seconds. It was the most significant earthquake in Western Australia's history, and it left a scar in the ground more than 30 kilometres long and up to 2 metres high.",
+          "hook": "At 10.59 am on 14 October 1968 an earthquake measuring 6.5 in magnitude struck Meckering. It lasted 40 seconds. It was the most significant earthquake in Western Australia's history, and it left a scar in the ground more than 30 kilometres long and up to 2 metres high.",
           "more": [
             "More than 50 homes were destroyed, and only 16 houses and three businesses could still be used. About 20 people were injured, and no one was killed. It was a public holiday, so the school and shops were closed.",
             "The goldfields pipeline was badly damaged, and a section is kept in Meckering. One kilometre of the fault line is kept for visitors 12 kilometres south of the town on Quellington Road. The town was rebuilt to the south-west of the old site."
@@ -604,9 +647,42 @@
             {
               "label": "Australian Disaster Resilience Knowledge Hub, Meckering",
               "url": "https://knowledge.aidr.org.au/resources/earthquake-meckering-region-western-australia/"
+            },
+            {
+              "label": "ABC News: Remembering the Meckering earthquake 50 years on",
+              "url": "https://www.abc.net.au/news/2018-10-14/remembering-meckering-earthquake-50-years-on/10361796"
             }
           ],
-          "mapsQuery": "Meckering Earthquake Fault Line, Quellington Road, Meckering WA"
+          "mapsQuery": "Meckering Earthquake Fault Line, Quellington Road, Meckering WA",
+          "anecdotes": [
+            {
+              "title": "Washing day",
+              "paragraphs": [
+                "Monday was washing day in Meckering. Don Richardson remembered: \"I was only 50 metres from our house, Mum was hanging washing on the line and getting washing off the line.\"",
+                "\"No-one was actually in the house; if Mum had been in the house she probably would have been killed.\" Before the quake, he had noticed the horses lathered in sweat, running fearfully about their paddock beneath an eerie green sky."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Remembering Meckering, 50 years after one of the most powerful earthquakes in Australia",
+                  "url": "https://www.abc.net.au/news/2018-10-14/remembering-meckering-earthquake-50-years-on/10361796"
+                }
+              ]
+            },
+            {
+              "title": "A baby's cry in the rubble",
+              "paragraphs": [
+                "Dorothy Elliott was bringing the washing in when the ground shook and her house tumbled around her. Her 15-month-old son, Robin, had been playing in the kitchen.",
+                "\"It was so quick and when all the rubble stopped falling there was so much dust you couldn't see anything and the noise was horrific,\" she said. \"And next thing Robin started to cry and that was just a blessing.\" She grabbed him and ran out to the shed.",
+                "Mervyn Burges was a child at the time. His family lived in a shearing shed for a while, and one night a load of lambs due to go out the next morning was in the shed with them."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Remembering Meckering, 50 years after one of the most powerful earthquakes in Australia",
+                  "url": "https://www.abc.net.au/news/2018-10-14/remembering-meckering-earthquake-50-years-on/10361796"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "corrigin",
@@ -672,7 +748,22 @@
               "url": "https://www.abc.net.au/news/2014-09-27/straight-from-the-tin-horses-mouth/5772696"
             }
           ],
-          "mapsQuery": "Tin Horse Highway, Kulin WA"
+          "mapsQuery": "Tin Horse Highway, Kulin WA",
+          "anecdotes": [
+            {
+              "title": "Two photos on the kitchen table",
+              "paragraphs": [
+                "In the mid-1990s, Kulin local Mary Lucchesi had two photos on her kitchen table. One showed the Balingup scarecrows, and the other showed a man sitting on a mailbox shaped like a horse.",
+                "The Kulin Bush Races had just begun, and Mary thought tin horses on display would bring more people to town. \"From there, I've been able to nag people to make quite a few horses,\" she said."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Kulin's Tin Horse Highway attracting tourists from around Western Australia",
+                  "url": "https://www.abc.net.au/news/2014-09-27/straight-from-the-tin-horses-mouth/5772696"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "salt",

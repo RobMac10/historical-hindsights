@@ -1,0 +1,1117 @@
+{
+  "id": "wheatbelt",
+  "number": 10,
+  "name": "The Wheatbelt",
+  "shortName": "Wheatbelt",
+  "status": "ready",
+  "blurb": "Granite, wheat, and the towers that hold the harvest. Each point sits at the date of the story, not the date the artwork was made.",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": [
+        {
+          "id": "wave-rock",
+          "sort": "-2700000000",
+          "dateLabel": "2.7 billion years",
+          "title": "Wave Rock",
+          "place": "Hyden",
+          "hook": "Wave Rock needs no artist. It is a granite wall 15 metres high and more than 100 metres long, about 2.7 billion years old. The local Aboriginal people know it as Katter Kich, and it is special to them. Its Dreaming story belongs to them, and this app does not retell it.",
+          "more": [
+            "A concrete wall along the top of the rock catches the rain and sends it to a dam for the town. The water that runs out from under the wall has turned the rock's cream and yellow into streaks of red, orange and black.",
+            "Hyden now gets most of its water through the Great Southern Towns Water Supply Scheme, and the Water Corporation has said it will review whether the wall is still needed."
+          ],
+          "image": {
+            "src": "images/wave-rock-january-2025-01.jpg",
+            "alt": "A curved granite rock face shaped like a breaking wave",
+            "caption": "Wave Rock, Hyden.",
+            "credit": "Photograph: DaHuzyBru, 6 January 2025.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wave_Rock,_January_2025_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wave Rock, the official visitor site",
+              "url": "https://www.waverock.com.au/"
+            },
+            {
+              "label": "ABC News, Wave Rock appears to be changing colour",
+              "url": "https://www.abc.net.au/news/2023-10-21/wave-rock-in-hyden-changing-colour/102994070"
+            }
+          ],
+          "mapsQuery": "Wave Rock, Hyden WA"
+        },
+        {
+          "id": "bilya-koort",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "Bilya Koort Boodja",
+          "place": "Northam",
+          "hook": "Aboriginal families moved through this country by season and water for tens of thousands of years. In Northam, local Aboriginal people share their stories at Bilya Koort Boodja, which means River Heart Land. It is the Centre for Nyoongar Culture and Environmental Knowledge, and it opened in August 2018.",
+          "more": [],
+          "image": {
+            "src": "images/bilya-koort-boodja-northam-april-2026-01.jpg",
+            "alt": "A modern cultural centre building by the river",
+            "caption": "Bilya Koort Boodja, Northam.",
+            "credit": "Photograph: Calistemon, 15 April 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilya_Koort_Boodja,_Northam,_April_2026_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Bilya Koort Boodja, the centre and its design",
+              "url": "https://www.thylacine.com.au/who-what/bilya-koort-boodja-centre/"
+            }
+          ],
+          "mapsQuery": "Bilya Koort Boodja, Northam WA"
+        },
+        {
+          "id": "pinnacles",
+          "sort": "-500",
+          "dateLabel": "Deep Time",
+          "title": "The Pinnacles",
+          "place": "Nambung National Park, near Cervantes",
+          "hook": "Thousands of yellow limestone pillars stand in the sand at the Pinnacles, some as tall as 3.5 metres.",
+          "more": [
+            "The limestone came from seashells. Over a very long time the shells broke down into lime-rich sand, which the wind blew inland into high dunes, and the pillars formed from those beds."
+          ],
+          "image": {
+            "src": "images/pinnacles-nambung.jpg",
+            "alt": "Tall yellow rock pillars standing in sand",
+            "caption": "The Pinnacles in Nambung National Park.",
+            "credit": "Photograph: W. Bulach, 4 May 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1184_Nambung_National_Park.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: The Pinnacles (Western Australia)",
+              "url": "https://en.wikipedia.org/wiki/The_Pinnacles_(Western_Australia)"
+            },
+            {
+              "label": "Explore Parks WA: Pinnacles Desert Discovery",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/pinnacles-desert-discovery"
+            }
+          ],
+          "mapsQuery": "The Pinnacles, Nambung National Park WA"
+        }
+      ]
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": [
+        {
+          "id": "york",
+          "sort": "1831-09-15",
+          "dateLabel": "15 September 1831",
+          "title": "The first inland town",
+          "place": "York",
+          "hook": "The first settlers reached the York valley on 15 September 1831. The colony needed farmland beyond Perth and Fremantle to grow grain, and York became the first inland town. The first explorers thought the valley looked like Yorkshire, so Governor Stirling gave the district that name.",
+          "more": [
+            "The Residency Museum in Brook Street is the last part of York's convict depot. It was built in the 1850s as the depot superintendent's house, then became the home of the Resident Magistrate, and it has been a museum since 1972."
+          ],
+          "image": {
+            "src": "images/2019-07-28-york-residency-museum-1.jpg",
+            "alt": "An old stone building with a verandah",
+            "caption": "The Residency Museum, York.",
+            "credit": "Photograph: Sam Wilson, 28 July 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-07-28_York_Residency_Museum_(1).JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Shire of York, the history of York",
+              "url": "https://www.york.wa.gov.au/council/about-york/history.aspx"
+            },
+            {
+              "label": "Shire of York, the Residency Museum",
+              "url": "https://www.york.wa.gov.au/museum/york-museum-home.aspx"
+            }
+          ],
+          "mapsQuery": "Residency Museum, 5 Brook Street, York WA"
+        },
+        {
+          "id": "new-norcia",
+          "sort": "1846-01-01",
+          "dateLabel": "1846",
+          "title": "The monastery town of New Norcia",
+          "place": "New Norcia",
+          "hook": "Two Spanish Benedictine monks, Dom Joseph Serra and Dom Rosendo Salvado, founded New Norcia in 1846. It is still a monastery town, with a museum and art gallery, a hotel, and its own olive oil, wine and abbey ale.",
+          "more": [
+            "The monastery and the town are surrounded by 20,000 acres of farmland and native bush."
+          ],
+          "image": {
+            "src": "images/new-norcia-gnangarra-1-v2.jpg",
+            "alt": "A cream stone church with a clock tower and a small dome, beside a palm tree under a blue sky",
+            "caption": "The Abbey Church at New Norcia, photographed on 11 March 2010.",
+            "credit": "Photograph: Gnangarra, 11 March 2010.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_norcia_gnangarra_1_v2.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "New Norcia, the official site",
+              "url": "https://www.newnorcia.wa.edu.au/"
+            },
+            {
+              "label": "The Benedictine congregation, New Norcia Abbey",
+              "url": "https://www.benedettinisublacensicassinesi.org/project/new-norcia-abbey-of-the-most-holy-trinity/?lang=en"
+            }
+          ],
+          "mapsQuery": "New Norcia Abbey Church, New Norcia WA"
+        },
+        {
+          "id": "new-norcia-people",
+          "sort": "1846-01-02",
+          "dateLabel": "1846 onwards",
+          "title": "Aboriginal people at New Norcia",
+          "place": "New Norcia",
+          "hook": "New Norcia began as a mission, and the early monks worked with the local Aboriginal people of the Victoria Plains. Schools at New Norcia taught Aboriginal and white children from the first years until 1991. The New Norcia Aboriginal Corporation is part of the community today.",
+          "more": [
+            "These stories belong to the families and the people who lived them. This app does not retell them."
+          ],
+          "noPhoto": "No picture is shown here, out of respect. The families and the New Norcia Aboriginal Corporation tell this story best.",
+          "links": [
+            {
+              "label": "New Norcia, the official site",
+              "url": "https://www.newnorcia.wa.edu.au/"
+            },
+            {
+              "label": "The Benedictine congregation, New Norcia Abbey",
+              "url": "https://www.benedettinisublacensicassinesi.org/project/new-norcia-abbey-of-the-most-holy-trinity/?lang=en"
+            }
+          ],
+          "culturalNote": true
+        },
+        {
+          "id": "moondyne",
+          "sort": "1861-08-09",
+          "dateLabel": "9 August 1861",
+          "title": "Moondyne Joe's escape",
+          "place": "Toodyay",
+          "hook": "On 9 August 1861 Joseph Bolitho Johns, known as Moondyne Joe, broke out of the Toodyay lock-up. He had been charged three days earlier with branding and stealing a horse. He took the Resident Magistrate's saddle and bridle with him, and he was caught again soon after.",
+          "more": [
+            "The escape showed the lock-up was too weak. A stronger gaol was designed in 1862 and built by convict labour over two years. It served as a lock-up and police headquarters until about the turn of the century.",
+            "In July 1962 it opened as the first regional museum in Western Australia. Today it is the Newcastle Gaol Museum."
+          ],
+          "image": {
+            "src": "images/newcastle-gaol-museum-toodyay-november-2026-03.jpg",
+            "alt": "A low stone and brick building with an arched doorway, a flagpole and a sign reading Newcastle Gaol Museum",
+            "caption": "The Newcastle Gaol Museum in Toodyay, photographed on 16 November 2026.",
+            "credit": "Photograph: Calistemon, 16 November 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newcastle_Gaol_Museum,_Toodyay,_November_2026_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Toodyay Historical Society, 6 August 1861",
+              "url": "https://toodyayhistoricalsociety.org.au/this-day-in-history/1861-08-06/"
+            },
+            {
+              "label": "WA Government, Toodyay's Old Gaol given heritage listing",
+              "url": "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Toodyay%27s-Old-Gaol-and-Police-Station-given-heritage-listing-19950730"
+            },
+            {
+              "label": "Shire of Toodyay, the Convict Hiring Depot",
+              "url": "https://www.toodyay.wa.gov.au/community-visitors/museums/digital-museum-exhibitions/toodyay-convict-hiring-depot.aspx"
+            }
+          ],
+          "mapsQuery": "Newcastle Gaol Museum, Clinton Street, Toodyay WA",
+          "readWithKids": [
+            {
+              "title": "The Legend of Moondyne Joe",
+              "author": "Mark Greenwood, illustrated by Frané Lessac",
+              "year": "2002",
+              "note": "A picture book about the bushranger Moondyne Joe and his escapes.",
+              "cover": "images/covers/legend-of-moondyne-joe-2002.jpg",
+              "coverAlt": "Front cover of The Legend of Moondyne Joe by Mark Greenwood",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Legend%20of%20Moondyne%20Joe%20Greenwood"
+            }
+          ]
+        },
+        {
+          "id": "beverley",
+          "sort": "1886-01-01",
+          "dateLabel": "1886",
+          "title": "Beverley",
+          "place": "Beverley",
+          "hook": "Beverley grew once the Great Southern Railway reached it in 1886.",
+          "more": [
+            "The townsite was set aside in 1831 after Ensign Robert Dale explored the Avon valley, and the town was established in 1868.",
+            "In 1929 locals built the aeroplane Silver Centenary for the state's centenary, from chalk drawings on the floor of the town powerhouse. It is the oldest surviving aircraft built in Western Australia."
+          ],
+          "image": {
+            "src": "images/beverley-town-hall.jpg",
+            "alt": "A white art deco town hall",
+            "caption": "Beverley Town Hall, 2018.",
+            "credit": "Photograph: Bahnfrend, 30 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beverley_Town_Hall,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Beverley",
+              "url": "https://en.wikipedia.org/wiki/Beverley,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Beverley WA"
+        },
+        {
+          "id": "southern-cross",
+          "sort": "1888-01-01",
+          "dateLabel": "January 1888",
+          "title": "Gold at Southern Cross",
+          "place": "Southern Cross",
+          "hook": "Thomas Risely and Mick Toomey found gold at Southern Cross in January 1888. Their water had run out, and they walked back to camp through the night, steering by the stars of the Southern Cross. When they set out again they found gold about four miles from Koorkoordine, and Risely named the place after the stars.",
+          "more": [
+            "Hugh Fraser pegged a claim there that became the town's most important mine.",
+            "When Coolgardie and Kalgoorlie were found, everyone heading for the Eastern Goldfields passed through Southern Cross, on foot, by coach or by train. Today it is described as the place where the Wheatbelt meets the Goldfields."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Golden Pipeline, Southern Cross",
+              "url": "https://www.goldenpipeline.com.au/place/southern-cross/"
+            },
+            {
+              "label": "Shire of Yilgarn, Southern Cross",
+              "url": "https://visit.yilgarn.wa.gov.au/towns/southern-cross.aspx"
+            }
+          ],
+          "mapsQuery": "Southern Cross WA",
+          "image": {
+            "src": "images/gold-syndicate-1887-collage.jpg",
+            "alt": "A collage of old portrait photographs of bearded men, titled W.A. Syndicate who discovered the Eastern Goldfields, Oct 1887",
+            "caption": "Portraits of the 1887 prospecting syndicate that found gold in the eastern goldfields, from a 1933 collage.",
+            "credit": "Photograph: unknown photographers (collage made in 1933).",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slwa_b1976225_1.jpg",
+            "licence": "Public domain"
+          }
+        },
+        {
+          "id": "narrogin",
+          "sort": "1889-07-01",
+          "dateLabel": "1889",
+          "title": "Narrogin, the railway town",
+          "place": "Narrogin",
+          "hook": "The Great Southern Railway reached Narrogin in July 1889, and the town grew around it.",
+          "more": [
+            "The place was recorded as Narroging in 1869. Narrogin was declared a town in June 1897 and became a municipality on 13 April 1906.",
+            "In the age of steam it was one of the biggest railway centres in the south of the state."
+          ],
+          "image": {
+            "src": "images/narrogin-rail-yard.jpg",
+            "alt": "A yellow diesel locomotive leaving a railway yard",
+            "caption": "A locomotive leaving the Narrogin yard.",
+            "credit": "Photograph: JarrahTree, 25 September 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:DAZ_1901_leaving_the_Narrogin_yard.JPG",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Narrogin",
+              "url": "https://en.wikipedia.org/wiki/Narrogin"
+            }
+          ],
+          "mapsQuery": "Narrogin WA"
+        },
+        {
+          "id": "moora",
+          "sort": "1895-01-01",
+          "dateLabel": "1895",
+          "title": "Moora",
+          "place": "Moora",
+          "hook": "Moora began as a station on the Midland Railway, and the townsite was gazetted in 1895.",
+          "more": [
+            "Floods have hit the town hard. Heavy rain left it underwater in 1932, and in March 1999 the Moore River broke its banks after ex-Cyclone Elaine, and 1,000 people were evacuated."
+          ],
+          "image": {
+            "src": "images/moora-post-office.jpg",
+            "alt": "A small white post office on a street corner",
+            "caption": "Moora Post Office, 2016.",
+            "credit": "Photograph: Bahnfrend, 6 March 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moora_Post_Office,_2016.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Moora",
+              "url": "https://en.wikipedia.org/wiki/Moora,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Moora WA"
+        },
+        {
+          "id": "cunderdin",
+          "sort": "1902-04-23",
+          "dateLabel": "23 April 1902",
+          "title": "No. 3 Pump Station",
+          "place": "Cunderdin",
+          "hook": "On 23 April 1902 a special train brought members of Parliament and other guests from Perth to Cunderdin to see the new goldfields water scheme at work. The water had already come the first 115 kilometres to the No. 3 Pump Station, which stood where there had been only uncleared scrub at the start of 1901. Premier Leake and the Commissioner for Works rowed a small boat across the railway reservoir.",
+          "more": [
+            "The brick pump station and its tall chimney ran on the original pumps until March 1956, when an electric station opened. It became the Cunderdin Museum, which opened on 11 March 1973.",
+            "The whole pipeline story is in the Goldfields."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Golden Pipeline, No. 3 Pump Station",
+              "url": "https://www.goldenpipeline.com.au/place/no-3-pump-station/"
+            }
+          ],
+          "mapsQuery": "Cunderdin Museum, Cunderdin WA"
+        },
+        {
+          "id": "fence",
+          "sort": "1907-01-01",
+          "dateLabel": "1907",
+          "title": "The Rabbit-Proof Fence",
+          "place": "East of Burracoppin",
+          "hook": "Work on the No. 1 Rabbit-Proof Fence began in 1901 and finished in 1907. It ran 1,834 kilometres from the south coast to the north-west coast, along a line north of Burracoppin, 230 kilometres east of Perth. It was meant to keep rabbits out of the farms and pastures of the west, but by 1902 rabbits had already been found west of the line.",
+          "more": [
+            "The No. 2 fence was built in 1905, from Point Ann on the south coast through Cunderdin, to join the first fence at Gum Creek in the Murchison.",
+            "In the Wheatbelt the fence is marked by posts, wire and roadside signs, not sculptures.",
+            "It is also remembered through the 1996 book Follow the Rabbit-Proof Fence by Doris Pilkington Garimara, and the 2002 film. Both tell of Aboriginal children taken from their families under the government policies of the day. That story belongs to the families, and this app does not retell it."
+          ],
+          "image": {
+            "src": "images/rabbit-proof-fence-south-of-yalgoo-september-2021-02.jpg",
+            "alt": "A wire fence running straight across flat scrub",
+            "caption": "The Rabbit Proof Fence south of Yalgoo, further north. It is not the Burracoppin section.",
+            "credit": "Photograph: Calistemon, 13 September 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rabbit_Proof_fence_south_of_Yalgoo,_September_2021_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "State Library of WA, the Rabbit-Proof Fence",
+              "url": "https://slwa.wa.gov.au/stories/wa-history/rabbit-proof-fence"
+            },
+            {
+              "label": "State Library of WA, a boundary rider's collection",
+              "url": "https://slwa.wa.gov.au/dead_reckoning/private_archives/n-s/rabbit_proof_fence_-_employees"
+            }
+          ],
+          "noMap": true,
+          "readWithKids": [
+            {
+              "title": "Follow the Rabbit-Proof Fence",
+              "author": "Doris Pilkington Garimara",
+              "year": "1996",
+              "note": "The true story of three girls who walked home along the rabbit-proof fence, written by the daughter of one of them, for readers in Year 9 and up.",
+              "cover": "images/covers/follow-the-rabbit-proof-fence-1996.jpg",
+              "coverAlt": "Front cover of Follow the Rabbit-Proof Fence by Doris Pilkington Garimara",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Follow%20the%20Rabbit-Proof%20Fence%20Pilkington"
+            }
+          ]
+        },
+        {
+          "id": "moore-river",
+          "sort": "1918-01-01",
+          "dateLabel": "1918 to 1951",
+          "title": "The Moore River Native Settlement",
+          "place": "Near Mogumber",
+          "hook": "The Western Australian Government set up the Moore River Native Settlement in 1918. Under the Aborigines Act 1905, Aboriginal children from all over the State were sent there against their will.",
+          "more": [
+            "Children were taken from their families and kept in dormitories inside a fenced compound. Overcrowding, disease and poor health care went on for the whole life of the settlement, and many children ran away to get back to their families.",
+            "On 18 August 1951 the settlement was closed and handed to the Methodist Overseas Mission, which reopened it as Mogumber. It is a place of great significance to Aboriginal people across the State."
+          ],
+          "noPhoto": "No picture or map is shown here, out of respect for the Aboriginal families whose story this is.",
+          "links": [
+            {
+              "label": "Find and Connect: Moore River Native Settlement",
+              "url": "https://www.findandconnect.gov.au/entity/moore-river-native-settlement/"
+            }
+          ],
+          "culturalNote": true,
+          "readWithKids": [
+            {
+              "title": "Follow the Rabbit-Proof Fence",
+              "author": "Doris Pilkington Garimara",
+              "year": "1996",
+              "note": "The true story of three girls who walked home along the rabbit-proof fence, written by the daughter of one of them, for readers in Year 9 and up.",
+              "cover": "images/covers/follow-the-rabbit-proof-fence-1996.jpg",
+              "coverAlt": "Front cover of Follow the Rabbit-Proof Fence by Doris Pilkington Garimara",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Follow%20the%20Rabbit-Proof%20Fence%20Pilkington"
+            }
+          ]
+        },
+        {
+          "id": "popes-hill",
+          "sort": "1922-01-01",
+          "dateLabel": "The 1920s",
+          "title": "Pope's Hill and the soldier settlers",
+          "place": "Mukinbudin and Lake Brown",
+          "hook": "Lake Brown, near Mukinbudin, was the first large soldier settlement scheme in Western Australia. After the First World War, returned soldiers took up farm blocks there. Pope's Hill Memorial, 8 kilometres east of Mukinbudin, honours Colonel Harold Pope, John Mulqueeny and the returned soldiers who made the Lake Brown farmland.",
+          "more": [
+            "Mukinbudin was gazetted as a town in 1922, and the railway reached Mukinbudin and Lake Brown in October 1923. Lake Brown and Bonnie Rock were also gazetted as townsites, but the Great Depression and other troubles led to both being given up for Mukinbudin.",
+            "Before the wheat farmers, pastoralists took up huge sheep leases in the 1870s. The first wheat farmers came in 1910."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Mukinbudin, places of interest",
+              "url": "https://www.mukinbudin.wa.gov.au/tourism/explore/places-of-interest.aspx"
+            },
+            {
+              "label": "ExplorOz, Pope's Hill Historical Site",
+              "url": "https://www.exploroz.com/places/329287/wa+pope-s-hill-historical-site"
+            },
+            {
+              "label": "WA Now and Then, Mukinbudin",
+              "url": "https://www.wanowandthen.com/Mukinbudin.html"
+            }
+          ],
+          "mapsQuery": "Pope's Hill Memorial, Koorda-Bullfinch Road, Mukinbudin WA"
+        },
+        {
+          "id": "facey",
+          "sort": "1924-01-01",
+          "dateLabel": "1924",
+          "title": "Albert Facey's homestead",
+          "place": "Wickepin",
+          "hook": "Albert Facey built this small house in 1924 on his farm near Norman's Lake, and it once held up to six children. In 2000 it was moved into the main street of Wickepin, and it is set out the way the family used it between 1924 and 1934.",
+          "more": [
+            "Facey told his life in A Fortunate Life, published by Fremantle Press in 1981. It tells of his boyhood and farm life around Wickepin, and of Gallipoli in 1915.",
+            "The Albert Facey Heritage Trail is 58 kilometres long. One of the few things in the house the family really owned is a highchair he built from packing crates."
+          ],
+          "image": {
+            "src": "images/albert-facey-homestead-october-2020-02.jpg",
+            "alt": "A small old house with a wide verandah behind garden beds, with an information sign at the front",
+            "caption": "The Albert Facey Homestead in Wickepin, photographed on 5 October 2020.",
+            "credit": "Photograph: Calistemon, 5 October 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Facey_Homestead,_October_2020_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Shire of Wickepin, attractions",
+              "url": "https://www.wickepin.wa.gov.au/explore/attractions.aspx"
+            },
+            {
+              "label": "WAnderland, Albert Facey Homestead",
+              "url": "https://visitwanderland.com.au/explore/golden-outback/albert-facey-homestead"
+            },
+            {
+              "label": "Fremantle Press, A. B. Facey",
+              "url": "https://fremantlepress.com.au/contributor/a-b-facey/"
+            }
+          ],
+          "mapsQuery": "Albert Facey Homestead, Wogolin Road, Wickepin WA",
+          "readWithKids": [
+            {
+              "title": "A Fortunate Life for Younger Readers",
+              "author": "A.B. Facey",
+              "year": "2018",
+              "note": "Albert Facey's life story, adapted for younger readers.",
+              "cover": "images/covers/fortunate-life-younger-readers-2018.jpg",
+              "coverAlt": "Front cover of A Fortunate Life for Younger Readers by A.B. Facey",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=A%20Fortunate%20Life%20for%20Younger%20Readers%20Facey"
+            }
+          ]
+        },
+        {
+          "id": "lake-grace",
+          "sort": "1926-01-01",
+          "dateLabel": "1926",
+          "title": "The inland mission hospital",
+          "place": "Lake Grace",
+          "hook": "The Australian Inland Mission Hospital at Lake Grace opened in 1926 and looked after an area of 16,000 square kilometres. Dr Margaret Clarke worked there from 1932 to 1960. She did all the medical care, including surgery, dental work, delivering babies and counselling.",
+          "more": [
+            "It is the only Australian Inland Mission hospital left in Western Australia, and one of only three left in Australia.",
+            "Almost 100 volunteers raised money and fixed the old building, and it opened as a museum in October 1992."
+          ],
+          "image": {
+            "src": "images/australian-inland-mission-hospital-museum-lake-grace-hospita.jpg",
+            "alt": "An old weatherboard hospital building",
+            "caption": "The Australian Inland Mission Hospital Museum, Lake Grace.",
+            "credit": "Photograph: Calistemon, 18 January 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Inland_Mission_Hospital_Museum,_Lake_Grace_Hospital,_January_2024_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WAnderland, Lake Grace AIM Hospital Museum",
+              "url": "https://visitwanderland.com.au/explore/golden-outback/lake-grace-australian-inland-mission-hospital-museum"
+            },
+            {
+              "label": "Lake Grace Visitor Centre, the AIM Hospital Museum",
+              "url": "https://www.lakegracevisitorcentre.com.au/aim-museum"
+            },
+            {
+              "label": "WA Government, historic hospital in Lake Grace heritage listed",
+              "url": "https://www.wa.gov.au/government/media-statements/Gallop%20Labor%20Government/State-Government-heritage-lists-historic-hospital-in-Lake-Grace-20020405"
+            }
+          ],
+          "mapsQuery": "Australian Inland Mission Hospital Museum, Stubbs Street, Lake Grace WA"
+        },
+        {
+          "id": "cbh",
+          "sort": "1933-04-05",
+          "dateLabel": "5 April 1933",
+          "title": "Grain in bulk",
+          "place": "The Wheatbelt",
+          "hook": "Co-operative Bulk Handling, CBH, was founded on 5 April 1933, in the Great Depression, so that growers could handle wheat in bulk and cut their costs. The first five experimental bins were built at Benjabbering, Nembudding, Korrelocking, Yelbeni and Trayning. In its first year CBH received 42,565 tonnes of wheat.",
+          "more": [
+            "By 1943 CBH had paid back all its start-up debts, and control passed to the growers.",
+            "By the 1960s there were more than 300 grain receival points. Today there are more than 100, and four ports."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "CBH Group, our history",
+              "url": "https://www.cbh.com.au/about-cbh/history"
+            },
+            {
+              "label": "CBH Group, 90 years",
+              "url": "https://www.cbh.com.au/media-releases/2023/04/cbh-group-celebrates-90-year-milestone"
+            }
+          ],
+          "noMap": true,
+          "image": {
+            "src": "images/yealering-cbh-grain-receival.jpg",
+            "alt": "Tall white grain silos and loading gear beside a railway line",
+            "caption": "A CBH grain receival and storage point at Yealering, September 2013.",
+            "credit": "Photograph: JarrahTree, 25 September 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yealering_grain_receival_and_storage.JPG",
+            "licence": "CC BY 2.5 au"
+          }
+        },
+        {
+          "id": "beringbooding",
+          "sort": "1937-01-01",
+          "dateLabel": "1937",
+          "title": "The biggest rock tank in Australia",
+          "place": "Beringbooding Rock, near Mukinbudin",
+          "hook": "In 1937 men on Depression sustenance work built a water tank at Beringbooding Rock to catch the rain that runs off the granite. It holds two and a quarter million gallons, the largest rock catchment tank in Australia, and it cost 10,000 pounds.",
+          "more": [
+            "Today there are picnic tables, free camping and a marked walk trail at the rock."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Mukinbudin, places of interest",
+              "url": "https://www.mukinbudin.wa.gov.au/tourism/explore/places-of-interest.aspx"
+            },
+            {
+              "label": "WA Now and Then, Mukinbudin",
+              "url": "https://www.wanowandthen.com/Mukinbudin.html"
+            }
+          ],
+          "mapsQuery": "Beringbooding Rock, Mukinbudin WA"
+        },
+        {
+          "id": "merredin-hospital",
+          "sort": "1942-12-01",
+          "dateLabel": "December 1942",
+          "title": "An army hospital in the wheat",
+          "place": "Merredin Peak",
+          "hook": "In December 1942 the 2/1 Australian General Hospital moved to Merredin, to the foot of Merredin Peak. Japan was attacking Australia and invasion looked likely. Merredin was well inland, it was a rail junction, and it had its own water from the railway dam.",
+          "more": [
+            "The wards were 24 big tents, each holding 20 patients. The first 221 patients were joined by another 267 in January 1943. A nurse remembered, \"Sponging the patients was very tortuous for them, so speed was the kindest way to save them from freezing.\"",
+            "The invasion never came. The hospital left in August 1943, first for Port Moresby and then the Solomon Islands. You can still drive or walk around the site and read the signs."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Golden Pipeline, Merredin Peak Military Hospital Site",
+              "url": "https://www.goldenpipeline.com.au/place/merredin-peak-military-hospital-site/"
+            },
+            {
+              "label": "Farm Weekly, the Merredin Military Museum",
+              "url": "https://www.farmweekly.com.au/story/5672506/merredin-military-museum-tour-de-force/"
+            }
+          ],
+          "mapsQuery": "Merredin Peak Military Hospital Site, Merredin WA",
+          "image": {
+            "src": "images/merredin-army-hospital-memorial.jpg",
+            "alt": "A granite boulder with a plaque in a small garden bed",
+            "caption": "The memorial to the 2/1st Australian General Hospital at Merredin, put up in 1991.",
+            "credit": "Photograph: Orderinchaos, 17 April 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merredin_army_hospital_memorial.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "jones-silo",
+          "sort": "1949-01-01",
+          "dateLabel": "1949",
+          "title": "A silo built with an axe",
+          "place": "Mukinbudin",
+          "hook": "In 1949 Lloyd George (Jack) Jones built a bulk grain silo north of Mukinbudin. As it filled with grain, he built the curved iron walls up around it. He cut the timber frame from the local bush with an axe and lifted the poles with two kerosene tractors. The roof went on after the silo was full.",
+          "more": [
+            "The silo was falling down from summer storms and termites. With help from Lotteries WA, CBH and the community, it was taken apart, restored and put up again in Mukinbudin."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Mukinbudin, places of interest",
+              "url": "https://www.mukinbudin.wa.gov.au/tourism/explore/places-of-interest.aspx"
+            }
+          ],
+          "mapsQuery": "Mukinbudin WA"
+        },
+        {
+          "id": "northam-camp",
+          "sort": "1949-08-24",
+          "dateLabel": "24 August 1949",
+          "title": "The Northam migrant camp",
+          "place": "Northam",
+          "hook": "The first migrants for Northam landed at Fremantle on 24 August 1949. Next day three trains took 1,599 of them to Northam, and buses carried them to the old army camp. The authorities called it the Northam Accommodation Centre. The migrants called it Northam Camp, or Top Camp.",
+          "more": [
+            "By 1950 the camp held 4,000 people. Northam was a railhead, so migrants could travel to work anywhere in the state.",
+            "About 15,000 men, women and children passed through the camp between 1949 and 1951. The camp is on the State Register of Heritage Places and is still used for military training."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Northam Army Camp Heritage Association, the Accommodation Centre",
+              "url": "https://northamarmycamp.org.au/storylines/migrant/northam-accommodation-centre/"
+            },
+            {
+              "label": "Northam Army Camp Heritage Association, camp timeline",
+              "url": "https://northamarmycamp.org.au/resources/camp-timeline/"
+            }
+          ],
+          "mapsQuery": "Northam Army Camp, Northam WA",
+          "anecdotes": [
+            {
+              "title": "Frost on the third night",
+              "paragraphs": [
+                "Frank Budas came from Poland and was among the first migrants housed at the Northam Army Camp in August 1949. He was told Australia was a warm country, but not told about the flies.",
+                "On the third night a heavy frost came. The men had been given two blankets, and most had put one under them to stop the straw in the mattress poking through. \"There was a commotion in the camp,\" Mr Budas said. \"Everyone was up putting their blankets on the bed, our hands were frozen and shaking.\""
+              ],
+              "sources": [
+                {
+                  "label": "The West Australian: Migrants recall Northam culture shock",
+                  "url": "https://thewest.com.au/news/human-interest/migrants-recall-northam-culture-shock-ng-ya-193887"
+                }
+              ]
+            },
+            {
+              "title": "Hide and seek between the blankets",
+              "paragraphs": [
+                "Families with children were given space in the large barracks, divided up by hanging army issue blankets. The blanket walls were moved to suit changing needs.",
+                "There was no privacy, because every word could be heard through the whole building. The children had great fun playing hide and seek, running between the blankets, which were held together with safety pins."
+              ],
+              "sources": [
+                {
+                  "label": "Northam Army Camp Heritage Association: Living at Northam Camp",
+                  "url": "https://northamarmycamp.org.au/storylines/migrant/living/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bluebird",
+          "sort": "1964-12-31",
+          "dateLabel": "31 December 1964",
+          "title": "Bluebird on Lake Dumbleyung",
+          "place": "Dumbleyung",
+          "hook": "On 31 December 1964 Donald Campbell broke the world water speed record on Lake Dumbleyung, in his boat Bluebird K7, at 444.71 kilometres an hour. He had set the land speed record at Lake Eyre that July, and he is the only person to set both records in one year.",
+          "more": [
+            "Campbell and his wife Tonia were about to leave, but as they flew over the lake it had gone glassy, and they raced back. He broke the record at 3.43 pm. It was a leap year, so he had an extra day.",
+            "A replica of Bluebird was unveiled in Dumbleyung on 31 December 2014, and the Donald Campbell Bluebird Replica Precinct opened on 17 January 2017."
+          ],
+          "image": {
+            "src": "images/dumbleyung-lake-2.jpg",
+            "alt": "A wide lake with the bare trunks of dead trees standing in the water under a cloudy sky",
+            "caption": "Lake Dumbleyung, photographed on 28 September 2021.",
+            "credit": "Photograph: Hughesdarren, 28 September 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dumbleyung_Lake_2.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WAnderland, Bluebird Discovery Centre",
+              "url": "https://visitwanderland.com.au/explore/golden-outback/bluebird-discovery-centre"
+            },
+            {
+              "label": "ABC News, the record remembered in Dumbleyung",
+              "url": "https://www.abc.net.au/news/2017-01-18/donald-campbell-bluebird-world-water-speed-record-1964/8188994"
+            },
+            {
+              "label": "ABC News, a town, a lake and a world record",
+              "url": "https://www.abc.net.au/news/2014-12-16/bluebird-remembered-in-dumbleyung/5956920"
+            }
+          ],
+          "mapsQuery": "Donald Campbell Bluebird Replica, Dumbleyung WA",
+          "anecdotes": [
+            {
+              "title": "The noise of the jet motor",
+              "paragraphs": [
+                "Gordon Davidson, later president of the Shire of Dumbleyung, was a teenager when Donald Campbell raced across Lake Dumbleyung in Bluebird.",
+                "\"The two things that stick in my mind are the noise of the jet motor [and] the speck across the lake as it belted out that world record,\" he said."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: World water speed record remembered in WA town of Dumbleyung",
+                  "url": "https://www.abc.net.au/news/2017-01-18/donald-campbell-bluebird-world-water-speed-record-1964/8188994"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meckering",
+          "sort": "1968-10-14",
+          "dateLabel": "14 October 1968",
+          "title": "The Meckering earthquake",
+          "place": "Meckering",
+          "hook": "At 10.59 am on 14 October 1968 an earthquake measuring 6.5 in magnitude struck Meckering. It lasted 40 seconds. It was the most significant earthquake in Western Australia's history, and it left a scar in the ground more than 30 kilometres long and up to 2 metres high.",
+          "more": [
+            "More than 50 homes were destroyed, and only 16 houses and three businesses could still be used. About 20 people were injured, and no one was killed. It was a public holiday, so the school and shops were closed.",
+            "The goldfields pipeline was badly damaged, and a section is kept in Meckering. One kilometre of the fault line is kept for visitors 12 kilometres south of the town on Quellington Road. The town was rebuilt to the south-west of the old site."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Cunderdin, the preserved fault line",
+              "url": "https://www.cunderdin.wa.gov.au/explore/what-to-see/meckering-earthquake-preserved-faultine.aspx"
+            },
+            {
+              "label": "Shire of Cunderdin, the history of Meckering",
+              "url": "https://www.cunderdin.wa.gov.au/community/our-towns/history-of-meckering.aspx"
+            },
+            {
+              "label": "Golden Pipeline, the 1968 Meckering earthquake site",
+              "url": "https://www.goldenpipeline.com.au/see-do/1968-meckering-earthquake-site/"
+            },
+            {
+              "label": "Australian Disaster Resilience Knowledge Hub, Meckering",
+              "url": "https://knowledge.aidr.org.au/resources/earthquake-meckering-region-western-australia/"
+            },
+            {
+              "label": "ABC News: Remembering the Meckering earthquake 50 years on",
+              "url": "https://www.abc.net.au/news/2018-10-14/remembering-meckering-earthquake-50-years-on/10361796"
+            }
+          ],
+          "mapsQuery": "Meckering Earthquake Fault Line, Quellington Road, Meckering WA",
+          "anecdotes": [
+            {
+              "title": "Washing day",
+              "paragraphs": [
+                "Monday was washing day in Meckering. Don Richardson remembered: \"I was only 50 metres from our house, Mum was hanging washing on the line and getting washing off the line.\"",
+                "\"No-one was actually in the house; if Mum had been in the house she probably would have been killed.\" Before the quake, he had noticed the horses lathered in sweat, running fearfully about their paddock beneath an eerie green sky."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Remembering Meckering, 50 years after one of the most powerful earthquakes in Australia",
+                  "url": "https://www.abc.net.au/news/2018-10-14/remembering-meckering-earthquake-50-years-on/10361796"
+                }
+              ]
+            },
+            {
+              "title": "A baby's cry in the rubble",
+              "paragraphs": [
+                "Dorothy Elliott was bringing the washing in when the ground shook and her house tumbled around her. Her 15-month-old son, Robin, had been playing in the kitchen.",
+                "\"It was so quick and when all the rubble stopped falling there was so much dust you couldn't see anything and the noise was horrific,\" she said. \"And next thing Robin started to cry and that was just a blessing.\" She grabbed him and ran out to the shed.",
+                "Mervyn Burges was a child at the time. His family lived in a shearing shed for a while, and one night a load of lambs due to go out the next morning was in the shed with them."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Remembering Meckering, 50 years after one of the most powerful earthquakes in Australia",
+                  "url": "https://www.abc.net.au/news/2018-10-14/remembering-meckering-earthquake-50-years-on/10361796"
+                }
+              ]
+            }
+          ],
+          "image": {
+            "src": "images/meckering-earthquake-damage-1968.jpg",
+            "alt": "An old black and white photo of flattened buildings beside a road",
+            "caption": "Earthquake damage in Meckering, 1968.",
+            "credit": "Photograph: Bernardmorey, 1968.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meckering_Earthquake.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "corrigin",
+          "sort": "1974-01-01",
+          "dateLabel": "1974",
+          "title": "The dog cemetery",
+          "place": "Corrigin",
+          "hook": "In 1974 Paddy Wright chose a patch of soft earth 5 kilometres west of Corrigin to bury his dog, Strike. Others began burying their dogs there too, and by 1975 it was a recognised burial ground. More than 200 dogs now rest there.",
+          "more": [
+            "In 1992 a monument of a dog's head was put up beside the highway, and the tourist buses began to stop.",
+            "The Shire of Corrigin looks after the cemetery today."
+          ],
+          "image": {
+            "src": "images/corrigin-dog-cemetery-2018-01.jpg",
+            "alt": "Small painted headstones in red earth",
+            "caption": "The Corrigin Dog Cemetery.",
+            "credit": "Photograph: Bahnfrend, 31 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corrigin_Dog_Cemetery,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Shire of Corrigin, the Dog Cemetery",
+              "url": "https://www.corrigin.wa.gov.au/services/community/dog-cemetery.aspx"
+            },
+            {
+              "label": "ABC News, Corrigin Dog Cemetery grows",
+              "url": "https://www.abc.net.au/news/2018-08-03/corrigin-dog-cemetery-grows-as-tourists-visit-graves/10067014"
+            }
+          ],
+          "mapsQuery": "Corrigin Dog Cemetery, Brookton Highway, Corrigin WA"
+        },
+        {
+          "id": "wagin-ram",
+          "sort": "1985-05-09",
+          "dateLabel": "9 May 1985",
+          "title": "The Giant Ram at Wagin",
+          "place": "Wetlands Park, Wagin",
+          "hook": "On 9 May 1985 a giant merino ram, 9 metres tall and 13 metres long, was put in place at Wagin.",
+          "more": [
+            "The ram is named Baart and was made by Andrew Hickson. It stands in Wetlands Park."
+          ],
+          "image": {
+            "src": "images/wagin-giant-ram.jpg",
+            "alt": "A huge white ram statue above a Wagin sign",
+            "caption": "The Giant Ram at Wagin, April 2021.",
+            "credit": "Photograph: Calistemon, 6 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Ram,_Wagin,_April_2021_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Shire of Wagin: Giant Ram and Wetlands Park",
+              "url": "https://www.wagin.wa.gov.au/explore-wagin/what-to-do/giant-ram-wetlands-park.aspx"
+            }
+          ],
+          "mapsQuery": "Giant Ram, Wagin WA"
+        },
+        {
+          "id": "tin-horses",
+          "sort": "1995-10-01",
+          "dateLabel": "1995",
+          "title": "The Tin Horse Highway",
+          "place": "Kulin",
+          "hook": "Farming was in decline in the early 1990s, so in 1994 the Shire of Kulin held a community meeting called Getting Kulin Going. The first Kulin Bush Races were held in 1995, and 1,200 people came. Mary Lucchesi had the idea of making horses from farm junk to draw crowds, and the Tyson family made the first, a bucking horse.",
+          "more": [
+            "By 2014 there were at least 30 horses along the road, most made by local farmers and their families. Each year there is a tin horse competition at the Bush Races.",
+            "The Kulin Bush Races held their 30th event in 2025."
+          ],
+          "image": {
+            "src": "images/the-tin-horse-highway-october-2020-01.jpg",
+            "alt": "Horse figures made of scrap metal beside a road",
+            "caption": "Horses on the Tin Horse Highway, Kulin.",
+            "credit": "Photograph: Calistemon, 5 October 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Tin_Horse_Highway,_October_2020_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Kulin Bush Races, our history",
+              "url": "https://kulinbushraces.com.au/who-are-we/our-history/"
+            },
+            {
+              "label": "Visit Kulin, the Tin Horse Highway",
+              "url": "https://www.visitkulin.com.au/see-do/experiences/tin-horse-highway"
+            },
+            {
+              "label": "ABC News, Kulin Tin Horse Highway",
+              "url": "https://www.abc.net.au/news/2014-09-27/straight-from-the-tin-horses-mouth/5772696"
+            }
+          ],
+          "mapsQuery": "Tin Horse Highway, Kulin WA",
+          "anecdotes": [
+            {
+              "title": "Two photos on the kitchen table",
+              "paragraphs": [
+                "In the mid-1990s, Kulin local Mary Lucchesi had two photos on her kitchen table. One showed the Balingup scarecrows, and the other showed a man sitting on a mailbox shaped like a horse.",
+                "The Kulin Bush Races had just begun, and Mary thought tin horses on display would bring more people to town. \"From there, I've been able to nag people to make quite a few horses,\" she said."
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Kulin's Tin Horse Highway attracting tourists from around Western Australia",
+                  "url": "https://www.abc.net.au/news/2014-09-27/straight-from-the-tin-horses-mouth/5772696"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "salt",
+          "sort": "1996-01-01",
+          "dateLabel": "By 1996",
+          "title": "Clearing the land, and the salt",
+          "place": "The Wheatbelt",
+          "hook": "By 1996 nearly 90 per cent of the Wheatbelt's farming land had been cleared. Salt has been collecting in the soils and the salt lakes for tens of thousands of years, but after clearing it began to come to the surface faster. A government paper says about 1.8 million hectares of the Wheatbelt have been hit by salt.",
+          "more": [
+            "A paper written in 1924 was the first to notice that more salt came up after land was cleared.",
+            "Farmers use deep drains, pumps and relief wells to manage salty groundwater. Large-scale deep drains began near Moora in the late 1970s."
+          ],
+          "image": {
+            "src": "images/salt-lakes-in-australia-s-wheatbelt-modis-2018-12-14.jpg",
+            "alt": "A satellite view of red-brown farmland with white salt lakes scattered across it",
+            "caption": "Salt lakes in the Wheatbelt, seen from space by NASA in December 2018. The white patches are salt.",
+            "credit": "Image: MODIS Land Rapid Response Team, NASA Goddard Space Flight Center, December 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salt_Lakes_in_Australia%27s_Wheatbelt_(MODIS_2018-12-14).jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "WA Government, dealing with salinity in Wheatbelt valleys (PDF)",
+              "url": "https://www.wa.gov.au/system/files/2023-03/Dealing-with-salinity-in-Wheatbelt-valleys.pdf"
+            }
+          ],
+          "noMap": true
+        }
+      ]
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": [
+        {
+          "id": "rusty",
+          "sort": "2004-01-01",
+          "dateLabel": "2004",
+          "title": "Rusty",
+          "place": "Dowerin",
+          "hook": "Rusty the Tin Dog was born in 2004, when students at Dowerin District High School wanted travellers to stop in town. They helped design him, found the money for the materials and hired an artist, Peter Boylan-Knight, to build him.",
+          "more": [
+            "Rusty comes from the legend of Tin Dog Creek. Miners on their way to the Goldfields left their empty tins of beef, 'tinned dog', by a water soak, and the creek got its name.",
+            "A second tin dog, Rosey, joined Rusty in 2021 to honour the women pioneers of Dowerin."
+          ],
+          "image": {
+            "src": "images/dowerin-rusty-tin-dog-1.jpg",
+            "alt": "A big rusty tin dog sculpture",
+            "caption": "Rusty the Tin Dog, Dowerin.",
+            "credit": "Photograph: Orderinchaos, 22 November 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dowerin_rusty_tin_dog_1.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Shire of Dowerin, Rusty the Tin Dog",
+              "url": "https://www.dowerin.wa.gov.au/rusty-the-tin-dog.aspx"
+            },
+            {
+              "label": "WA Public Art Inventory, Rusty",
+              "url": "https://www.wapublicartinventory.com/inventory/rusty"
+            },
+            {
+              "label": "Pioneers' Pathway, the Tin Dog story",
+              "url": "https://pioneerspathway.com.au/pioneer-stories/dowerin-tin-dog-story/"
+            }
+          ],
+          "mapsQuery": "Rusty the Tin Dog, Goldfields Road, Dowerin WA"
+        },
+        {
+          "id": "northam",
+          "sort": "2015-04-01",
+          "dateLabel": "April 2015",
+          "title": "The first painted silos",
+          "place": "Northam",
+          "hook": "In April 2015 HENSE and Phlegm painted eight working CBH silos at Northam, four each, each more than 35 metres high. The Central Wheatbelt Visitor Centre calls it Australia's first silo mural. The grain trucks kept coming and going the whole time.",
+          "more": [
+            "It is where the PUBLIC Silo Trail began. The silos are on a working grain site that is not open to the public."
+          ],
+          "image": {
+            "src": "images/northam-silo-art-northam-western-australia-coloured-eastern-.jpg",
+            "alt": "Grain silos painted in bright shapes",
+            "caption": "The painted silos at Northam.",
+            "credit": "Photograph: JarrahTree, 18 April 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northam_Silo_Art_,_Northam,_Western_Australia,_coloured_eastern_side.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail, Northam",
+              "url": "https://www.publicsilotrail.com/northam/"
+            },
+            {
+              "label": "Central Wheatbelt Visitor Centre, the PUBLIC Silo Trail",
+              "url": "https://www.wheatbelttourism.com/how-to-get-here/self-drive-trails/public-silo-trail/"
+            }
+          ],
+          "mapsQuery": "Northam Silo Art, Northam WA"
+        },
+        {
+          "id": "merredin",
+          "sort": "2017-08-01",
+          "dateLabel": "August 2017",
+          "title": "Merredin's towers",
+          "place": "Merredin",
+          "hook": "Kyle Hughes-Odgers painted four silo cells at CBH Merredin in August 2017, each 35 metres high. It took 14 days, 200 litres of paint and two lifts. He researched the story of Merredin first. The colours are the burnt oranges, yellows and blues of the Wheatbelt, and the shapes stand for its people, landforms and farming history.",
+          "more": [
+            "He said, \"I have a rational fear of standing in a metal bucket 12 storeys off the ground.\""
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail, Merredin",
+              "url": "https://www.publicsilotrail.com/merredin/"
+            },
+            {
+              "label": "Central Wheatbelt Visitor Centre, the PUBLIC Silo Trail",
+              "url": "https://www.wheatbelttourism.com/how-to-get-here/self-drive-trails/public-silo-trail/"
+            }
+          ],
+          "mapsQuery": "Merredin Silo Art, Merredin WA",
+          "image": {
+            "src": "images/merredin-cbh-silos-2013.jpg",
+            "alt": "Tall concrete grain silos beside railway yards at dawn",
+            "caption": "The CBH grain silos at Merredin in September 2013, before the silo art was painted.",
+            "credit": "Photograph: JarrahTree, 25 September 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merredin_silo_at_sunrise.JPG",
+            "licence": "CC BY 2.5 au"
+          }
+        },
+        {
+          "id": "pingrup",
+          "sort": "2018-06-01",
+          "dateLabel": "2018",
+          "title": "Pingrup's painted silos",
+          "place": "Pingrup",
+          "hook": "Evoca1 painted three silos at Pingrup in 2018, each 25 metres high and 15 metres wide. It took 15 days and 230 litres of paint, in high winds and days of rain. The mural shows the Pingrup races, Merino sheep, cattle dogs and a tractor copied from one on the town's main street.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail, Pingrup",
+              "url": "https://www.publicsilotrail.com/pingrup/"
+            },
+            {
+              "label": "Central Wheatbelt Visitor Centre, the PUBLIC Silo Trail",
+              "url": "https://www.wheatbelttourism.com/how-to-get-here/self-drive-trails/public-silo-trail/"
+            }
+          ],
+          "mapsQuery": "Pingrup Silo Art, Pingrup WA"
+        },
+        {
+          "id": "flour-mill",
+          "sort": "2020-11-01",
+          "dateLabel": "November 2020",
+          "title": "The Last Swans on the Flour Mill",
+          "place": "Northam",
+          "hook": "In November 2020 Amok Island painted The Last Swans on the historic Northam Flour Mill. It pays tribute to the only white swans living wild in Australia, on the banks of the Avon River.",
+          "more": [
+            "The mill has given work to Northam people for more than 140 years, and it made Northam's first electricity.",
+            "FORM did the project with the Shire of Northam, CBH and Mauri."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail, Northam",
+              "url": "https://www.publicsilotrail.com/northam/"
+            }
+          ],
+          "mapsQuery": "Northam Flour Mill, Northam WA",
+          "image": {
+            "src": "images/northam-flour-mill-last-swans.jpg",
+            "alt": "A tall mill wall painted with huge white swans in flight on a pale pink and peach background",
+            "caption": "The Last Swans by Amok Island on the Northam Flour Mill, June 2022.",
+            "credit": "Photograph: Dan arndt, 26 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northam_Flour_Mill_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    }
+  ]
+}

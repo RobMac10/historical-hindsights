@@ -1,0 +1,1396 @@
+{
+  "id": "south-west",
+  "number": 4,
+  "name": "Bunbury, Busselton and the South West",
+  "shortName": "South West",
+  "status": "ready",
+  "blurb": "Two bays, a jetty the town refused to let die, and the forests. Each point sits at the date of the story, not the date the artwork was made.",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": [
+        {
+          "id": "wardandi-boodja",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "Wardandi Boodja",
+          "place": "Koombana Bay, Bunbury",
+          "hook": "The local Aboriginal people have fished Geographe Bay and the Leschenault Inlet for more generations than the towns can remember. A corten steel head, five and a half metres tall, looks out over the bay.",
+          "more": [
+            "Nicole and Alex Mickle made it with the district's Aboriginal families, unveiled in February 2019. It is not a single person. The community chose an older man, a wise custodian, as the figure, and the steel curves match the shape of the land."
+          ],
+          "image": {
+            "src": "images/wardandi-boodja.jpg",
+            "alt": "A tall rusted steel sculpture of a face made of curved strips",
+            "caption": "Wardandi Boodja, by Nicole and Alex Mickle, on the Bunbury foreshore.",
+            "credit": "Photograph: Jaydavey214, 18 November 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wardandi_Boodja.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Regional Arts WA: Wardandi Boodja",
+              "url": "https://regionalartswa.org.au/wardandi-boodja/"
+            },
+            {
+              "label": "City of Bunbury: public art collection",
+              "url": "https://www.bunbury.wa.gov.au/play/arts-and-culture/public-art-collection"
+            }
+          ],
+          "mapsQuery": "Wardandi Boodja sculpture, Koombana Bay foreshore, Bunbury WA"
+        }
+      ]
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": [
+        {
+          "id": "baudin-busselton",
+          "sort": "1801-06-01",
+          "dateLabel": "1801 and 2005",
+          "title": "Geographe Bay, and a sailor never found",
+          "place": "Queen Street foreshore, Busselton",
+          "hook": "Baudin's expedition named Geographe Bay in 1801. A sailor, Thomas Timothée Vasse, was swept away in the surf and never found. The Vasse River carries his name.",
+          "more": [
+            "In 2001 the WA Government paid for eight identical bronze busts of Baudin, by sculptor Peter Gelencser, for the coastal towns he charted. The Busselton bust faces the bay on the Queen Street foreshore. It was unveiled on 22 October 2005. Bunbury has one on its waterfront walk too."
+          ],
+          "image": {
+            "src": "images/nicolas-baudin-bust-busselton-wa-2022-01.jpg",
+            "alt": "A bronze bust on a plinth by the sea",
+            "caption": "The bronze bust of Nicolas Baudin on the Busselton foreshore.",
+            "credit": "Photograph: Kgbo, 27 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Baudin_Bust,_Busselton,_WA,_2022,_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Monument Australia: Baudin Expedition",
+              "url": "https://www.monumentaustralia.org/themes/landscape/exploration/display/60220-baudin-expedition"
+            },
+            {
+              "label": "WA Public Art Inventory: Bust of Baudin",
+              "url": "https://www.wapublicartinventory.com/inventory/bustofbaudin"
+            }
+          ],
+          "mapsQuery": "Nicolas Baudin bust, Queen Street, Busselton WA"
+        },
+        {
+          "id": "augusta",
+          "sort": "1830-05-02",
+          "dateLabel": "2 May 1830",
+          "title": "The landing at Augusta",
+          "place": "Augusta",
+          "hook": "About forty-five settlers, the Molloy, Bussell and Turner families among them, came ashore where the Blackwood River meets the sea. A cairn built in 1980 marks the landing place.",
+          "more": [
+            "The families arrived on the Warrior in March, then sailed south with Captain Stirling's group. The brig Emily Taylor brought them ashore with their servants, a surveyor and a small military guard. The Pioneers' Memorial lists the names of those who arrived in 1830.",
+            "Georgiana Molloy was eight months pregnant when she landed. Her daughter was born twenty-two days later and lived only a few days."
+          ],
+          "image": {
+            "src": "images/oic-augusta-n-entrance-monument-1.jpg",
+            "alt": "A stone monument beside a road",
+            "caption": "The monument at the northern entrance to Augusta.",
+            "credit": "Photograph: Orderinchaos, 21 December 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_Augusta_N_entrance_monument_1.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Monument Australia: The Landing Place Cairn",
+              "url": "https://www.monumentaustralia.org/themes/landscape/settlement/display/60050-the-landing-place-cairn"
+            }
+          ],
+          "mapsQuery": "Landing Place Cairn, Albany Terrace, Augusta WA"
+        },
+        {
+          "id": "bunbury-wrecks",
+          "sort": "1840-01-01",
+          "dateLabel": "1840 to 1897",
+          "title": "Shipwreck Bay",
+          "place": "Koombana Bay, Bunbury",
+          "hook": "Twenty-nine ships were wrecked in and around Koombana Bay, so many that the bay became known as Shipwreck Bay. The modern Koombana Bridge is shaped like the hull of a wooden whaling ship, and the names and dates of all twenty-nine wrecks are set into its walkway.",
+          "more": [
+            "Lieutenant Henry Bunbury travelled overland from Pinjarra in 1836, and the new port at the inlet was named after him. It started as a harbour town, and a tough one. The bay is open to the north-west, and the gales drove ships ashore until the breakwater was built.",
+            "So people walk to work over reminders of the town's past disasters."
+          ],
+          "image": {
+            "src": "images/beach-at-koombana-bay-bunbury-october-2023-01.jpg",
+            "alt": "A long sandy beach and calm bay on a clear day",
+            "caption": "The beach at Koombana Bay.",
+            "credit": "Photograph: Calistemon, 2 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beach_at_Koombana_Bay,_Bunbury,_October_2023_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "City of Bunbury: A Walk Through Time",
+              "url": "https://www.bunbury.wa.gov.au/bunbury-brighter/itineraries-in-bunbury/a-walk-through-time"
+            },
+            {
+              "label": "Western Australian Museum: the wrecks in Koombana Bay (PDF)",
+              "url": "https://museum.wa.gov.au/sites/default/files/Koombana.pdf"
+            }
+          ],
+          "mapsQuery": "Koombana Bridge, Bunbury WA"
+        },
+        {
+          "id": "whalers",
+          "sort": "1840-06-01",
+          "dateLabel": "1840s",
+          "title": "The whalers of Geographe Bay",
+          "place": "Geographe Bay, Busselton",
+          "hook": "Whalers from around the world worked Geographe Bay from the 1840s, one of the region's first industries. Today the whales are painted on the jetty and seen in peace.",
+          "more": [
+            "It ran alongside the timber years. The whale paintings and the whale-bone story each have their own card, at 2015 and 2019."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Busselton: Urban Art Trail",
+              "url": "https://www.busselton.wa.gov.au/discover/arts-culture-and-heritage/arts-and-culture/urban-art-work.aspx"
+            }
+          ],
+          "mapsQuery": "Busselton Jetty, Busselton WA",
+          "image": {
+            "src": "images/castle-bay-whaling-station-cairn-upright.jpg",
+            "alt": "A stone cairn with a plaque on a rocky point above the beach and the sea.",
+            "caption": "The cairn commemorating the Castle Bay Whaling Station, at Little Meelup Beach near Dunsborough on Geographe Bay.",
+            "credit": "Photograph: Calistemon, 25 February 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Bay_Whaling_Station_cairn,_February_2021_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "australind",
+          "sort": "1841-01-01",
+          "dateLabel": "1841",
+          "title": "Australind",
+          "place": "Australind",
+          "hook": "In 1841 about 440 settlers came to Australind to build an English-style village beside the Leschenault Estuary.",
+          "more": [
+            "The Western Australian Company bought land for the scheme in 1840. Its name joins Australia and India, because the plan was to breed horses for the Indian Army.",
+            "Marshall Waller Clifton led the settlers. The company failed, and the plans were officially dropped in 1875. St Nicholas Church (1848) and Henton Cottage (1841) still stand."
+          ],
+          "image": {
+            "src": "images/australind-plan-1840.jpg",
+            "alt": "An old hand-drawn town plan",
+            "caption": "A plan of Australind, about 1840.",
+            "credit": "Plan: M. Waller Clifton, about 1840.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plan_of_Australind_Western_Australia_c._1840.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Australind",
+              "url": "https://en.wikipedia.org/wiki/Australind"
+            },
+            {
+              "label": "Harvey History Online: the Australind settlement",
+              "url": "https://harveyhistoryonline.com/the-australind-settlement/"
+            }
+          ],
+          "mapsQuery": "St Nicholas Church, Paris Road, Australind WA"
+        },
+        {
+          "id": "jetty",
+          "sort": "1865-01-01",
+          "dateLabel": "1865",
+          "title": "The jetty the town would not let die",
+          "place": "Busselton",
+          "hook": "The bay was so shallow the jetty kept growing until it reached 1.8 kilometres, the longest timber-piled jetty in the southern hemisphere. Cyclone Alby damaged it in 1978 and fire took seventy metres in 1999. Both times the town raised the money and rebuilt it.",
+          "more": [
+            "For a century, timber, farm produce and coal were shipped out over it. Under the jetty, the piles became a reef home to more than three hundred marine species."
+          ],
+          "image": {
+            "src": "images/busselton-jetty-busselton-wa-june-2022-07.jpg",
+            "alt": "A very long timber jetty running out over calm water",
+            "caption": "The little train on Busselton Jetty, June 2022.",
+            "credit": "Photograph: Kgbo, 26 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busselton_Jetty,_Busselton,_WA,_June_2022,_07.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Busselton Jetty: underwater sculptures and reef",
+              "url": "https://busseltonjetty.com.au/underwatersculptures/"
+            }
+          ],
+          "mapsQuery": "Busselton Jetty, Busselton WA",
+          "anecdotes": [
+            {
+              "title": "Born on the jetty",
+              "paragraphs": [
+                "Roy Morris grew up fishing on the Busselton jetty with his mum. \"I lived on the jetty when I fishing when I was a kid, I grew up on the jetty,\" he said.",
+                "\"I was telling them down there that I was born on the jetty. I was carried out the jetty that many times, fishing. Mum used to fish.\""
+              ],
+              "sources": [
+                {
+                  "label": "Busselton Oral History Group: Saving the Jetty transcript",
+                  "url": "https://collectionswa.net.au/sites/default/files/2026-08/SAVING-THE-JETTY---Transcript.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "georgette",
+          "sort": "1876-12-01",
+          "dateLabel": "1 December 1876",
+          "title": "Sam Isaacs and Grace Bussell",
+          "place": "Calgardup Bay, Redgate",
+          "hook": "The steamer Georgette sprang a leak. Sam Isaacs, an Aboriginal stockman, saw the wreck and ran twenty kilometres for help. He and sixteen-year-old Grace Bussell rode into the surf for over four hours, helping about fifty survivors ashore.",
+          "more": [
+            "Seven people had drowned earlier when a lifeboat overturned off the coast. Grace received a silver medal from the Royal Humane Society in 1878, and a gold watch. Sam received a bronze medal and 100 acres of land, but much less recognition, a difference now noted in the record. His medal is in the Augusta museum.",
+            "A brass plaque on a rammed-earth plinth, placed for the centenary in 1976, tells the story at the site."
+          ],
+          "image": {
+            "src": "images/ss-georgette-memorial-redgate-beach-western-australia-februa.jpg",
+            "alt": "A rammed-earth plinth with a brass plaque on a coastal lookout",
+            "caption": "The Georgette memorial above Redgate Beach.",
+            "credit": "Photograph: Calistemon, 27 February 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS_Georgette_memorial,_Redgate_Beach,_Western_Australia,_February_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "State Library of WA: The Georgette rescue",
+              "url": "https://slwa.wa.gov.au/stories/slwa-abc-radio/georgette-rescue"
+            },
+            {
+              "label": "Monument Australia: S.S. Georgette",
+              "url": "https://www.monumentaustralia.org/themes/disaster/maritime/display/60764-%22s.s.-georgette%22-"
+            }
+          ],
+          "mapsQuery": "SS Georgette memorial, Redgate Beach, Margaret River WA",
+          "readWithKids": [
+            {
+              "title": "Sam, Grace and the Shipwreck",
+              "author": "Michelle Gillespie, illustrated by Sonia Martinez",
+              "year": "2023",
+              "note": "The story of Sam Isaacs and Grace Bussell and the Georgette rescue of 1876.",
+              "cover": "images/covers/sam-grace-shipwreck-2023.jpg",
+              "coverAlt": "Front cover of Sam, Grace and the Shipwreck by Michelle Gillespie",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Sam%20Grace%20and%20the%20Shipwreck%20Gillespie"
+            }
+          ]
+        },
+        {
+          "id": "harvey-town",
+          "sort": "1880-01-01",
+          "dateLabel": "1880s",
+          "title": "Harvey and the May Gibbs hut",
+          "place": "Harvey",
+          "hook": "In the 1880s a hut near the Harvey River was the childhood home of May Gibbs, who later wrote the gumnut baby stories.",
+          "more": [
+            "Governor Stirling named the Harvey River in 1829. The town grew into the centre of the state's dairy industry and is known for its oranges.",
+            "Italian men held at the Harvey internment camp in the Second World War built a small shrine that still stands."
+          ],
+          "image": {
+            "src": "images/harvey-railway-station.jpg",
+            "alt": "A small country railway station with a red roof",
+            "caption": "Harvey railway station.",
+            "credit": "Photograph: Orderinchaos, 22 October 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_harvey_station.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Harvey",
+              "url": "https://en.wikipedia.org/wiki/Harvey,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Stirling Cottage, Harvey WA"
+        },
+        {
+          "id": "hamelin",
+          "sort": "1882-01-01",
+          "dateLabel": "1882",
+          "title": "Hamelin Bay timber port",
+          "place": "Hamelin Bay",
+          "hook": "M. C. Davies built a jetty at Hamelin Bay in 1882 and ran his railway onto it, loading karri from his Karridale mills. The bay was open to the north-west gales, and it collected shipwrecks as the jetty collected ships.",
+          "more": [
+            "The Agincourt was wrecked in 1882, and the Chaudiere ran aground with a load of timber in 1883. On 22 July 1900 one of the worst storms on this coast hit the bay. Men on the jetty crawled to safety on all fours, holding the railway line. Three ships were lost, including the barque Katinka, where six of her fourteen crew died.",
+            "Eleven wrecks lie in the bay. Hamelin Bay was abandoned as a timber port a few years later. Only a few jetty piles and a wreck trail are left."
+          ],
+          "image": {
+            "src": "images/hamelin-bay-jetty-1899.jpg",
+            "alt": "An old photograph of a long timber jetty with ships alongside",
+            "caption": "Hamelin Bay jetty in 1899.",
+            "credit": "Photograph: M C Davies Karri and Jarrah Company.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamelin_Bay_Jetty_1899.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Western Australian Museum: Hamelin Bay Wreck Trail (PDF)",
+              "url": "https://museum.wa.gov.au/sites/default/files/Hamelin.pdf"
+            },
+            {
+              "label": "Parks and Wildlife: Hamelin Bay",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/hamelin-bay"
+            }
+          ],
+          "mapsQuery": "Hamelin Bay, Leeuwin-Naturaliste National Park WA"
+        },
+        {
+          "id": "greenbushes",
+          "sort": "1888-01-01",
+          "dateLabel": "1888",
+          "title": "Greenbushes",
+          "place": "Greenbushes",
+          "hook": "Tin was found at Greenbushes in 1886, and a mining town grew there from 1888.",
+          "more": [
+            "The boom ended when the world price of tin slumped in 1893. By 1913 about a quarter of the people worked in timber.",
+            "The Greenbushes mine still produces tin, tantalum and lithium minerals."
+          ],
+          "image": {
+            "src": "images/greenbushes-blackwood-road.jpg",
+            "alt": "An old black and white photograph of a country main street",
+            "caption": "Blackwood Road, Greenbushes, photographed in 1920.",
+            "credit": "Photograph: Ernest Lund Mitchell, 1920.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenbushes_WA_Blackwood_Road.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Greenbushes",
+              "url": "https://en.wikipedia.org/wiki/Greenbushes,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Greenbushes WA"
+        },
+        {
+          "id": "water-wheel",
+          "sort": "1895-01-01",
+          "dateLabel": "1895",
+          "title": "The wheel that turned to stone",
+          "place": "Cape Leeuwin",
+          "hook": "The lighthouse builders built a timber water wheel fed from a spring. The water held so much lime that the wheel slowly turned to stone where it stood.",
+          "more": [
+            "It pumped fresh water for the mortar, the masons' cottages and later the keepers' homes. It still stands there today."
+          ],
+          "image": {
+            "src": "images/cape-leeuwin-water-wheel-february-2021-01.jpg",
+            "alt": "An old wheel encrusted with white limestone",
+            "caption": "The Cape Leeuwin water wheel, now coated in stone.",
+            "credit": "Photograph: Calistemon, 27 February 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Leeuwin_water_wheel,_February_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Parks and Wildlife: Water Wheel",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/water-wheel"
+            }
+          ],
+          "mapsQuery": "Cape Leeuwin Water Wheel, Leeuwin-Naturaliste National Park WA"
+        },
+        {
+          "id": "lighthouse",
+          "sort": "1896-12-01",
+          "dateLabel": "1 December 1896",
+          "title": "Cape Leeuwin Lighthouse",
+          "place": "Cape Leeuwin",
+          "hook": "The lighthouse first shone on 1 December 1896, and Premier Sir John Forrest officially opened it on 10 December. It is the tallest on the Australian mainland, about 39 metres high.",
+          "more": [
+            "A head keeper and two assistants ran it, living with their families in cottages beside the tower and taking turns to keep the light burning through the night, where two oceans meet."
+          ],
+          "image": {
+            "src": "images/cape-leeuwin-lighthouse-2015-06.jpg",
+            "alt": "A tall white limestone lighthouse against a cloudy sky",
+            "caption": "Cape Leeuwin Lighthouse.",
+            "credit": "Photograph: Bahnfrend, 27 September 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Leeuwin_Lighthouse,_2015_(06).JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Lighthouses of Australia: Cape Leeuwin Lighthouse",
+              "url": "https://lighthouses.org.au/wa/cape-leeuwin-lighthouse/"
+            }
+          ],
+          "mapsQuery": "Cape Leeuwin Lighthouse, Augusta WA"
+        },
+        {
+          "id": "donnybrook",
+          "sort": "1900-01-01",
+          "dateLabel": "1900",
+          "title": "The town built on an apple",
+          "place": "Donnybrook",
+          "hook": "Donnybrook's first Granny Smith tree was planted in 1900, and the apple became the town's symbol. Lance Allen's Apple Lights line the main street with glowing apples.",
+          "more": [
+            "The Apple Lights went up around 1970. The Big Apple, built in 1988, stands over the district as a roadside landmark, though it is less well known than the lights."
+          ],
+          "image": {
+            "src": "images/donnybrook-apple-decorations.jpg",
+            "alt": "A tall street light with two green apples beside a heritage hotel",
+            "caption": "One of the Apple Lights in the main street of Donnybrook.",
+            "credit": "Photograph: Inez from Perth, Western Australia, Australia, 12 January 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Donnybrook_apple_decorations.jpg",
+            "licence": "CC BY 2.0"
+          },
+          "links": [
+            {
+              "label": "Donnybrook Balingup: Municipal Heritage Inventory (PDF)",
+              "url": "https://www.donnybrook-balingup.wa.gov.au/Profiles/donnybrook/Assets/ClientData/Documents/Content/Town_Planning/Municipal-Heritage-Inventory-Part-1.pdf"
+            }
+          ],
+          "mapsQuery": "Apple Lights, South Western Highway, Donnybrook WA"
+        },
+        {
+          "id": "boyup-brook",
+          "sort": "1900-02-09",
+          "dateLabel": "9 February 1900",
+          "title": "Boyup Brook",
+          "place": "Boyup Brook",
+          "hook": "Boyup Brook was declared a town on 9 February 1900, in a district where John Hassell had run stock since about 1839.",
+          "more": [
+            "The name comes from a pool called Booyup. Augustus Gregory followed the Blackwood River through the district in 1845.",
+            "The town was first gazetted as Boyup. It became Boyup Brook on 5 February 1909, to match the railway station built in 1908–09."
+          ],
+          "image": {
+            "src": "images/boyup-brook-visitor-centre.jpg",
+            "alt": "A small stone building with a pointed gable and flags",
+            "caption": "The Boyup Brook Visitor Centre, April 2022.",
+            "credit": "Photograph: Calistemon, 12 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boyup_Brook_Visitor_Centre,_April_2022_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Boyup Brook",
+              "url": "https://en.wikipedia.org/wiki/Boyup_Brook,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Boyup Brook WA"
+        },
+        {
+          "id": "casuarina-lighthouse",
+          "sort": "1903-01-01",
+          "dateLabel": "1903",
+          "title": "The Bunbury lighthouse",
+          "place": "Casuarina Point, Bunbury",
+          "hook": "In 1903 a cast-iron lighthouse went up on Casuarina Point at Bunbury, carrying an 1879 lantern from Fremantle's Arthur Head.",
+          "more": [
+            "In 1959 the tower was raised by 6 metres because new fuel tanks blocked its light. The old lantern was built into the present lighthouse in 1970, the black and white chequered tower that stands there now."
+          ],
+          "image": {
+            "src": "images/bunbury-lighthouse.jpg",
+            "alt": "A black and white chequered lighthouse by the sea",
+            "caption": "The Bunbury lighthouse on Casuarina Point.",
+            "credit": "Photograph: Calistemon, 2 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarina_Point_Lighthouse_seen_from_Marlston_Hill_Lookout,_October_2023_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Lighthouses of Australia: Casuarina Point Lighthouse",
+              "url": "https://lighthouses.org.au/wa/casuarina-point-lighthouse/"
+            }
+          ],
+          "mapsQuery": "Bunbury Lighthouse, Casuarina Point, Bunbury WA"
+        },
+        {
+          "id": "cape-naturaliste-lighthouse",
+          "sort": "1904-01-01",
+          "dateLabel": "1904",
+          "title": "Cape Naturaliste Lighthouse",
+          "place": "Cape Naturaliste",
+          "hook": "Cape Naturaliste Lighthouse was first lit in 1904.",
+          "more": [
+            "The 20 metre limestone tower still uses its first lens, made by Chance Brothers. It was automated in 1978, though keepers lived there until 1996."
+          ],
+          "image": {
+            "src": "images/cape-naturaliste-lighthouse.jpg",
+            "alt": "A white lighthouse above coastal scrub",
+            "caption": "Cape Naturaliste Lighthouse, October 2023.",
+            "credit": "Photograph: Calistemon, 5 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Naturaliste_Lighthouse,_October_2023_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Explore Parks WA: Cape Naturaliste Lighthouse",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/cape-naturaliste-lighthouse"
+            },
+            {
+              "label": "Wikipedia: Cape Naturaliste Lighthouse",
+              "url": "https://en.wikipedia.org/wiki/Cape_Naturaliste_Lighthouse"
+            }
+          ],
+          "mapsQuery": "Cape Naturaliste Lighthouse, Naturaliste WA"
+        },
+        {
+          "id": "pemberton-mill",
+          "sort": "1912-01-01",
+          "dateLabel": "1912",
+          "title": "A town around a sawmill",
+          "place": "Pemberton",
+          "hook": "Pemberton was set up inland around State Sawmill No. 3. It cut sleepers for the Trans-Australian Railway, so the karri forest supplied the timber for the line that crossed the continent.",
+          "more": [
+            "The mill workers are remembered with bench seats along the heritage trail, each one built by mill carpenters for a specific worker."
+          ],
+          "image": {
+            "src": "images/pemberton-1919.jpg",
+            "alt": "An old photograph of mill cottages along a dirt street among cleared forest",
+            "caption": "Pemberton in 1919.",
+            "credit": "Photograph: Unknown author.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pemberton_1919.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Southern Forests and Valleys: Pemberton Heritage Trail",
+              "url": "https://southernforestsandvalleys.com/trail/pemberton-heritage-trail/"
+            },
+            {
+              "label": "Pemberton Visitor Centre: Heritage and History Group",
+              "url": "https://www.pembertonvisitor.com.au/heritage-history/pemberton-heritage-and-history-group"
+            }
+          ],
+          "mapsQuery": "Pemberton Visitor Centre, Pemberton WA"
+        },
+        {
+          "id": "group-settlement",
+          "sort": "1921-01-01",
+          "dateLabel": "1920s",
+          "title": "The Group Settlers Horse and Carriage",
+          "place": "Pioneer Park, Cowaramup",
+          "hook": "In the 1920s Cowaramup became a group settlement town. A horse and carriage sculpture in Pioneer Park stands for the families who came. No one has recorded who made it or when.",
+          "more": [
+            "Nearly six thousand Britons arrived under the scheme, cleared forest, fenced their land and built homes, often with no farming experience. Nearly half left within a decade, beaten by the bush and debt. Those who stayed built the district's towns.",
+            "Official records say the artist and the year are unknown. Some parts of the story are lost."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Group Settlers Horse and Carriage",
+              "url": "https://www.wapublicartinventory.com/inventory/art-inventory-settlers-horse-carriage"
+            },
+            {
+              "label": "Margaret River Art Trails: Group Settlers Horse and Carriage",
+              "url": "https://margaretriverarttrails.com.au/artworks/group-settlers-horse-and-carriage/"
+            }
+          ],
+          "mapsQuery": "Pioneer Park, Cowaramup WA",
+          "image": {
+            "src": "images/cow-statue-cowaramup.jpg",
+            "alt": "Two fibreglass cows, one black and white cow standing in front of another, beside a road in Cowaramup.",
+            "caption": "Fibreglass cow statues in Cowaramup, the group settlement town. This is not the horse and carriage sculpture.",
+            "credit": "Photograph: Mitch Ames, 9 April 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cow_statue,_Cowaramup,_Western_Australia_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "butter-factory",
+          "sort": "1926-01-01",
+          "dateLabel": "1926",
+          "title": "The butter factory",
+          "place": "Ralston Road, Manjimup",
+          "hook": "Manjimup built its butter factory in 1926. For fifty years, cream from the district came in and butter went out to the world. A rust-red steel silhouette on Ralston Road marks the spot.",
+          "more": [
+            "It is one of Tony Windberg's Heritage Connections icons: laser-cut plates that tell the shire's history at the actual sites. In 1929 the manager planted three palm trees beside the factory for the colony's centenary. They have outlasted the factory and now shade the icon.",
+            "Whether the original building still stands is disputed. A Shire release says it was demolished, while the Heritage Council lists it as standing, used as a machinery store."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Manjimup: Heritage Connections",
+              "url": "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections"
+            },
+            {
+              "label": "Tony Windberg: Heritage Connections",
+              "url": "https://www.tonywindberg.com/heritage-connections"
+            }
+          ],
+          "mapsQuery": "Butter Factory Heritage Connections icon, Manjimup WA",
+          "image": {
+            "src": "images/brockman-street-manjimup-january-2022-01.jpg",
+            "alt": "A wide street in Manjimup with a median strip, shops and trees under a cloudy sky.",
+            "caption": "Brockman Street, the main street of Manjimup, in January 2022. The butter factory icon is not shown.",
+            "credit": "Photograph: Calistemon, 15 January 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brockman_Street,_Manjimup,_January_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "nizam",
+          "sort": "1945-02-11",
+          "dateLabel": "11 February 1945",
+          "title": "HMAS Nizam",
+          "place": "Cape Leeuwin",
+          "hook": "Rounding the cape in a squall, the destroyer HMAS Nizam was hit by a freak wave. Ten sailors were swept overboard and never found. A stone memorial near the lighthouse was dedicated in 1993.",
+          "more": [
+            "Captain W. F. Cook, who had been in command that night, dedicated it on 11 February 1993, the anniversary. Every February, a service is held there."
+          ],
+          "image": {
+            "src": "images/hmas-nizam-memorial-february-2021-01.jpg",
+            "alt": "A stone memorial with a plaque near a lighthouse",
+            "caption": "The HMAS Nizam Memorial at Cape Leeuwin.",
+            "credit": "Photograph: Calistemon, 27 February 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMAS_Nizam_Memorial,_February_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Monument Australia: H.M.A.S. Nizam",
+              "url": "https://www.monumentaustralia.org/themes/disaster/maritime/display/60239-h.m.a.s.-nizam"
+            },
+            {
+              "label": "Australian War Memorial, Places of Pride: HMAS Nizam Memorial",
+              "url": "https://placesofpride.awm.gov.au/memorials/193276"
+            }
+          ],
+          "mapsQuery": "HMAS Nizam Memorial, Leeuwin Road, Augusta WA"
+        },
+        {
+          "id": "cream-truck",
+          "sort": "1946-01-01",
+          "dateLabel": "1946",
+          "title": "The Cream Truck",
+          "place": "Walpole",
+          "hook": "In 1946 the first cream truck set out from Walpole, so cream no longer had to be churned at the farm gate. Bruce Burnside drove it from its first trip, collecting cream from 29 dairy farmers.",
+          "more": [
+            "He delivered it to the Sunny West butter factory in Manjimup. The steel Cream Truck icon stands on the South Western Highway at Walpole."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Manjimup: Cream Truck",
+              "url": "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections/cream-truck"
+            }
+          ],
+          "mapsQuery": "Cream Truck Heritage Connections icon, South Western Highway, Walpole WA",
+          "anecdotes": [
+            {
+              "title": "Shouting over the cream cans",
+              "paragraphs": [
+                "The Walpole cream truck first ran in 1946, taking the district's cream on a three-hour trip to the butter factory in Manjimup. It also carried the mail and passengers, and brought back meat, bread, stores, shoes and clothing.",
+                "One passenger remembered: \"I had many trips to Manjimup in the old truck, Buster loved to chat so I would finish up with a sore throat shouting above the noise of the corrugations, the motor and rattling of the cream cans, but they were most enjoyable days.\""
+              ],
+              "sources": [
+                {
+                  "label": "Shire of Manjimup: Cream Truck",
+                  "url": "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections/cream-truck"
+                }
+              ]
+            }
+          ],
+          "image": {
+            "src": "images/south-western-highway-walpole-2026.jpg",
+            "alt": "The South Western Highway curving through Walpole, with shops and a parked truck on the right.",
+            "caption": "The South Western Highway through Walpole, March 2026. The Cream Truck icon is not shown.",
+            "credit": "Photograph: Elrondil, 20 March 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-03-20-Walpole-01.jpg",
+            "licence": "CC BY 4.0"
+          }
+        },
+        {
+          "id": "gloucester-tree",
+          "sort": "1947-01-01",
+          "dateLabel": "1947",
+          "title": "The Gloucester Tree",
+          "place": "Pemberton",
+          "hook": "A ladder of 153 spikes spirals up the trunk to a fire lookout cabin fifty-eight metres above the ground. The Duke of Gloucester came to watch the work and tried boring a hole for a peg himself.",
+          "more": [
+            "It is one of eight fire lookouts in the South West. A forester first climbed it using boots and a belt, and then the pegs went in. Prince Henry, Duke of Gloucester, was Governor-General at the time. The tree is named after him, and it still stands over the town as a monument to the forest years."
+          ],
+          "image": {
+            "src": "images/gloucester-tree-western-australia.jpg",
+            "alt": "Metal pegs spiralling up a huge karri tree trunk",
+            "caption": "The Gloucester Tree near Pemberton.",
+            "credit": "Photograph: David La Rosa, 3 January 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gloucester_Tree,_Western_Australia.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Parks and Wildlife: Gloucester Tree",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/gloucester-tree"
+            }
+          ],
+          "mapsQuery": "Gloucester Tree, Pemberton WA"
+        },
+        {
+          "id": "tomas",
+          "sort": "1966-07-08",
+          "dateLabel": "8 July 1966 and 5 March 1988",
+          "title": "Thuong Tiec, Marinko Tomas",
+          "place": "Nannup",
+          "hook": "Lance Corporal Marinko Tomas, known as Tich, was the first Western Australian national serviceman killed in the Vietnam War. He had been there for less than a month. He died on 8 July 1966.",
+          "more": [
+            "His memorial was dedicated on 5 March 1988. Two Vietnamese sculptors, Nguyen Van Khoat and Huynh Buu Trung, made it. The Vietnam Veterans' Association and the Vietnamese Association of Western Australia gave it to the people of Nannup.",
+            "The plaque carries two Vietnamese words: Thuong Tiec, meaning love and regret."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Nannup: Marinko Tich Tomas (PDF)",
+              "url": "https://www.nannup.wa.gov.au/profiles/nannup/assets/clientdata/avenue_of_honour/marinko_tich_tomas.pdf"
+            },
+            {
+              "label": "Southern Forests and Valleys: Nannup Sculpture Walk Trail",
+              "url": "https://southernforestsandvalleys.com/trail/nannup-sculpture-walk-trail/"
+            }
+          ],
+          "mapsQuery": "Marinko Tomas memorial, Nannup WA",
+          "image": {
+            "src": "images/nannup-main-street-january-2023-01.jpg",
+            "alt": "The main street of Nannup curving past trees, with a palm tree and parked cars.",
+            "caption": "The main street of Nannup, January 2023. The Marinko Tomas memorial is not shown.",
+            "credit": "Photograph: Calistemon, 14 January 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasse_Highway,_main_street_of_Nannup,_Western_Australia,_January_2023_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "daisy-cow",
+          "sort": "1973-07-13",
+          "dateLabel": "1973",
+          "title": "Daisy, the Cow on the Corner",
+          "place": "Ommaney Road and Beela Road, Brunswick Junction",
+          "hook": "Daisy is a concrete-and-steel Friesian cow on a stone base in the park at the corner of Ommaney Road and Beela Road, in the centre of Brunswick Junction. The Brunswick Lions Club put her up to honour the district's dairy industry, and the sculptor Elsie Manning of Albany made her.",
+          "more": [
+            "The Lions Club planned the cow in 1972. The plaque says she was unveiled by T. W. Pearson on 13 July 1973.",
+            "After the First World War, soldier settlers took up blocks on the Korejikup Estate at Harvey. Nearly all of them went into dairy farming, and Harvey became a big milk-producing district. The Harvey irrigation works, opened on 21 June 1916, brought water to the district.",
+            "In the 1920s the Group Settlers cleared and farmed the South West, and many of them turned to dairying.",
+            "Western Australia's first condensed milk factory began production at Harvey in September 1931. Nestlé opened a condensed milk factory at Waroona in August 1932. Brownes Dairy opened its depot and cheese factory at Coolup, formally opened in December 1952.",
+            "Daisy gave her name to the Daisy Trail, a growing outdoor gallery of murals by local artists and community groups around Brunswick."
+          ],
+          "image": {
+            "src": "images/cow-on-the-corner-brunswick-junction-january-2023.jpg",
+            "alt": "A black and white concrete cow standing on a stone base with a sign in front",
+            "caption": "Daisy, the Cow on the Corner, Brunswick Junction, January 2023.",
+            "credit": "Photograph: Calistemon, 14 January 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cow_on_the_Corner,_Brunswick_Junction,_January_2023.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Harvey Region: Cow on the Corner",
+              "url": "https://harveyregion.com.au/blog/operator/cow-on-the-corner/"
+            },
+            {
+              "label": "Brunswick WA: The Daisy Trail",
+              "url": "https://brunswickwa.com/thedaisytrail"
+            },
+            {
+              "label": "Monument Australia: Cow on the Corner",
+              "url": "https://www.monumentaustralia.org/themes/technology/agriculture/display/60187-cow-on-the-corner"
+            },
+            {
+              "label": "Harvey History Online: Thornton, Swinhoe, Dorries and Daisy",
+              "url": "https://www.harveyhistoryonline.com/thornton-swinhoe-dorries-and-daisy/"
+            },
+            {
+              "label": "Harvey Region: WA Condensed Milk Factory historic site",
+              "url": "https://harveyregion.com.au/blog/operator/wa-condensed-milk-factory-historic-site-1931/"
+            },
+            {
+              "label": "Shire of Waroona: The Nestle Factory",
+              "url": "https://www.waroona.wa.gov.au/the-nestle-factory.aspx"
+            }
+          ],
+          "mapsQuery": "Daisy the Cow on the Corner, Ommaney Road and Beela Road, Brunswick Junction WA"
+        }
+      ]
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": [
+        {
+          "id": "nannup-tiger",
+          "sort": "2003-01-01",
+          "dateLabel": "2003",
+          "title": "The Nannup Tiger",
+          "place": "Nannup",
+          "hook": "Flint Edwards made a thylacine sculpture for the 2003 Nannup Music Festival. It puts a Tasmanian tiger in a town where the old bushmen's tiger stories never quite faded.",
+          "more": [
+            "Local story: people in Nannup tell of a striped animal the size of a dog, with a stiff tail like a kangaroo's, seen in the bush. An organised hunt in 1971 found nothing, and sightings have been reported ever since. It is only a local story, and no one has proved it.",
+            "The Foreshore Totems of 2009, designed by Chris Williamson and made with Flint Edwards and community members, carry the riverbank's carving tradition on."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Monument Australia: Nannup Tiger",
+              "url": "https://www.monumentaustralia.org/themes/culture/animals/display/98450-nannup-tiger"
+            },
+            {
+              "label": "Southern Forests and Valleys: Nannup Sculpture Walk Trail",
+              "url": "https://southernforestsandvalleys.com/trail/nannup-sculpture-walk-trail/"
+            }
+          ],
+          "mapsQuery": "Nannup Tiger sculpture, Nannup WA",
+          "readWithKids": [
+            {
+              "title": "The Last Tiger",
+              "author": "Mark Greenwood",
+              "year": "2017",
+              "note": "A History Mysteries book about the thylacine and the search for it.",
+              "cover": "images/covers/last-tiger-2017.jpg",
+              "coverAlt": "Front cover of The Last Tiger by Mark Greenwood",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=The%20Last%20Tiger%20Greenwood"
+            }
+          ],
+          "image": {
+            "src": "images/blackwood-river-at-nannup-january-2023-04.jpg",
+            "alt": "The Blackwood River at Nannup, calm water reflecting trees and grass on the banks.",
+            "caption": "The Blackwood River at Nannup, January 2023. The Nannup Tiger sculpture is not shown.",
+            "credit": "Photograph: Calistemon, 14 January 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackwood_River_at_Nannup,_January_2023_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "understory",
+          "sort": "2006-01-01",
+          "dateLabel": "2006",
+          "title": "The forest becomes a gallery",
+          "place": "Understory Art and Nature Trail, Northcliffe",
+          "hook": "The Understory trail opened behind the Northcliffe visitor centre in 2006, with more than seventy sculptures among the karri trees. Fire is a common theme along the trail.",
+          "more": [
+            "In the summer of 2015 fire burned around Northcliffe for three weeks. Kim Perrier answered it with Rising From the Ashes: faces and figures of over forty local people, among them firefighters, families and farmers, cast and attached to the burnt trees. The figures are made from charcoal and glue, so the community seems to rise from the blackened trunks along the path.",
+            "The trail is a 1.2 km circuit that starts and ends at the Northcliffe Visitor Centre."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Understory Art and Nature Trail",
+              "url": "https://understory.com.au/"
+            },
+            {
+              "label": "Understory: Rising From the Ashes",
+              "url": "https://understory.com.au/rising-from-the-ashes/"
+            }
+          ],
+          "mapsQuery": "Understory Art and Nature Trail, Northcliffe WA",
+          "image": {
+            "src": "images/northcliffe-visitor-centre.jpg",
+            "alt": "The glass entrance doors of the Northcliffe library and visitor centre, with timber posts and flower beds.",
+            "caption": "The Northcliffe Public Library and Visitor Centre. The Understory trail starts and ends here. The trail's sculptures are not shown.",
+            "credit": "Photograph: Loomhigh223555.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northcliffe_Public_Library_and_Visitors_Centre.jpg",
+            "licence": "CC0"
+          }
+        },
+        {
+          "id": "heritage-connections",
+          "sort": "2010-01-01",
+          "dateLabel": "2010",
+          "title": "Heritage Connections",
+          "place": "Shire of Manjimup",
+          "hook": "In 2010 the Shire of Manjimup began Heritage Connections, a project to share the district's stories where they happened. Tony Windberg makes the steel icons. Each one stands at its own site, in the weather.",
+          "more": [
+            "The butter factory, the Cream Truck, the Cattle Trails and the Apple Picker each have their own card."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Manjimup: Heritage Connections",
+              "url": "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections"
+            },
+            {
+              "label": "Southern Forests and Valleys: Heritage Connections Drive Trail",
+              "url": "https://southernforestsandvalleys.com/trail/heritage-connections-drive-trail/"
+            }
+          ],
+          "mapsQuery": "Manjimup Visitor Centre, Manjimup WA",
+          "image": {
+            "src": "images/manjimup-heritage-park-january-2022-03.jpg",
+            "alt": "Manjimup Heritage Park from above, with paths, lawns, trees and old buildings.",
+            "caption": "Manjimup Heritage Park, January 2022. The Heritage Connections icons are not shown.",
+            "credit": "Photograph: Calistemon, 15 January 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manjimup_Heritage_Park,_January_2022_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "cattle-trails",
+          "sort": "2011-03-13",
+          "dateLabel": "13 March 2011",
+          "title": "The Cattle Trails",
+          "place": "Middleton Road and South Western Highway, Manjimup",
+          "hook": "The Cattle Trails icon was dedicated on 13 March 2011. It marks the routes cattle once walked through the forest before trucks took over.",
+          "more": [
+            "Farming families around Manjimup drove their cattle on horseback through the forest to the coast each summer, where there was grazing when inland feed ran out. They brought them back in autumn."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Manjimup: Heritage Connections",
+              "url": "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections"
+            }
+          ],
+          "mapsQuery": "Cattle Trails Heritage Connections icon, Middleton Road, Manjimup WA",
+          "image": {
+            "src": "images/willamette-steam-hauler-manjimup-heritage-park-upright.jpg",
+            "alt": "An old steam hauler with big wheels and gears, displayed at Manjimup Heritage Park.",
+            "caption": "A Willamette steam hauler, a timber industry machine, at Manjimup Heritage Park, January 2022. The Cattle Trails icon is not shown.",
+            "credit": "Photograph: Calistemon, 15 January 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willamette_Steam_Hauler,_Manjimup_Heritage_Park,_January_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "artscape",
+          "sort": "2013-05-01",
+          "dateLabel": "May 2013",
+          "title": "The Pemberton Artscape",
+          "place": "Brockman Street, Pemberton",
+          "hook": "The Artscape is an eighty-metre balustrade along the main street, with the original forest in steel and light. Forty schoolchildren's drawings of local animals are set into the pavement.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Pemberton Artscape",
+              "url": "https://www.wapublicartinventory.com/inventory/art-inventory-pemberton-artscape"
+            },
+            {
+              "label": "Pemberton Arts Group: public art",
+              "url": "https://www.pembertonartsgroup.org.au/public-art.html"
+            }
+          ],
+          "mapsQuery": "Pemberton Artscape, Brockman Street, Pemberton WA",
+          "image": {
+            "src": "images/brockman-street-pemberton.jpg",
+            "alt": "Brockman Street in Pemberton on a wet day, with shop fronts along the left side and forested hills behind.",
+            "caption": "Brockman Street, Pemberton, in wet weather, April 2005. The Artscape balustrade is not shown.",
+            "credit": "Photograph: Orderinchaos, 21 April 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_pemberton_brockman_street_wet_weather.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "rediscover",
+          "sort": "2014-01-15",
+          "dateLabel": "January 2014",
+          "title": "Bunbury paints its walls",
+          "place": "Bunbury city centre",
+          "hook": "Bunbury artist Andrew Frazer started ReDiscover in January 2014. Six blank walls in the city centre became murals in three days, to bring people back onto the streets.",
+          "more": [
+            "It grew into an annual street art festival run by Frazer's group, Six Two Three Zero. Now there are more than forty large murals and twenty painted electrical boxes, some painted with local school students. The city counts it as one of regional Australia's largest street art collections.",
+            "Most of the art shows the place itself rather than a particular date."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Bunbury: public art collection",
+              "url": "https://www.bunbury.wa.gov.au/play/arts-and-culture/public-art-collection"
+            },
+            {
+              "label": "Visit Bunbury Geographe: ReDiscover Bunbury",
+              "url": "https://visitbunburygeographe.com.au/blog/rediscover-bunbury/"
+            }
+          ],
+          "mapsQuery": "Bunbury CBD murals, Bunbury WA",
+          "image": {
+            "src": "images/public-art-victoria-symmons-bunbury.jpg",
+            "alt": "A public artwork in a roundabout in Bunbury: a curved metal form on two posts, with a painted torii gate behind.",
+            "caption": "Public art at the corner of Victoria Street and Symmons Street, Bunbury, January 2019. It is not one of the ReDiscover murals.",
+            "credit": "Photograph: Evad37, 7 January 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_at_Victoria_St_&_Symmons_St,_Bunbury.JPG",
+            "licence": "CC0"
+          }
+        },
+        {
+          "id": "apple-picker",
+          "sort": "2015-01-01",
+          "dateLabel": "2015",
+          "title": "The Apple Picker",
+          "place": "Manjin Park, Manjimup",
+          "hook": "Tony Windberg's Apple Picker stands for the orchard country that gave Manjimup its second name. Apples have been grown around Manjimup since the 1860s, and by 1900 they were being shipped to London.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Manjimup: Apple Picker",
+              "url": "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections/apple-picker"
+            }
+          ],
+          "mapsQuery": "Apple Picker Heritage Connections icon, Manjin Park, Manjimup WA",
+          "image": {
+            "src": "images/brockman-street-manjimup-january-2022-03.jpg",
+            "alt": "Shops with awnings on Brockman Street, Manjimup, under a cloudy sky.",
+            "caption": "Brockman Street, Manjimup, in January 2022. The Apple Picker is not shown.",
+            "credit": "Photograph: Calistemon, 15 January 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brockman_Street,_Manjimup,_January_2022_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "local-whales",
+          "sort": "2015-12-01",
+          "dateLabel": "December 2015",
+          "title": "Local Whales",
+          "place": "Busselton Jetty",
+          "hook": "Ian Mutch painted full-size whales along the jetty planks with help from volunteers: a blue whale, a southern right and a humpback with her calf.",
+          "more": [
+            "Children can stand next to the outline of the blue whale and see that it is the largest animal that has ever lived. Once hunted here, the whales are now seen in peace."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Busselton: Local Whales",
+              "url": "https://www.busselton.wa.gov.au/discover/arts-culture-and-heritage/arts-and-culture/urban-art-work/local-whales.aspx"
+            }
+          ],
+          "mapsQuery": "Busselton Jetty, Busselton WA",
+          "image": {
+            "src": "images/busselton-jetty-2015-03.jpg",
+            "alt": "Busselton Jetty running out over clear water to the blue-roofed buildings at its shore end, with a sandy beach in front.",
+            "caption": "Busselton Jetty, September 2015. The whale paintings on the jetty planks are not shown.",
+            "credit": "Photograph: Bahnfrend, 28 September 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busselton_Jetty,_2015_(03).JPG",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "bromell-busselton",
+          "sort": "2016-01-01",
+          "dateLabel": "2016",
+          "title": "Busselton, a History",
+          "place": "Foreshore Parade, Busselton",
+          "hook": "Jack Bromell drew the district's story in black pen on the toilet block walls beside the Equinox Café. It shows the local Aboriginal people, the timber industry and jetty jumping.",
+          "more": [
+            "Children still dive off the same structure their great-grandparents once loaded ships from. The jetty's story, drawn by a local artist, starts where this chapter does, with the saltwater people."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Busselton: Busselton, a History",
+              "url": "https://www.busselton.wa.gov.au/discover/arts-culture-and-heritage/arts-and-culture/urban-art-work/busselton-a-history.aspx"
+            }
+          ],
+          "mapsQuery": "Equinox Café, 1 Foreshore Parade, Busselton WA",
+          "image": {
+            "src": "images/busselton-jetty-june-2022-03.jpg",
+            "alt": "Busselton Jetty stretching across the water from a beach at sunset, under pink and gold clouds.",
+            "caption": "Busselton Jetty from the beach at sunset, June 2022. The foreshore drawing is not shown.",
+            "credit": "Photograph: Kgbo (Chris Olszewski), 26 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busselton_Jetty,_Busselton,_WA,_June_2022,_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "bridgetown-trail",
+          "sort": "2018-06-01",
+          "dateLabel": "2018",
+          "title": "Bridgetown starts an art trail",
+          "place": "Bridgetown",
+          "hook": "Bridgetown began its art trail for its 150th anniversary, with about four kilometres of artworks through the town. It started with a bequest from a former resident who left money for art in his old home.",
+          "more": [
+            "Boyup Brook decorates its own walls. Sandy Chambers, a cameleer as well as an artist, painted most of the town's street scenes and kept painting into his nineties. Sobrane Simcock painted the field bin and the railway goods shed."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Southern Forests and Valleys: Bridgetown-Greenbushes Art Trail",
+              "url": "https://southernforestsandvalleys.com/trail/bridgetown-art-walk-trail/"
+            },
+            {
+              "label": "Southern Forests and Valleys: Boyup Brook Street Scene",
+              "url": "https://southernforestsandvalleys.com/operator/street-scene/"
+            }
+          ],
+          "mapsQuery": "Bridgetown Visitor Centre, Bridgetown WA",
+          "image": {
+            "src": "images/from-life-to-life-bridgetown.jpg",
+            "alt": "A tall, dark red teardrop-shaped sculpture standing on a mound among trees.",
+            "caption": "\"From Life To Life\" by Fredrick White, 2007, near the Bridgetown Road Bridge, one of Bridgetown's public artworks.",
+            "credit": "Photograph: Orderinchaos, 28 July 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:From_Life_To_Life_(Fredrick_White_2007)_at_Bridgetown.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "migrant-tree",
+          "sort": "2018-11-24",
+          "dateLabel": "24 November 2018",
+          "title": "A tree for those who came without one",
+          "place": "Cobblestone Drive, Bunbury",
+          "hook": "The South West Migrant Memorial is a man-made tree. Each metal leaf is a plaque for someone who came, with their name and a piece of their story. It launched with 509 names.",
+          "more": [
+            "It stands beside a friendship garden and a labyrinth. After the Second World War the South West welcomed many families from non-English-speaking countries. In two generations the district changed from a garrison and port to a place of many languages."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "WA Public Art Inventory: South West Migrant Memorial",
+              "url": "https://www.wapublicartinventory.com/inventory/tree-sculpture"
+            },
+            {
+              "label": "City of Bunbury: A Walk Through Time",
+              "url": "https://www.bunbury.wa.gov.au/bunbury-brighter/itineraries-in-bunbury/a-walk-through-time"
+            }
+          ],
+          "mapsQuery": "South West Migrant Memorial, Cobblestone Drive, Bunbury WA",
+          "image": {
+            "src": "images/bunbury-main-street.jpg",
+            "alt": "Victoria Street in Bunbury, lined with trees and shop verandahs, with cars parked along the kerb.",
+            "caption": "Victoria Street, the main street of Bunbury, in 2007. The South West Migrant Memorial is not shown.",
+            "credit": "Photograph: Bram Souffreau, 1 February 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunbury_main_street.jpg",
+            "licence": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "id": "whale-bone",
+          "sort": "2019-01-01",
+          "dateLabel": "2019",
+          "title": "The whale bone at Quindalup",
+          "place": "Dunsborough Bay Yacht Club, Quindalup",
+          "hook": "In 2019 workers digging near Quindalup found a large whale bone. It inspired Sam Allen's Whaling History, painted on a utility box by the yacht club.",
+          "more": [
+            "The story of the bone is told where boats still gather."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Busselton: Whaling History",
+              "url": "https://www.busselton.wa.gov.au/discover/arts-culture-and-heritage/arts-and-culture/urban-art-work/whaling-history.aspx"
+            }
+          ],
+          "mapsQuery": "Dunsborough Bay Yacht Club, 307 Geographe Bay Road, Quindalup WA"
+        },
+        {
+          "id": "wadandi-boodjarra",
+          "sort": "2020-01-01",
+          "dateLabel": "2020",
+          "title": "Wadandi Boodjarra",
+          "place": "Bussell Highway, Margaret River",
+          "hook": "Margaret River added its first story to its main street in 2020. Aboriginal elder and artist Sandra Hill painted it with Ian Mutch and Jack Bromell.",
+          "more": [
+            "It shows two karak, the forest red-tailed black cockatoos, a red line for the family bloodline, and shield markings for home country. The town, known for its wine, begins its public story with the people whose land it is."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Margaret River Art Trails: Wadandi Boodjarra",
+              "url": "https://margaretriverarttrails.com.au/artworks/wadandi-boodjarra/"
+            }
+          ],
+          "mapsQuery": "Wadandi Boodjarra mural, 139 Bussell Highway, Margaret River WA"
+        },
+        {
+          "id": "underwater",
+          "sort": "2023-06-01",
+          "dateLabel": "June 2023",
+          "title": "The gallery you have to dive to see",
+          "place": "Busselton Jetty",
+          "hook": "Eight metres below the end of the jetty, thirteen sculptures sit on the seabed, each made to be a reef. Georgia Zoric's Postmaster honours the man who rode his bike along the jetty to collect the mail.",
+          "more": [
+            "Twelve Western Australian artists made them, and they went in during June and July 2023. The park officially opened in late January 2024. Alan Meyburgh's Southern Right Whale is ten metres of mild steel and weighs two and a half tonnes.",
+            "The Postmaster is three metres tall. He honours Andrew Stonehouse Thompson Junior, who rode along the jetty to collect the mail and check cargo when ships arrived. The reef has been growing on the jetty piles since 1865, so the newest art in the South West is attached to the oldest structure."
+          ],
+          "image": {
+            "src": "images/00-1701-busselton-jetty-western-australia.jpg",
+            "alt": "Looking back along the jetty walkway to the blue jetty building and the lighthouse-shaped tower on the shore",
+            "caption": "Looking back along Busselton Jetty to the shore, May 2007.",
+            "credit": "Photograph: W. Bulach, 3 May 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1701_Busselton_Jetty_-_Western_Australia.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Busselton Jetty: Underwater Sculptures",
+              "url": "https://busseltonjetty.com.au/underwatersculptures/"
+            },
+            {
+              "label": "Busselton Jetty: Southern Right Whale",
+              "url": "https://busseltonjetty.com.au/underwatersculptures/southern-right-whale/"
+            }
+          ],
+          "mapsQuery": "Busselton Jetty Underwater Sculpture Park, Busselton WA"
+        },
+        {
+          "id": "trail-bunbury",
+          "sort": "2026-06-01",
+          "dateLabel": "Walk it today",
+          "title": "The Bunbury street art map",
+          "place": "Bunbury",
+          "hook": "Pick up the ReDiscover and Outside the Box street art map and walk the city centre. It takes in the murals and the painted electrical boxes.",
+          "more": [
+            "The City of Bunbury also runs A Walk Through Time, which passes the Koombana Bridge with its twenty-nine wrecks."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Bunbury: public art collection",
+              "url": "https://www.bunbury.wa.gov.au/play/arts-and-culture/public-art-collection"
+            },
+            {
+              "label": "City of Bunbury: A Walk Through Time",
+              "url": "https://www.bunbury.wa.gov.au/bunbury-brighter/itineraries-in-bunbury/a-walk-through-time"
+            }
+          ],
+          "mapsQuery": "Bunbury Visitor Centre, Bunbury WA",
+          "image": {
+            "src": "images/wellington-victoria-streets-bunbury-2018.jpg",
+            "alt": "The Rose Hotel on the corner of Wellington and Victoria Streets in Bunbury, under a grey sky.",
+            "caption": "The Rose Hotel at the corner of Wellington and Victoria Streets, Bunbury, June 2018.",
+            "credit": "Photograph: Nick-D, 20 June 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corner_of_Wellington_and_Victoria_Streets_in_Bunbury_June_2018.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "trail-busselton",
+          "sort": "2026-06-02",
+          "dateLabel": "Walk it today",
+          "title": "The Busselton Urban Art Trail",
+          "place": "Busselton",
+          "hook": "The City of Busselton lists its urban art in one guide, from the jetty whales to the toilet block drawing on the foreshore.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Busselton: Urban Art Trail",
+              "url": "https://www.busselton.wa.gov.au/discover/arts-culture-and-heritage/arts-and-culture/urban-art-work.aspx"
+            }
+          ],
+          "mapsQuery": "Busselton Jetty, Busselton WA",
+          "image": {
+            "src": "images/busselton-jetty-entrance-2005.jpg",
+            "alt": "The timber walkway at the entrance to Busselton Jetty, lined with colourful flags.",
+            "caption": "The entrance to Busselton Jetty, April 2005.",
+            "credit": "Photograph: Orderinchaos, 16 April 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_busselton_2005_jetty_entrance.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "trail-margaret-river",
+          "sort": "2026-06-03",
+          "dateLabel": "Walk it today",
+          "title": "The Margaret River Art Trails",
+          "place": "Margaret River region",
+          "hook": "About sixty works are on the district's art trails, from the main-street mural in Margaret River to the horse and carriage at Cowaramup.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Margaret River Art Trails",
+              "url": "https://margaretriverarttrails.com.au/"
+            },
+            {
+              "label": "The Margaret River Region: urban art in coastal towns",
+              "url": "https://www.margaretriver.com/things-to-do/arts-culture/urban-art-in-coastal-towns/"
+            }
+          ],
+          "mapsQuery": "Margaret River Visitor Centre, Margaret River WA",
+          "image": {
+            "src": "images/margaret-river-hotel-2015.jpg",
+            "alt": "The Margaret River Hotel, a two-storey building with a wide verandah, on Bussell Highway.",
+            "caption": "The Margaret River Hotel on Bussell Highway, Margaret River, September 2015. The main-street mural is not shown.",
+            "credit": "Photograph: Bahnfrend, 28 September 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Margaret_River_Hotel,_2015.JPG",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "trail-heritage-connections",
+          "sort": "2026-06-04",
+          "dateLabel": "Walk it today",
+          "title": "The Heritage Connections Drive Trail",
+          "place": "Manjimup and Walpole",
+          "hook": "Drive from icon to icon around Manjimup and Walpole. Each steel figure stands where its story happened.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Southern Forests and Valleys: Heritage Connections Drive Trail",
+              "url": "https://southernforestsandvalleys.com/trail/heritage-connections-drive-trail/"
+            }
+          ],
+          "mapsQuery": "Manjimup Visitor Centre, Manjimup WA",
+          "image": {
+            "src": "images/brockman-street-manjimup-january-2022-04.jpg",
+            "alt": "A modern building with a wide roof canopy on Brockman Street, Manjimup.",
+            "caption": "Brockman Street, Manjimup, in January 2022. The Heritage Connections icons are not shown.",
+            "credit": "Photograph: Calistemon, 15 January 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brockman_Street,_Manjimup,_January_2022_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "trail-pemberton",
+          "sort": "2026-06-05",
+          "dateLabel": "Walk it today",
+          "title": "The Pemberton Heritage Trail",
+          "place": "Pemberton",
+          "hook": "The trail starts at the Visitor Centre and passes the mill workers' bench seats, each one made by mill carpenters.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Southern Forests and Valleys: Pemberton Heritage Trail",
+              "url": "https://southernforestsandvalleys.com/trail/pemberton-heritage-trail/"
+            }
+          ],
+          "mapsQuery": "Pemberton Visitor Centre, Pemberton WA",
+          "image": {
+            "src": "images/gloucester-tree-base-pemberton.jpg",
+            "alt": "The thick, reddish trunk of the Gloucester Tree rising among karri forest near Pemberton.",
+            "caption": "The base of the Gloucester Tree near Pemberton, December 2008.",
+            "credit": "Photograph: Bjørn Christian Tørrissen, 8 December 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pemberton_Gloucester_Tree_Base.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "trail-nannup",
+          "sort": "2026-06-06",
+          "dateLabel": "Walk it today",
+          "title": "The Nannup Sculpture Walk",
+          "place": "Nannup",
+          "hook": "The walk links the Nannup Tiger, the Foreshore Totems and the Marinko Tomas memorial along the Blackwood River.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Southern Forests and Valleys: Nannup Sculpture Walk Trail",
+              "url": "https://southernforestsandvalleys.com/trail/nannup-sculpture-walk-trail/"
+            }
+          ],
+          "mapsQuery": "Nannup Visitor Centre, Nannup WA",
+          "image": {
+            "src": "images/nannup-main-street-2022-04.jpg",
+            "alt": "The Nannup Hotel, a two-storey timber hotel with a long balcony, on the main street of Nannup.",
+            "caption": "The Nannup Hotel on the main street of Nannup, June 2022. The sculptures on the walk are not shown.",
+            "credit": "Photograph: Kgbo, 28 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasse_Highway,_main_street_of_Nannup,_Western_Australia,_2022,_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "trail-hamelin",
+          "sort": "2026-06-07",
+          "dateLabel": "Walk it today",
+          "title": "The Hamelin Bay Wreck Trail",
+          "place": "Hamelin Bay",
+          "hook": "The trail, made by the Cowaramup Lions and the Western Australian Museum, follows the wrecks of the old timber port. In good conditions the Agincourt, Chaudiere and Katinka can be reached by snorkel.",
+          "more": [],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Western Australian Museum: Hamelin Bay Wreck Trail (PDF)",
+              "url": "https://museum.wa.gov.au/sites/default/files/Hamelin.pdf"
+            }
+          ],
+          "mapsQuery": "Hamelin Bay, Leeuwin-Naturaliste National Park WA",
+          "image": {
+            "src": "images/hamelin-bay-jetty-remains-1960s.jpg",
+            "alt": "The broken timber jetty of the old Hamelin Bay timber port running out into clear turquoise water, with swimmers and a dog on the beach.",
+            "caption": "The remains of the Hamelin Bay jetty in the mid 1960s.",
+            "credit": "Photograph: JarrahTree, mid 1960s.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamelin_bay_1960s.jpg",
+            "licence": "CC BY 2.5 AU"
+          }
+        }
+      ]
+    }
+  ]
+}

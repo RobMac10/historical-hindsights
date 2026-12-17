@@ -1,0 +1,2143 @@
+{
+  "id": "great-southern",
+  "number": 1,
+  "name": "Albany and the Great Southern",
+  "shortName": "Great Southern",
+  "status": "ready",
+  "blurb": "The place of rain, where the first British garrison landed in 1826. Each point sits at the date of the story, not the date the artwork was made.",
+  "sections": [
+    {
+      "id": "deep",
+      "title": "Deep Time",
+      "points": [
+        {
+          "id": "stirling-range",
+          "sort": "-3000",
+          "dateLabel": "Deep Time",
+          "title": "The Stirling Range and Bluff Knoll",
+          "place": "Stirling Range National Park",
+          "hook": "The Stirling Range is the only major mountain range in the south of Western Australia, and it rises to more than 1,000 metres above sea level. Its Aboriginal name, Koi Kyenunu-ruff, means mist rolling around the mountains. Goreng and Menang people are the Traditional Owners of the park.",
+          "more": [
+            "Bluff Knoll, or Bular Mial, is a place of cultural significance for the Minang and Goreng people. Their stories are told on the signs at the Eastern Lookout, and this app does not retell them.",
+            "The rock layers on the slopes are fine sediments that settled on the bottom of an ancient shallow sea. The weather on the peaks can change fast, so read the park's safety advice before you walk."
+          ],
+          "image": {
+            "src": "images/bluff-knoll-01-gnangarra.jpg",
+            "alt": "A tall, flat-topped mountain with a long ridge below it, under a hazy sky",
+            "caption": "Bluff Knoll in the Stirling Range, photographed on 3 March 2007.",
+            "credit": "Photograph: Gnangarra, 3 March 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bluff_knoll_01_gnangarra.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "Parks and Wildlife, Stirling Range National Park",
+              "url": "https://exploreparks.dbca.wa.gov.au/park/stirling-range-national-park"
+            },
+            {
+              "label": "Parks and Wildlife, Bluff Knoll",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/bluff-knoll"
+            }
+          ],
+          "mapsQuery": "Bluff Knoll, Stirling Range National Park, WA"
+        },
+        {
+          "id": "porongurup",
+          "sort": "-2900",
+          "dateLabel": "Deep Time",
+          "title": "The Porongurup granite domes",
+          "place": "Porongurup National Park",
+          "hook": "The granite domes of the Porongurup rise to 670 metres above sea level, 48 kilometres north of Albany. Menang people are the Traditional Owners of the park.",
+          "more": [
+            "The 2,600-hectare park has 750 native plant species. It also has a patch of karri forest about 70 kilometres from the main karri belt, between Manjimup and Denmark.",
+            "Castle Rock is the best-known walk. The Granite Skywalk at the top was built in 2012."
+          ],
+          "image": {
+            "src": "images/granite-skywalk-castle-rock-porongurup-national-park-april-2022-01.jpg",
+            "alt": "Huge rounded granite boulders among trees, with a railed metal walkway on top of the rock behind them",
+            "caption": "Granite boulders at Castle Rock in Porongurup National Park, with the Granite Skywalk on top, photographed on 21 April 2022.",
+            "credit": "Photograph: Calistemon, 21 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granite_Skywalk,_Castle_Rock,_Porongurup_National_Park,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Parks and Wildlife, Porongurup National Park",
+              "url": "https://exploreparks.dbca.wa.gov.au/park/porongurup-national-park"
+            },
+            {
+              "label": "WA Government, views from the new Granite Skywalk, 2012",
+              "url": "https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/Porongorup-views-from-new-Granite-Skywalk--20120420"
+            }
+          ],
+          "mapsQuery": "Castle Rock, Porongurup National Park, WA"
+        },
+        {
+          "id": "torndirrup",
+          "sort": "-2800",
+          "dateLabel": "Deep Time",
+          "title": "The Gap and Natural Bridge",
+          "place": "Torndirrup National Park",
+          "hook": "At The Gap the Southern Ocean has cut a channel into coastal granite cliffs 40 metres high. Natural Bridge is a granite arch nearby, with its own lookout. Menang people are the Traditional Owners of Torndirrup National Park.",
+          "more": [
+            "The viewing platform at The Gap is 40 metres above the sea. It is held by five beams that follow the shape of the rock, anchored with bolts up to 9 metres deep.",
+            "Large waves have washed people off these rocks, so stay on the paths and platforms."
+          ],
+          "image": {
+            "src": "images/natural-bridge-torndirrup-national-park-april-2022-01.jpg",
+            "alt": "A pale granite arch over a rock pool, with the blue ocean and a distant island behind",
+            "caption": "Natural Bridge in Torndirrup National Park, photographed on 22 April 2022.",
+            "credit": "Photograph: Calistemon, 22 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Natural_Bridge,_Torndirrup_National_Park,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Parks and Wildlife, The Gap and Natural Bridge",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/gap-natural-bridge"
+            },
+            {
+              "label": "Parks and Wildlife, Torndirrup National Park",
+              "url": "https://exploreparks.dbca.wa.gov.au/park/torndirrup-national-park"
+            }
+          ],
+          "mapsQuery": "The Gap and Natural Bridge, Torndirrup National Park, WA"
+        },
+        {
+          "id": "seasons",
+          "sort": "-1000",
+          "dateLabel": "Deep Time",
+          "title": "Kinjarling and the six seasons",
+          "place": "Albany, Kinjarling",
+          "hook": "Albany is Kinjarling, the place of rain. The local Aboriginal year has six seasons. In 2019 the six seasons were set into the paving outside the Albany library, in a work by Kiya Watt.",
+          "more": [
+            "The library precinct has other works from 2019, which are on their own card in Our Time."
+          ],
+          "image": {
+            "src": "images/viewfromvancouverscairn.jpg",
+            "alt": "View over the harbour water to the town and port of Albany",
+            "caption": "Princess Royal Harbour and the port of Albany, seen from Point Possession.",
+            "credit": "Photograph: Hughesdarren, 22 June 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ViewfromVancouversCairn.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "City of Albany, Public Art Trail map",
+              "url": "https://artsandculture.albany.wa.gov.au/Profiles/arts/Assets/ClientData/A4_Public_Art_Trail_Map.pdf"
+            }
+          ],
+          "mapsQuery": "Albany Library, York Street, Albany WA",
+          "readWithKids": [
+            {
+              "title": "Djinang Bonar: Seeing Seasons",
+              "author": "Ebony Froome, illustrated by Leanne Zilm",
+              "year": "2024",
+              "note": "The six Noongar seasons, in English and Noongar.",
+              "cover": "images/covers/djinang-bonar-2024.jpg",
+              "coverAlt": "Front cover of Djinang Bonar: Seeing Seasons by Ebony Froome",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Djinang%20Bonar%20Seeing%20Seasons%20Froome"
+            }
+          ]
+        },
+        {
+          "id": "kodja-axe",
+          "sort": "-990",
+          "dateLabel": "Deep Time",
+          "title": "The kodja and the spring at Kojonup",
+          "place": "Kojonup",
+          "hook": "Kojonup and the Kodja Place are named after the kodj, the stone axe that the local Noongar people used to hunt. They drank from the freshwater spring in the town long before the first soldiers arrived in 1837.",
+          "more": [
+            "At the centre of the Kodja Place is a double kodj of dolerite, no bigger than a hand."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "The Kodja Place, Kojonup",
+              "url": "https://www.kodjaplace.com.au/"
+            },
+            {
+              "label": "Redcoat Settlers WA, Kojonup: first the spring",
+              "url": "https://redcoat-settlerswa.com/military-posts/kojonup-first-the-spring/"
+            }
+          ],
+          "mapsQuery": "Kodja Place, Kojonup WA",
+          "image": {
+            "src": "images/kodja-place-rose-maze-2021.jpg",
+            "alt": "A long bed of red roses beside a gravel path under a blue sky",
+            "caption": "The rose maze at the Kodja Place, Kojonup, April 2021.",
+            "credit": "Photograph: Calistemon, 9 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kodja_Place_Rose_Maze,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "kaat-nyiny",
+          "sort": "-980",
+          "dateLabel": "Deep Time",
+          "title": "Kaat-nyiny, where the head sits",
+          "place": "Katanning",
+          "hook": "Before Katanning was a town the area was called Kaat-nyiny, a Noongar word meaning the head sits here. It was a meeting place of three Aboriginal groups at Kaatanup Springs, and an important trading place.",
+          "more": [
+            "The Katanning Heritage Trail guide tells this story at the start of the town's history."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Shire of Katanning, Heritage Trail brochure",
+              "url": "https://www.katanning.wa.gov.au/documents/10952/visit-katanning-heritage-trail-brochure"
+            }
+          ],
+          "noMap": true
+        },
+        {
+          "id": "fish-traps",
+          "sort": "-970",
+          "dateLabel": "Deep Time",
+          "title": "Miaritch and the fish traps of Oyster Harbour",
+          "place": "Oyster Harbour, Albany",
+          "hook": "Oyster Harbour is called Miaritch. It is the meeting place of the King and Kalgan rivers, and a meeting place of the Menang people. It is known as the home of all the fishing traps, or mungas.",
+          "more": [
+            "Eight stone fish traps remain on the northern shore of the harbour. They are protected by local Menang people through the Albany Heritage Reference Group Aboriginal Corporation, with help from local and state government.",
+            "No picture or map is shown here. The traps are protected places, and the Menang people tell their story best."
+          ],
+          "noPhoto": "No picture or map is shown here, out of respect. The Menang people care for these traps.",
+          "links": [
+            {
+              "label": "Healthy Estuaries WA, Oyster Harbour: Aboriginal significance",
+              "url": "https://estuaries.dwer.wa.gov.au/oyster-harbour/estuary/"
+            }
+          ],
+          "culturalNote": true
+        }
+      ]
+    },
+    {
+      "id": "quick",
+      "title": "Quick Time",
+      "points": [
+        {
+          "id": "possession-1791",
+          "sort": "1791-09-29",
+          "dateLabel": "29 September 1791",
+          "title": "The toast at Point Possession",
+          "place": "Vancouver Peninsula, Albany",
+          "hook": "George Vancouver sailed into the Sound on 29 September 1791, raised the flag, drank the King's health and took possession of the coast for King George III. The name he gave the region, New Cornwall, was never used again. The harbour names he gave, such as Princess Royal Harbour, are still used.",
+          "more": [
+            "Vancouver's Cairn, built by the Albany Historical Society in 1972, stands on the ceremony site. A bicentenary plaque was added on 29 September 1991, two hundred years to the day after the toasts.",
+            "The western third of the continent stayed officially unclaimed for another thirty-five years after Vancouver's visit."
+          ],
+          "image": {
+            "src": "images/vancouverscairn.jpg",
+            "alt": "A stacked stone cairn on a headland",
+            "caption": "Vancouver's Cairn on Point Possession, built in 1972.",
+            "credit": "Photograph: Hughesdarren, 22 June 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:VancouversCairn.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Western Australian Museum, Albany Maritime Heritage Trail",
+              "url": "https://museum.wa.gov.au/sites/default/files/Albany.pdf"
+            },
+            {
+              "label": "Australian War Memorial, Princess Royal Fortress history",
+              "url": "https://placesofpride.awm.gov.au/stories/244936/244986"
+            }
+          ],
+          "mapsQuery": "Point Possession, Albany WA"
+        },
+        {
+          "id": "two-peoples",
+          "sort": "1803-02-20",
+          "dateLabel": "20 February 1803",
+          "title": "Two Peoples Bay, and a Frenchman in bronze",
+          "place": "Albany",
+          "hook": "On 20 February 1803 a boat party from Nicolas Baudin's French expedition met the American sealing brig Union, under Captain Isaac Pendleton, in the bay east of the Sound. The French named it Baie des Deux-Peuples, the Bay of Two Peoples, for the meeting of the French and the Americans. The local Aboriginal people already had their own name for it.",
+          "more": [
+            "In 2001 the WA Government funded eight identical bronze busts of Nicolas Baudin, by Peter Gelencser, for the coastal towns he charted. One stands in Albany. Its unveiling year is given as 2003 in one record and 2005 in another."
+          ],
+          "image": {
+            "src": "images/bust-of-baudin.jpg",
+            "alt": "A bronze head-and-shoulders bust of a man on a plinth",
+            "caption": "The bronze bust of Nicolas Baudin in Albany.",
+            "credit": "Photograph: Hughesdarren, 31 January 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Baudin.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "The Baudin Legacy Project, timeline",
+              "url": "https://baudin.sydney.edu.au/timeline/"
+            },
+            {
+              "label": "Frenchman Bay Association, the French 1803 to 1826",
+              "url": "https://frenchmanbayassociation.com/the-french-1803-1826/"
+            }
+          ],
+          "mapsQuery": "Two Peoples Bay Nature Reserve, WA"
+        },
+        {
+          "id": "sealers",
+          "sort": "1820-01-01",
+          "dateLabel": "Before 1826",
+          "title": "One stone oven",
+          "place": "Waychinicup",
+          "hook": "Before any flag went up at the Sound, sealing gangs worked these islands. The only building left from that time is a stone oven at Waychinicup, now on the State Register of Heritage Places.",
+          "more": [
+            "There is no statue, mural or memorial for the sealers' story or the people they harmed. All that remains is one stone oven.",
+            "Lockyer's reports, and the Albany histories based on them, record what else the gangs did: sealers killed Aboriginal men, took women to their island camps and left men who resisted stranded on offshore islands. In October 1826 French officers anchored off Breaksea Island saw sealers with Aboriginal women and a small girl in their boat."
+          ],
+          "noPhoto": "No picture is shown here. The oven is on the State Heritage Register, and the link below leads to its record.",
+          "links": [
+            {
+              "label": "Heritage Council of WA (inHerit): Sealers' Oven, Waychinicup Inlet",
+              "url": "https://inherit.dplh.wa.gov.au/public/inventory/details/31fe7b82-101b-4494-bc0b-f026fe36dba1"
+            },
+            {
+              "label": "City of Albany: Local Heritage Survey, 2020",
+              "url": "https://www.albany.wa.gov.au/documents/1699/city-of-albany-local-heritage-survey-(adopted-october-2020)"
+            }
+          ],
+          "mapsQuery": "Sealers Oven, Waychinicup National Park, WA",
+          "culturalNote": true
+        },
+        {
+          "id": "first-portraits",
+          "sort": "1826-10-01",
+          "dateLabel": "October 1826",
+          "title": "A French artist's drawings, kept far away",
+          "place": "Albany, and the Australian National Maritime Museum, Sydney",
+          "hook": "Jules Dumont d'Urville's ship, the Astrolabe, stayed eighteen days in the Sound in October 1826. The expedition's artist, Louis Auguste de Sainson, drew the local Aboriginal people who visited the ship.",
+          "more": [
+            "The drawings were published as lithographs in the voyage account. The Australian National Maritime Museum in Sydney holds one, Nouvelle Hollande (Port du Roi Georges), and its title names Mokare among the people shown.",
+            "In Albany there is no plaque or memorial to d'Urville, the Astrolabe or de Sainson. No picture is shown here, out of respect for the people drawn."
+          ],
+          "noPhoto": "The portraits show people who have passed away, so no picture is shown here, out of respect.",
+          "links": [
+            {
+              "label": "Te Papa, Nelle. Hollande (Port du Roi Georges), Sainson plate 8",
+              "url": "https://collections.tepapa.govt.nz/object/1893215"
+            },
+            {
+              "label": "Australian Prints and Printmaking, Natives, King George Sound, 1833",
+              "url": "https://printsandprintmaking.gov.au/works/40969/"
+            }
+          ],
+          "noMap": true,
+          "culturalNote": true
+        },
+        {
+          "id": "amity",
+          "sort": "1826-12-25",
+          "dateLabel": "25 December 1826",
+          "title": "The Amity anchors on Christmas Day",
+          "place": "Princess Royal Harbour",
+          "hook": "The brig Amity anchored in Princess Royal Harbour at about half past five on Christmas Day 1826, seven weeks out of Sydney, with Major Edmund Lockyer, twenty soldiers and twenty-three convicts. Albany keeps 26 December 1826 as its foundation date, the day the party came ashore.",
+          "more": [
+            "For the 150th anniversary the town built a full-size replica, dedicated on 26 December 1976. She now appears on the City of Albany's logo."
+          ],
+          "image": {
+            "src": "images/replica-of-the-brig-amity-albany-2022-12.jpg",
+            "alt": "A wooden two-masted ship replica on land beside the harbour",
+            "caption": "The full-size replica of the brig Amity, Albany.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_of_the_Brig_Amity,_Albany,_2022_12.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Albany Historical Society, Major Edmund Lockyer",
+              "url": "https://www.historicalbany.com.au/major-edmund-lockyer"
+            },
+            {
+              "label": "Western Australian Museum, the story of the brig Amity",
+              "url": "https://museum.wa.gov.au/explore/articles/story-brig-amity/index.html"
+            }
+          ],
+          "mapsQuery": "Brig Amity replica, Princess Royal Harbour, Albany WA"
+        },
+        {
+          "id": "strawberry-hill",
+          "sort": "1827-01-01",
+          "dateLabel": "1827",
+          "title": "The Old Farm at Strawberry Hill",
+          "place": "Barmup, Albany",
+          "hook": "In 1827 a government farm was set up at Barmup to grow food for the soldiers and convicts at King George Sound. It was the first farm in Western Australia.",
+          "more": [
+            "The local Aboriginal people worked at many jobs on the farm. The first Government Resident, Alexander Collie, seems to have been the first to call it Strawberry Hill.",
+            "The National Trust looks after the farm. Its buildings are closed for conservation work until at least early 2027."
+          ],
+          "image": {
+            "src": "images/old-farm-strawberry-hill.jpg",
+            "alt": "A two-storey stone farmhouse among trees",
+            "caption": "The Old Farm at Strawberry Hill.",
+            "credit": "Photograph: Hughesdarren, 13 September 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldfarmstrawberryhill.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "National Trust WA: Strawberry Hill at Barmup",
+              "url": "https://www.nationaltrustwa.com.au/places-to-visit/strawberry-hill-at-barmup/"
+            },
+            {
+              "label": "Wikipedia: Old Farm",
+              "url": "https://en.wikipedia.org/wiki/Old_Farm,_Strawberry_Hill"
+            }
+          ],
+          "mapsQuery": "Strawberry Hill, Middleton Road, Albany WA"
+        },
+        {
+          "id": "sealers-rescue",
+          "sort": "1827-01-13",
+          "dateLabel": "13 January 1827",
+          "title": "The islands with no marker",
+          "place": "Michaelmas and Eclipse Islands, King George Sound",
+          "hook": "Within weeks of landing, the garrison learned what the sealing gangs had done. Four Aboriginal men had been taken and left on Michaelmas Island, and Captain Joseph Wakefield went and brought them back.",
+          "more": [
+            "On 13 January 1827, according to historian Sarah Drummond's reading of Lockyer's report, a garrison boat brought a woman and a small girl back from Eclipse Island and arrested the sealer Samuel Bailey, who had been holding them. The local Aboriginal people gathered at the camp on shore to wait for the boat, and Albany's histories note that they held a corroboree in Lockyer's honour.",
+            "Records from both the French and the British document the girl's captivity and rescue. No memorial remembers her.",
+            "The islands have no marker for any of this: not for the men left behind, not for the women taken, not for the rescues."
+          ],
+          "noPhoto": "There is no marker on either island, so there is nothing to photograph.",
+          "links": [],
+          "noMap": true,
+          "culturalNote": true
+        },
+        {
+          "id": "lockyer",
+          "sort": "1827-01-21",
+          "dateLabel": "21 January 1827",
+          "title": "Possession, on the commandant's birthday",
+          "place": "Residency Point, Albany",
+          "hook": "At daybreak the Union Jack went up at Point Frederick and a feu de joie was fired. It was Lockyer's forty-third birthday. The heritage record calls the flagstaff's spot \"approximate\".",
+          "more": [
+            "Lockyer named the settlement Frederick Town, after Prince Frederick, Duke of York and Albany. The name never caught on, and in 1831 Governor Stirling renamed it Albany.",
+            "The Lockyer Memorial, a rough-hewn column of Mount Melville stone, was unveiled in March 1936. At the ceremony a letter from Lockyer's youngest daughter was read, correcting her father's regiment to the 57th."
+          ],
+          "image": {
+            "src": "images/major-lockyer-memorial-albany-april-2022-01.jpg",
+            "alt": "A rough granite column memorial on a grassy point",
+            "caption": "The Major Lockyer Memorial at Residency Point, unveiled in 1936.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Major_Lockyer_Memorial,_Albany,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Albany Historical Society, Major Edmund Lockyer",
+              "url": "https://www.historicalbany.com.au/major-edmund-lockyer"
+            },
+            {
+              "label": "Albany Historical Society, a history of Albany",
+              "url": "https://www.historicalbany.com.au/albany-history"
+            }
+          ],
+          "mapsQuery": "Residency Point, Albany WA"
+        },
+        {
+          "id": "mokare",
+          "sort": "1831-06-26",
+          "dateLabel": "1826 to 1831",
+          "title": "Mokare",
+          "place": "Alison Hartman Gardens, Albany",
+          "hook": "Mokare, a local Aboriginal man, became the garrison's guide, interpreter and go-between. He died on 26 June 1831. In 1997 the local Aboriginal community and the City raised a bronze of him by Terry Humble as a reconciliation project.",
+          "more": [
+            "In 2019 the statue was moved to the centre of a circular garden designed by Aboriginal artists, with Donna Williams's tiles in the seats and Kiya Watt's seasons paving around it."
+          ],
+          "noPhoto": "This app shows no image of Mokare. His story is told in words.",
+          "links": [],
+          "culturalNote": true,
+          "noMap": true
+        },
+        {
+          "id": "patrick-taylor",
+          "sort": "1832-01-01",
+          "dateLabel": "1832",
+          "title": "Patrick Taylor Cottage",
+          "place": "Duke Street, Albany",
+          "hook": "Patrick Taylor Cottage was built in 1832 by John Morley, and it is the oldest surviving dwelling in Western Australia. Patrick Taylor bought it in July 1834. The walls are wattle and daub.",
+          "more": [
+            "The cottage has eleven rooms. It is now a museum run by the Albany Historical Society, with more than 2,000 objects, including English porcelain and silverware, some of it from the seventeenth century."
+          ],
+          "image": {
+            "src": "images/patrick-taylor-cottage-april-2022-01.jpg",
+            "alt": "A low white cottage with a grey metal roof and tall chimneys beside a lawn and a flagpole, with the harbour behind",
+            "caption": "Patrick Taylor Cottage in Albany, photographed on 23 April 2022.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patrick_Taylor_Cottage,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Albany Historical Society, Patrick Taylor Cottage Museum",
+              "url": "https://www.historicalbany.com.au/patrick-taylor-cottage-museum"
+            }
+          ],
+          "mapsQuery": "Patrick Taylor Cottage Museum, 37 Duke Street, Albany WA"
+        },
+        {
+          "id": "kojonup-barracks",
+          "sort": "1837-01-01",
+          "dateLabel": "1837 and 1845",
+          "title": "The Kojonup barracks",
+          "place": "Kojonup",
+          "hook": "Lieutenant Charles Armstrong's detachment of the 21st Regiment set up a military post beside the freshwater spring at Kojonup in 1837. The stone Military Barracks that survives was built in 1845 by soldiers of the 51st Regiment, from local granite.",
+          "more": [
+            "The barracks later served as a school, a church, a meeting hall and a home. It became the Kojonup Museum in 1972."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Redcoat Settlers WA, Kojonup: first the spring",
+              "url": "https://redcoat-settlerswa.com/military-posts/kojonup-first-the-spring/"
+            },
+            {
+              "label": "The Kodja Place, Kojonup",
+              "url": "https://www.kodjaplace.com.au/"
+            }
+          ],
+          "mapsQuery": "Kojonup Military Barracks, Kojonup WA",
+          "image": {
+            "src": "images/kojonup-old-barracks-2021.jpg",
+            "alt": "A small old stone building with a stone chimney among trees",
+            "caption": "The Old Barracks at Kojonup, April 2021.",
+            "credit": "Photograph: Calistemon, 9 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Old_Barracks,_Kojonup,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "wellstead",
+          "sort": "1850-10-01",
+          "dateLabel": "October 1850",
+          "title": "Wellstead at Bremer Bay",
+          "place": "Peppermint Grove, Bremer Bay",
+          "hook": "John Wellstead came to Western Australia with the 51st Regiment in 1840. He went looking for grazing land, and built the first cottage at Peppermint Grove, Bremer Bay, in October 1850.",
+          "more": [
+            "The farm's stone cottages are still there. Boobook was built in 1854 as sheep pens and later made into the Girls' Room. Currawong was built in 1864 as the Boys' Room. Max Wellstead, the fourth generation, restored them, and they now hold the Wellstead Museum and cafe."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Bremer Bay, Wellstead Museum and Cafe",
+              "url": "https://bremerbaywa.com.au/wellstead-museum-cafe/"
+            },
+            {
+              "label": "Stories of the Bremer River: early settlers",
+              "url": "https://rivercare.southcoastwa.au/infodata/gairdnerc/stories/page1.htm"
+            }
+          ],
+          "mapsQuery": "Wellstead Museum, Bremer Bay WA"
+        },
+        {
+          "id": "convict-gaol",
+          "sort": "1852-01-01",
+          "dateLabel": "1852",
+          "title": "Albany's convict depot and Old Gaol",
+          "place": "Stirling Terrace, Albany",
+          "hook": "Albany began as a convict outpost in 1826. In the early 1850s it became a Convict Hiring Depot, where ticket-of-leave convicts were hired to settlers for skilled work. The twelve-cell lock-up and keepers' quarters were built by convict labour in 1852.",
+          "more": [
+            "The Old Gaol is now the Albany Convict Gaol Museum, run by the Albany Historical Society."
+          ],
+          "image": {
+            "src": "images/old-gaol-albany-april-2022-04.jpg",
+            "alt": "Old stone and brick buildings with grey metal roofs and a small tower, with the harbour and a ship's mast behind",
+            "caption": "The Old Gaol in Albany, photographed on 23 April 2022.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Gaol,_Albany,_April_2022_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Albany Historical Society, Albany Convict Gaol Museum",
+              "url": "https://www.historicalbany.com.au/albany-convict-gaol-museum"
+            }
+          ],
+          "mapsQuery": "Albany Convict Gaol Museum, 267 Stirling Terrace, Albany WA"
+        },
+        {
+          "id": "breaksea-lighthouse",
+          "sort": "1858-01-01",
+          "dateLabel": "1858",
+          "title": "Breaksea Island Lighthouse",
+          "place": "Breaksea Island, King George Sound",
+          "hook": "In 1858 convicts put together a cast-iron lighthouse on Breaksea Island to guide ships into King George Sound.",
+          "more": [
+            "The first tower had been started in May 1857. A telephone line linked the island to Albany in 1885.",
+            "The stone tower that stands today was built in 1901."
+          ],
+          "image": {
+            "src": "images/breaksea-island-lighthouse.jpg",
+            "alt": "A small lighthouse on top of a rocky island",
+            "caption": "Breaksea Island Lighthouse, seen across the water, April 2022.",
+            "credit": "Photograph: Calistemon, 22 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breaksea_Island_Lighthouse,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Lighthouses of Australia: Breaksea Island Lighthouse",
+              "url": "https://lighthouses.org.au/wa/breaksea-island-lighthouse/"
+            }
+          ],
+          "mapsQuery": "Breaksea Island, King George Sound WA"
+        },
+        {
+          "id": "mount-barker-police",
+          "sort": "1867-01-01",
+          "dateLabel": "1867",
+          "title": "The convict-built police station at Mount Barker",
+          "place": "Mount Barker",
+          "hook": "In 1867 a party of convicts from the Albany depot built a police residence, a coach house and stables at Mount Barker. They used local ironstone for the walls and timber for the floors and the shingle roof.",
+          "more": [
+            "From 1879 the police station was also a staging post for the government mail, with fresh horses for the run between Albany and Perth. It was the first of three police stations built on the site over a hundred years. It is now the Old Police Station Museum."
+          ],
+          "image": {
+            "src": "images/old-police-station-museum-mount-barker-april-2021-01.jpg",
+            "alt": "A low old building with a dark roof and white chimneys, behind a museum sign, a flag and a garden bed",
+            "caption": "The Old Police Station and Museum in Mount Barker, photographed on 8 April 2021.",
+            "credit": "Photograph: Calistemon, 8 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Police_Station_%26_Museum,_Mount_Barker,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Government, heritage listing for the Mount Barker police station and gaol, 1997",
+              "url": "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Heritage-listing-for-Mt-Barker%27s-historic-police-stn-and-gaol-complex-19970712"
+            },
+            {
+              "label": "Mount Barker, the Old Police Station Museum",
+              "url": "https://mountbarkerwa.com.au/attractions/the-old-police-station-museum/"
+            }
+          ],
+          "mapsQuery": "Old Police Station Museum, Mount Barker WA"
+        },
+        {
+          "id": "great-southern-railway",
+          "sort": "1889-06-01",
+          "dateLabel": "June 1889",
+          "title": "The Great Southern Railway",
+          "place": "Beverley to Albany",
+          "hook": "The West Australian Land Company built the railway from Beverley to Albany in return for large grants of land. The line opened in June 1889, and Katanning grew up around its central station.",
+          "more": [
+            "A cairn at the half-way point marks where a silver spike was driven to finish the line. It was put up for Katanning's jubilee, fifty years later."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Monument Australia, Great Southern Railway",
+              "url": "https://www.monumentaustralia.org/themes/technology/industry/display/60672-great-southern-railway"
+            },
+            {
+              "label": "The Premier Mill, Frederick Henry Piesse",
+              "url": "https://premiermillhotel.com/frederick-henry-piesse"
+            }
+          ],
+          "noMap": true,
+          "image": {
+            "src": "images/katanning-railway-station-platform-2018.jpg",
+            "alt": "A railway platform and station verandah beside the tracks",
+            "caption": "The railway station at Katanning, on the Great Southern line, March 2018.",
+            "credit": "Photograph: Bahnfrend, 5 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_railway_station,_2018_(02).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "premier-mill",
+          "sort": "1891-01-01",
+          "dateLabel": "1891",
+          "title": "The Premier Mill",
+          "place": "Katanning",
+          "hook": "Frederick and Charles Piesse followed the railway south with a travelling store, then built the Premier Roller Flour Mill in Katanning. The three-storey brick mill, designed by the architect J. J. Talbot Hobbs, opened in 1891 and was built in fifteen weeks.",
+          "more": [
+            "The building is now the Premier Mill Hotel. It is on the Katanning Heritage Trail."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "The Premier Mill, Frederick Henry Piesse",
+              "url": "https://premiermillhotel.com/frederick-henry-piesse"
+            },
+            {
+              "label": "Lost Katanning, the opening of the mill",
+              "url": "https://www.lostkatanning.com/katanning-mill-opening/"
+            }
+          ],
+          "mapsQuery": "Premier Mill Hotel, Katanning WA",
+          "image": {
+            "src": "images/katanning-roller-flour-mill-2021.jpg",
+            "alt": "A tall red-brick mill building with a modern glass ground floor",
+            "caption": "The old Katanning Roller Flour Mill, now the Premier Mill Hotel, April 2021.",
+            "credit": "Photograph: Calistemon, 6 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_Roller_Flour_Mill,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "princess-royal-fortress",
+          "sort": "1893-01-01",
+          "dateLabel": "1893",
+          "title": "The Princess Royal Fortress",
+          "place": "Mount Adelaide, Albany",
+          "hook": "The Princess Royal Fortress opened in 1893 as the first federal defence of Australia. Every Australian colony paid for it, and the British government supplied the guns. The guns never fired at an enemy, and they were stood down in 1956.",
+          "more": [
+            "The fort guarded Albany, then the principal harbour of Western Australia. In the First World War it was the base where Australian and New Zealand troops gathered before sailing for Egypt.",
+            "It is now a military museum with all its buildings open to visitors."
+          ],
+          "image": {
+            "src": "images/princess-royal-fortress-buildings-april-2022-12.jpg",
+            "alt": "A long yellow timber building with a metal roof on a grassy hill, with the town and coast far below",
+            "caption": "Buildings of the Princess Royal Fortress, Albany, photographed on 23 April 2022.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Princess_Royal_Fortress_buildings,_April_2022_12.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Australian War Memorial, Princess Royal Fortress history",
+              "url": "https://placesofpride.awm.gov.au/stories/244936/244986"
+            },
+            {
+              "label": "WA Government, heritage listing for the Albany Forts, 1996",
+              "url": "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Heritage-listing-for-historic-Albany-Forts-19960613"
+            }
+          ],
+          "mapsQuery": "Princess Royal Fortress, Forts Road, Albany WA"
+        },
+        {
+          "id": "denmark-mills",
+          "sort": "1895-12-01",
+          "dateLabel": "1895",
+          "title": "The Denmark timber mills",
+          "place": "Denmark",
+          "hook": "Denmark began as a karri timber town in December 1895, when Millars opened their first mill on the Denmark River.",
+          "more": [
+            "The brothers Charles and Edward Millar bought 8,100 hectares of timber country in 1895 and built a railway from Torbay. By 1900 about 800 men worked there, and the town had 2,000 people.",
+            "The karri ran out within a few years, and the mills closed. The river had been named in 1829 by the surgeon Thomas Braidwood Wilson."
+          ],
+          "image": {
+            "src": "images/denmark-historical-museum.jpg",
+            "alt": "A small weatherboard building on a grassy block",
+            "caption": "The Denmark Historical Museum.",
+            "credit": "Photograph: Loomhigh223555.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denmark_Historical_Museum_Western_Australia.jpg",
+            "licence": "CC0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Denmark",
+              "url": "https://en.wikipedia.org/wiki/Denmark,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Denmark Historical Museum, Denmark WA"
+        },
+        {
+          "id": "hopetoun",
+          "sort": "1900-01-01",
+          "dateLabel": "1900",
+          "title": "Hopetoun",
+          "place": "Hopetoun",
+          "hook": "Hopetoun was set up in 1900 as the port for the Phillips River goldfield.",
+          "more": [
+            "It was named after the 7th Earl of Hopetoun, the first Governor-General of Australia, and gazetted on 9 February 1901. A jetty was built in 1901, and a railway ran to Ravensthorpe from 1909 to 1935.",
+            "The port closed in 1937, and the jetty was destroyed in 1983."
+          ],
+          "image": {
+            "src": "images/hopetoun-jetty-site.jpg",
+            "alt": "A rocky shore and car park looking out to sea",
+            "caption": "The old jetty site at Hopetoun, January 2024.",
+            "credit": "Photograph: Calistemon, 22 January 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hopetoun_Jetty_site,_January_2024.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Hopetoun",
+              "url": "https://en.wikipedia.org/wiki/Hopetoun,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Hopetoun WA"
+        },
+        {
+          "id": "kobeelya",
+          "sort": "1902-01-01",
+          "dateLabel": "1902",
+          "title": "Kobeelya",
+          "place": "Albion Street, Katanning",
+          "hook": "Frederick Piesse built Kobeelya in 1902 as his family home, on a rise over Katanning. It had seventeen rooms, hot and cold running water and electricity, which made it one of the most up-to-date houses in the state.",
+          "more": [
+            "In 1922 the Anglican Diocese of Bunbury bought it for 5,000 pounds and made it a girls' boarding school, Kobeelya College. It was added to the State Register of Heritage Places in 2017, and it is now a conference and accommodation centre."
+          ],
+          "image": {
+            "src": "images/kobeelya-2018-01.jpg",
+            "alt": "A large brick house with red roofs, balconies and verandahs",
+            "caption": "Kobeelya in Katanning, photographed on 5 March 2018.",
+            "credit": "Photograph: Bahnfrend, 5 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kobeelya,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Kobeelya, the history of the house",
+              "url": "https://kobeelya.org/?page_id=277"
+            },
+            {
+              "label": "WA Government, a Piesse of Katanning history on the State heritage register",
+              "url": "https://www.wa.gov.au/government/media-statements/McGowan%20Labor%20Government/A-%27Piesse%27-of-Katanning-history-on-the-State-heritage-register-20171130"
+            }
+          ],
+          "mapsQuery": "Kobeelya, Katanning WA"
+        },
+        {
+          "id": "convoy",
+          "sort": "1914-11-01",
+          "dateLabel": "1 November 1914",
+          "title": "The first convoy",
+          "place": "King George Sound",
+          "hook": "The first convoy of Australian and New Zealand troopships sailed from King George Sound on 1 November 1914. In all, more than 41,000 Australians and New Zealanders left from the Sound for the Great War. For many, Albany's two hills were their last sight of home.",
+          "more": [
+            "A second convoy sailed at the end of December 1914.",
+            "The National Anzac Centre on Mount Adelaide looks over the place where the ships gathered."
+          ],
+          "image": {
+            "src": "images/king-george-sound-panoramic-04.jpg",
+            "alt": "A wide bay of blue water with hills and a beach",
+            "caption": "King George Sound, Albany.",
+            "credit": "Photograph: Hughesdarren.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_George_Sound_Panoramic_04.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "National Anzac Centre, Albany Heritage Park",
+              "url": "https://www.nationalanzaccentre.com.au/albany-heritage-park"
+            }
+          ],
+          "noMap": true,
+          "readWithKids": [
+            {
+              "title": "Lighthouse Girl",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2010",
+              "note": "Based on the true story of Fay Howe on Breaksea Island as the first convoy gathered in 1914.",
+              "cover": "images/covers/lighthouse-girl-2010.jpg",
+              "coverAlt": "Front cover of Lighthouse Girl by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Lighthouse%20Girl%20Wolfer"
+            },
+            {
+              "title": "Light Horse Boy",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2013",
+              "note": "A novel about two young men who join the Light Horse in 1914.",
+              "cover": "images/covers/light-horse-boy-2013.jpg",
+              "coverAlt": "Front cover of Light Horse Boy by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Light%20Horse%20Boy%20Wolfer"
+            }
+          ],
+          "anecdotes": [
+            {
+              "title": "Garlands of wildflowers",
+              "paragraphs": [
+                "While the first convoy waited in King George Sound, men of the 8th Battalion came ashore at the jetty in Albany to stretch their legs on a route march. On the way back to the jetty, many of them picked wildflowers and made them into garlands to hang around their necks.",
+                "No photograph was taken of the 8th Battalion arriving back at the pier wearing the flowers."
+              ],
+              "sources": [
+                {
+                  "label": "Anzac Portal: King George Sound at Albany",
+                  "url": "https://anzacportal.dva.gov.au/stories/great-war-memories/king-george-sound-albany"
+                }
+              ]
+            },
+            {
+              "title": "Watching the coast fade away",
+              "paragraphs": [
+                "Archie Barwick was a 24-year-old farmer from Tasmania who sailed with the first convoy. In his diary he wrote: \"All that day we watched the Australian coast fading away, till darkness shut it out.\"",
+                "He went on: \"When we got up in the morning we were out of sight of land and nothing but the calm blue sea all round us like a sheet of shimmering glass.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: World War I digger Archie Barwick's diaries",
+                  "url": "https://www.abc.net.au/news/2014-10-31/sergeant-archie-barwick-story-from-ww1/5851774"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "carrolup",
+          "sort": "1915-01-01",
+          "dateLabel": "1915",
+          "title": "Carrolup",
+          "place": "South-west of Katanning",
+          "hook": "The State Government set up Carrolup Native Settlement in 1915, about 30 kilometres south-west of Katanning, on the lands of the Wiilman, Kaneang and Koreng people. Its stated aim was housing, education and employment for Aboriginal people. In reality, hundreds of Aboriginal children and adults were sent there and kept there.",
+          "more": [
+            "Noongar families living around Katanning were the first to be moved there, after local residents objected to Aboriginal people living in the town.",
+            "The settlement closed in 1922 and reopened in 1939. After the school closed in 1951 the site became Marribank Farm School, then Marribank Mission, which ran until the 1980s.",
+            "Carrolup and Marribank are places of deep importance to the families connected to them. No picture or map is shown here, and this app does not retell family stories. Aboriginal History WA keeps a register of names for families looking for their history."
+          ],
+          "noPhoto": "No picture or map is shown here, out of respect for the families connected to Carrolup.",
+          "links": [
+            {
+              "label": "Aboriginal History WA, Carrolup Settlement",
+              "url": "https://www.cits.wa.gov.au/aboriginal-culture/aboriginal-history/reconciliation-and-history-projects/carrolup-settlement"
+            },
+            {
+              "label": "John Curtin Gallery, the Carrolup Artworks",
+              "url": "https://www.curtin.edu.au/jcg/carrolup-centre/overview/"
+            }
+          ],
+          "culturalNote": true
+        },
+        {
+          "id": "piesse",
+          "sort": "1916-05-31",
+          "dateLabel": "31 May 1916",
+          "title": "The founder stranded in Batavia",
+          "place": "Katanning",
+          "hook": "After Frederick Piesse died in June 1912, Katanning raised money for a bronze statue of its founder by Pietro Porcelli. The statue was cast in Italy, and when war broke out the ship carrying it was diverted to Batavia, which delayed delivery by about eighteen months. Sir John Forrest unveiled it on 31 May 1916.",
+          "more": [],
+          "image": {
+            "src": "images/public-art-gh-piesse-katanning.jpg",
+            "alt": "A bronze statue of a man in a suit on a tall plinth",
+            "caption": "Pietro Porcelli's bronze of Frederick Henry Piesse, Katanning.",
+            "credit": "Photograph: Moondyne, 24 February 2011.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_-_GH_Piesse,_Katanning.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Early Days, the F. H. Piesse memorial",
+              "url": "https://freotopia.org/earlydays/8/keane.html"
+            },
+            {
+              "label": "Monument Australia, Frederick Piesse",
+              "url": "https://www.monumentaustralia.org/themes/people/industry/display/60671-frederick-piesse-"
+            }
+          ],
+          "mapsQuery": "Frederick Piesse statue, Katanning WA"
+        },
+        {
+          "id": "avenue-of-honour",
+          "sort": "1921-01-01",
+          "dateLabel": "1921",
+          "title": "Albany's Avenue of Honour",
+          "place": "Apex Drive, Mount Clarence, Albany",
+          "hook": "Albany's Avenue of Honour was first planted along Middleton Road in 1921, to honour 112 names from the First World War. It was moved to Mount Clarence and replanted there, and it was dedicated on 1 January 1956.",
+          "more": [
+            "It now honours people from the Boer War, the First and Second World Wars, Korea and Vietnam. In 2018 and 2019 it was the setting for Field of Light, which is in Our Time."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Australian War Memorial, Albany Avenue of Honour",
+              "url": "https://placesofpride.awm.gov.au/memorials/245011"
+            }
+          ],
+          "mapsQuery": "Albany Avenue of Honour, Apex Drive, Mount Clarence, Albany WA"
+        },
+        {
+          "id": "town-hall-tablet",
+          "sort": "1927-01-21",
+          "dateLabel": "21 January 1927",
+          "title": "The marble tablet on Albany Town Hall",
+          "place": "Albany Town Hall, York Street",
+          "hook": "For the centenary, Albany citizens fixed a marble tablet to the front of the Town Hall, recording Lockyer's hoisting of the flag at Residency Point on 21 January 1827.",
+          "more": [
+            "It is the first of three memories of the landing the town has made: marble in 1927, granite in 1936 and a ship in 1976."
+          ],
+          "image": {
+            "src": "images/albany-town-hall-2019-01.jpg",
+            "alt": "The stone Albany Town Hall with its clock tower on a sunny day",
+            "caption": "Albany Town Hall on York Street. The 1927 tablet is on the front of the building and is too small to see in this photograph.",
+            "credit": "Photograph: Bahnfrend, 1 February 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany_Town_Hall,_2019_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Trove: Albany's centenary, 29 January 1927",
+              "url": "https://trove.nla.gov.au/newspaper/article/165626534"
+            }
+          ],
+          "mapsQuery": "Albany Town Hall, York Street, Albany WA"
+        },
+        {
+          "id": "dawn",
+          "sort": "1930-04-25",
+          "dateLabel": "25 April 1930",
+          "title": "The first dawn service",
+          "place": "Mount Clarence, Albany",
+          "hook": "On 25 April 1930 Padre Arthur White led a six o'clock communion service at St John's Church, then took about thirty parishioners up Mount Clarence to watch the sunrise and cast a wreath into the Sound. Albany believes this was the first dawn service in Australia.",
+          "more": [],
+          "image": {
+            "src": "images/padre-white-lookout-albany-january-2025-01.jpg",
+            "alt": "A stone lookout on a hill above the water",
+            "caption": "Padre White Lookout on Mount Clarence, Albany.",
+            "credit": "Photograph: DaHuzyBru, 10 January 2025.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padre_White_Lookout,_Albany,_January_2025_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "St John's Anglican Church, Albany: Anzac at St John's",
+              "url": "https://anglicanchurchalbany.org.au/anzac/"
+            },
+            {
+              "label": "WA Government, Albany Anzac Dawn Service named a heritage icon",
+              "url": "https://www.wa.gov.au/government/media-statements/Gallop%20Labor%20Government/Albany-Anzac-Dawn-Service-named-a-175th-heritage-icon-20040422"
+            }
+          ],
+          "mapsQuery": "Desert Mounted Corps Memorial, Mount Clarence, Albany WA"
+        },
+        {
+          "id": "esperance-tanker-jetty",
+          "sort": "1935-04-13",
+          "dateLabel": "13 April 1935",
+          "title": "Esperance's Tanker Jetty",
+          "place": "Esperance",
+          "hook": "The Tanker Jetty at Esperance opened on 13 April 1935, giving the town a long deep-water jetty.",
+          "more": [
+            "Esperance is named after the French ship Espérance, which visited in December 1792. The Dempster brothers took up land there in the 1860s.",
+            "The Public Works Department began the jetty in January 1934 and finished it in April 1935."
+          ],
+          "image": {
+            "src": "images/esperance-jetty-2024.jpg",
+            "alt": "A long jetty stretching out over clear blue water",
+            "caption": "The jetty at Esperance, January 2024.",
+            "credit": "Photograph: Calistemon, 21 January 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanker_Jetty,_Esperance,_January_2024_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Esperance",
+              "url": "https://en.wikipedia.org/wiki/Esperance,_Western_Australia"
+            },
+            {
+              "label": "Heritage Council: Register entry, Esperance Tanker Jetty",
+              "url": "https://www.epa.wa.gov.au/sites/default/files/Referral_Documentation/3.%20Heritage%20Council%20Report%20and%20Register%20of%20Heritage%20Place%20%E2%80%93%20Esperance%20Tanker%20Jetty.pdf"
+            }
+          ],
+          "mapsQuery": "Esperance Jetty, Esperance WA"
+        },
+        {
+          "id": "cheynes-opens",
+          "sort": "1952-01-01",
+          "dateLabel": "1952",
+          "title": "The Cheynes Beach Whaling Company opens",
+          "place": "Frenchman Bay, Albany",
+          "hook": "The Cheynes Beach Whaling Company was set up in 1952 at Frenchman Bay, on the site that is now Albany's Historic Whaling Station. It was never at Cheynes Beach. It took its name from the coastal settlement east of Albany where some of the founding families had fished.",
+          "more": [
+            "The company hunted humpback whales until 1963, when a ban on humpbacks came in, and then hunted sperm whales."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Albany's Historic Whaling Station, whaling history",
+              "url": "https://discoverybay.com.au/blog/historic-whaling-station/whaling-history/"
+            },
+            {
+              "label": "ABC News, 40 years since the last whaling station closed",
+              "url": "https://www.abc.net.au/news/2018-11-20/40-years-since-whaling-stopped-in-australia-cheynes-beach-closes/10384120"
+            }
+          ],
+          "mapsQuery": "Albany's Historic Whaling Station, Whaling Station Road, Torndirrup WA",
+          "anecdotes": [
+            {
+              "title": "Bags of whale teeth",
+              "paragraphs": [
+                "John Rowe ran a cartage company that delivered building materials to the Cheynes Beach whaling station, then carried its products away. He remembered a phone call from the station: \"John, we want you to take humpback whale meat to Perth. There's a fellow there making pet food.\"",
+                "He also carted bags of whale teeth. \"Anyone that ever experienced a bag of whale's ivory, it weighed about 400 pounds and took two strong men to lift it,\" he said. \"There would be teeth falling around everywhere, dropping out of the bag. I was honest, and put them back in but today they're worth hundreds of dollars.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Remembering Australia's whaling industry 40 years after last whaling station closes",
+                  "url": "https://www.abc.net.au/news/2018-11-20/40-years-since-whaling-stopped-in-australia-cheynes-beach-closes/10384120"
+                }
+              ]
+            }
+          ],
+          "image": {
+            "src": "images/albany-whaling-station-flensing-deck.jpg",
+            "alt": "A long concrete whale flensing deck by the sea with old sheds beside it",
+            "caption": "The flensing deck at Albany's Historic Whaling Station, the old Cheynes Beach whaling station, April 2022.",
+            "credit": "Photograph: Calistemon, 22 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flensing_deck_at_Albany%27s_Historic_Whaling_Station,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "desert-mounted",
+          "sort": "1964-10-11",
+          "dateLabel": "11 October 1964",
+          "title": "The memorial that came from Port Said",
+          "place": "Mount Clarence, Albany",
+          "hook": "The Desert Mounted Corps memorial was unveiled at Port Said, Egypt, on 23 November 1932. It was badly damaged in the Suez crisis of 1956, and its granite blocks were salvaged and brought to Australia. A new casting of the statue was set on the original blocks, and Prime Minister Sir Robert Menzies unveiled it on Mount Clarence on 11 October 1964.",
+          "more": [
+            "Bullet marks from the Suez fighting can still be seen on the granite.",
+            "The memorial stands where many troops who sailed in 1914 had their last look at Australia. It is the site of Albany's Anzac Day dawn service."
+          ],
+          "image": {
+            "src": "images/desert-mounted-corps-memorial-albany-april-2022-01.jpg",
+            "alt": "A bronze of two mounted soldiers on a tall granite base",
+            "caption": "The Desert Mounted Corps Memorial on Mount Clarence.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_Mounted_Corps_Memorial,_Albany,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "National Anzac Centre, Albany Heritage Park",
+              "url": "https://www.nationalanzaccentre.com.au/albany-heritage-park"
+            },
+            {
+              "label": "Australian War Memorial, the unveiling in 1964",
+              "url": "https://www.awm.gov.au/collection/135383"
+            }
+          ],
+          "mapsQuery": "Desert Mounted Corps Memorial, Mount Clarence, Albany WA",
+          "readWithKids": [
+            {
+              "title": "Light Horse Boy",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2013",
+              "note": "A novel about two young men who join the Light Horse in 1914.",
+              "cover": "images/covers/light-horse-boy-2013.jpg",
+              "coverAlt": "Front cover of Light Horse Boy by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Light%20Horse%20Boy%20Wolfer"
+            },
+            {
+              "title": "The Last Light Horse",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2024",
+              "note": "The story of Sandy, the only Australian warhorse to come home from the First World War.",
+              "cover": "images/covers/last-light-horse-2024.jpg",
+              "coverAlt": "Front cover of The Last Light Horse by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=The%20Last%20Light%20Horse%20Wolfer"
+            },
+            {
+              "title": "Midnight",
+              "author": "Mark Greenwood, illustrated by Frané Lessac",
+              "year": "2025",
+              "note": "A picture book about the Light Horse charge at Beersheba in 1917.",
+              "cover": "images/covers/midnight-2025.jpg",
+              "coverAlt": "Front cover of Midnight by Mark Greenwood",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Midnight%20Greenwood%20Lessac"
+            }
+          ]
+        },
+        {
+          "id": "cheynes",
+          "sort": "1978-11-20",
+          "dateLabel": "20 November 1978",
+          "title": "The last whale",
+          "place": "Historic Whaling Station, Albany",
+          "hook": "On 20 November 1978 the Cheynes Beach whale chasers returned to the station by nightfall, towing a female sperm whale. It was the last whale legally caught in Australian waters. The closure of the station had been announced in July 1978, after a bitter stand-off between protesters and politicians.",
+          "more": [
+            "In 26 years the station processed 1,136 humpback whales and 14,695 sperm whales. More than 100 people worked there on the day it closed.",
+            "The old station reopened as a museum in 1980. The former whale chaser Cheynes IV is on display there. Chad Marwick's mural on Stirling Terrace is called From Cheynes to Mutton Bird."
+          ],
+          "image": {
+            "src": "images/cheynes-iv-whaling-station-2018-02.jpg",
+            "alt": "A small steel ship with a harpoon gun on its bow, on display",
+            "caption": "The former whale chaser Cheynes IV at Albany's Historic Whaling Station.",
+            "credit": "Photograph: Bahnfrend, 7 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheynes_IV,_Whaling_Station,_2018_(02).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "ABC News, 40 years since the last whaling station closed",
+              "url": "https://www.abc.net.au/news/2018-11-20/40-years-since-whaling-stopped-in-australia-cheynes-beach-closes/10384120"
+            },
+            {
+              "label": "Albany's Historic Whaling Station, whaling history",
+              "url": "https://discoverybay.com.au/blog/historic-whaling-station/whaling-history/"
+            }
+          ],
+          "mapsQuery": "Albany Historic Whaling Station, Frenchman Bay Road, Albany WA",
+          "anecdotes": [
+            {
+              "title": "Bags of whale teeth",
+              "paragraphs": [
+                "John Rowe ran a cartage company that delivered building materials to the Cheynes Beach whaling station, then carried its products away. He remembered a phone call from the station: \"John, we want you to take humpback whale meat to Perth. There's a fellow there making pet food.\"",
+                "He also carted bags of whale teeth. \"Anyone that ever experienced a bag of whale's ivory, it weighed about 400 pounds and took two strong men to lift it,\" he said. \"There would be teeth falling around everywhere, dropping out of the bag. I was honest, and put them back in but today they're worth hundreds of dollars.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: Remembering Australia's whaling industry 40 years after last whaling station closes",
+                  "url": "https://www.abc.net.au/news/2018-11-20/40-years-since-whaling-stopped-in-australia-cheynes-beach-closes/10384120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "skylab",
+          "sort": "1979-07-12",
+          "dateLabel": "12 July 1979",
+          "title": "Skylab lands at Esperance",
+          "place": "Esperance Museum, Esperance",
+          "hook": "At about 12:30 in the morning on 12 July 1979, the old American space station Skylab broke up over Esperance. It split into about twenty large pieces and several small ones, which fell around the town, its farms and Rawlinna, a railway outpost.",
+          "more": [
+            "The Esperance Museum collected pieces. It now holds oxygen tanks, metal fragments, huge titanium nitrogen spheres, insulation foam, the main hatch, circuit boards and the Skylab freezer.",
+            "The Shire of Esperance fined NASA $400 for littering. NASA never paid. In 2009 a radio presenter, Scott Barley, raised the money from his listeners and paid it for them, in time for the 30th anniversary.",
+            "A model of Skylab stands on a pedestal outside the museum, with a billboard that says: \"In 1979, a spaceship crashed over Esperance. We fined them $400 for littering. Paid in Full.\""
+          ],
+          "image": {
+            "src": "images/esperance-museum-building-and-skylab.jpg",
+            "alt": "A small model of a space station on a pedestal on the lawn in front of a low museum building",
+            "caption": "The Skylab model on its pedestal outside the Esperance Museum, photographed on 30 January 2015.",
+            "credit": "Photograph: Orderinchaos, 30 January 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esperance_Museum_building_and_skylab.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Esperance Museum, Skylab",
+              "url": "https://esperancemuseum.com.au/skylab/"
+            },
+            {
+              "label": "Guinness World Records, first fine for littering from space",
+              "url": "https://www.guinnessworldrecords.com/world-records/114725-first-fine-for-littering-from-space"
+            }
+          ],
+          "mapsQuery": "Esperance Museum, Esperance WA",
+          "readWithKids": [
+            {
+              "title": "Catch a Falling Star",
+              "author": "Meg McKinlay",
+              "year": "2019",
+              "note": "A novel about a girl in Western Australia in 1979, the year Skylab fell to Earth.",
+              "cover": "images/covers/catch-a-falling-star-2019.jpg",
+              "coverAlt": "Front cover of Catch a Falling Star by Meg McKinlay",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Catch%20a%20Falling%20Star%20McKinlay"
+            }
+          ],
+          "anecdotes": [
+            {
+              "title": "A tank in the scrub",
+              "paragraphs": [
+                "One morning in 1993, Geoff Grewar and his wife Pauline were flying a small plane over their farm when they spotted a gleaming object in the scrub below. At first it looked like a parked car.",
+                "It was an oxygen tank from Skylab, which had lain there since 1979. \"It was so eerie,\" Mrs Grewar said. \"To find this oxygen tank that had come out of the sky, in the middle of vast open paddocks.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: A space station crash landed over Esperance 40 years ago",
+                  "url": "https://www.abc.net.au/news/2019-07-12/four-decades-on-from-skylabs-descent-from-space/11249626"
+                }
+              ]
+            },
+            {
+              "title": "The best fireworks display",
+              "paragraphs": [
+                "Retired farmer Brendan Freeman and a group of others had stayed up to watch for Skylab. \"We were just sipping the last of our coffee and we were startled by some sonic booms,\" he said, and he rushed onto his verandah.",
+                "\"We watched this fiery apparition rocketing through the sky,\" he said. \"It was the best fireworks display you would ever see.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: A space station crash landed over Esperance 40 years ago",
+                  "url": "https://www.abc.net.au/news/2019-07-12/four-decades-on-from-skylabs-descent-from-space/11249626"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "katanning-mosque",
+          "sort": "1980-01-01",
+          "dateLabel": "1980",
+          "title": "The Katanning Mosque",
+          "place": "Katanning",
+          "hook": "Katanning's Muslim community came from the Cocos Islands and Christmas Island, and arrived in town in 1974. They built the Katanning Mosque in 1980, and Tunku Abdul Rahman, the first Prime Minister of Malaysia, opened it in 1981.",
+          "more": [
+            "The Cocos Malays are descended from workers brought to the Cocos Islands in the 19th century to harvest coconuts for copra.",
+            "The mosque is a place of worship. Please ask at the Katanning visitor centre before you visit."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Katanning Hub, Katanning Mosque",
+              "url": "https://www.katanning.com.au/visit-katanning/things-to-do/katanning-mosque/"
+            },
+            {
+              "label": "Lost Katanning, the Katanning Mosque",
+              "url": "https://www.lostkatanning.com/katanning-mosque/"
+            },
+            {
+              "label": "ABC News, Back Roads: the imam of Katanning",
+              "url": "https://www.abc.net.au/news/2017-01-02/back-roads-alep-mydie-thrives-in-diverse-katanning-community/8064604"
+            }
+          ],
+          "mapsQuery": "Katanning Mosque, Katanning WA"
+        },
+        {
+          "id": "uredale-trail",
+          "sort": "1988-01-01",
+          "dateLabel": "1988",
+          "title": "The Point Possession Heritage Trail",
+          "place": "Whalers Cove to Point Possession, Albany",
+          "hook": "The walk out to Vancouver's Cairn is part of the Point Possession Heritage Trail, now also called the Uredale Point Heritage Trail. It was built in 1988 as one of the heritage trails made to mark Australia's Bicentennial.",
+          "more": [
+            "It is a loop of about five kilometres from the Whalers Cove car park on Quaranup Road, with beach walking and steps up granite to the cairn. The 1972 cairn and its 1991 Vancouver bicentenary plaque are on the route.",
+            "Check the tide and take care on wet granite."
+          ],
+          "links": [
+            {
+              "label": "Trails WA: Uredale Point Heritage Trail",
+              "url": "https://trailswa.com.au/trails/trail/uredale-point-heritage-trail"
+            },
+            {
+              "label": "City of Albany: Point Possession Heritage Trail guide",
+              "url": "https://www.amazingalbany.com.au/documents/2312/10-great-walks-6-point-possession-heritage-trail"
+            }
+          ],
+          "mapsQuery": "Point Possession Heritage Trail, Albany WA",
+          "image": {
+            "src": "images/vancouvers-cairn-point-possession.jpg",
+            "alt": "A rough stone cairn with a plaque on a granite headland",
+            "caption": "Vancouver's Cairn on Point Possession, Albany.",
+            "credit": "Photograph: Hughesdarren, 22 June 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:VancouversCairn.JPG",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "tree-top-walk",
+          "sort": "1996-09-14",
+          "dateLabel": "14 September 1996",
+          "title": "The Tree Top Walk",
+          "place": "Valley of the Giants, near Walpole",
+          "hook": "Premier Richard Court opened the Valley of the Giants on 14 September 1996. The project had a Tree Top Walk 600 metres long and about 40 metres above the ground, a ground-level boardwalk called the Ancient Empire, and the Tingle Shelter visitor centre.",
+          "more": [
+            "The Premier called it the only tingle forest in the world. The walks were built to take more than 100,000 visitors a year while helping the forest recover.",
+            "Walpole is on the western edge of the Great Southern, and its cream-truck monument is in the South West region."
+          ],
+          "image": {
+            "src": "images/valley-of-the-giants-tree-top-walk-2009.jpg",
+            "alt": "A steel walkway with railings rising among tall tree trunks",
+            "caption": "The Tree Top Walk in the Valley of the Giants, photographed on 7 March 2009.",
+            "credit": "Photograph: Tamsin Slater, 7 March 2009.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valley_of_the_Giants_Tree_Top_Walk_(2009).jpg",
+            "licence": "CC BY-SA 2.0"
+          },
+          "links": [
+            {
+              "label": "WA Government, opening of the Valley of the Giants, 1996",
+              "url": "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Opening-of-Valley-of-the-Giants-in-Walpole-19960914"
+            }
+          ],
+          "mapsQuery": "Valley of the Giants Tree Top Walk, Nornalup WA",
+          "anecdotes": [
+            {
+              "title": "The giant tingle that fell",
+              "paragraphs": [
+                "For generations, families and tourists came to Walpole to visit a famous giant tingle tree, park their car inside it and have a picnic. Tour guide Gary Muir told how, in 1990, that tree collapsed in the middle of a photo, with an English couple inside running to escape.",
+                "The loss of the tree was the reason the Tree Top Walk was built, so visitors could see the forest from above without harming the trees."
+              ],
+              "sources": [
+                {
+                  "label": "Albany Advertiser: Walpole's Valley of the Giants Tree Top Walk celebrates 25 years",
+                  "url": "https://www.albanyadvertiser.com.au/news/albany-advertiser/walpoles-valley-of-the-giants-tree-top-walk-celebrates-25-years-ng-b882012697z"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "our",
+      "title": "Our Time",
+      "points": [
+        {
+          "id": "kodja",
+          "sort": "2002-01-01",
+          "dateLabel": "2002",
+          "title": "The Kodja Place",
+          "place": "Kojonup",
+          "hook": "The Kodja Place in Kojonup opened in 2002. The building is shaped like a kodja, the stone axe of the local Aboriginal people. The Elders chose to tell their story and the settler story side by side: one story, many voices.",
+          "more": [
+            "Outside, a rose maze follows three women through the district's history: Yoondi, Elizabeth and Maria. The centre says plainly that the three are composites, built from documented lives rather than portraits.",
+            "Craig McVee, a director of the Kojonup Aboriginal Corporation, painted the mural inside the centre."
+          ],
+          "image": {
+            "src": "images/the-kodja-place-rose-maze-april-2021-01.jpg",
+            "alt": "Rows of rose bushes in the maze garden at Kodja Place",
+            "caption": "The rose maze at Kodja Place, Kojonup.",
+            "credit": "Photograph: Calistemon, 9 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kodja_Place_Rose_Maze,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "The Kodja Place, Kojonup",
+              "url": "https://www.kodjaplace.com.au/"
+            }
+          ],
+          "mapsQuery": "Kodja Place, Kojonup WA"
+        },
+        {
+          "id": "carrolup-art",
+          "sort": "2004-01-01",
+          "dateLabel": "2004",
+          "title": "The Carrolup artworks come home",
+          "place": "Perth and Katanning",
+          "hook": "In the 1940s children at the Carrolup school began drawing landscapes with their teachers Noel and Lily White. Their work was shown across Australia, New Zealand, the United Kingdom and Europe. A collection that went to the United States was found by chance at Colgate University in New York in 2004.",
+          "more": [
+            "The 127 works of the Herbert Mayer Collection came back to Noongar Boodja, and Curtin University looks after them for education and research.",
+            "No artwork is shown here and the child artists are not named. They were children of the Stolen Generations, and the Noongar families decide how their work is shared."
+          ],
+          "noPhoto": "No artwork is shown here, out of respect for the children and their families.",
+          "links": [
+            {
+              "label": "John Curtin Gallery, the Carrolup Artworks",
+              "url": "https://www.curtin.edu.au/jcg/carrolup-centre/overview/"
+            }
+          ],
+          "culturalNote": true
+        },
+        {
+          "id": "stonehenge",
+          "sort": "2011-10-26",
+          "dateLabel": "26 October 2011",
+          "title": "A Stonehenge on a farm",
+          "place": "Esperance",
+          "hook": "The Beale family finished a full-size Stonehenge on their farm, aligned to the solstices. The stones were cut for someone else's plan, left at the quarry when it failed, and bought by Kim and Jillian Beale.",
+          "more": [
+            "Esperance is officially outside the Great Southern region, but the book's Great Southern chapter includes it, so its cards stay here."
+          ],
+          "links": [
+            {
+              "label": "Esperance Stone Henge: the official site",
+              "url": "https://esperancestonehenge.com.au/"
+            },
+            {
+              "label": "Visit Esperance: Esperance Stonehenge",
+              "url": "https://www.visitesperance.com/esperance-stonehenge"
+            },
+            {
+              "label": "ABC News, January 2011: the stone is cut and the replica is planned",
+              "url": "https://www.abc.net.au/news/2011-01-04/the-stone-is-cut-and-the-replica-is-fully-planned/1893470"
+            }
+          ],
+          "mapsQuery": "Esperance Stonehenge, Esperance WA"
+        },
+        {
+          "id": "granite-skywalk",
+          "sort": "2012-04-20",
+          "dateLabel": "April 2012",
+          "title": "The Granite Skywalk",
+          "place": "Castle Rock, Porongurup National Park",
+          "hook": "The Granite Skywalk opened at Castle Rock in April 2012. It cost 1.5 million dollars and replaced the old lookout. It has an upper lookout and a lower one, which gives people who cannot climb the ladder easier access to the view.",
+          "more": [
+            "The view runs north to the Stirling Range and south to farmland and the ocean."
+          ],
+          "image": {
+            "src": "images/granite-skywalk-castle-rock-porongurup-national-park-april-2022-02.jpg",
+            "alt": "A curved metal walkway with railings on a granite rock, with farmland far below",
+            "caption": "The Granite Skywalk at Castle Rock, photographed on 21 April 2022.",
+            "credit": "Photograph: Calistemon, 21 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granite_Skywalk,_Castle_Rock,_Porongurup_National_Park,_April_2022_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Government, views from the new Granite Skywalk",
+              "url": "https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/Porongorup-views-from-new-Granite-Skywalk--20120420"
+            },
+            {
+              "label": "Parks and Wildlife, Porongurup National Park",
+              "url": "https://exploreparks.dbca.wa.gov.au/park/porongurup-national-park"
+            }
+          ],
+          "mapsQuery": "Castle Rock Granite Skywalk, Porongurup National Park, WA"
+        },
+        {
+          "id": "nac",
+          "sort": "2014-11-01",
+          "dateLabel": "1 November 2014",
+          "title": "The National Anzac Centre",
+          "place": "Mount Adelaide, Albany",
+          "hook": "The National Anzac Centre opened on Mount Adelaide on 1 November 2014, a hundred years to the day after the first convoy sailed, overlooking the Sound where the ships gathered.",
+          "more": [
+            "It was the first of several events between 2014 and 2018 that marked the centenary of the first convoy.",
+            "The centre follows the stories of real service men and women, from recruitment to the end of the war."
+          ],
+          "image": {
+            "src": "images/national-anzac-centre-albany-april-2022-01.jpg",
+            "alt": "A low dark and pale concrete museum building on a hill with flags flying",
+            "caption": "The National Anzac Centre on Mount Adelaide, Albany.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Anzac_Centre,_Albany,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "National Anzac Centre",
+              "url": "https://www.nationalanzaccentre.com.au/"
+            },
+            {
+              "label": "National Anzac Centre, Albany Heritage Park",
+              "url": "https://www.nationalanzaccentre.com.au/albany-heritage-park"
+            }
+          ],
+          "mapsQuery": "National Anzac Centre, Albany WA"
+        },
+        {
+          "id": "laneways",
+          "sort": "2016-01-01",
+          "dateLabel": "2016",
+          "title": "The York Street laneways, PUBLIC 2016",
+          "place": "York Street laneways, Albany",
+          "hook": "At the 2016 Great Southern festival, FORM's PUBLIC brought art to Albany's laneways: Stormie Mills, Andrew Fraser (Returning Home), Darren Hutchens (Sleeping Giant), Gonzalo Borondo (Fearless) and the Portuguese stencil artist Add Fuel.",
+          "more": [
+            "Most of these laneway works show the spirit of the place rather than particular events. This book uses them as a modern look at the working port and garrison town as the bicentenary came closer."
+          ],
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail: Albany",
+              "url": "https://www.publicsilotrail.com/albany/"
+            },
+            {
+              "label": "ABC News: Albany urban art project, 2016",
+              "url": "https://www.abc.net.au/news/2016-04-17/albany-urban-art-project-adds-colour-to-city-streets/7333096"
+            }
+          ],
+          "mapsQuery": "York Street, Albany WA",
+          "image": {
+            "src": "images/york-street-albany-2018.jpg",
+            "alt": "A wide main street of old shopfronts with a flower bed roundabout",
+            "caption": "York Street, Albany, March 2018. The laneway artworks are not shown.",
+            "credit": "Photograph: Bahnfrend, 7 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:York_Street,_Albany,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "marwick",
+          "sort": "2016-01-02",
+          "dateLabel": "2016",
+          "title": "From Cheynes to Mutton Bird",
+          "place": "Stirling Terrace, Albany",
+          "hook": "Chad Marwick's mural tells the whaling story from the station to the island. Its title, From Cheynes to Mutton Bird, names the two ends of it.",
+          "more": [
+            "It was made for PUBLIC in 2016, the same festival that filled the laneways with art, and it carries the story of the last whale of 1978 onto a wall."
+          ],
+          "links": [
+            {
+              "label": "City of Albany: Public Art Trail map (PDF)",
+              "url": "https://artsandculture.albany.wa.gov.au/Profiles/arts/Assets/ClientData/A4_Public_Art_Trail_Map.pdf"
+            },
+            {
+              "label": "WA Public Art Inventory: From Cheynes to Mutton Bird",
+              "url": "https://www.wapublicartinventory.com/inventory/art-inventory-chad-marwick-mutton-bird"
+            }
+          ],
+          "mapsQuery": "From Cheynes to Mutton Bird mural, Stirling Terrace, Albany WA",
+          "image": {
+            "src": "images/stirling-terrace-albany-2019.jpg",
+            "alt": "An old main street with shops and a heritage building on the corner",
+            "caption": "Stirling Terrace, Albany, February 2019. The mural is not shown.",
+            "credit": "Photograph: Bahnfrend, 1 February 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stirling_Terrace,_Albany,_2019_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "lions-park-flags",
+          "sort": "2016-03-18",
+          "dateLabel": "18 March 2016",
+          "title": "Twenty flags in Lions Park",
+          "place": "Lions Park, Katanning",
+          "hook": "Twenty flagpoles were unfurled in Katanning's Lions Park on 18 March 2016, to show the many nationalities who live in town. More than forty are counted.",
+          "more": [
+            "The Australian flag and the Aboriginal flag fly permanently. The others are rotated several times a year, and families can sponsor the flag of their own country.",
+            "Malay, Afghan and Chinese families are among the oldest in the district, and a Harmony Festival is held every year."
+          ],
+          "links": [
+            {
+              "label": "Shire of Katanning: Fly Your Flag",
+              "url": "https://www.katanning.wa.gov.au/services/rate-payers-residents/fly-your-flag-project.aspx"
+            }
+          ],
+          "mapsQuery": "Lions Park, Katanning WA"
+        },
+        {
+          "id": "ravensthorpe",
+          "sort": "2016-08-01",
+          "dateLabel": "2016",
+          "title": "Six stages of a banksia, Ravensthorpe",
+          "place": "Ravensthorpe",
+          "hook": "In 2016 Amok Island painted the six stages of Banksia baxteri across three grain silos, twenty-five metres high: bud, bloom, seedpod, the pod drying and opening, with the honey possum and the honeyeater that pollinate it worked into the design.",
+          "more": [
+            "The banksia grows only on the south coast, between Albany and Esperance.",
+            "The town has a history of gold and nickel mining. The silos do not show it. They show the flower.",
+            "In 2018 Australia Post put the artwork on a stamp."
+          ],
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail: Ravensthorpe",
+              "url": "https://www.publicsilotrail.com/ravensthorpe/"
+            }
+          ],
+          "mapsQuery": "Ravensthorpe silos mural, Ravensthorpe WA"
+        },
+        {
+          "id": "silo-trail",
+          "sort": "2016-08-01",
+          "dateLabel": "2016 to 2018",
+          "title": "The PUBLIC Silo Trail's Great Southern stops",
+          "place": "Ravensthorpe, Katanning and Albany",
+          "hook": "FORM's PUBLIC Silo Trail, made with the CBH Group, turns working grain silos across regional Western Australia into a self-drive trail of murals. In the Great Southern it stops at Ravensthorpe in 2016, Katanning in 2017 and the Albany port silos in 2018.",
+          "more": [
+            "Ravensthorpe has the six stages of a banksia on three silos. Katanning had no silos, so it painted five walls and seven transformer boxes. Albany has the seadragon over the port.",
+            "Pingrup's silos are in the Wheatbelt, so they have their own card in that region.",
+            "In 2021 the Horsepower Highway opened at Gnowangerup, with vintage tractors beside the road."
+          ],
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail",
+              "url": "https://www.publicsilotrail.com/"
+            },
+            {
+              "label": "PUBLIC Silo Trail: Ravensthorpe",
+              "url": "https://www.publicsilotrail.com/ravensthorpe/"
+            },
+            {
+              "label": "PUBLIC Silo Trail: Katanning",
+              "url": "https://www.publicsilotrail.com/katanning/the-artists/"
+            },
+            {
+              "label": "PUBLIC Silo Trail: Albany",
+              "url": "https://www.publicsilotrail.com/albany/"
+            }
+          ],
+          "mapsQuery": "PUBLIC Silo Trail, Ravensthorpe WA",
+          "image": {
+            "src": "images/albany-silo-art-yok-sheryo.jpg",
+            "alt": "A white grain silo painted with a big red and black leafy sea dragon",
+            "caption": "The silo mural by Yok and Sheryo on the Albany grain terminal, one of the Great Southern stops on the trail.",
+            "credit": "Photograph: Dan arndt, 13 October 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany_Silo_Art.jpg",
+            "licence": "CC0"
+          }
+        },
+        {
+          "id": "katanning-2017",
+          "sort": "2017-11-02",
+          "dateLabel": "November 2017",
+          "title": "Katanning paints without silos",
+          "place": "Katanning",
+          "hook": "When the silo trail reached Katanning in November 2017, the town had no silos to paint. In seven days it got five murals and seven painted transformer boxes, by Brenton See, Chris Nixon, Darren Hutchens, Mel McVee and Dipesh Prasad.",
+          "more": [
+            "Tunisian calligrapher Karim Jabbari held workshops in Arabic light script with local students, building a link with the town's Muslim community. Many of those families came from the Cocos and Christmas Islands in the 1970s to work at the halal abattoir.",
+            "His mural on the old Shire building hides the message 'Katanning, the heart of the Great Southern' inside a matrix of Arabic letters."
+          ],
+          "links": [
+            {
+              "label": "Shire of Katanning: PUBLIC in Katanning",
+              "url": "https://www.katanning.wa.gov.au/explore/things-to-see-and-do/public-in-katanning.aspx"
+            },
+            {
+              "label": "PUBLIC Silo Trail: the Katanning artists",
+              "url": "https://www.publicsilotrail.com/katanning/the-artists/"
+            }
+          ],
+          "mapsQuery": "Katanning Art Trail, Katanning WA"
+        },
+        {
+          "id": "katanning-art-trail",
+          "sort": "2017-11-07",
+          "dateLabel": "November 2017",
+          "title": "The Katanning Art Trail",
+          "place": "Katanning",
+          "hook": "Seven days, five murals and seven transformer boxes later, the November 2017 work became a walking and driving art trail of twenty-one stops around Katanning.",
+          "more": [
+            "The trail guide lists the PUBLIC murals and boxes, then local art by Margaret Innes, David Papenfus and others, then other art around town, including the Aquatic Centre, a laneway coffee shop and a painted water tank."
+          ],
+          "links": [
+            {
+              "label": "Shire of Katanning: art trail guide",
+              "url": "https://www.katanning.wa.gov.au/documents/10954/visit-katanning-art-trail-brochure"
+            },
+            {
+              "label": "Shire of Katanning: PUBLIC in Katanning",
+              "url": "https://www.katanning.wa.gov.au/explore/things-to-see-and-do/public-in-katanning.aspx"
+            }
+          ],
+          "mapsQuery": "Katanning Art Trail, Katanning WA"
+        },
+        {
+          "id": "seadragon",
+          "sort": "2018-01-01",
+          "dateLabel": "2018",
+          "title": "The seadragon on the port silos",
+          "place": "Albany",
+          "hook": "The silo trail reached the port in 2018. A seadragon now swims across the grain terminal above the harbour.",
+          "more": [
+            "The Yok and Sheryo painted it in seventeen days. The ruby seadragon, named by science only in 2015, winds thirty-five metres around the silos."
+          ],
+          "image": {
+            "src": "images/albany-silo-art.jpg",
+            "alt": "A huge mural of a leafy seadragon painted across grain silos",
+            "caption": "The seadragon mural on the Albany grain terminal, painted by Yok and Sheryl for the PUBLIC Silo Trail.",
+            "credit": "Photograph: Dan arndt.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany_Silo_Art.jpg",
+            "licence": "CC0"
+          },
+          "links": [
+            {
+              "label": "PUBLIC Silo Trail, Albany",
+              "url": "https://www.publicsilotrail.com/albany/"
+            }
+          ],
+          "mapsQuery": "Albany Grain Terminal silos, Albany WA"
+        },
+        {
+          "id": "field-of-light",
+          "sort": "2018-10-05",
+          "dateLabel": "October 2018 to April 2019",
+          "title": "Field of Light on the Avenue of Honour",
+          "place": "Mount Clarence, Albany",
+          "hook": "From October 2018 to Anzac Day 2019, Bruce Munro's Field of Light lit the Avenue of Honour with 16,000 glass spheres on thin stems, glowing in the colours of the wattle and the kowhai, the national flowers of Australia and New Zealand.",
+          "more": [
+            "It honoured the more than 41,000 troops who sailed from Albany for the Great War. The Avenue of Honour on Mount Clarence is the setting.",
+            "More than 186,000 people visited before it closed in April 2019."
+          ],
+          "links": [
+            {
+              "label": "FORM: Field of Light, Avenue of Honour",
+              "url": "https://form.net.au/work/field-of-light"
+            }
+          ],
+          "mapsQuery": "Albany Avenue of Honour, Apex Drive, Mount Clarence, Albany WA"
+        },
+        {
+          "id": "esperance-welcome",
+          "sort": "2019-01-01",
+          "dateLabel": "2019",
+          "title": "Welcome to Country, Esperance",
+          "place": "The Esplanade, Esperance",
+          "hook": "The six Aboriginal families who are the Traditional Owners, working through their native title corporation, agreed that the town's Welcome to Country mural should be a portrait of a respected Elder who has passed away. He was the lead applicant on the local claim.",
+          "more": [
+            "Matt Adnate painted the portrait on the Esplanade in 2019, with end designs by Jennell Reynolds based on a painting by Julie Dabb. More than a hundred local children learned mural painting in workshops held beside it.",
+            "On the nearby Red Cross shop wall, two Aboriginal families, Atheleen Thomas's and Valma Schultz's, painted their own journeys at the same time, and the two murals meet across the shared wall.",
+            "A second, larger Esperance trail of up to twenty-one sculptures is being prepared with FORM, under the themes Edge, Future and Resilience. No artists have been announced yet.",
+            "Esperance is officially outside the Great Southern region, but the book's Great Southern chapter includes it, so its cards stay here."
+          ],
+          "noPhoto": "The mural shows an Elder who has passed away, so no photograph is shown here, out of respect for him and his family.",
+          "links": [
+            {
+              "label": "Regional Arts WA: A permanent welcome to Esperance",
+              "url": "https://regionalartswa.org.au/a-permanent-welcome-to-esperance/"
+            },
+            {
+              "label": "Esperance Tide: Esperance's mural trail",
+              "url": "https://esperancetide.com/tide-guide-esperances-mural-trail.html"
+            }
+          ],
+          "culturalNote": true,
+          "noMap": true
+        },
+        {
+          "id": "library-precinct",
+          "sort": "2019-06-01",
+          "dateLabel": "2019",
+          "title": "The York Street library precinct",
+          "place": "Albany Library, York Street",
+          "hook": "In 2019 the precinct beside the Albany library was filled with works by local Aboriginal artists. Kiya Watt made the paving with the six seasons. Donna Williams made fired Community Tiles. Michael Cummings made the Dog Rock and Heart of the Emu panel, and Shandelle Cummings made the Bush Garden.",
+          "more": [
+            "The tiles are set into the bench seats in Alison Hartman Gardens, the circular garden where the Mokare statue now stands."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "City of Albany, Public Art Trail map",
+              "url": "https://artsandculture.albany.wa.gov.au/Profiles/arts/Assets/ClientData/A4_Public_Art_Trail_Map.pdf"
+            }
+          ],
+          "mapsQuery": "Albany Library, York Street, Albany WA"
+        },
+        {
+          "id": "all-ages-playground",
+          "sort": "2019-11-01",
+          "dateLabel": "November 2019",
+          "title": "The Katanning All Ages Playground",
+          "place": "Clive Street, Katanning",
+          "hook": "Katanning's All Ages Playground reopened in November 2019 after a big upgrade. The red spiral slide stands 10 metres tall, and a new aerial walkway is 35 metres long.",
+          "more": [
+            "There is also a flying fox, a climbing net, a skate park and a vintage truck. Entry is free and the park is open all year. It sits beside the Lions Park, where the flags of Katanning's many nationalities fly."
+          ],
+          "image": {
+            "src": "images/katanning-all-ages-playground-april-2021-01.jpg",
+            "alt": "Long red slides running down a grassy mound beside a round shelter under a blue sky",
+            "caption": "The All Ages Playground in Katanning, photographed on 6 April 2021.",
+            "credit": "Photograph: Calistemon, 6 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_All_Ages_Playground,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Shire of Katanning, All Ages Playground",
+              "url": "https://www.katanning.wa.gov.au/development/projects-initiatives/all-ages-Playground.aspx"
+            }
+          ],
+          "mapsQuery": "All Ages Playground, Clive Street, Katanning WA"
+        },
+        {
+          "id": "mount-barker",
+          "sort": "2019-12-06",
+          "dateLabel": "December 2019",
+          "title": "Mount Barker paints its history",
+          "place": "Mount Barker",
+          "hook": "Sergeant David Johnson, who leads the town's police and is also a part-time Walldog sign painter, brought fellow Walldogs from overseas to paint the town over a December long weekend. Seven murals went up, on walls prepared by inmates from Pardelup Prison Farm.",
+          "more": [
+            "The subjects were chosen after much local discussion: the co-operative, the town's founding, its first aeroplane and the old District Hall. Sergeant Johnson designed two himself, including the Co-op, saying, 'it started with apples, and so does my mural.'",
+            "On the Post Shop wall, Texas painter Anat Ronen painted a well-known Aboriginal artist from Mount Barker, and the artist's daughter painted beside her.",
+            "The murals were placed to bring visitors into town. Some are in alleyways and hard to find, so walking between them is a trail of its own."
+          ],
+          "noPhoto": "One of the murals shows an Aboriginal artist who has passed away, so no picture is shown here, out of respect.",
+          "links": [
+            {
+              "label": "Shire of Plantagenet: Mountains and Murals",
+              "url": "https://www.plantagenet.wa.gov.au/community/community-information/mountains-and-murals.aspx"
+            },
+            {
+              "label": "Mount Barker: the murals trail",
+              "url": "https://mountbarkerwa.com.au/attractions/mountains-and-murals/"
+            }
+          ],
+          "culturalNote": true,
+          "noMap": true
+        },
+        {
+          "id": "tank-portraits",
+          "sort": "2021-01-01",
+          "dateLabel": "2021",
+          "title": "Lucinda and the tank portraits",
+          "place": "Gnowangerup",
+          "hook": "In 2021 Jerome Davenport painted portraits of local women on the town's two emergency water tanks, beside a pink tractor called Lucinda: paramedics, firefighters, farmers and long-time community helpers.",
+          "more": [
+            "Among them are an agronomist, a school worker with thirty-one years of service, a bushfire brigade volunteer, fifth- and sixth-generation farmers and a shearing-shed veteran. Blair Hinkley, known as the chook lady, grew up on a family farm in the area.",
+            "The portraits watch over the town's bushfire water, and the tanks still store water for livestock and firefighting."
+          ],
+          "image": {
+            "src": "images/lucinda-tanks-on-horsepower-highway-april-2022-03.jpg",
+            "alt": "A round water tank painted with portraits of women, with a pink tractor beside it",
+            "caption": "The painted Lucinda tanks and the pink tractor, Gnowangerup.",
+            "credit": "Photograph: Calistemon, 20 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucinda_Tanks_on_Horsepower_Highway,_April_2022_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "The Horsepower Highway: Lucinda",
+              "url": "https://thehorsepowerhighway.com.au/lucinda"
+            },
+            {
+              "label": "ABC News: Gnowangerup women on the Horsepower Highway",
+              "url": "https://www.abc.net.au/news/2021-09-09/rural-woman-featured-in-horsepower-highway/100444002"
+            }
+          ],
+          "mapsQuery": "Lucinda the pink tractor, Gnowangerup WA"
+        },
+        {
+          "id": "horsepower",
+          "sort": "2021-01-01",
+          "dateLabel": "2021",
+          "title": "The Horsepower Highway",
+          "place": "Gnowangerup",
+          "hook": "Restored vintage tractors line the road from Broomehill, through Gnowangerup, to the Stirling Range. The trail began as an idea of the local group GNP360, and a management committee now looks after it. Friends of the highway adopt a tractor each to help keep it in shape.",
+          "more": [
+            "Many of the tractors were given by local farmers, and some are decorated to stand for people in the Gnowangerup community. In town, a pink tractor called Lucinda stands between two water tanks painted in 2021 by Jerome Davenport."
+          ],
+          "image": {
+            "src": "images/diesel-a-country-cow-on-horsepower-highway-april-2022-01.jpg",
+            "alt": "A painted figure beside a gravel road in farm country",
+            "caption": "One of the roadside figures on the Horsepower Highway, Shire of Gnowangerup.",
+            "credit": "Photograph: Calistemon, 20 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22DIESEL,_a_%22country_cow%22_on_Horsepower_Highway,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "The Horsepower Highway",
+              "url": "https://thehorsepowerhighway.com.au/"
+            },
+            {
+              "label": "The Horsepower Highway: Lucinda",
+              "url": "https://thehorsepowerhighway.com.au/lucinda"
+            }
+          ],
+          "mapsQuery": "The Horsepower Highway, Broomehill WA"
+        },
+        {
+          "id": "genestreaming",
+          "sort": "2021-01-02",
+          "dateLabel": "2021 to March 2025",
+          "title": "The Genestreaming sculptures",
+          "place": "Twin Creeks, Denmark and Bremer Bay",
+          "hook": "Aboriginal Elder Aunty Carol Pettersen started the Genestreaming sculptures, which are evolutionary trees designed by Ben Beeton. They were installed at Twin Creeks in 2021, then at Denmark, and at Bremer Bay in March 2025.",
+          "more": [
+            "In Albany's bicentenary year Aunty Carol led school outreach for Sculpture at Binalup."
+          ],
+          "links": [
+            {
+              "label": "SciArt: Twin Creeks Genestreaming sculpture",
+              "url": "https://sciart.com.au/twin-creeks-genestreaming-journey-sculpture/"
+            },
+            {
+              "label": "SciArt: Bremer Bay Genestreaming sculpture",
+              "url": "https://sciart.com.au/bremer-bay-genestreaming-journey-sculpture/"
+            }
+          ],
+          "mapsQuery": "Genestreaming sculpture, Denmark WA"
+        },
+        {
+          "id": "rocky-gully-first-years",
+          "sort": "2023-04-23",
+          "dateLabel": "23 April 2023",
+          "title": "The First Years Memorial at Rocky Gully",
+          "place": "Rocky Gully",
+          "hook": "After the Second World War, former servicemen drew blocks of Crown land at Rocky Gully under the War Service Land Settlement Scheme, and the farming community was set up in 1951. The First Years Memorial, shaped like the tents the first settlers lived in, was launched on 23 April 2023.",
+          "more": [
+            "The settlers, their wives and families, and the European migrants who helped clear the bush and worked in the timber mills, lived in two-room tents for up to two years. They cleared the land, built fences, houses and dams, and helped set up a school.",
+            "Descendants of the first settlers, with the support of the Rocky Gully Country Women's Association, spent four years collecting stories and photographs. The memorial holds historical text and photographs of early life in Rocky Gully."
+          ],
+          "noPhoto": "",
+          "links": [
+            {
+              "label": "Mount Barker Tourism: Rocky Gully",
+              "url": "https://mountbarkerwa.com.au/towns/rocky-gully/"
+            },
+            {
+              "label": "Albany Advertiser: memorial to Rocky Gully's soldier settler tent town",
+              "url": "https://www.albanyadvertiser.com.au/news/albany-advertiser/memorial-to-rocky-gullys-soldier-settler-tent-town-nears-completion-ahead-of-april-launch-c-9787196"
+            },
+            {
+              "label": "KMT Contracting: Rocky Gully Soldier Settler Memorial",
+              "url": "https://kmtcontracting.com.au/rocky-gully-soldier-settler-memorial/"
+            }
+          ],
+          "mapsQuery": "Rocky Gully WA",
+          "image": {
+            "src": "images/muirs-highway-rocky-gully.jpg",
+            "alt": "A quiet country highway through Rocky Gully with bush on each side",
+            "caption": "Muirs Highway at Rocky Gully, January 2018. The memorial is not shown.",
+            "credit": "Photograph: Hughesdarren, 14 January 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muirs_Highway_at_Rocky_Gully.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "innes-mural",
+          "sort": "2025-04-01",
+          "dateLabel": "April 2025",
+          "title": "Margaret Innes's railway mural",
+          "place": "Katanning",
+          "hook": "Margaret Innes painted a large brick-wall mural of a steam locomotive and three railway workers. In April 2025 the town's oldest muralist was still adding her name to the railway wall, in her nineties.",
+          "more": [
+            "Older murals by the local artists Margaret Innes and David Papenfus can be found on the co-op, the town hall and the schools."
+          ],
+          "links": [
+            {
+              "label": "Shire of Katanning: art trail",
+              "url": "https://www.katanning.wa.gov.au/documents/10954/visit-katanning-art-trail-brochure"
+            }
+          ],
+          "mapsQuery": "Katanning Railway Station, Katanning WA",
+          "image": {
+            "src": "images/katanning-railway-station-2021.jpg",
+            "alt": "A small heritage railway station building behind a white fence",
+            "caption": "The former Katanning railway station, April 2021. The mural is not shown.",
+            "credit": "Photograph: Calistemon, 6 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_railway_station,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "lighting-the-sound",
+          "sort": "2026-03-13",
+          "dateLabel": "March 2026",
+          "title": "Lighting the Sound",
+          "place": "King George Sound, Albany",
+          "hook": "Finnish artist Kari Kola, working with FORM and local Aboriginal Elders, lit King George Sound for nine nights in March 2026.",
+          "more": [
+            "The work was co-designed and led by Menang Elders and the Albany community, and opened the bicentenary celebrations."
+          ],
+          "links": [
+            {
+              "label": "FORM: Lighting the Sound",
+              "url": "https://form.net.au/work/lighting-the-sound"
+            }
+          ],
+          "noMap": true,
+          "image": {
+            "src": "images/king-george-sound-panorama.jpg",
+            "alt": "A view over bush to the open water of a large sound and distant headlands",
+            "caption": "King George Sound, Albany.",
+            "credit": "Photograph: Hughesdarren, 28 April 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_George_Sound_Panoramic_01.jpg",
+            "licence": "Public domain"
+          }
+        },
+        {
+          "id": "binalup",
+          "sort": "2026-04-10",
+          "dateLabel": "April 2026",
+          "title": "Sculpture at Binalup",
+          "place": "Middleton Beach, Albany",
+          "hook": "Sixteen works created with local Aboriginal leaders and the community stood at Middleton Beach in April 2026, before being permanently installed.",
+          "more": [
+            "The centrepiece was a community installation led by Aboriginal people and built through school workshops on Country."
+          ],
+          "links": [
+            {
+              "label": "Sculpture at Binalup",
+              "url": "https://www.sculptureatbinalup.com.au/"
+            }
+          ],
+          "mapsQuery": "Middleton Beach, Albany WA",
+          "image": {
+            "src": "images/middleton-beach-albany-2022.jpg",
+            "alt": "A long curving white sand beach with a footpath beside it",
+            "caption": "Middleton Beach, Albany, April 2022. The sculptures are not shown.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Middleton_Beach,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "noongar-time-walk",
+          "sort": "2026-06-01",
+          "dateLabel": "Today",
+          "title": "The Noongar Time Walk and the Malay mosaic",
+          "place": "Rose garden, Katanning",
+          "hook": "In Katanning's rose garden a path called the Noongar Time Walk takes visitors through history, beside a heritage wall and a Malay mosaic, which are reminders of the town's many communities.",
+          "more": [
+            "The town clock here was built in 1956 to honour the pioneering women of Katanning, and the roses are heritage roses from the early days of settlement."
+          ],
+          "links": [
+            {
+              "label": "Katanning Hub: the rose garden and Noongar Time Walk",
+              "url": "https://www.katanning.com.au/visit-katanning/things-to-do/town-clock-heritage-wall-rose-garden-noongar-time-walk-malay-mosaic-and-the-beeck-family-gazebo/"
+            }
+          ],
+          "mapsQuery": "Katanning Rose Garden, Katanning WA"
+        },
+        {
+          "id": "denmark-walks",
+          "sort": "2026-06-02",
+          "dateLabel": "Today",
+          "title": "Listening to the river, Denmark",
+          "place": "Denmark",
+          "hook": "Along the Kwoorabup River Walk and the Pooryungup Water Walk, small plaques with codes let a local voice explain what each bend of the Wilson Inlet meant.",
+          "more": [
+            "There is no single monument for the town's timber or group settlement history. Most of the art is hidden until someone stops to notice it."
+          ],
+          "links": [
+            {
+              "label": "Trails WA: Kwoorabup Water Walk",
+              "url": "https://trailswa.com.au/trails/trail/Kwoorabup-water-walk"
+            },
+            {
+              "label": "Trails WA: Pooryungup Water Walk",
+              "url": "https://trailswa.com.au/trails/trail/Pooryungup-water-walk"
+            },
+            {
+              "label": "Trails WA: Denmark waterways trails",
+              "url": "https://trailswa.com.au/news-events/article/look-listen-feel-denmark-waterways-trails"
+            }
+          ],
+          "mapsQuery": "Kwoorabup River Walk, Denmark WA",
+          "image": {
+            "src": "images/denmark-river-berridge-park.jpg",
+            "alt": "A calm river with trees and a grassy park on its bank",
+            "caption": "The Denmark River (Kwoorabup) beside Berridge Park, Denmark.",
+            "credit": "Photograph: BaroBert, 8 May 2001.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denmark_River_and_Berridge_Park_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "albany-art-trail",
+          "sort": "2026-06-03",
+          "dateLabel": "Walk it today",
+          "title": "The Albany Public Art Trail",
+          "place": "Albany",
+          "hook": "The City of Albany's public art trail map links seven stops, from the Mokare statue and the six-seasons paving at the library, through the York Street laneways and Stirling Terrace, to the seadragon on the port silos.",
+          "more": [
+            "The map lists works by name, artist and year: Mokare (1997), the Community Tiles, Six Noongar Seasons, Dog Rock and Heart of the Emu and Bush Garden (all 2019), then the 2016 laneway works made for PUBLIC in the Great Southern, two 2003 percent-for-art works on Stirling Terrace, and the 2018 silo mural at the port.",
+            "The City says the map shows only a small handful of the public works to discover in Albany."
+          ],
+          "links": [
+            {
+              "label": "City of Albany: Public Art Trail map (PDF)",
+              "url": "https://artsandculture.albany.wa.gov.au/Profiles/arts/Assets/ClientData/A4_Public_Art_Trail_Map.pdf"
+            }
+          ],
+          "mapsQuery": "Albany Visitor Centre, Albany WA"
+        },
+        {
+          "id": "katanning-heritage-trail",
+          "sort": "2026-06-04",
+          "dateLabel": "Walk it today",
+          "title": "The Katanning Heritage Trail",
+          "place": "Katanning",
+          "hook": "A trail of about two kilometres and twenty-one stops through the early federation buildings Katanning grew when the railway arrived, from the 1889 railway station and the 1891 Premier Mill to the Town Hall of 1897 and the Piesse statue in front of the station.",
+          "more": [
+            "The trail also takes in the town clock of 1956, built to honour pioneering women, with its Noongar Time Walk and Malay mosaic, and Wake's Garage of 1938, which the guide calls the last dirt-floor garage in Western Australia.",
+            "The guide counts more than 109 heritage-listed buildings and places in the town."
+          ],
+          "links": [
+            {
+              "label": "Shire of Katanning: heritage trail guide",
+              "url": "https://www.katanning.wa.gov.au/documents/10952/visit-katanning-heritage-trail-brochure"
+            }
+          ],
+          "mapsQuery": "Katanning Heritage Trail, Katanning WA",
+          "image": {
+            "src": "images/katanning-town-hall-2018.jpg",
+            "alt": "A white two-storey Federation-era town hall with a decorated front",
+            "caption": "The Katanning Town Hall on Austral Terrace, one of the buildings on the trail, March 2018.",
+            "credit": "Photograph: Bahnfrend, 5 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_Town_Hall,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "bicentenary",
+          "sort": "2026-12-26",
+          "dateLabel": "December 2026",
+          "title": "Albany turns two hundred",
+          "place": "Albany",
+          "hook": "Albany marks its bicentenary three years before Perth. In March 2026 Kari Kola lit King George Sound for nine nights with FORM and local Aboriginal Elders, and sixteen works for Sculpture at Binalup stood at Middleton Beach in April.",
+          "more": [],
+          "image": {
+            "src": "images/replica-of-the-brig-amity-albany-2022-13.jpg",
+            "alt": "The wooden replica ship beside the harbour",
+            "caption": "The replica of the brig Amity, Albany.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_of_the_Brig_Amity,_Albany,_2022_13.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Albany 2026, the bicentenary site",
+              "url": "https://albany2026.com.au"
+            },
+            {
+              "label": "Sculpture at Binalup",
+              "url": "https://www.sculptureatbinalup.com.au/"
+            }
+          ],
+          "noMap": true
+        }
+      ]
+    }
+  ]
+}

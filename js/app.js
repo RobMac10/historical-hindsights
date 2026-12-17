@@ -78,14 +78,56 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=41").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=41`).then((r) => r.json()))
+      fetch("data/map.json?v=42").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=42`).then((r) => r.json()))
     ]);
     mapData = map;
     loaded.forEach((region) => {
       regions[region.id] = region;
     });
-    window.addEventListener("hashchange", render);
+    // Remember where the reader was on each screen, so Back returns to the same spot.
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    let navId = (history.state && history.state.navId) || 0;
+    let navCounter = navId;
+    const navScrolls = {};
+    history.replaceState({ ...(history.state || {}), navId, backToContents: 0 }, "");
+    window.addEventListener("scroll", () => { navScrolls[navId] = window.scrollY; }, { passive: true });
+    window.addEventListener("hashchange", () => {
+      navScrolls[navId] = window.scrollY;
+      const before = (history.state && history.state.backToContents) || 0;
+      const forward = navForward;
+      navForward = false;
+      render();
+      const st = history.state || {};
+      if (typeof st.navId === "number") {
+        // Back or Forward button: this screen was visited before.
+        navId = st.navId;
+        if (typeof navScrolls[navId] === "number") restoreScroll(navScrolls[navId]);
+        else window.scrollTo(0, 0);
+        return;
+      }
+      // A new screen.
+      navCounter += 1;
+      navId = navCounter;
+      const steps = isContentsView() ? 0 : (forward ? before + 1 : 0);
+      history.replaceState({ ...st, navId, backToContents: steps }, "");
+      window.scrollTo(0, 0);
+    });
+    document.addEventListener("click", (event) => {
+      const link = event.target.closest && event.target.closest('a[href^="#/"]');
+      if (link && link.getAttribute("href") !== location.hash) navForward = true;
+    }, true);
+    // "Contents" goes back to the contents screen the reader came from, at the same spot.
+    // If the reader arrived by a direct link, it opens the contents instead.
+    document.addEventListener("click", (event) => {
+      const btn = event.target.closest && event.target.closest("[data-contents]");
+      if (!btn) return;
+      const steps = (history.state && history.state.backToContents) || 0;
+      if (steps > 0) {
+        event.preventDefault();
+        history.go(-steps);
+      }
+    });
     document.addEventListener("keydown", (event) => {
       if (document.getElementById("lightbox")) return;
       if (event.key === "Escape" && location.hash.includes("/")) {
@@ -100,6 +142,46 @@ async function boot() {
     app.innerHTML = `<div class="shell"><h1>The companion did not load</h1><p>Open this folder with a local web server, then reload. A direct file link cannot fetch the region files.</p></div>`;
   }
 }
+
+let navForward = false;
+function restoreScroll(y) {
+  window.scrollTo(0, y);
+  // Pictures load late, so try again shortly after.
+  let tries = 0;
+  const again = () => {
+    if (Math.abs(window.scrollY - y) > 2 && tries < 10) { window.scrollTo(0, y); tries += 1; setTimeout(again, 120); }
+  };
+  setTimeout(again, 120);
+}
+
+function isContentsView() {
+  const h = location.hash;
+  return h === "#/" || h === "#/south" || h === "#/metro";
+}
+
+// Sticky bar at the top of every screen except the cover and the contents.
+function addTopBar() {
+  const old = document.querySelector(".top-bar");
+  if (old) old.remove();
+  document.body.classList.remove("has-top-bar");
+  const h = location.hash;
+  if (!h || h === "#" || h === "#/cover" || isContentsView()) return;
+  if (app.textContent === "Loading the map.") return;
+  const bar = document.createElement("nav");
+  bar.className = "top-bar";
+  bar.setAttribute("aria-label", "Contents");
+  bar.innerHTML = '<a class="top-bar-contents" href="#/" data-contents><span aria-hidden="true">\u2039</span> Contents</a><span class="top-bar-title">Historical Hindsights</span>';
+  document.body.insertBefore(bar, document.body.firstChild.nextSibling);
+  document.body.classList.add("has-top-bar");
+  // Older "Contents" links on the page go back the same way as the bar.
+  app.querySelectorAll('a[href="#/"]').forEach((a) => a.setAttribute("data-contents", ""));
+}
+
+const renderPage = render;
+render = function () {
+  renderPage();
+  addTopBar();
+};
 
 function render() {
   const parts = (location.hash || "#/").replace(/^#/, "").split("/").filter(Boolean);
@@ -116,6 +198,7 @@ function render() {
   if (head === "classroom") return renderClassroom();
   if (head === "teaching") return renderTeaching();
   if (head === "didyouknow") return renderFunFacts();
+  if (head === "zoommap") return renderZoomMap();
   renderHome();
 }
 
@@ -133,6 +216,10 @@ function renderHome() {
       <span class="region-copy"><strong>${esc(region.name)}</strong><small>${ready ? `${regionCount(region).total} Arty Facts` : "Coming soon"}</small></span>
     </a></li>`;
   }).join("");
+  const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=42" alt="">
+      <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
+    </a></li>`;
 
   app.innerHTML = `<div class="shell">
     <header class="home-hero hero-photo">
@@ -165,13 +252,7 @@ function renderHome() {
       ${sliderHTML()}
       <p class="map-note">Numbers follow the order of settlement. Region areas are approximate. Slide through time to light up the regions with stories up to that era.</p>
     </div>
-    <section class="real-map" aria-labelledby="real-map-h">
-      <h2 id="real-map-h">Zoom into Western Australia</h2>
-      <div class="real-map-frame" id="realMap" role="region" aria-label="Zoomable street map of Western Australia" tabindex="0"></div>
-      <div class="real-map-tools"><button type="button" id="realMapReset">Show all of WA</button></div>
-      <p class="map-note">Pinch or use the plus and minus buttons to zoom, and drag to move. On a computer, click the map first, then use the scroll wheel to zoom.</p>
-    </section>
-    <ol class="region-list">${list}</ol>
+    <ol class="region-list">${mapCard}${list}</ol>
     <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/teaching">Ways of teaching</a> · <a href="#/didyouknow">Did You Know?</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
     <section class="about-app" aria-labelledby="about-app-h">
       <h2 id="about-app-h">About this app</h2>
@@ -184,7 +265,6 @@ function renderHome() {
   </div>`;
 
   drawMap(view);
-  drawRealMap();
   bindMapPick();
   showRegionPanel();
   bindSlider(zoomed);
@@ -194,6 +274,24 @@ function renderHome() {
       location.hash = v === "all" ? "#/" : "#/" + v;
     });
   });
+}
+
+// The zoomable street map, on its own screen (opened from the Map card on the contents page).
+function renderZoomMap() {
+  document.title = "Map — Historical Hindsights";
+  app.innerHTML = `<div class="shell zoom-map-page">
+    <header class="page-head">
+      <p class="eyebrow">Western Australia</p>
+      <h1>Map</h1>
+    </header>
+    <section class="real-map" aria-label="Map">
+      <div class="real-map-frame" id="realMap" role="region" aria-label="Zoomable street map of Western Australia" tabindex="0"></div>
+      <div class="real-map-tools"><button type="button" id="realMapReset">Show all of WA</button></div>
+      <p class="map-note">Pinch or use the plus and minus buttons to zoom, and drag to move. On a computer, click the map first, then use the scroll wheel to zoom.</p>
+    </section>
+    <p class="zoom-map-back"><a class="primary" href="#/">Back to contents</a></p>
+  </div>`;
+  drawRealMap();
 }
 
 // A real, zoomable street map of Western Australia (Leaflet and OpenStreetMap tiles).
@@ -339,10 +437,10 @@ function renderRegion(id) {
   document.title = `${region.name} — Historical Hindsights`;
   if (region.status !== "ready") {
     app.innerHTML = `<div class="shell">
-      <a class="back" href="#/">Map</a>
+      <a class="back" href="#/">Contents</a>
       <h1>Coming soon</h1>
       <p>${esc(region.name)} is not in the app yet.</p>
-      <p><a href="#/">Back to the map</a></p>
+      <p><a href="#/">Back to contents</a></p>
     </div>`;
     return;
   }
@@ -352,7 +450,7 @@ function renderRegion(id) {
     return `<section class="section-block"><h2>${esc(section.title)}</h2><ol class="timeline">${body}</ol></section>`;
   }).join("");
   app.innerHTML = `<div class="shell">
-    <a class="back" href="#/">Map</a>
+    <a class="back" href="#/">Contents</a>
     <header class="page-head">
       <p class="eyebrow">${esc(numLabel(region))}. ${esc(region.shortName)}</p>
       <h1>${esc(region.name)}</h1>
@@ -450,8 +548,7 @@ function renderBooks(regionId, pointId) {
       '</div></li>').join("");
   app.innerHTML = '<article class="story books-page">' +
     '<div class="story-top">' +
-      '<a class="back" href="' + storyHref + '">Back to the story' + '</a>' +
-    '</div>' +
+      '<a class="back" href="' + storyHref + '">Back to the story' + '</a>' +    '</div>' +
     '<div class="story-body">' +
       '<p class="eyebrow">Arty Facts</p>' +
       '<h1>Read with kids</h1>' +
@@ -515,7 +612,7 @@ function renderStory(regionId, pointId) {
   app.innerHTML = `<article class="story">
     <div class="story-top">
       <a class="back" href="#/region/${esc(regionId)}">Timeline</a>
-      <button type="button" class="close-button" id="closeStory">Close</button>
+      <span class="story-top-right"><button type="button" class="close-button" id="closeStory">Close</button></span>
     </div>
     ${image}
     <div class="story-body">
@@ -661,7 +758,7 @@ function renderWhole(booksOnly) {
     return `<section class="section-block"><h2>${esc(section.title)}</h2><ol class="timeline">${items || `<li><p class="fine">Nothing in this section yet.</p></li>`}</ol></section>`;
   }).join("");
   app.innerHTML = `<div class="shell">
-    <a class="back" href="#/">Map</a>
+    <a class="back" href="#/">Contents</a>
     <header class="page-head">
       <p class="eyebrow">All regions</p>
       <h1>Whole State timeline</h1>
@@ -678,7 +775,7 @@ function renderEnding() {
   document.title = "Ending — Historical Hindsights";
   const image = ENDING.image;
   app.innerHTML = `<div class="shell ending">
-    <a class="back" href="#/">Map</a>
+    <a class="back" href="#/">Contents</a>
     <h1>Ending</h1>
     <figure class="figure">
       <img src="${esc(image.src)}" alt="${esc(image.alt)}">
@@ -728,7 +825,7 @@ function renderCredits() {
     <div><a href="${esc(image.sourceUrl)}" target="_blank" rel="noopener noreferrer">Source</a></div>
   </li>`).join("");
   app.innerHTML = `<div class="shell">
-    <a class="back" href="#/">Map</a>
+    <a class="back" href="#/">Contents</a>
     <h1>Image credits</h1>
     <p class="deck">Every picture is public domain or openly licensed. The state outline is derived from Natural Earth 1:50m admin-1, public domain.</p>
     <ul class="credits-list">${items}</ul>
@@ -738,7 +835,7 @@ function renderCredits() {
 function renderClassroom() {
   document.title = "How to use me in the classroom — Historical Hindsights";
   app.innerHTML = `<div class="shell classroom-page">
-    <a class="back" href="#/">Map</a>
+    <a class="back" href="#/">Contents</a>
     <h1>How to use me in the classroom</h1>
     <p>I was a teacher, and I spent fifty years on school camps, school excursions and work trips, so I wrote this part with a class in mind. This app works on a computer, a tablet or a phone.</p>
     <h2>Planning an excursion or a school camp stop</h2>
@@ -755,7 +852,7 @@ function renderClassroom() {
     <p>The book and this app can be used together in class. Read the chapter first, then open the same region in this app and look at the artworks in pictures.</p>
     <h2>Ways of teaching</h2>
     <p>The School Curriculum and Standards Authority publishes ways of teaching for Humanities and Social Sciences, with sample lessons for each year from Pre-primary to Year 10. The <a href="#/teaching">Ways of teaching</a> page links to them.</p>
-    <p class="classroom-back"><a class="primary classroom-button" href="#/">Back to the map</a></p>
+    <p class="classroom-back"><a class="primary classroom-button" href="#/">Back to contents</a></p>
   </div>`;
   window.scrollTo(0, 0);
 }
@@ -971,11 +1068,11 @@ function renderFunFacts() {
     return '<section class="funfacts-region"><h2>' + esc(region.shortName || region.name) + '</h2><ul>' + items.join("") + '</ul></section>';
   }).join("");
   app.innerHTML = '<div class="shell classroom-page funfacts-page">' +
-    '<a class="back" href="#/">Map</a>' +
+    '<a class="back" href="#/">Contents</a>' +
     '<h1>' + FUNFACTS_ICON + '<span>Did You Know?</span></h1>' +
     '<p>This list shows every Did You Know? in the app, grouped by region. Tap a heading to open its story, then tap the Did You Know? button there to read it.</p>' +
     groups +
-    '<p class="classroom-back"><a class="primary classroom-button" href="#/">Back to the map</a></p>' +
+    '<p class="classroom-back"><a class="primary classroom-button" href="#/">Back to contents</a></p>' +
   '</div>';
   window.scrollTo(0, 0);
 }
@@ -1295,7 +1392,7 @@ function renderGallery(id) {
     ? `<nav class="era-jump" aria-label="Jump to a time">${eraSeen.map((e) => `<a href="#/region/${esc(region.id)}/gallery" data-jump="${e.id}">${esc(ERAS[e.era].label)}</a>`).join("")}</nav>`
     : "";
   app.innerHTML = `<div class="shell wide">
-    <a class="back" href="#/">Map</a>
+    <a class="back" href="#/">Contents</a>
     <header class="page-head">
       <p class="eyebrow">${esc(numLabel(region))}. ${esc(region.shortName)} · Arty Facts, in time order</p>
       <h1>${esc(region.name)}</h1>
@@ -1305,7 +1402,7 @@ function renderGallery(id) {
     ${jump}
     <div class="story-stream">${cards}</div>
   </div>
-  <div class="dock"><a class="ghost" href="#/">Back to the map</a><a class="primary" href="#/whole">Whole State timeline</a></div>`;
+  <div class="dock"><a class="ghost" href="#/">Back to contents</a><a class="primary" href="#/whole">Whole State timeline</a></div>`;
   app.querySelectorAll("[data-gallery-index]").forEach((button) => {
     button.addEventListener("click", () => openLightbox(items, Number(button.dataset.galleryIndex), button));
   });

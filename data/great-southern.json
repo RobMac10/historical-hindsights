@@ -161,7 +161,15 @@
               "url": "https://redcoat-settlerswa.com/military-posts/kojonup-first-the-spring/"
             }
           ],
-          "mapsQuery": "Kodja Place, Kojonup WA"
+          "mapsQuery": "Kodja Place, Kojonup WA",
+          "image": {
+            "src": "images/kodja-place-rose-maze-2021.jpg",
+            "alt": "A long bed of red roses beside a gravel path under a blue sky",
+            "caption": "The rose maze at the Kodja Place, Kojonup, April 2021.",
+            "credit": "Photograph: Calistemon, 9 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kodja_Place_Rose_Maze,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "kaat-nyiny",
@@ -459,7 +467,15 @@
               "url": "https://www.kodjaplace.com.au/"
             }
           ],
-          "mapsQuery": "Kojonup Military Barracks, Kojonup WA"
+          "mapsQuery": "Kojonup Military Barracks, Kojonup WA",
+          "image": {
+            "src": "images/kojonup-old-barracks-2021.jpg",
+            "alt": "A small old stone building with a stone chimney among trees",
+            "caption": "The Old Barracks at Kojonup, April 2021.",
+            "credit": "Photograph: Calistemon, 9 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Old_Barracks,_Kojonup,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "wellstead",
@@ -561,7 +577,15 @@
               "url": "https://premiermillhotel.com/frederick-henry-piesse"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "image": {
+            "src": "images/katanning-railway-station-platform-2018.jpg",
+            "alt": "A railway platform and station verandah beside the tracks",
+            "caption": "The railway station at Katanning, on the Great Southern line, March 2018.",
+            "credit": "Photograph: Bahnfrend, 5 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_railway_station,_2018_(02).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "premier-mill",
@@ -584,7 +608,15 @@
               "url": "https://www.lostkatanning.com/katanning-mill-opening/"
             }
           ],
-          "mapsQuery": "Premier Mill Hotel, Katanning WA"
+          "mapsQuery": "Premier Mill Hotel, Katanning WA",
+          "image": {
+            "src": "images/katanning-roller-flour-mill-2021.jpg",
+            "alt": "A tall red-brick mill building with a modern glass ground floor",
+            "caption": "The old Katanning Roller Flour Mill, now the Premier Mill Hotel, April 2021.",
+            "credit": "Photograph: Calistemon, 6 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_Roller_Flour_Mill,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "princess-royal-fortress",
@@ -884,7 +916,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "image": {
+            "src": "images/albany-whaling-station-flensing-deck.jpg",
+            "alt": "A long concrete whale flensing deck by the sea with old sheds beside it",
+            "caption": "The flensing deck at Albany's Historic Whaling Station, the old Cheynes Beach whaling station, April 2022.",
+            "credit": "Photograph: Calistemon, 22 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flensing_deck_at_Albany%27s_Historic_Whaling_Station,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "desert-mounted",
@@ -1041,7 +1081,15 @@
               "url": "https://www.amazingalbany.com.au/documents/2312/10-great-walks-6-point-possession-heritage-trail"
             }
           ],
-          "mapsQuery": "Point Possession Heritage Trail, Albany WA"
+          "mapsQuery": "Point Possession Heritage Trail, Albany WA",
+          "image": {
+            "src": "images/vancouvers-cairn-point-possession.jpg",
+            "alt": "A rough stone cairn with a plaque on a granite headland",
+            "caption": "Vancouver's Cairn on Point Possession, Albany.",
+            "credit": "Photograph: Hughesdarren, 22 June 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:VancouversCairn.JPG",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "tree-top-walk",
@@ -1245,7 +1293,15 @@
               "url": "https://www.abc.net.au/news/2016-04-17/albany-urban-art-project-adds-colour-to-city-streets/7333096"
             }
           ],
-          "mapsQuery": "York Street, Albany WA"
+          "mapsQuery": "York Street, Albany WA",
+          "image": {
+            "src": "images/york-street-albany-2018.jpg",
+            "alt": "A wide main street of old shopfronts with a flower bed roundabout",
+            "caption": "York Street, Albany, March 2018. The laneway artworks are not shown.",
+            "credit": "Photograph: Bahnfrend, 7 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:York_Street,_Albany,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "marwick",
@@ -1267,7 +1323,15 @@
               "url": "https://www.wapublicartinventory.com/inventory/art-inventory-chad-marwick-mutton-bird"
             }
           ],
-          "mapsQuery": "From Cheynes to Mutton Bird mural, Stirling Terrace, Albany WA"
+          "mapsQuery": "From Cheynes to Mutton Bird mural, Stirling Terrace, Albany WA",
+          "image": {
+            "src": "images/stirling-terrace-albany-2019.jpg",
+            "alt": "An old main street with shops and a heritage building on the corner",
+            "caption": "Stirling Terrace, Albany, February 2019. The mural is not shown.",
+            "credit": "Photograph: Bahnfrend, 1 February 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stirling_Terrace,_Albany,_2019_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "lions-park-flags",
@@ -1338,7 +1402,15 @@
               "url": "https://www.publicsilotrail.com/albany/"
             }
           ],
-          "mapsQuery": "PUBLIC Silo Trail, Ravensthorpe WA"
+          "mapsQuery": "PUBLIC Silo Trail, Ravensthorpe WA",
+          "image": {
+            "src": "images/albany-silo-art-yok-sheryo.jpg",
+            "alt": "A white grain silo painted with a big red and black leafy sea dragon",
+            "caption": "The silo mural by Yok and Sheryo on the Albany grain terminal, one of the Great Southern stops on the trail.",
+            "credit": "Photograph: Dan arndt, 13 October 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albany_Silo_Art.jpg",
+            "licence": "CC0"
+          }
         },
         {
           "id": "katanning-2017",
@@ -1637,7 +1709,15 @@
               "url": "https://kmtcontracting.com.au/rocky-gully-soldier-settler-memorial/"
             }
           ],
-          "mapsQuery": "Rocky Gully WA"
+          "mapsQuery": "Rocky Gully WA",
+          "image": {
+            "src": "images/muirs-highway-rocky-gully.jpg",
+            "alt": "A quiet country highway through Rocky Gully with bush on each side",
+            "caption": "Muirs Highway at Rocky Gully, January 2018. The memorial is not shown.",
+            "credit": "Photograph: Hughesdarren, 14 January 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muirs_Highway_at_Rocky_Gully.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "innes-mural",
@@ -1655,7 +1735,15 @@
               "url": "https://www.katanning.wa.gov.au/documents/10954/visit-katanning-art-trail-brochure"
             }
           ],
-          "mapsQuery": "Katanning Railway Station, Katanning WA"
+          "mapsQuery": "Katanning Railway Station, Katanning WA",
+          "image": {
+            "src": "images/katanning-railway-station-2021.jpg",
+            "alt": "A small heritage railway station building behind a white fence",
+            "caption": "The former Katanning railway station, April 2021. The mural is not shown.",
+            "credit": "Photograph: Calistemon, 6 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_railway_station,_April_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "lighting-the-sound",
@@ -1673,7 +1761,15 @@
               "url": "https://form.net.au/work/lighting-the-sound"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "image": {
+            "src": "images/king-george-sound-panorama.jpg",
+            "alt": "A view over bush to the open water of a large sound and distant headlands",
+            "caption": "King George Sound, Albany.",
+            "credit": "Photograph: Hughesdarren, 28 April 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_George_Sound_Panoramic_01.jpg",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "binalup",
@@ -1691,7 +1787,15 @@
               "url": "https://www.sculptureatbinalup.com.au/"
             }
           ],
-          "mapsQuery": "Middleton Beach, Albany WA"
+          "mapsQuery": "Middleton Beach, Albany WA",
+          "image": {
+            "src": "images/middleton-beach-albany-2022.jpg",
+            "alt": "A long curving white sand beach with a footpath beside it",
+            "caption": "Middleton Beach, Albany, April 2022. The sculptures are not shown.",
+            "credit": "Photograph: Calistemon, 23 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Middleton_Beach,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "noongar-time-walk",
@@ -1735,7 +1839,15 @@
               "url": "https://trailswa.com.au/news-events/article/look-listen-feel-denmark-waterways-trails"
             }
           ],
-          "mapsQuery": "Kwoorabup River Walk, Denmark WA"
+          "mapsQuery": "Kwoorabup River Walk, Denmark WA",
+          "image": {
+            "src": "images/denmark-river-berridge-park.jpg",
+            "alt": "A calm river with trees and a grassy park on its bank",
+            "caption": "The Denmark River (Kwoorabup) beside Berridge Park, Denmark.",
+            "credit": "Photograph: BaroBert, 8 May 2001.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denmark_River_and_Berridge_Park_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "albany-art-trail",
@@ -1773,7 +1885,15 @@
               "url": "https://www.katanning.wa.gov.au/documents/10952/visit-katanning-heritage-trail-brochure"
             }
           ],
-          "mapsQuery": "Katanning Heritage Trail, Katanning WA"
+          "mapsQuery": "Katanning Heritage Trail, Katanning WA",
+          "image": {
+            "src": "images/katanning-town-hall-2018.jpg",
+            "alt": "A white two-storey Federation-era town hall with a decorated front",
+            "caption": "The Katanning Town Hall on Austral Terrace, one of the buildings on the trail, March 2018.",
+            "credit": "Photograph: Bahnfrend, 5 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_Town_Hall,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "bicentenary",

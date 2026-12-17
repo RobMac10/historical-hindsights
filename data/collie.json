@@ -188,7 +188,15 @@
               "url": "https://www.labourhistory.org.au/wp-content/uploads/2016/12/papers-in-labour-history-no-9_wa.pdf"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "image": {
+            "src": "images/collie-coal-mining-memorial.jpg",
+            "alt": "A bronze miner leading a pony and a coal skip under an arch marked Western Collieries Ltd",
+            "caption": "The Coal Mining Memorial in Collie, April 2022.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coal_Mining_Memorial,_Collie,_April_2022.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "timber",
@@ -211,7 +219,15 @@
               "url": "https://www.colliemuraltrail.com/murals"
             }
           ],
-          "mapsQuery": "Collie Mineworkers Institute, 75 Throssell Street, Collie WA"
+          "mapsQuery": "Collie Mineworkers Institute, 75 Throssell Street, Collie WA",
+          "image": {
+            "src": "images/collie-throssell-street-heritage-buildings.jpg",
+            "alt": "A row of old two-storey shopfronts with verandahs on a country main street",
+            "caption": "Heritage-listed buildings on Throssell Street, Collie, April 2022.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heritage_listed_buildings_on_Throssell_Street,_Collie,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "omeara",
@@ -236,7 +252,15 @@
               "url": "https://anzacportal.dva.gov.au/stories/biographies/martin-omeara"
             }
           ],
-          "mapsQuery": "Soldiers Park, Collie WA"
+          "mapsQuery": "Soldiers Park, Collie WA",
+          "image": {
+            "src": "images/collie-soldiers-park-memorial.jpg",
+            "alt": "A tall stone obelisk war memorial in a park",
+            "caption": "The war memorial in Soldiers' Park, Collie, April 2022.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soldiers%27_Park,_Collie,_April_2022_08.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "soldiers",
@@ -322,7 +346,15 @@
               "url": "https://www.colliemuraltrail.com/murals-1/ernie-louise-turpin-margaret-kous-collie-co-operative-society"
             }
           ],
-          "mapsQuery": "Coalfields Museum, 161 Throssell Street, Collie WA"
+          "mapsQuery": "Coalfields Museum, 161 Throssell Street, Collie WA",
+          "image": {
+            "src": "images/collie-river-lions-park.jpg",
+            "alt": "A calm river reflecting trees and bush",
+            "caption": "The Collie River seen from Lions Park in Collie.",
+            "credit": "Photograph: Orderinchaos, 29 July 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collie_River_from_Lions_Park_1.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "theatre",
@@ -345,7 +377,15 @@
               "url": "https://www.colliemuraltrail.com/murals"
             }
           ],
-          "mapsQuery": "64 Forrest Street, Collie WA"
+          "mapsQuery": "64 Forrest Street, Collie WA",
+          "image": {
+            "src": "images/collie-forrest-steere-street.jpg",
+            "alt": "A roundabout at a town street corner with shops behind",
+            "caption": "Forrest Street, Collie, at the corner of Steere Street, January 2026. The mural is not shown.",
+            "credit": "Photograph: Calistemon, 28 January 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intersection_of_Forrest_and_Steere_Street,_Collie,_Western_Australia,_January_2026.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "marron",
@@ -441,7 +481,15 @@
             }
           ],
           "mapsQuery": "Woolworths, Collie WA",
-          "noPhoto": ""
+          "noPhoto": "",
+          "image": {
+            "src": "images/collie-mineworkers-institute.jpg",
+            "alt": "A long white two-storey building with a brick chimney on a street corner",
+            "caption": "The Collie Mineworkers Institute, April 2022. The mural is not shown.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collie_Mineworkers_Institute,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "shop-window",

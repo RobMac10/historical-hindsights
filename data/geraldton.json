@@ -151,7 +151,15 @@
               "url": "https://visit.museum.wa.gov.au/geraldton/shipwrecks-gallery"
             }
           ],
-          "mapsQuery": "Museum of Geraldton, 2 Museum Place, Geraldton WA"
+          "mapsQuery": "Museum of Geraldton, 2 Museum Place, Geraldton WA",
+          "image": {
+            "src": "images/museum-of-geraldton-2023.jpg",
+            "alt": "A modern museum building with its name on the wall and an old ship's engine on the lawn",
+            "caption": "The Museum of Geraldton, October 2023. The Zeewijk relics are not shown.",
+            "credit": "Photograph: DaHuzyBru, 21 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Geraldton_October_2023_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "saint-alouarn",
@@ -463,7 +471,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "image": {
+            "src": "images/perrets-plantation-tank-carnarvon.jpg",
+            "alt": "An old faded photo of four people in the water of a big farm tank",
+            "caption": "Bathing in the big water tank on Perret's plantation, Carnarvon, about 1930.",
+            "credit": "Photograph: unknown photographer, about 1930.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bathing_in_the_big_tank_on_Perret%27s_plantation,_Carnarvon_(cropped)_01.png",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "northampton-churches",
@@ -508,7 +524,15 @@
               "url": "https://www.monsignorhawes.com/heritagecentre/"
             }
           ],
-          "mapsQuery": "Dominican chapel, Yalgoo WA"
+          "mapsQuery": "Dominican chapel, Yalgoo WA",
+          "image": {
+            "src": "images/yalgoo-dominican-chapel-2021.jpg",
+            "alt": "A small stone chapel with a white bell tower on red earth",
+            "caption": "Hawes's Dominican chapel of St Hyacinth at Yalgoo, September 2021.",
+            "credit": "Photograph: Calistemon, 12 September 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dominican_Convent_Chapel_of_St_Hyacinth,_Yalgoo,_September_2021_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "smithy",
@@ -715,7 +739,15 @@
               "coverAlt": "Front cover of Flute: A Dolphin’s Wild Journey Home by Kasey Whitelaw",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=Flute%20Whitelaw"
             }
-          ]
+          ],
+          "image": {
+            "src": "images/monkey-mia-dolphin.jpg",
+            "alt": "A dolphin swimming in clear shallow water",
+            "caption": "A dolphin in the shallows at Monkey Mia, October 2010.",
+            "credit": "Photograph: Dinkum, 25 October 2010.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dolphin_-_Monkey_Mia,_WA.JPG",
+            "licence": "CC0"
+          }
         },
         {
           "id": "exmouth",
@@ -734,7 +766,15 @@
               "url": "https://www.ningaloocentre.com.au/"
             }
           ],
-          "mapsQuery": "Exmouth WA"
+          "mapsQuery": "Exmouth WA",
+          "image": {
+            "src": "images/harold-e-holt-vlf-masts.jpg",
+            "alt": "Tall thin radio masts standing in a line on flat sandy country",
+            "caption": "The very low frequency radio masts of the Harold E. Holt naval communication station near Exmouth, December 2019.",
+            "credit": "Photograph: BrettMontgomery, 15 December 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naval_Communication_Station_Harold_E._Holt_VLF_transmitter_masts.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "tracking",
@@ -885,7 +925,15 @@
               "url": "https://irwinhistory.org.au/port-denison-heritage-trail/"
             }
           ],
-          "mapsQuery": "Fishermen's Memorial, Leander Point, Port Denison WA"
+          "mapsQuery": "Fishermen's Memorial, Leander Point, Port Denison WA",
+          "image": {
+            "src": "images/port-denison-fishermens-memorial.jpg",
+            "alt": "A white and red obelisk on a stone lookout above the sea",
+            "caption": "The Fishermen's Memorial obelisk on Leander Point, Port Denison, September 2021.",
+            "credit": "Photograph: Calistemon, 10 September 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishermen%27s_Memorial_Lookout_%26_Obelisk,_Port_Denison,_September_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         }
       ]
     },
@@ -1029,7 +1077,15 @@
               "url": "https://www.countryman.com.au/countryman/country-communities/northampton-visitors-make-ewe-turn-for-art-ng-b88892094z"
             }
           ],
-          "mapsQuery": "Northampton WA"
+          "mapsQuery": "Northampton WA",
+          "image": {
+            "src": "images/northampton-hampton-street-2007.jpg",
+            "alt": "A quiet country main street with old buildings and power poles",
+            "caption": "Hampton Street, the main street of Northampton, July 2007. The painted sheep are not shown.",
+            "credit": "Photograph: Orderinchaos, 6 July 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northampton_Hampton_St.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "eneabba-wsls",
@@ -1151,7 +1207,15 @@
               "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/indian-ocean-territories"
             }
           ],
-          "mapsQuery": "Museum of Geraldton, Geraldton WA"
+          "mapsQuery": "Museum of Geraldton, Geraldton WA",
+          "image": {
+            "src": "images/museum-of-geraldton-entrance-2023.jpg",
+            "alt": "The entrance to a modern museum with a big sign above the doors",
+            "caption": "The entrance of the Museum of Geraldton, October 2023. The exhibition is not shown.",
+            "credit": "Photograph: DaHuzyBru, 21 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Geraldton_October_2023_05.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "perenjori",
@@ -1194,7 +1258,15 @@
               "url": "https://artgallery.cgg.wa.gov.au/profiles/artgallery/assets/clientdata/public_art_walk_trail_map_brochure_2026.pdf"
             }
           ],
-          "mapsQuery": "Geraldton Visitor Centre, Geraldton WA"
+          "mapsQuery": "Geraldton Visitor Centre, Geraldton WA",
+          "image": {
+            "src": "images/geraldton-visitor-centre-2007.jpg",
+            "alt": "A two-storey heritage stone building beside a road with big trees",
+            "caption": "The Geraldton visitor centre, July 2007.",
+            "credit": "Photograph: Orderinchaos, 4 July 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_geraldton_cbd_visitor_centre_1.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "trail-carnarvon",

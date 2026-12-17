@@ -222,7 +222,15 @@
               "url": "https://visit.yilgarn.wa.gov.au/towns/southern-cross.aspx"
             }
           ],
-          "mapsQuery": "Southern Cross WA"
+          "mapsQuery": "Southern Cross WA",
+          "image": {
+            "src": "images/gold-syndicate-1887-collage.jpg",
+            "alt": "A collage of old portrait photographs of bearded men, titled W.A. Syndicate who discovered the Eastern Goldfields, Oct 1887",
+            "caption": "Portraits of the 1887 prospecting syndicate that found gold in the eastern goldfields, from a 1933 collage.",
+            "credit": "Photograph: unknown photographers (collage made in 1933).",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slwa_b1976225_1.jpg",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "cunderdin",
@@ -449,7 +457,15 @@
               "url": "https://www.cbh.com.au/media-releases/2023/04/cbh-group-celebrates-90-year-milestone"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "image": {
+            "src": "images/yealering-cbh-grain-receival.jpg",
+            "alt": "Tall white grain silos and loading gear beside a railway line",
+            "caption": "A CBH grain receival and storage point at Yealering, September 2013.",
+            "credit": "Photograph: JarrahTree, 25 September 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yealering_grain_receival_and_storage.JPG",
+            "licence": "CC BY 2.5 au"
+          }
         },
         {
           "id": "beringbooding",
@@ -496,7 +512,15 @@
               "url": "https://www.farmweekly.com.au/story/5672506/merredin-military-museum-tour-de-force/"
             }
           ],
-          "mapsQuery": "Merredin Peak Military Hospital Site, Merredin WA"
+          "mapsQuery": "Merredin Peak Military Hospital Site, Merredin WA",
+          "image": {
+            "src": "images/merredin-army-hospital-memorial.jpg",
+            "alt": "A granite boulder with a plaque in a small garden bed",
+            "caption": "The memorial to the 2/1st Australian General Hospital at Merredin, put up in 1991.",
+            "credit": "Photograph: Orderinchaos, 17 April 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merredin_army_hospital_memorial.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "jones-silo",
@@ -682,7 +706,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "image": {
+            "src": "images/meckering-earthquake-damage-1968.jpg",
+            "alt": "An old black and white photo of flattened buildings beside a road",
+            "caption": "Earthquake damage in Meckering, 1968.",
+            "credit": "Photograph: Bernardmorey, 1968.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meckering_Earthquake.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "corrigin",
@@ -884,7 +916,15 @@
               "url": "https://www.wheatbelttourism.com/how-to-get-here/self-drive-trails/public-silo-trail/"
             }
           ],
-          "mapsQuery": "Merredin Silo Art, Merredin WA"
+          "mapsQuery": "Merredin Silo Art, Merredin WA",
+          "image": {
+            "src": "images/merredin-cbh-silos-2013.jpg",
+            "alt": "Tall concrete grain silos beside railway yards at dawn",
+            "caption": "The CBH grain silos at Merredin in September 2013, before the silo art was painted.",
+            "credit": "Photograph: JarrahTree, 25 September 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merredin_silo_at_sunrise.JPG",
+            "licence": "CC BY 2.5 au"
+          }
         },
         {
           "id": "pingrup",
@@ -925,7 +965,15 @@
               "url": "https://www.publicsilotrail.com/northam/"
             }
           ],
-          "mapsQuery": "Northam Flour Mill, Northam WA"
+          "mapsQuery": "Northam Flour Mill, Northam WA",
+          "image": {
+            "src": "images/northam-flour-mill-last-swans.jpg",
+            "alt": "A tall mill wall painted with huge white swans in flight on a pale pink and peach background",
+            "caption": "The Last Swans by Amok Island on the Northam Flour Mill, June 2022.",
+            "credit": "Photograph: Dan arndt, 26 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northam_Flour_Mill_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         }
       ]
     }

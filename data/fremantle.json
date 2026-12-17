@@ -112,7 +112,15 @@
               "coverAlt": "Front cover of I Hope It's Pretty There by Alex Kopp",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=I%20Hope%20It%27s%20Pretty%20There%20Kopp"
             }
-          ]
+          ],
+          "image": {
+            "src": "images/gage-roads-from-burt-street-2017.jpg",
+            "alt": "Ships at anchor out at sea, seen over stacked shipping containers",
+            "caption": "Ships at anchor in Gage Roads, seen from Burt Street, Fremantle, January 2017.",
+            "credit": "Photograph: JarrahTree, 14 January 2017.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gage_roads_from_Burt_Street_Fremantle.jpg",
+            "licence": "CC BY 2.5 au"
+          }
         },
         {
           "id": "rous-head",
@@ -135,7 +143,15 @@
               "url": "https://www.foundingdocs.gov.au/item-did-93.html"
             }
           ],
-          "mapsQuery": "Rous Head, North Fremantle WA"
+          "mapsQuery": "Rous Head, North Fremantle WA",
+          "image": {
+            "src": "images/rous-head-harbour-2022.jpg",
+            "alt": "A road along a rock sea wall beside a harbour",
+            "caption": "Rous Head, North Fremantle, July 2022. The plaques are not shown.",
+            "credit": "Photograph: Sam Wilson, 3 July 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rous_Head_Harbour,_July_2022_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "round-house-1831",
@@ -313,7 +329,15 @@
               "url": "https://fremantleprison.com.au/history-heritage/heritage/prison-collection"
             }
           ],
-          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA"
+          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA",
+          "image": {
+            "src": "images/james-walsh-cell-artwork.jpg",
+            "alt": "Faded drawings of figures in arched frames on a whitewashed cell wall",
+            "caption": "Part of James Walsh's drawings on the walls of his cell at Fremantle Prison, about 1859.",
+            "credit": "Photograph: Evad37, 7 February 2015 (artwork by James Walsh, about 1859).",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:E37_Fremantle_Prison_tour_078.JPG",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "asylum",
@@ -472,7 +496,15 @@
               "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
             }
           ],
-          "mapsQuery": "C.Y. O'Connor Beach, North Coogee WA"
+          "mapsQuery": "C.Y. O'Connor Beach, North Coogee WA",
+          "image": {
+            "src": "images/cy-oconnor-statue-in-the-surf.jpg",
+            "alt": "A metal sculpture of a man on a horse half-submerged in the sea",
+            "caption": "Tony Jones's statue of C. Y. O'Connor riding into the sea off C. Y. O'Connor Beach.",
+            "credit": "Photograph: Nachoman-au, 18 February 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:C.Y._O%27Connor_in_the_surf.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "bloody-sunday",
@@ -620,7 +652,15 @@
               "url": "https://www.visitfremantle.com.au/article/blessing-fleet-fremantle-maritime-tradition"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "image": {
+            "src": "images/fremantle-fishing-boat-harbour-2009.jpg",
+            "alt": "A boardwalk beside a harbour full of fishing boats and pleasure craft",
+            "caption": "Fremantle Fishing Boat Harbour, December 2009.",
+            "credit": "Photograph: Kcdtsg (David), 5 December 2009.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_boat_harbour_Fremantle.JPG",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "vlamingh-plate",
@@ -639,7 +679,15 @@
               "url": "https://museum.wa.gov.au/research/collections/maritime-archaeology/maritime-archaeology/de-vlamingh-plate/index.html"
             }
           ],
-          "mapsQuery": "Western Australian Shipwrecks Museum, Cliff Street, Fremantle WA"
+          "mapsQuery": "Western Australian Shipwrecks Museum, Cliff Street, Fremantle WA",
+          "image": {
+            "src": "images/de-vlamingh-plate-shipwrecks-museum.jpg",
+            "alt": "A round, dark pewter plate in a glass case with an information panel above",
+            "caption": "Willem de Vlamingh's plate on display at the WA Shipwrecks Museum, Fremantle, July 2022.",
+            "credit": "Photograph: Kgbo, 3 July 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Vlamingh_Plate,_WA_Shipwrecks_Museum,_Fremantle,_2022,_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "us-submariners",
@@ -795,7 +843,15 @@
               "url": "https://fremantleprison.com.au/history-heritage/heritage/prison-collection/"
             }
           ],
-          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA"
+          "mapsQuery": "Fremantle Prison, 1 The Terrace, Fremantle WA",
+          "image": {
+            "src": "images/fremantle-prison-art-room-cell.jpg",
+            "alt": "A cell door with 'Art Room' written in old paint on the wall above",
+            "caption": "A solitary confinement cell at Fremantle Prison that was later used as an art room, February 2015.",
+            "credit": "Photograph: Evad37, 7 February 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:E37_Fremantle_Prison_tour_034.JPG",
+            "licence": "CC0"
+          }
         },
         {
           "id": "prison-yard-mural",
@@ -844,7 +900,15 @@
               "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/06/Memorials-plaques-sculptures-and-statues.pdf"
             }
           ],
-          "mapsQuery": "Western Australian Maritime Museum, Victoria Quay, Fremantle WA"
+          "mapsQuery": "Western Australian Maritime Museum, Victoria Quay, Fremantle WA",
+          "image": {
+            "src": "images/wa-maritime-museum-from-harbour.jpg",
+            "alt": "A modern curved museum building beside Fremantle Harbour with cranes behind",
+            "caption": "The WA Maritime Museum seen from Fremantle Harbour, December 2010. The bust is not shown.",
+            "credit": "Photograph: Grahame Bowland, 16 December 2010.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_Australian_Maritime_Museum.jpg",
+            "licence": "CC BY-SA 2.0"
+          }
         },
         {
           "id": "southern-crossing",
@@ -1078,7 +1142,15 @@
               "url": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/04/Agenda-Ordinary-Meeting-of-Council-22-September-2021.pdf"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "image": {
+            "src": "images/high-street-fremantle-2023.jpg",
+            "alt": "Ornate two-storey white heritage shopfronts on a city street",
+            "caption": "High Street, Fremantle, February 2023. The yellow arcs are not shown.",
+            "credit": "Photograph: -wuppertaler, 4 February 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:AUS_Perth,_Fremantle,_High_Street_002.jpg",
+            "licence": "CC BY 4.0"
+          }
         },
         {
           "id": "spearwood-market-gardens",
@@ -1140,7 +1212,15 @@
               "coverAlt": "Front cover of Catalpa: Escape to Freedom by Mike and Joy Lefroy",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=Catalpa%20Escape%20to%20Freedom%20Lefroy"
             }
-          ]
+          ],
+          "image": {
+            "src": "images/hougoumont-hotel-bannister-street.jpg",
+            "alt": "A street corner with a modern hotel and a beer garden on Bannister Street",
+            "caption": "The Hougoumont Hotel on Bannister Street, Fremantle, February 2023. The mural is not shown.",
+            "credit": "Photograph: Sam Wilson, 11 February 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hougoumont_Hotel_on_Bannister_St.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "wadjemup-museum",
@@ -1241,7 +1321,15 @@
               "url": "https://piazzafremantle.com/browse-our-art/aero/"
             }
           ],
-          "mapsQuery": "Piazza Fremantle, Paddy Troy Mall, Fremantle WA"
+          "mapsQuery": "Piazza Fremantle, Paddy Troy Mall, Fremantle WA",
+          "image": {
+            "src": "images/paddy-troy-mall-fremantle.jpg",
+            "alt": "A shady paved pedestrian mall lined with shop awnings",
+            "caption": "Paddy Troy Mall, Fremantle, near the Piazza. The mural is not shown.",
+            "credit": "Photograph: Loomhigh223555.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paddy_Troy_Mall.jpg",
+            "licence": "CC0"
+          }
         },
         {
           "id": "fremantle-street-art-trail",

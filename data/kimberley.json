@@ -954,7 +954,15 @@
               "url": "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Bronze-statue-of-hard-hat-pearl-diver-unveiled-in-Broome-19990827"
             }
           ],
-          "mapsQuery": "Pearl Diver Memorial, Dampier Terrace, Broome WA"
+          "mapsQuery": "Pearl Diver Memorial, Dampier Terrace, Broome WA",
+          "image": {
+            "src": "images/broome-chinatown-bronze-diver.jpg",
+            "alt": "A bronze statue of a pearl diver in a heavy diving helmet and suit",
+            "caption": "The bronze hard-hat diver in Broome's Chinatown, October 2021.",
+            "credit": "Photograph: Dan arndt, 2 October 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broome_-_Chinatown_05.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         }
       ]
     },

@@ -2148,3 +2148,641 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Credit: Photograph: Kgbo, 28 June 2022.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Vasse_Highway,_main_street_of_Nannup,_Western_Australia,_2022,_04.jpg
+
+## Collie gallery: photos added to blank cards (v40, local only)
+
+### The miners form a union (union)
+
+- The Coal Mining Memorial in Collie, April 2022.
+- File: images/collie-coal-mining-memorial.jpg
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Coal_Mining_Memorial,_Collie,_April_2022.jpg
+
+### Timber workers of early Collie (timber)
+
+- Heritage-listed buildings on Throssell Street, Collie, April 2022.
+- File: images/collie-throssell-street-heritage-buildings.jpg
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Heritage_listed_buildings_on_Throssell_Street,_Collie,_April_2022_01.jpg
+
+### Martin O’Meara VC (omeara)
+
+- The war memorial in Soldiers' Park, Collie, April 2022.
+- File: images/collie-soldiers-park-memorial.jpg
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Soldiers%27_Park,_Collie,_April_2022_08.jpg
+
+### The Collie River floods (floods)
+
+- The Collie River seen from Lions Park in Collie.
+- File: images/collie-river-lions-park.jpg
+- Credit: Photograph: Orderinchaos, 29 July 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Collie_River_from_Lions_Park_1.jpg
+
+### The Theatre Royal (theatre)
+
+- Forrest Street, Collie, at the corner of Steere Street, January 2026. The mural is not shown.
+- File: images/collie-forrest-steere-street.jpg
+- Credit: Photograph: Calistemon, 28 January 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Intersection_of_Forrest_and_Steere_Street,_Collie,_Western_Australia,_January_2026.jpg
+
+### The man and his pit pony (pit-pony)
+
+- The Collie Mineworkers Institute, April 2022. The mural is not shown.
+- File: images/collie-mineworkers-institute.jpg
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Collie_Mineworkers_Institute,_April_2022_01.jpg
+
+### The Collie Mural Trail (mural-trail)
+
+## Murray gallery: photos added to blank cards (v40, local only)
+
+### Five thousand cans a day (cannery)
+
+- The Mandurah foreshore. The bronze fisherman is not shown.
+- File: images/mandurah-foreshore-jetties.jpg
+- Credit: Photograph: Michael Spencer, 21 March 2010.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Mandurah_Foreshore_(4449745877).jpg
+
+### Jen Ruyter at Liveringa (ruyter-2021)
+
+- Liveringa Homestead, Pinjarra, February 2020. The mural is not shown.
+- File: images/liveringa-homestead-pinjarra.jpg
+- Credit: Photograph: Calistemon, 1 February 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Liveringa_Homestead,_Pinjarra,_February_2020.jpg
+
+### The Pinjarra Heritage Walk (trail-heritage)
+
+- The Pinjarra Court House, one of the buildings on the heritage walk, April 2020.
+- File: images/pinjarra-court-house-2020.jpg
+- Credit: Photograph: Calistemon, 20 April 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Pinjarra_Court_House,_April_2020_01.jpg
+
+### The Mandurah City Art Trail (trail-mandurah)
+
+- The visitor centre in central Mandurah, where the art walk begins.
+- File: images/mandurah-visitor-centre.jpg
+- Credit: Photograph: Orderinchaos, 24 August 2016.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Mandurah_CBD_visitor_centre.jpg
+
+## Goldfields gallery: photos added to blank cards (v40, local only)
+
+### A synagogue on the goldfields (coolgardie-synagogue)
+
+- A crowd outside the exhibition building in Coolgardie, 21 March 1899.
+- File: images/coolgardie-crowd-1899.jpg
+- Credit: Photograph: unknown photographer, 21 March 1899.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Coolgardie_crowd_1899.jpg
+
+### Camels on Bayley Street (camels-bayley)
+
+- A camel team at Coolgardie, about 1900. The 2020 statues are not shown.
+- File: images/camel-team-coolgardie-1900.jpg
+- Credit: Photograph: unknown photographer, about 1900.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Camel_team_Coolgardie.jpg
+
+### Varischetti trapped underground (varischetti)
+
+- The old Warden's Court building in Bayley Street, Coolgardie, which houses the Goldfields Exhibition Museum, April 2017.
+- File: images/coolgardie-wardens-court-2017.jpg
+- Credit: Photograph: Bahnfrend, 14 April 2017.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Warden%27s_Court,_Coolgardie,_2017_(01).jpg
+
+### Nickel at Kambalda (nickel)
+
+- Western Mining Corporation's Silver Lake shaft at Kambalda, 1969.
+- File: images/kambalda-silver-lake-shaft-1969.jpg
+- Credit: Photograph: Wilford Peloquin, 1969.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:69-1400_Kambalda,_Australia_1969_(51216478074).jpg
+
+## Wheatbelt gallery: photos added to blank cards (v40, local only)
+
+### Gold at Southern Cross (southern-cross)
+
+- Portraits of the 1887 prospecting syndicate that found gold in the eastern goldfields, from a 1933 collage.
+- File: images/gold-syndicate-1887-collage.jpg
+- Credit: Photograph: unknown photographers (collage made in 1933).
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Slwa_b1976225_1.jpg
+
+### Grain in bulk (cbh)
+
+- A CBH grain receival and storage point at Yealering, September 2013.
+- File: images/yealering-cbh-grain-receival.jpg
+- Credit: Photograph: JarrahTree, 25 September 2013.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Yealering_grain_receival_and_storage.JPG
+
+### An army hospital in the wheat (merredin-hospital)
+
+- The memorial to the 2/1st Australian General Hospital at Merredin, put up in 1991.
+- File: images/merredin-army-hospital-memorial.jpg
+- Credit: Photograph: Orderinchaos, 17 April 2013.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Merredin_army_hospital_memorial.jpg
+
+### The Meckering earthquake (meckering)
+
+- Earthquake damage in Meckering, 1968.
+- File: images/meckering-earthquake-damage-1968.jpg
+- Credit: Photograph: Bernardmorey, 1968.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Meckering_Earthquake.jpg
+
+### Merredin's towers (merredin)
+
+- The CBH grain silos at Merredin in September 2013, before the silo art was painted.
+- File: images/merredin-cbh-silos-2013.jpg
+- Credit: Photograph: JarrahTree, 25 September 2013.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Merredin_silo_at_sunrise.JPG
+
+### The Last Swans on the Flour Mill (flour-mill)
+
+- The Last Swans by Amok Island on the Northam Flour Mill, June 2022.
+- File: images/northam-flour-mill-last-swans.jpg
+- Credit: Photograph: Dan arndt, 26 June 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Northam_Flour_Mill_02.jpg
+
+## Great Southern gallery: photos added to blank cards (v40, local only)
+
+### The kodja and the spring at Kojonup (kodja-axe)
+
+- The rose maze at the Kodja Place, Kojonup, April 2021.
+- File: images/kodja-place-rose-maze-2021.jpg
+- Credit: Photograph: Calistemon, 9 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:The_Kodja_Place_Rose_Maze,_April_2021_01.jpg
+
+### The Kojonup barracks (kojonup-barracks)
+
+- The Old Barracks at Kojonup, April 2021.
+- File: images/kojonup-old-barracks-2021.jpg
+- Credit: Photograph: Calistemon, 9 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:The_Old_Barracks,_Kojonup,_April_2021_01.jpg
+
+### The Great Southern Railway (great-southern-railway)
+
+- The railway station at Katanning, on the Great Southern line, March 2018.
+- File: images/katanning-railway-station-platform-2018.jpg
+- Credit: Photograph: Bahnfrend, 5 March 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Katanning_railway_station,_2018_(02).jpg
+
+### The Premier Mill (premier-mill)
+
+- The old Katanning Roller Flour Mill, now the Premier Mill Hotel, April 2021.
+- File: images/katanning-roller-flour-mill-2021.jpg
+- Credit: Photograph: Calistemon, 6 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Katanning_Roller_Flour_Mill,_April_2021_01.jpg
+
+### The Cheynes Beach Whaling Company opens (cheynes-opens)
+
+- The flensing deck at Albany's Historic Whaling Station, the old Cheynes Beach whaling station, April 2022.
+- File: images/albany-whaling-station-flensing-deck.jpg
+- Credit: Photograph: Calistemon, 22 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Flensing_deck_at_Albany%27s_Historic_Whaling_Station,_April_2022_01.jpg
+
+### The Point Possession Heritage Trail (uredale-trail)
+
+- Vancouver's Cairn on Point Possession, Albany.
+- File: images/vancouvers-cairn-point-possession.jpg
+- Credit: Photograph: Hughesdarren, 22 June 2007.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:VancouversCairn.JPG
+
+### The York Street laneways, PUBLIC 2016 (laneways)
+
+- York Street, Albany, March 2018. The laneway artworks are not shown.
+- File: images/york-street-albany-2018.jpg
+- Credit: Photograph: Bahnfrend, 7 March 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:York_Street,_Albany,_2018_(01).jpg
+
+### From Cheynes to Mutton Bird (marwick)
+
+- Stirling Terrace, Albany, February 2019. The mural is not shown.
+- File: images/stirling-terrace-albany-2019.jpg
+- Credit: Photograph: Bahnfrend, 1 February 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Stirling_Terrace,_Albany,_2019_(01).jpg
+
+### The PUBLIC Silo Trail's Great Southern stops (silo-trail)
+
+- The silo mural by Yok and Sheryo on the Albany grain terminal, one of the Great Southern stops on the trail.
+- File: images/albany-silo-art-yok-sheryo.jpg
+- Credit: Photograph: Dan arndt, 13 October 2024.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Albany_Silo_Art.jpg
+
+### The First Years Memorial at Rocky Gully (rocky-gully-first-years)
+
+- Muirs Highway at Rocky Gully, January 2018. The memorial is not shown.
+- File: images/muirs-highway-rocky-gully.jpg
+- Credit: Photograph: Hughesdarren, 14 January 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Muirs_Highway_at_Rocky_Gully.jpg
+
+### Margaret Innes's railway mural (innes-mural)
+
+- The former Katanning railway station, April 2021. The mural is not shown.
+- File: images/katanning-railway-station-2021.jpg
+- Credit: Photograph: Calistemon, 6 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Katanning_railway_station,_April_2021_01.jpg
+
+### Lighting the Sound (lighting-the-sound)
+
+- King George Sound, Albany.
+- File: images/king-george-sound-panorama.jpg
+- Credit: Photograph: Hughesdarren, 28 April 2008.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:King_George_Sound_Panoramic_01.jpg
+
+### Sculpture at Binalup (binalup)
+
+- Middleton Beach, Albany, April 2022. The sculptures are not shown.
+- File: images/middleton-beach-albany-2022.jpg
+- Credit: Photograph: Calistemon, 23 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Middleton_Beach,_April_2022_01.jpg
+
+### Listening to the river, Denmark (denmark-walks)
+
+- The Denmark River (Kwoorabup) beside Berridge Park, Denmark.
+- File: images/denmark-river-berridge-park.jpg
+- Credit: Photograph: BaroBert, 8 May 2001.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Denmark_River_and_Berridge_Park_Western_Australia.jpg
+
+### The Katanning Heritage Trail (katanning-heritage-trail)
+
+- The Katanning Town Hall on Austral Terrace, one of the buildings on the trail, March 2018.
+- File: images/katanning-town-hall-2018.jpg
+- Credit: Photograph: Bahnfrend, 5 March 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Katanning_Town_Hall,_2018_(01).jpg
+
+## Fremantle gallery: photos added to blank cards (v40, local only)
+
+### The Parmelia comes in (parmelia)
+
+- Ships at anchor in Gage Roads, seen from Burt Street, Fremantle, January 2017.
+- File: images/gage-roads-from-burt-street-2017.jpg
+- Credit: Photograph: JarrahTree, 14 January 2017.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Gage_roads_from_Burt_Street_Fremantle.jpg
+
+### Two plaques at Rous Head (rous-head)
+
+- Rous Head, North Fremantle, July 2022. The plaques are not shown.
+- File: images/rous-head-harbour-2022.jpg
+- Credit: Photograph: Sam Wilson, 3 July 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Rous_Head_Harbour,_July_2022_03.jpg
+
+### The smallest artwork: James Walsh's cell, E33 (walsh-e33)
+
+- Part of James Walsh's drawings on the walls of his cell at Fremantle Prison, about 1859.
+- File: images/james-walsh-cell-artwork.jpg
+- Credit: Photograph: Evad37, 7 February 2015 (artwork by James Walsh, about 1859).
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:E37_Fremantle_Prison_tour_078.JPG
+
+### The Blessing of the Fleet (blessing)
+
+- Fremantle Fishing Boat Harbour, December 2009.
+- File: images/fremantle-fishing-boat-harbour-2009.jpg
+- Credit: Photograph: Kcdtsg (David), 5 December 2009.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Fishing_boat_harbour_Fremantle.JPG
+
+### The Vlamingh plate comes home (vlamingh-plate)
+
+- Willem de Vlamingh's plate on display at the WA Shipwrecks Museum, Fremantle, July 2022.
+- File: images/de-vlamingh-plate-shipwrecks-museum.jpg
+- Credit: Photograph: Kgbo, 3 July 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:De_Vlamingh_Plate,_WA_Shipwrecks_Museum,_Fremantle,_2022,_01.jpg
+
+### The dragon and the butterflies (cell-art)
+
+- A solitary confinement cell at Fremantle Prison that was later used as an art room, February 2015.
+- File: images/fremantle-prison-art-room-cell.jpg
+- Credit: Photograph: Evad37, 7 February 2015.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:E37_Fremantle_Prison_tour_034.JPG
+
+### Baudin's bust at the Maritime Museum (baudin-bust)
+
+- The WA Maritime Museum seen from Fremantle Harbour, December 2010. The bust is not shown.
+- File: images/wa-maritime-museum-from-harbour.jpg
+- Credit: Photograph: Grahame Bowland, 16 December 2010.
+- Licence: CC BY-SA 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Western_Australian_Maritime_Museum.jpg
+
+### Felice Varini's yellow arcs (varini)
+
+- High Street, Fremantle, February 2023. The yellow arcs are not shown.
+- File: images/high-street-fremantle-2023.jpg
+- Credit: Photograph: -wuppertaler, 4 February 2023.
+- Licence: CC BY 4.0
+- Source: https://commons.wikimedia.org/wiki/File:AUS_Perth,_Fremantle,_High_Street_002.jpg
+
+### Escape Artist (escape-artist)
+
+- The Hougoumont Hotel on Bannister Street, Fremantle, February 2023. The mural is not shown.
+- File: images/hougoumont-hotel-bannister-street.jpg
+- Credit: Photograph: Sam Wilson, 11 February 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Hougoumont_Hotel_on_Bannister_St.jpg
+
+### A Story of the Batavia (aero-batavia)
+
+- Paddy Troy Mall, Fremantle, near the Piazza. The mural is not shown.
+- File: images/paddy-troy-mall-fremantle.jpg
+- Credit: Photograph: Loomhigh223555.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Paddy_Troy_Mall.jpg
+
+## Perth gallery: photos added to blank cards (v40, local only)
+
+### Two small markers of the 1827 camp (stirling-camp)
+
+- All Saints Church, Henley Brook (Upper Swan), March 2006. The lych gate is not shown.
+- File: images/all-saints-church-henley-brook-2006.jpg
+- Credit: Photograph: Gnangarra, 24 March 2006.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:All_saints_church.jpg
+
+### The founding tree and the axe (stirling)
+
+- The Foundation of Perth 1829, painted by George Pitt Morison in 1929.
+- File: images/foundation-of-perth-pitt-morison.jpg
+- Credit: Painting: George Pitt Morison, 1929.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:The_Foundation_of_Perth.jpg
+
+### The reception home at Point Heathcote (heathcote)
+
+- The clock tower at Goolugatup Heathcote, Point Heathcote, August 2017.
+- File: images/heathcote-clocktower-applecross.jpg
+- Credit: Photograph: Silver Birch Golden Wattle, 2 August 2017.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Clocktower_Heathcote,_Applecross.jpg
+
+### Guildford's Centenary Gates (guildford-gates)
+
+- The Stirling Memorial Gates at Stirling Square, Guildford, September 2019.
+- File: images/stirling-memorial-gates-guildford.jpg
+- Credit: Photograph: Silver Birch Golden Wattle, 23 September 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Stirling_Memorial_Gates,_Guildford.jpg
+
+### The Flying Doctor base at Jandakot (rfds-jandakot)
+
+- The Royal Flying Doctor Service base at Jandakot Airport, January 2006.
+- File: images/rfds-jandakot-base-2006.jpg
+- Credit: Photograph: SeanMack, 29 January 2006.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:RFDS_Jandakot_2006_SMC.jpg
+
+### The burns team at Royal Perth Hospital (bali-burns)
+
+- Royal Perth Hospital, November 2004.
+- File: images/royal-perth-hospital-2004.jpg
+- Credit: Photograph: Nachoman-au, 20 November 2004.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Royal_Perth_Hospital.jpg
+
+### Midland's Workers' Wall (workers-wall)
+
+- The Midland Railway Workshops, December 2005. The Workers' Wall is not shown.
+- File: images/midland-railway-workshops-2005.jpg
+- Credit: Photograph: Nachoman-au, 25 December 2005.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Midland_Railway_Workshops,_Western_Australia.jpg
+
+### The Nicky Winmar statue (winmar-statue)
+
+- The statue of Nicky Winmar outside Optus Stadium, January 2020.
+- File: images/nicky-winmar-statue-optus-stadium.jpg
+- Credit: Photograph: Aarghdvaark, 23 January 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Statue_of_Nicky_Winmar.jpg
+
+### Targets, on the Art Gallery roof (targets)
+
+- The Art Gallery of Western Australia with its new rooftop venue, April 2022. The artwork is not shown.
+- File: images/art-gallery-of-wa-2022.jpg
+- Credit: Photograph: The Logical Positivist, 9 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Art_Gallery_of_WA.jpg
+
+### Dyoondalup Point Walter playground (point-walter)
+
+- The sandbar at Point Walter, October 2017. The playground is not shown.
+- File: images/point-walter-sandbar-2017.jpg
+- Credit: Photograph: JoshMuirWikipedia, 9 October 2017.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Point_Walter_sandbar_looking_out_1.jpg
+
+### ECU City Campus: a precinct made with Elders (ecu-city)
+
+- Edith Cowan University's City Campus, March 2026.
+- File: images/ecu-city-campus-2026.jpg
+- Credit: Photograph: Bahnfrend, 16 March 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Edith_Cowan_University,_City_Campus,_2026_(01).jpg
+
+### The City of Perth's heritage trails (perth-heritage-trails)
+
+- Murray Street Mall, Perth, home of the city visitor kiosk, December 2020.
+- File: images/murray-street-mall-perth-2020.jpg
+- Credit: Photograph: Calistemon, 23 December 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Murray_Street_Mall,_Perth,_December_2020.jpg
+
+### Guildford: Mandoon, Kaleep and the ANZACs Trail (guildford-trails)
+
+- Stirling Square, Guildford, from its north-east corner, June 2014.
+- File: images/stirling-square-guildford-2014.jpg
+- Credit: Photograph: Orderinchaos, 7 June 2014.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OIC_guildford_stirling_square_NE.jpg
+
+## Geraldton gallery: photos added to blank cards (v40, local only)
+
+### The Zeewijk and the Sloepie (zeewijk)
+
+- The Museum of Geraldton, October 2023. The Zeewijk relics are not shown.
+- File: images/museum-of-geraldton-2023.jpg
+- Credit: Photograph: DaHuzyBru, 21 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Museum_of_Geraldton_October_2023_03.jpg
+
+### Carnarvon's plantation and market-garden growers (carnarvon-growers)
+
+- Bathing in the big water tank on Perret's plantation, Carnarvon, about 1930.
+- File: images/perrets-plantation-tank-carnarvon.jpg
+- Credit: Photograph: unknown photographer, about 1930.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Bathing_in_the_big_tank_on_Perret%27s_plantation,_Carnarvon_(cropped)_01.png
+
+### Hawes's chapel at Yalgoo (yalgoo)
+
+- Hawes's Dominican chapel of St Hyacinth at Yalgoo, September 2021.
+- File: images/yalgoo-dominican-chapel-2021.jpg
+- Credit: Photograph: Calistemon, 12 September 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Dominican_Convent_Chapel_of_St_Hyacinth,_Yalgoo,_September_2021_03.jpg
+
+### The dolphins of Monkey Mia (monkey-mia)
+
+- A dolphin in the shallows at Monkey Mia, October 2010.
+- File: images/monkey-mia-dolphin.jpg
+- Credit: Photograph: Dinkum, 25 October 2010.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Dolphin_-_Monkey_Mia,_WA.JPG
+
+### Little America (exmouth)
+
+- The very low frequency radio masts of the Harold E. Holt naval communication station near Exmouth, December 2019.
+- File: images/harold-e-holt-vlf-masts.jpg
+- Credit: Photograph: BrettMontgomery, 15 December 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Naval_Communication_Station_Harold_E._Holt_VLF_transmitter_masts.jpg
+
+### The fishermen's memorial (fishermen)
+
+- The Fishermen's Memorial obelisk on Leander Point, Port Denison, September 2021.
+- File: images/port-denison-fishermens-memorial.jpg
+- Credit: Photograph: Calistemon, 10 September 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Fishermen%27s_Memorial_Lookout_%26_Obelisk,_Port_Denison,_September_2021_01.jpg
+
+### A Ewe Turn in Northampton (ewe-turn)
+
+- Hampton Street, the main street of Northampton, July 2007. The painted sheep are not shown.
+- File: images/northampton-hampton-street-2007.jpg
+- Credit: Photograph: Orderinchaos, 6 July 2007.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Northampton_Hampton_St.jpg
+
+### The Geraldton Public Art Walk (trail-geraldton)
+
+- The Geraldton visitor centre, July 2007.
+- File: images/geraldton-visitor-centre-2007.jpg
+- Credit: Photograph: Orderinchaos, 4 July 2007.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OIC_geraldton_cbd_visitor_centre_1.jpg
+
+### Cocos Malay treasures at the Museum of Geraldton (cocos-malay-geraldton)
+
+- The entrance of the Museum of Geraldton, October 2023. The exhibition is not shown.
+- File: images/museum-of-geraldton-entrance-2023.jpg
+- Credit: Photograph: DaHuzyBru, 21 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Museum_of_Geraldton_October_2023_05.jpg
+
+## Pilbara gallery: photos added to blank cards (v40, local only)
+
+### Marble Bar's gold rush (marble-bar)
+
+- Marble Bar in 1898.
+- File: images/marble-bar-1898.jpg
+- Credit: Photograph: unknown photographer, 1898.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Marble_Bar_1898.jpg
+
+### 160 hot days in a row (marble-bar-heat)
+
+- Marble Bar, July 1976.
+- File: images/marble-bar-street-1976.jpg
+- Credit: Photograph: Wilford Peloquin, 2 July 1976.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:151_Marble_Bar,_July_1976_(51772923349).jpg
+
+### The first British atomic test (monte-bello)
+
+- The cloud from Britain's first atomic test at the Montebello Islands, 3 October 1952.
+- File: images/operation-hurricane-cloud-1952.jpg
+- Credit: Photograph: unknown photographer (Naval Historical Collection), 3 October 1952.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Operation_Hurricane_cloud.jpg
+
+### The man behind the name (tom-price)
+
+- The Mount Tom Price iron ore mine, September 2006.
+- File: images/mount-tom-price-mine-2006.jpg
+- Credit: Photograph: Bäras, 2006.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Mount_Tom_Price_mine,_September_2006.jpg
+
+### The Roebourne Heritage Trail (trail-roebourne)
+
+- The old Roebourne Courthouse, one of the town's oldest buildings, August 2009.
+- File: images/roebourne-courthouse.jpg
+- Credit: Photograph: Michal Lewi, 4 August 2009.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Roebourne_Courthouse,_G_Temple_Poole_(1886).jpg
+
+### The Old Onslow self-drive trail (trail-onslow)
+
+- A kangaroo in the stone ruins of Old Onslow, November 2009.
+- File: images/old-onslow-ruins-kangaroo.jpg
+- Credit: Photograph: Calistemon, 26 November 2009.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Onslow,_Western_Australia_1.JPG
+
+### Port Hedland's Cultural and Heritage Trail (trail-port-hedland)
+
+- Dalgety House Museum in Port Hedland's West End, April 2012.
+- File: images/dalgety-house-museum-port-hedland.jpg
+- Credit: Photograph: Bahnfrend, 28 April 2012.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Dalgety_House_Museum,_Port_Hedland,_2012.JPG
+
+### The East Pilbara Art Trail (trail-east-pilbara)
+
+- The Newman Visitor Centre, April 2016. The substation artworks are not shown.
+- File: images/newman-visitor-centre-2016.jpg
+- Credit: Photograph: Bahnfrend, 12 April 2016.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Newman_Visitor_Centre,_2016.JPG
+
+## Kimberley gallery: photos added to blank cards (v40, local only)
+
+### Memorial to the Hard-hat Divers (hard-hat-diver)
+
+- The bronze hard-hat diver in Broome's Chinatown, October 2021.
+- File: images/broome-chinatown-bronze-diver.jpg
+- Credit: Photograph: Dan arndt, 2 October 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Broome_-_Chinatown_05.jpg
+
+### O'Connor in the sea (oconnor-sea)
+
+- Tony Jones's statue of C. Y. O'Connor riding into the sea off C. Y. O'Connor Beach.
+- File: images/cy-oconnor-statue-in-the-surf.jpg
+- Credit: Photograph: Nachoman-au, 18 February 2006.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:C.Y._O%27Connor_in_the_surf.jpg

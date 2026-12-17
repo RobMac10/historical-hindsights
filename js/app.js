@@ -78,8 +78,8 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=39").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=39`).then((r) => r.json()))
+      fetch("data/map.json?v=40").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=40`).then((r) => r.json()))
     ]);
     mapData = map;
     loaded.forEach((region) => {

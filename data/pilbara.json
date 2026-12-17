@@ -207,7 +207,15 @@
               "url": "https://visitwanderland.com.au/explore/north-west/marble-bar-museum-and-visitors-centre/jasper-not-marble"
             }
           ],
-          "mapsQuery": "Marble Bar Museum, Station Street, Marble Bar WA"
+          "mapsQuery": "Marble Bar Museum, Station Street, Marble Bar WA",
+          "image": {
+            "src": "images/marble-bar-1898.jpg",
+            "alt": "An old black and white photo of a scattered group of low buildings on bare hilly ground",
+            "caption": "Marble Bar in 1898.",
+            "credit": "Photograph: unknown photographer, 1898.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marble_Bar_1898.jpg",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "marble-bar-heat",
@@ -230,7 +238,15 @@
               "url": "https://www.eastpilbara.wa.gov.au/our-region/our-towns/marble-bar.aspx"
             }
           ],
-          "mapsQuery": "Marble Bar Museum, Station Street, Marble Bar WA"
+          "mapsQuery": "Marble Bar Museum, Station Street, Marble Bar WA",
+          "image": {
+            "src": "images/marble-bar-street-1976.jpg",
+            "alt": "A sunny country street with parked cars, gum trees and red hills behind",
+            "caption": "Marble Bar, July 1976.",
+            "credit": "Photograph: Wilford Peloquin, 2 July 1976.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:151_Marble_Bar,_July_1976_(51772923349).jpg",
+            "licence": "CC BY 2.0"
+          }
         },
         {
           "id": "onslow-shed",
@@ -354,7 +370,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "image": {
+            "src": "images/operation-hurricane-cloud-1952.jpg",
+            "alt": "A black and white photo of a dark, spreading cloud low over the sea",
+            "caption": "The cloud from Britain's first atomic test at the Montebello Islands, 3 October 1952.",
+            "credit": "Photograph: unknown photographer (Naval Historical Collection), 3 October 1952.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Operation_Hurricane_cloud.jpg",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "hilditch",
@@ -415,7 +439,15 @@
               "url": "https://slwa.wa.gov.au/stories/photographs-film/tom-price"
             }
           ],
-          "mapsQuery": "Tom Price Visitor Centre, Tom Price WA"
+          "mapsQuery": "Tom Price Visitor Centre, Tom Price WA",
+          "image": {
+            "src": "images/mount-tom-price-mine-2006.jpg",
+            "alt": "A huge red open-cut iron ore mine with buildings and a spoil heap",
+            "caption": "The Mount Tom Price iron ore mine, September 2006.",
+            "credit": "Photograph: Bäras, 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Tom_Price_mine,_September_2006.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "iron",
@@ -927,7 +959,15 @@
               "url": "https://trailswa.com.au/trails/trail/roebourne-heritage-trail"
             }
           ],
-          "mapsQuery": "Roebourne Visitor Centre, 34 Roe Street, Roebourne WA"
+          "mapsQuery": "Roebourne Visitor Centre, 34 Roe Street, Roebourne WA",
+          "image": {
+            "src": "images/roebourne-courthouse.jpg",
+            "alt": "A single-storey stone courthouse with a wide verandah and gum trees",
+            "caption": "The old Roebourne Courthouse, one of the town's oldest buildings, August 2009.",
+            "credit": "Photograph: Michal Lewi, 4 August 2009.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roebourne_Courthouse,_G_Temple_Poole_(1886).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "trail-onslow",
@@ -944,7 +984,15 @@
               "url": "https://www.visitashburton.au/reef/old-onslow"
             }
           ],
-          "mapsQuery": "Old Onslow Historic Townsite, Onslow WA"
+          "mapsQuery": "Old Onslow Historic Townsite, Onslow WA",
+          "image": {
+            "src": "images/old-onslow-ruins-kangaroo.jpg",
+            "alt": "Crumbling stone walls of a ruined building with a kangaroo in front",
+            "caption": "A kangaroo in the stone ruins of Old Onslow, November 2009.",
+            "credit": "Photograph: Calistemon, 26 November 2009.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onslow,_Western_Australia_1.JPG",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "trail-marble-bar",
@@ -980,7 +1028,15 @@
               "url": "https://www.visitporthedland.com.au/things-to-do/port-hedland-sights.html"
             }
           ],
-          "mapsQuery": "Port Hedland Visitor Centre, Port Hedland WA"
+          "mapsQuery": "Port Hedland Visitor Centre, Port Hedland WA",
+          "image": {
+            "src": "images/dalgety-house-museum-port-hedland.jpg",
+            "alt": "A low timber house on stilts with a red roof and pink flowers in front",
+            "caption": "Dalgety House Museum in Port Hedland's West End, April 2012.",
+            "credit": "Photograph: Bahnfrend, 28 April 2012.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalgety_House_Museum,_Port_Hedland,_2012.JPG",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "trail-strike-walk",
@@ -1027,7 +1083,15 @@
               "url": "https://www.eastpilbara.wa.gov.au/our-region/our-towns/newman.aspx"
             }
           ],
-          "mapsQuery": "Newman Visitor Centre, Newman WA"
+          "mapsQuery": "Newman Visitor Centre, Newman WA",
+          "image": {
+            "src": "images/newman-visitor-centre-2016.jpg",
+            "alt": "A low visitor centre building with a car park and red hills behind",
+            "caption": "The Newman Visitor Centre, April 2016. The substation artworks are not shown.",
+            "credit": "Photograph: Bahnfrend, 12 April 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newman_Visitor_Centre,_2016.JPG",
+            "licence": "CC BY-SA 4.0"
+          }
         }
       ]
     }

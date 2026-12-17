@@ -142,7 +142,15 @@
               "url": "https://maryknott.com/about-the-artist/awards-grants-and-commissions/"
             }
           ],
-          "mapsQuery": "The Fisherman statue, Mandurah Terrace, Mandurah WA"
+          "mapsQuery": "The Fisherman statue, Mandurah Terrace, Mandurah WA",
+          "image": {
+            "src": "images/mandurah-foreshore-jetties.jpg",
+            "alt": "Timber jetties on calm water with waterfront buildings behind",
+            "caption": "The Mandurah foreshore. The bronze fisherman is not shown.",
+            "credit": "Photograph: Michael Spencer, 21 March 2010.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandurah_Foreshore_(4449745877).jpg",
+            "licence": "CC BY 2.0"
+          }
         },
         {
           "id": "liveringa",
@@ -529,7 +537,15 @@
               "url": "https://pinjarra.destinationmurray.com.au/culture-history/pinjarra-art-trail/"
             }
           ],
-          "mapsQuery": "Liveringa Gallery, Pinjarra WA"
+          "mapsQuery": "Liveringa Gallery, Pinjarra WA",
+          "image": {
+            "src": "images/liveringa-homestead-pinjarra.jpg",
+            "alt": "An old single-storey homestead with a red horse-drawn cart in front",
+            "caption": "Liveringa Homestead, Pinjarra, February 2020. The mural is not shown.",
+            "credit": "Photograph: Calistemon, 1 February 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liveringa_Homestead,_Pinjarra,_February_2020.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "dandalup-tank",
@@ -716,7 +732,15 @@
               "url": "https://trailswa.com.au/trails/trail/the-heritage-walk-trail-pinjarra"
             }
           ],
-          "mapsQuery": "Edenvale Heritage Precinct, Pinjarra WA"
+          "mapsQuery": "Edenvale Heritage Precinct, Pinjarra WA",
+          "image": {
+            "src": "images/pinjarra-court-house-2020.jpg",
+            "alt": "A small old stone courthouse beside a footpath with grass trees",
+            "caption": "The Pinjarra Court House, one of the buildings on the heritage walk, April 2020.",
+            "credit": "Photograph: Calistemon, 20 April 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinjarra_Court_House,_April_2020_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "trail-dwellingup",
@@ -767,7 +791,15 @@
               "url": "https://www.destinationperth.com.au/blog/post/take-a-journey-along-mandurahs-art-trails/"
             }
           ],
-          "mapsQuery": "Eastern Foreshore, Mandurah WA"
+          "mapsQuery": "Eastern Foreshore, Mandurah WA",
+          "image": {
+            "src": "images/mandurah-visitor-centre.jpg",
+            "alt": "A low building with a visitor information sign and a green lawn",
+            "caption": "The visitor centre in central Mandurah, where the art walk begins.",
+            "credit": "Photograph: Orderinchaos, 24 August 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandurah_CBD_visitor_centre.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         }
       ]
     }

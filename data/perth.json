@@ -161,7 +161,15 @@
               "url": "https://www.monumentaustralia.org/themes/landscape/exploration/display/61039-re-enactment-of-the-landing-of-captain-james-stirling"
             }
           ],
-          "mapsQuery": "All Saints Church, 30 Henry Street, Henley Brook WA"
+          "mapsQuery": "All Saints Church, 30 Henry Street, Henley Brook WA",
+          "image": {
+            "src": "images/all-saints-church-henley-brook-2006.jpg",
+            "alt": "A small old red-brick church with a steep roof among trees",
+            "caption": "All Saints Church, Henley Brook (Upper Swan), March 2006. The lych gate is not shown.",
+            "credit": "Photograph: Gnangarra, 24 March 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:All_saints_church.jpg",
+            "licence": "CC BY 2.5 au"
+          }
         },
         {
           "id": "stirling-tree",
@@ -204,7 +212,15 @@
               "url": "https://www.westernaustralia.com/en/attraction/ikon/5d089c0d1804234972349276"
             }
           ],
-          "mapsQuery": "Iconic sculpture, Cathedral Square, Barrack Street, Perth WA"
+          "mapsQuery": "Iconic sculpture, Cathedral Square, Barrack Street, Perth WA",
+          "image": {
+            "src": "images/foundation-of-perth-pitt-morison.jpg",
+            "alt": "A painting of men in uniforms and top hats watching a woman strike a tree with an axe, in the bush",
+            "caption": "The Foundation of Perth 1829, painted by George Pitt Morison in 1929.",
+            "credit": "Painting: George Pitt Morison, 1929.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Foundation_of_Perth.jpg",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "midgegooroo-yagan",
@@ -539,7 +555,15 @@
               "url": "https://goolugatup.com/programs/tilt/"
             }
           ],
-          "mapsQuery": "Goolugatup Heathcote, 58 Duncraig Road, Applecross WA"
+          "mapsQuery": "Goolugatup Heathcote, 58 Duncraig Road, Applecross WA",
+          "image": {
+            "src": "images/heathcote-clocktower-applecross.jpg",
+            "alt": "A tall brick clock tower rising above trees against a blue sky",
+            "caption": "The clock tower at Goolugatup Heathcote, Point Heathcote, August 2017.",
+            "credit": "Photograph: Silver Birch Golden Wattle, 2 August 2017.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clocktower_Heathcote,_Applecross.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "guildford-gates",
@@ -562,7 +586,15 @@
               "url": "https://www.swanvalley.com.au/experience/guildford"
             }
           ],
-          "mapsQuery": "Stirling Square, Guildford WA"
+          "mapsQuery": "Stirling Square, Guildford WA",
+          "image": {
+            "src": "images/stirling-memorial-gates-guildford.jpg",
+            "alt": "A pair of stone gate pillars with iron gates opening onto a park",
+            "caption": "The Stirling Memorial Gates at Stirling Square, Guildford, September 2019.",
+            "credit": "Photograph: Silver Birch Golden Wattle, 23 September 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stirling_Memorial_Gates,_Guildford.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "state-war-memorial",
@@ -749,7 +781,15 @@
               "coverAlt": "Front cover of Meet... the Flying Doctors by George Ivanoff",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=Meet%20the%20Flying%20Doctors%20Ivanoff"
             }
-          ]
+          ],
+          "image": {
+            "src": "images/rfds-jandakot-base-2006.jpg",
+            "alt": "A large shed marked R.F.D.S. with a signpost to reception in front",
+            "caption": "The Royal Flying Doctor Service base at Jandakot Airport, January 2006.",
+            "credit": "Photograph: SeanMack, 29 January 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:RFDS_Jandakot_2006_SMC.jpg",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "pioneer-women",
@@ -1024,7 +1064,15 @@
               "url": "https://www.wa.gov.au/government/media-statements/Cook-Labor-Government/WA-medical-icon-to-join-State%27s-key-research-fund--20240224"
             }
           ],
-          "mapsQuery": "Royal Perth Hospital, Perth WA"
+          "mapsQuery": "Royal Perth Hospital, Perth WA",
+          "image": {
+            "src": "images/royal-perth-hospital-2004.jpg",
+            "alt": "Hospital buildings behind palm trees and a small garden",
+            "caption": "Royal Perth Hospital, November 2004.",
+            "credit": "Photograph: Nachoman-au, 20 November 2004.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Perth_Hospital.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "wheatley-figures",
@@ -1098,7 +1146,15 @@
               "url": "https://www.wa.gov.au/government/media-statements/Gallop%20Labor%20Government/Centenary-grant-for-Midland-heritage-icon.-20031130"
             }
           ],
-          "mapsQuery": "Midland Railway Workshops, Helena Street, Midland WA"
+          "mapsQuery": "Midland Railway Workshops, Helena Street, Midland WA",
+          "image": {
+            "src": "images/midland-railway-workshops-2005.jpg",
+            "alt": "A long brick workshop building behind a paved forecourt and a flagpole",
+            "caption": "The Midland Railway Workshops, December 2005. The Workers' Wall is not shown.",
+            "credit": "Photograph: Nachoman-au, 25 December 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Midland_Railway_Workshops,_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "monument-migrants",
@@ -1392,7 +1448,15 @@
               "url": "https://developmentwa.com.au/projects/residential/the-oval-subi-east/culture-and-heritage"
             }
           ],
-          "mapsQuery": "Optus Stadium, Burswood WA"
+          "mapsQuery": "Optus Stadium, Burswood WA",
+          "image": {
+            "src": "images/nicky-winmar-statue-optus-stadium.jpg",
+            "alt": "A bronze statue of a footballer lifting his jumper, on a plinth outside a stadium",
+            "caption": "The statue of Nicky Winmar outside Optus Stadium, January 2020.",
+            "credit": "Photograph: Aarghdvaark, 23 January 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Nicky_Winmar.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "boola-bardip",
@@ -1488,7 +1552,15 @@
               "url": "https://tvfh.artgallery.wa.gov.au/rooftop/"
             }
           ],
-          "mapsQuery": "Art Gallery of Western Australia, Perth Cultural Centre, Perth WA"
+          "mapsQuery": "Art Gallery of Western Australia, Perth Cultural Centre, Perth WA",
+          "image": {
+            "src": "images/art-gallery-of-wa-2022.jpg",
+            "alt": "A large concrete gallery building with a new glass lift on the side",
+            "caption": "The Art Gallery of Western Australia with its new rooftop venue, April 2022. The artwork is not shown.",
+            "credit": "Photograph: The Logical Positivist, 9 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Art_Gallery_of_WA.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "kwobidak",
@@ -1612,7 +1684,15 @@
               "url": "https://www.perthnow.com.au/news/first-nations-stories-reflected-in-upgrade-of-dyoondalup-point-walter-playground-upgrade-c-20868927"
             }
           ],
-          "mapsQuery": "Point Walter Reserve, Bicton WA"
+          "mapsQuery": "Point Walter Reserve, Bicton WA",
+          "image": {
+            "src": "images/point-walter-sandbar-2017.jpg",
+            "alt": "A long sandbar curving out into a calm blue river",
+            "caption": "The sandbar at Point Walter, October 2017. The playground is not shown.",
+            "credit": "Photograph: JoshMuirWikipedia, 9 October 2017.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Point_Walter_sandbar_looking_out_1.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "ecu-city",
@@ -1636,7 +1716,15 @@
               "url": "https://www.ecu.edu.au/newsroom/articles/news/indigenous-stories-set-in-stone-and-steel-at-ecu-city-campus"
             }
           ],
-          "mapsQuery": "Edith Cowan University City Campus, Roe Street, Perth WA"
+          "mapsQuery": "Edith Cowan University City Campus, Roe Street, Perth WA",
+          "image": {
+            "src": "images/ecu-city-campus-2026.jpg",
+            "alt": "A tall modern glass building with ECU signage and young trees in front",
+            "caption": "Edith Cowan University's City Campus, March 2026.",
+            "credit": "Photograph: Bahnfrend, 16 March 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edith_Cowan_University,_City_Campus,_2026_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "perth-art-city-trail",
@@ -1693,7 +1781,15 @@
               "url": "https://trailswa.com.au/trails/trail/convicts-colonials-walking-trail"
             }
           ],
-          "mapsQuery": "Perth City Visitor Kiosk, Murray Street Mall, Perth WA"
+          "mapsQuery": "Perth City Visitor Kiosk, Murray Street Mall, Perth WA",
+          "image": {
+            "src": "images/murray-street-mall-perth-2020.jpg",
+            "alt": "A quiet tree-lined pedestrian mall in the city early in the morning",
+            "caption": "Murray Street Mall, Perth, home of the city visitor kiosk, December 2020.",
+            "credit": "Photograph: Calistemon, 23 December 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murray_Street_Mall,_Perth,_December_2020.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "kings-park-walks",
@@ -1755,7 +1851,15 @@
               "url": "https://www.swanvalley.com.au/products/kaleep-aboriginal-hearth-artwork"
             }
           ],
-          "mapsQuery": "Stirling Square, Guildford WA"
+          "mapsQuery": "Stirling Square, Guildford WA",
+          "image": {
+            "src": "images/stirling-square-guildford-2014.jpg",
+            "alt": "A brick path leading through a timber gateway into a park with tall gum trees",
+            "caption": "Stirling Square, Guildford, from its north-east corner, June 2014.",
+            "credit": "Photograph: Orderinchaos, 7 June 2014.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_guildford_stirling_square_NE.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "east-perth-cemeteries",

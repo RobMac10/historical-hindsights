@@ -249,6 +249,33 @@
           "mapsQuery": "Koora-Yeye-Boordawan-Kalyakoorl sculpture, Thomson Bay, Rottnest Island WA"
         },
         {
+          "id": "wadjemup-lighthouse",
+          "sort": "1849-01-01",
+          "dateLabel": "1849",
+          "title": "Wadjemup Lighthouse",
+          "place": "Wadjemup (Rottnest Island)",
+          "hook": "Western Australia's first stone lighthouse was finished on Wadjemup in 1849 to guide ships safely into Fremantle.",
+          "more": [
+            "The first tower was 20 metres tall. Aboriginal prisoners held on the island were made to build it.",
+            "In 1896 a bigger tower replaced it on the same spot. It was the first lighthouse in Australia with a rotating beam."
+          ],
+          "image": {
+            "src": "images/wadjemup-lighthouse.jpg",
+            "alt": "A tall white lighthouse against a cloudy sky",
+            "caption": "Wadjemup Lighthouse, April 2026.",
+            "credit": "Photograph: Calistemon, 19 April 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadjemup_Lighthouse,_April_2026_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Wadjemup Lighthouse",
+              "url": "https://en.wikipedia.org/wiki/Wadjemup_Lighthouse"
+            }
+          ],
+          "mapsQuery": "Wadjemup Lighthouse, Rottnest Island WA"
+        },
+        {
           "id": "prison",
           "sort": "1850-06-01",
           "dateLabel": "1850 to 1868",
@@ -371,6 +398,37 @@
           "mapsQuery": "Walyalup Fremantle Arts Centre, 1 Finnerty Street, Fremantle WA"
         },
         {
+          "id": "rockingham-jetty",
+          "sort": "1872-01-01",
+          "dateLabel": "1872",
+          "title": "Rockingham's timber jetty",
+          "place": "Rockingham",
+          "hook": "In 1872 a jetty and a railway were built at Rockingham so jarrah from Jarrahdale could be shipped around the world.",
+          "more": [
+            "Rockingham is named after the ship Rockingham, which arrived in Cockburn Sound on 14 May 1830 and was blown ashore and wrecked. A townsite was surveyed in 1847, though few lots sold.",
+            "The timber trains ran down from the hills to the jetty. The first ship to load there, the Northern Star, took timber to Melbourne. The port faded after the South Western Railway opened in 1893 and Fremantle's Inner Harbour in 1897."
+          ],
+          "image": {
+            "src": "images/rockingham-jetty-2021.jpg",
+            "alt": "A modern jetty running out into calm water",
+            "caption": "The jetty at Rockingham today, October 2021. The 1872 timber jetty is long gone.",
+            "credit": "Photograph: Calistemon, 27 October 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rockingham_Jetty,_October_2021.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Rockingham",
+              "url": "https://en.wikipedia.org/wiki/Rockingham,_Western_Australia"
+            },
+            {
+              "label": "State Library of WA: Rockingham",
+              "url": "https://slwa.wa.gov.au/stories/photographs-film/rockingham"
+            }
+          ],
+          "mapsQuery": "Rockingham Jetty, Rockingham WA"
+        },
+        {
           "id": "catalpa",
           "sort": "1876-04-17",
           "dateLabel": "17 April 1876",
@@ -450,6 +508,106 @@
           ]
         },
         {
+          "id": "catalpa-memorial",
+          "sort": "1876-04-18",
+          "dateLabel": "9 September 2005",
+          "title": "The Catalpa Memorial at Rockingham",
+          "place": "Catalpa Park, Esplanade, Rockingham",
+          "hook": "The Catalpa Memorial stands in Catalpa Park on the Rockingham foreshore. Six bronze wild geese in flight rise from the top of a tall column.",
+          "more": [
+            "Charles Smith and Joan Walsh-Smith of Smith Sculptors designed and made the memorial for the City of Rockingham. It was unveiled on Friday 9 September 2005. The column is faced with polished black granite, and the granite panels carry the photos and short life stories of the six men who escaped.",
+            "The idea for the memorial came from Francis Conlon, an Irish-Australian from Perth, and his name is recorded on it. In 2014 bronze plaques about The Wild Goose, the newspaper made on the Hougoumont, were added to the memorial."
+          ],
+          "image": {
+            "src": "images/catalpa-memorial-rockingham-october-2024.jpg",
+            "alt": "Bronze geese on top of a tall dark column, with the sea and a jetty behind",
+            "caption": "The Catalpa Memorial on the Rockingham foreshore, October 2024.",
+            "credit": "Photograph: Calistemon, 23 October 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_rescue_monument,_Rockingham,_October_2024_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Visit Rockingham: Catalpa Escape Memorial",
+              "url": "https://visitrockingham.com.au/attractions/catalpa-escape-memorial/"
+            },
+            {
+              "label": "City of Rockingham: public art",
+              "url": "https://rockingham.wa.gov.au/events,-culture-and-tourism/arts-and-culture/public-art"
+            },
+            {
+              "label": "Monument Australia: Catalpa Wild Geese Memorial",
+              "url": "https://www.monumentaustralia.org.au/themes/government/dissent/display/61105-catalpa-wild-geese-memorial"
+            },
+            {
+              "label": "Smith Sculptors: The Catalpa Memorial, project background",
+              "url": "https://www.smithsculptors.com/The_Catalpa_Memorial%20_Project_Background.html"
+            },
+            {
+              "label": "Smith Sculptors: the granite panels",
+              "url": "https://www.smithsculptors.com/The_Catalpa_Memorial%20_The_Granite_Panels"
+            }
+          ],
+          "mapsQuery": "Catalpa Memorial, Esplanade, Rockingham WA"
+        },
+        {
+          "id": "woodman-point",
+          "sort": "1886-01-01",
+          "dateLabel": "1886",
+          "title": "Woodman Point Quarantine Station",
+          "place": "Woodman Point, Coogee",
+          "hook": "From 1886 ships' passengers with dangerous diseases were kept apart at the quarantine station on Woodman Point.",
+          "more": [
+            "The land was set aside in 1876. People with smallpox and plague were held there, and in 1918 soldiers from the troopship Boonah were brought ashore with influenza.",
+            "The station closed in 1979. Its old buildings are now part of the Woodman Point Recreation Camp."
+          ],
+          "image": {
+            "src": "images/woodman-point-quarantine-station.jpg",
+            "alt": "Old single-storey buildings with red roofs on a lawn",
+            "caption": "Buildings of the old quarantine station at Woodman Point.",
+            "credit": "Photograph: Gnangarra.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woodman_pt_QS_gnangarra-2001.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Woodman Point Quarantine Station: history",
+              "url": "https://www.woodmanpointquarantinestation.com/history-of-the-quarantine-station"
+            },
+            {
+              "label": "Wikipedia: Woodman Point",
+              "url": "https://en.wikipedia.org/wiki/Woodman_Point"
+            }
+          ],
+          "mapsQuery": "Woodman Point Recreation Camp, Coogee WA"
+        },
+        {
+          "id": "fremantle-town-hall",
+          "sort": "1887-06-22",
+          "dateLabel": "22 June 1887",
+          "title": "Fremantle Town Hall",
+          "place": "Kings Square, Fremantle",
+          "hook": "Fremantle Town Hall opened on 22 June 1887, on the day the town celebrated Queen Victoria's Jubilee.",
+          "more": [
+            "The mayor, Daniel Keen Congdon, and Governor Frederick Broome named it the Town and Jubilee Hall. The governor of the day offered convict labour to help build it."
+          ],
+          "image": {
+            "src": "images/fremantle-town-hall.jpg",
+            "alt": "A tall clock tower above a grand stone hall",
+            "caption": "Fremantle Town Hall in Kings Square.",
+            "credit": "Photograph: Rob, 5 April 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Town_Hall.jpg",
+            "licence": "CC BY 2.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Fremantle Town Hall",
+              "url": "https://en.wikipedia.org/wiki/Fremantle_Town_Hall"
+            }
+          ],
+          "mapsQuery": "Fremantle Town Hall, Kings Square, Fremantle WA"
+        },
+        {
           "id": "oconnor",
           "sort": "1897-05-04",
           "dateLabel": "1897",
@@ -481,6 +639,32 @@
           "mapsQuery": "C. Y. O'Connor statue, 1 Cliff Street, Fremantle WA"
         },
         {
+          "id": "fremantle-markets",
+          "sort": "1897-11-06",
+          "dateLabel": "6 November 1897",
+          "title": "Fremantle Markets",
+          "place": "South Terrace, Fremantle",
+          "hook": "Sir John Forrest laid the foundation stone of the Fremantle Markets on 6 November 1897.",
+          "more": [
+            "The markets were built between 1898 and 1902 for £8,268. They were a wholesale market until the 1950s, and today more than 150 stalls fill the old halls."
+          ],
+          "image": {
+            "src": "images/fremantle-markets-south-terrace.jpg",
+            "alt": "A red brick archway into a busy market hall",
+            "caption": "The South Terrace entrance to the Fremantle Markets.",
+            "credit": "Photograph: Orderinchaos, 27 December 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Market_entrance_from_South_Tce.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Fremantle Markets",
+              "url": "https://en.wikipedia.org/wiki/Fremantle_Markets"
+            }
+          ],
+          "mapsQuery": "Fremantle Markets, South Terrace, Fremantle WA"
+        },
+        {
           "id": "oconnor-sea",
           "sort": "1902-03-10",
           "dateLabel": "10 March 1902",
@@ -505,6 +689,37 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:C.Y._O%27Connor_in_the_surf.jpg",
             "licence": "CC BY-SA 3.0"
           }
+        },
+        {
+          "id": "fremantle-station",
+          "sort": "1907-07-01",
+          "dateLabel": "1 July 1907",
+          "title": "Fremantle railway station",
+          "place": "Elder Place, Fremantle",
+          "hook": "The grand Fremantle railway station opened on 1 July 1907, beside the new harbour.",
+          "more": [
+            "Fremantle's first station opened in Cliff Street on 1 March 1881. The new one, 300 metres north-east, was designed by William Dartnall of the Railway Department.",
+            "The station closed with the Fremantle line on 1 September 1979. The National Trust had classified it in 1974, and trains run from it again today."
+          ],
+          "image": {
+            "src": "images/fremantle-railway-station.jpg",
+            "alt": "A long stone station building with an arched entrance",
+            "caption": "Fremantle railway station.",
+            "credit": "Photograph: Hugh Llewelyn, 11 April 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fremantle_Railway_Station_(6332571198).jpg",
+            "licence": "CC BY-SA 2.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Fremantle railway station",
+              "url": "https://en.wikipedia.org/wiki/Fremantle_railway_station"
+            },
+            {
+              "label": "Fremantle History Centre: railway station",
+              "url": "https://history.fremantle.wa.gov.au/nodes/view/30090"
+            }
+          ],
+          "mapsQuery": "Fremantle Train Station, Fremantle WA"
         },
         {
           "id": "bloody-sunday",
@@ -631,6 +846,32 @@
           ]
         },
         {
+          "id": "leighton-battery",
+          "sort": "1943-02-01",
+          "dateLabel": "1943",
+          "title": "Leighton Battery",
+          "place": "Buckland Hill, Mosman Park",
+          "hook": "From February 1943 two big guns on Buckland Hill watched over the sea approaches to Fremantle.",
+          "more": [
+            "In 1945 the guns were replaced by three 5.25-inch guns, the only battery of its kind that worked in Australia. It was taken apart in 1963."
+          ],
+          "image": {
+            "src": "images/leighton-battery-gun.jpg",
+            "alt": "A large gun on a mount on a grassy hilltop",
+            "caption": "A gun at Leighton Battery on Buckland Hill.",
+            "credit": "Photograph: Frederik Vanrenterghem, 20 September 2012.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leighton_Battery.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Leighton Battery",
+              "url": "https://en.wikipedia.org/wiki/Leighton_Battery"
+            }
+          ],
+          "mapsQuery": "Leighton Battery, Mosman Park WA"
+        },
+        {
           "id": "blessing",
           "sort": "1948-09-08",
           "dateLabel": "8 September 1948",
@@ -690,6 +931,37 @@
           }
         },
         {
+          "id": "kwinana-refinery",
+          "sort": "1955-10-25",
+          "dateLabel": "25 October 1955",
+          "title": "The Kwinana oil refinery",
+          "place": "Kwinana Beach",
+          "hook": "On 25 October 1955 the Governor-General, Sir William Slim, opened the oil refinery at Kwinana, the biggest in Australia.",
+          "more": [
+            "The Anglo-Iranian Oil Company agreed to build it in March 1952. More than 3,000 people worked on it from 1953, and it started running in February 1955.",
+            "Kwinana takes its name from the SS Kwinana, wrecked in Cockburn Sound in 1922. BP closed the refinery in March 2021 and turned it into a fuel import terminal."
+          ],
+          "image": {
+            "src": "images/kwinana-bp-refinery.jpg",
+            "alt": "A refinery with chimneys seen across the water from a jetty",
+            "caption": "The BP refinery seen from BHP Jetty Number 1, Kwinana Beach.",
+            "credit": "Photograph: Calistemon, 6 December 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:BHP_Jetty_Number_1,_Kwinana_Beach,_with_the_BP_refinery_in_the_background,_December_2023.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Kwinana Oil Refinery",
+              "url": "https://en.wikipedia.org/wiki/Kwinana_Oil_Refinery"
+            },
+            {
+              "label": "Kwinana Industries Council: history",
+              "url": "https://kic.org.au/history/"
+            }
+          ],
+          "mapsQuery": "Kwinana Beach WA"
+        },
+        {
           "id": "us-submariners",
           "sort": "1967-09-16",
           "dateLabel": "16 September 1967",
@@ -741,6 +1013,37 @@
             }
           ],
           "mapsQuery": "Fremantle War Memorial, Monument Hill, Fremantle WA"
+        },
+        {
+          "id": "hmas-stirling",
+          "sort": "1978-07-28",
+          "dateLabel": "28 July 1978",
+          "title": "HMAS Stirling",
+          "place": "Garden Island",
+          "hook": "The navy base HMAS Stirling on Garden Island was commissioned on 28 July 1978.",
+          "more": [
+            "Planning began in 1969 for a base on the Indian Ocean. A 4.3 kilometre causeway to the island was finished in June 1973.",
+            "The submarine HMAS Oxley arrived in 1987, and from 1994 the base was home to the navy's submarine squadron."
+          ],
+          "image": {
+            "src": "images/hmas-stalwart-at-stirling.jpg",
+            "alt": "A grey navy supply ship at a wharf",
+            "caption": "HMAS Stalwart at HMAS Stirling, August 2024.",
+            "credit": "Photograph: Calistemon, 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMAS_Stalwart_(A304)_at_HMAS_Stirling,_August_2024_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: HMAS Stirling",
+              "url": "https://en.wikipedia.org/wiki/HMAS_Stirling"
+            },
+            {
+              "label": "Naval Historical Society: HMAS Stirling",
+              "url": "https://navyhistory.au/hmas-sterling-fleet-base-west/"
+            }
+          ],
+          "mapsQuery": "Garden Island causeway, Rockingham WA"
         },
         {
           "id": "batavia-hull",

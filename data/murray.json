@@ -90,6 +90,37 @@
           "mapsQuery": "St John's Church, Pinjarra WA"
         },
         {
+          "id": "jarrahdale",
+          "sort": "1871-06-01",
+          "dateLabel": "1871",
+          "title": "Jarrahdale timber mills",
+          "place": "Jarrahdale",
+          "hook": "Jarrahdale was the state's first big timber milling town, sending jarrah around the world from the 1870s.",
+          "more": [
+            "A timber concession was granted in June 1871, and the Rockingham Jarrah Company was formed to work it. The timber went by rail to the jetty at Rockingham.",
+            "At least 15 steam mills ran over the years, and the Mill Manager's House was built in 1881. Milling ended in 1997, and the National Trust has cared for the heritage precinct since 2001."
+          ],
+          "image": {
+            "src": "images/jarrahdale-locomotive-rockingham.jpg",
+            "alt": "An old photograph of a steam engine pulling timber wagons",
+            "caption": "The locomotive Rockingham shunting timber wagons at Jarrahdale.",
+            "credit": "Photograph: Unknown Author, 1900.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Locomotive_Rockingham_shunting_wagons_at_Jarrahdale_yard.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Jarrahdale",
+              "url": "https://en.wikipedia.org/wiki/Jarrahdale,_Western_Australia"
+            },
+            {
+              "label": "National Trust WA: Jarrahdale Heritage Park",
+              "url": "https://www.nationaltrustwa.com.au/places-to-visit/jarrahdale-heritage-park/"
+            }
+          ],
+          "mapsQuery": "Jarrahdale Heritage Park, Jarrahdale WA"
+        },
+        {
           "id": "james-service",
           "sort": "1878-07-23",
           "dateLabel": "23 July 1878",
@@ -232,6 +263,60 @@
             }
           ],
           "culturalNote": true
+        },
+        {
+          "id": "waroona",
+          "sort": "1893-09-01",
+          "dateLabel": "1893",
+          "title": "Waroona, once Drakesbrook",
+          "place": "Waroona",
+          "hook": "Waroona began as Drakesbrook, with a railway station called Drake's Brook opening in September 1893.",
+          "more": [
+            "John Fouracre settled there in 1891. The station was named after William Henry Drake, who held land in the area from 1847.",
+            "The town was surveyed and gazetted by March 1895. Its name was changed in October 1896, and a post office opened that year."
+          ],
+          "image": {
+            "src": "images/waroona-hall.jpg",
+            "alt": "A cream hall with a decorated front",
+            "caption": "The hall at Waroona.",
+            "credit": "Photograph: Gnangarra, 5 December 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waroona_hall_gnangarra.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Waroona",
+              "url": "https://en.wikipedia.org/wiki/Waroona,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Waroona WA"
+        },
+        {
+          "id": "serpentine",
+          "sort": "1893-12-01",
+          "dateLabel": "1893",
+          "title": "Serpentine",
+          "place": "Serpentine",
+          "hook": "Serpentine was one of the first stations on the South Western Railway when it opened in 1893.",
+          "more": [
+            "The river was named in the early 1830s for its winding lower reaches. Bishop Mathew Hale, the first Anglican Bishop of Western Australia, often stayed in a cottage he built there around 1864.",
+            "The townsite was gazetted in December 1893."
+          ],
+          "image": {
+            "src": "images/serpentine-railway-station.jpg",
+            "alt": "A small railway platform shelter beside the tracks",
+            "caption": "Serpentine railway station, November 2019.",
+            "credit": "Photograph: Calistemon, 17 November 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serpentine_railway_station,_November_2019_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Serpentine",
+              "url": "https://en.wikipedia.org/wiki/Serpentine,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Serpentine WA"
         },
         {
           "id": "fairbridge",
@@ -425,6 +510,59 @@
               ]
             }
           ]
+        },
+        {
+          "id": "pinjarra-refinery",
+          "sort": "1972-01-01",
+          "dateLabel": "1972",
+          "title": "Bauxite and the Pinjarra refinery",
+          "place": "Pinjarra",
+          "hook": "The alumina refinery near Pinjarra started up in 1972, turning bauxite from the Darling Range into alumina.",
+          "more": [
+            "Alcoa of Australia began mining bauxite near Jarrahdale in 1963, the same year its first refinery opened at Kwinana. Mines followed at Del Park and Huntly near Dwellingup in the 1970s, and a third refinery at Wagerup.",
+            "In 2015–16 alumina was the state's third most valuable mineral."
+          ],
+          "image": {
+            "src": "images/pinjarra-alumina-refinery.jpg",
+            "alt": "Farm paddocks with an industrial plant on the plain far below",
+            "caption": "Looking out towards the Pinjarra alumina refinery, September 2020.",
+            "credit": "Photograph: Calistemon, 12 September 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinjarra_Alumina_Refinery,_September_2020_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "State Library of WA: Bauxite",
+              "url": "https://exhibitions.slwa.wa.gov.au/s/mewa/page/bauxite"
+            }
+          ],
+          "mapsQuery": "Alcoa Pinjarra Refinery, Pinjarra WA"
+        },
+        {
+          "id": "hotham-valley-railway",
+          "sort": "1976-09-12",
+          "dateLabel": "12 September 1976",
+          "title": "Hotham Valley Tourist Railway",
+          "place": "Dwellingup",
+          "hook": "On 12 September 1976 the steam engine W920 pulled the Hotham Valley Tourist Railway's first train from Perth to Dwellingup.",
+          "more": [
+            "Four Pinjarra residents started the railway in 1974. It runs on a 32 kilometre section of the old Pinjarra to Narrogin line, through Dwellingup, a mill town on the railway since 1910."
+          ],
+          "image": {
+            "src": "images/w920-dwellingup.jpg",
+            "alt": "A green steam locomotive at a station",
+            "caption": "W920 at Dwellingup.",
+            "credit": "Photograph: Calistemon, 21 November 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:W920_of_the_Hotham_Valley_Railway_at_Dwellingup,_November_2019.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Hotham Valley Railway",
+              "url": "https://en.wikipedia.org/wiki/Hotham_Valley_Railway"
+            }
+          ],
+          "mapsQuery": "Dwellingup Railway Station, Dwellingup WA"
         },
         {
           "id": "dawesville-channel",

@@ -358,6 +358,37 @@
           "mapsQuery": "Brig Amity replica, Princess Royal Harbour, Albany WA"
         },
         {
+          "id": "strawberry-hill",
+          "sort": "1827-01-01",
+          "dateLabel": "1827",
+          "title": "The Old Farm at Strawberry Hill",
+          "place": "Barmup, Albany",
+          "hook": "In 1827 a government farm was set up at Barmup to grow food for the soldiers and convicts at King George Sound. It was the first farm in Western Australia.",
+          "more": [
+            "The local Aboriginal people worked at many jobs on the farm. The first Government Resident, Alexander Collie, seems to have been the first to call it Strawberry Hill.",
+            "The National Trust looks after the farm. Its buildings are closed for conservation work until at least early 2027."
+          ],
+          "image": {
+            "src": "images/old-farm-strawberry-hill.jpg",
+            "alt": "A two-storey stone farmhouse among trees",
+            "caption": "The Old Farm at Strawberry Hill.",
+            "credit": "Photograph: Hughesdarren, 13 September 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldfarmstrawberryhill.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "National Trust WA: Strawberry Hill at Barmup",
+              "url": "https://www.nationaltrustwa.com.au/places-to-visit/strawberry-hill-at-barmup/"
+            },
+            {
+              "label": "Wikipedia: Old Farm",
+              "url": "https://en.wikipedia.org/wiki/Old_Farm,_Strawberry_Hill"
+            }
+          ],
+          "mapsQuery": "Strawberry Hill, Middleton Road, Albany WA"
+        },
+        {
           "id": "sealers-rescue",
           "sort": "1827-01-13",
           "dateLabel": "13 January 1827",
@@ -527,6 +558,33 @@
           "mapsQuery": "Albany Convict Gaol Museum, 267 Stirling Terrace, Albany WA"
         },
         {
+          "id": "breaksea-lighthouse",
+          "sort": "1858-01-01",
+          "dateLabel": "1858",
+          "title": "Breaksea Island Lighthouse",
+          "place": "Breaksea Island, King George Sound",
+          "hook": "In 1858 convicts put together a cast-iron lighthouse on Breaksea Island to guide ships into King George Sound.",
+          "more": [
+            "The first tower had been started in May 1857. A telephone line linked the island to Albany in 1885.",
+            "The stone tower that stands today was built in 1901."
+          ],
+          "image": {
+            "src": "images/breaksea-island-lighthouse.jpg",
+            "alt": "A small lighthouse on top of a rocky island",
+            "caption": "Breaksea Island Lighthouse, seen across the water, April 2022.",
+            "credit": "Photograph: Calistemon, 22 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breaksea_Island_Lighthouse,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Lighthouses of Australia: Breaksea Island Lighthouse",
+              "url": "https://lighthouses.org.au/wa/breaksea-island-lighthouse/"
+            }
+          ],
+          "mapsQuery": "Breaksea Island, King George Sound WA"
+        },
+        {
           "id": "mount-barker-police",
           "sort": "1867-01-01",
           "dateLabel": "1867",
@@ -648,6 +706,60 @@
             }
           ],
           "mapsQuery": "Princess Royal Fortress, Forts Road, Albany WA"
+        },
+        {
+          "id": "denmark-mills",
+          "sort": "1895-12-01",
+          "dateLabel": "1895",
+          "title": "The Denmark timber mills",
+          "place": "Denmark",
+          "hook": "Denmark began as a karri timber town in December 1895, when Millars opened their first mill on the Denmark River.",
+          "more": [
+            "The brothers Charles and Edward Millar bought 8,100 hectares of timber country in 1895 and built a railway from Torbay. By 1900 about 800 men worked there, and the town had 2,000 people.",
+            "The karri ran out within a few years, and the mills closed. The river had been named in 1829 by the surgeon Thomas Braidwood Wilson."
+          ],
+          "image": {
+            "src": "images/denmark-historical-museum.jpg",
+            "alt": "A small weatherboard building on a grassy block",
+            "caption": "The Denmark Historical Museum.",
+            "credit": "Photograph: Loomhigh223555.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denmark_Historical_Museum_Western_Australia.jpg",
+            "licence": "CC0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Denmark",
+              "url": "https://en.wikipedia.org/wiki/Denmark,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Denmark Historical Museum, Denmark WA"
+        },
+        {
+          "id": "hopetoun",
+          "sort": "1900-01-01",
+          "dateLabel": "1900",
+          "title": "Hopetoun",
+          "place": "Hopetoun",
+          "hook": "Hopetoun was set up in 1900 as the port for the Phillips River goldfield.",
+          "more": [
+            "It was named after the 7th Earl of Hopetoun, the first Governor-General of Australia, and gazetted on 9 February 1901. A jetty was built in 1901, and a railway ran to Ravensthorpe from 1909 to 1935.",
+            "The port closed in 1937, and the jetty was destroyed in 1983."
+          ],
+          "image": {
+            "src": "images/hopetoun-jetty-site.jpg",
+            "alt": "A rocky shore and car park looking out to sea",
+            "caption": "The old jetty site at Hopetoun, January 2024.",
+            "credit": "Photograph: Calistemon, 22 January 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hopetoun_Jetty_site,_January_2024.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Hopetoun",
+              "url": "https://en.wikipedia.org/wiki/Hopetoun,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Hopetoun WA"
         },
         {
           "id": "kobeelya",
@@ -881,6 +993,37 @@
           "mapsQuery": "Desert Mounted Corps Memorial, Mount Clarence, Albany WA"
         },
         {
+          "id": "esperance-tanker-jetty",
+          "sort": "1935-04-13",
+          "dateLabel": "13 April 1935",
+          "title": "Esperance's Tanker Jetty",
+          "place": "Esperance",
+          "hook": "The Tanker Jetty at Esperance opened on 13 April 1935, giving the town a long deep-water jetty.",
+          "more": [
+            "Esperance is named after the French ship Espérance, which visited in December 1792. The Dempster brothers took up land there in the 1860s.",
+            "The Public Works Department began the jetty in January 1934 and finished it in April 1935."
+          ],
+          "image": {
+            "src": "images/esperance-jetty-2024.jpg",
+            "alt": "A long jetty stretching out over clear blue water",
+            "caption": "The jetty at Esperance, January 2024.",
+            "credit": "Photograph: Calistemon, 21 January 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanker_Jetty,_Esperance,_January_2024_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Esperance",
+              "url": "https://en.wikipedia.org/wiki/Esperance,_Western_Australia"
+            },
+            {
+              "label": "Heritage Council: Register entry, Esperance Tanker Jetty",
+              "url": "https://www.epa.wa.gov.au/sites/default/files/Referral_Documentation/3.%20Heritage%20Council%20Report%20and%20Register%20of%20Heritage%20Place%20%E2%80%93%20Esperance%20Tanker%20Jetty.pdf"
+            }
+          ],
+          "mapsQuery": "Esperance Jetty, Esperance WA"
+        },
+        {
           "id": "cheynes-opens",
           "sort": "1952-01-01",
           "dateLabel": "1952",
@@ -1027,6 +1170,77 @@
                 {
                   "label": "ABC News: Remembering Australia's whaling industry 40 years after last whaling station closes",
                   "url": "https://www.abc.net.au/news/2018-11-20/40-years-since-whaling-stopped-in-australia-cheynes-beach-closes/10384120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "skylab",
+          "sort": "1979-07-12",
+          "dateLabel": "12 July 1979",
+          "title": "Skylab lands at Esperance",
+          "place": "Esperance Museum, Esperance",
+          "hook": "At about 12:30 in the morning on 12 July 1979, the old American space station Skylab broke up over Esperance. It split into about twenty large pieces and several small ones, which fell around the town, its farms and Rawlinna, a railway outpost.",
+          "more": [
+            "The Esperance Museum collected pieces. It now holds oxygen tanks, metal fragments, huge titanium nitrogen spheres, insulation foam, the main hatch, circuit boards and the Skylab freezer.",
+            "The Shire of Esperance fined NASA $400 for littering. NASA never paid. In 2009 a radio presenter, Scott Barley, raised the money from his listeners and paid it for them, in time for the 30th anniversary.",
+            "A model of Skylab stands on a pedestal outside the museum, with a billboard that says: \"In 1979, a spaceship crashed over Esperance. We fined them $400 for littering. Paid in Full.\""
+          ],
+          "image": {
+            "src": "images/esperance-museum-building-and-skylab.jpg",
+            "alt": "A small model of a space station on a pedestal on the lawn in front of a low museum building",
+            "caption": "The Skylab model on its pedestal outside the Esperance Museum, photographed on 30 January 2015.",
+            "credit": "Photograph: Orderinchaos, 30 January 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esperance_Museum_building_and_skylab.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Esperance Museum, Skylab",
+              "url": "https://esperancemuseum.com.au/skylab/"
+            },
+            {
+              "label": "Guinness World Records, first fine for littering from space",
+              "url": "https://www.guinnessworldrecords.com/world-records/114725-first-fine-for-littering-from-space"
+            }
+          ],
+          "mapsQuery": "Esperance Museum, Esperance WA",
+          "readWithKids": [
+            {
+              "title": "Catch a Falling Star",
+              "author": "Meg McKinlay",
+              "year": "2019",
+              "note": "A novel about a girl in Western Australia in 1979, the year Skylab fell to Earth.",
+              "cover": "images/covers/catch-a-falling-star-2019.jpg",
+              "coverAlt": "Front cover of Catch a Falling Star by Meg McKinlay",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Catch%20a%20Falling%20Star%20McKinlay"
+            }
+          ],
+          "anecdotes": [
+            {
+              "title": "A tank in the scrub",
+              "paragraphs": [
+                "One morning in 1993, Geoff Grewar and his wife Pauline were flying a small plane over their farm when they spotted a gleaming object in the scrub below. At first it looked like a parked car.",
+                "It was an oxygen tank from Skylab, which had lain there since 1979. \"It was so eerie,\" Mrs Grewar said. \"To find this oxygen tank that had come out of the sky, in the middle of vast open paddocks.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: A space station crash landed over Esperance 40 years ago",
+                  "url": "https://www.abc.net.au/news/2019-07-12/four-decades-on-from-skylabs-descent-from-space/11249626"
+                }
+              ]
+            },
+            {
+              "title": "The best fireworks display",
+              "paragraphs": [
+                "Retired farmer Brendan Freeman and a group of others had stayed up to watch for Skylab. \"We were just sipping the last of our coffee and we were startled by some sonic booms,\" he said, and he rushed onto his verandah.",
+                "\"We watched this fiery apparition rocketing through the sky,\" he said. \"It was the best fireworks display you would ever see.\""
+              ],
+              "sources": [
+                {
+                  "label": "ABC News: A space station crash landed over Esperance 40 years ago",
+                  "url": "https://www.abc.net.au/news/2019-07-12/four-decades-on-from-skylabs-descent-from-space/11249626"
                 }
               ]
             }

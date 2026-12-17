@@ -162,6 +162,37 @@
           }
         },
         {
+          "id": "australind",
+          "sort": "1841-01-01",
+          "dateLabel": "1841",
+          "title": "Australind",
+          "place": "Australind",
+          "hook": "In 1841 about 440 settlers came to Australind to build an English-style village beside the Leschenault Estuary.",
+          "more": [
+            "The Western Australian Company bought land for the scheme in 1840. Its name joins Australia and India, because the plan was to breed horses for the Indian Army.",
+            "Marshall Waller Clifton led the settlers. The company failed, and the plans were officially dropped in 1875. St Nicholas Church (1848) and Henton Cottage (1841) still stand."
+          ],
+          "image": {
+            "src": "images/australind-plan-1840.jpg",
+            "alt": "An old hand-drawn town plan",
+            "caption": "A plan of Australind, about 1840.",
+            "credit": "Plan: M. Waller Clifton, about 1840.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plan_of_Australind_Western_Australia_c._1840.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Australind",
+              "url": "https://en.wikipedia.org/wiki/Australind"
+            },
+            {
+              "label": "Harvey History Online: the Australind settlement",
+              "url": "https://harveyhistoryonline.com/the-australind-settlement/"
+            }
+          ],
+          "mapsQuery": "St Nicholas Church, Paris Road, Australind WA"
+        },
+        {
           "id": "jetty",
           "sort": "1865-01-01",
           "dateLabel": "1865",
@@ -245,6 +276,33 @@
           ]
         },
         {
+          "id": "harvey-town",
+          "sort": "1880-01-01",
+          "dateLabel": "1880s",
+          "title": "Harvey and the May Gibbs hut",
+          "place": "Harvey",
+          "hook": "In the 1880s a hut near the Harvey River was the childhood home of May Gibbs, who later wrote the gumnut baby stories.",
+          "more": [
+            "Governor Stirling named the Harvey River in 1829. The town grew into the centre of the state's dairy industry and is known for its oranges.",
+            "Italian men held at the Harvey internment camp in the Second World War built a small shrine that still stands."
+          ],
+          "image": {
+            "src": "images/harvey-railway-station.jpg",
+            "alt": "A small country railway station with a red roof",
+            "caption": "Harvey railway station.",
+            "credit": "Photograph: Orderinchaos, 22 October 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_harvey_station.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Harvey",
+              "url": "https://en.wikipedia.org/wiki/Harvey,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Stirling Cottage, Harvey WA"
+        },
+        {
           "id": "hamelin",
           "sort": "1882-01-01",
           "dateLabel": "1882",
@@ -274,6 +332,33 @@
             }
           ],
           "mapsQuery": "Hamelin Bay, Leeuwin-Naturaliste National Park WA"
+        },
+        {
+          "id": "greenbushes",
+          "sort": "1888-01-01",
+          "dateLabel": "1888",
+          "title": "Greenbushes",
+          "place": "Greenbushes",
+          "hook": "Tin was found at Greenbushes in 1886, and a mining town grew there from 1888.",
+          "more": [
+            "The boom ended when the world price of tin slumped in 1893. By 1913 about a quarter of the people worked in timber.",
+            "The Greenbushes mine still produces tin, tantalum and lithium minerals."
+          ],
+          "image": {
+            "src": "images/greenbushes-blackwood-road.jpg",
+            "alt": "An old black and white photograph of a country main street",
+            "caption": "Blackwood Road, Greenbushes, photographed in 1920.",
+            "credit": "Photograph: Ernest Lund Mitchell, 1920.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenbushes_WA_Blackwood_Road.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Greenbushes",
+              "url": "https://en.wikipedia.org/wiki/Greenbushes,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Greenbushes WA"
         },
         {
           "id": "water-wheel",
@@ -352,6 +437,89 @@
             }
           ],
           "mapsQuery": "Apple Lights, South Western Highway, Donnybrook WA"
+        },
+        {
+          "id": "boyup-brook",
+          "sort": "1900-02-09",
+          "dateLabel": "9 February 1900",
+          "title": "Boyup Brook",
+          "place": "Boyup Brook",
+          "hook": "Boyup Brook was declared a town on 9 February 1900, in a district where John Hassell had run stock since about 1839.",
+          "more": [
+            "The name comes from a pool called Booyup. Augustus Gregory followed the Blackwood River through the district in 1845.",
+            "The town was first gazetted as Boyup. It became Boyup Brook on 5 February 1909, to match the railway station built in 1908–09."
+          ],
+          "image": {
+            "src": "images/boyup-brook-visitor-centre.jpg",
+            "alt": "A small stone building with a pointed gable and flags",
+            "caption": "The Boyup Brook Visitor Centre, April 2022.",
+            "credit": "Photograph: Calistemon, 12 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boyup_Brook_Visitor_Centre,_April_2022_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Boyup Brook",
+              "url": "https://en.wikipedia.org/wiki/Boyup_Brook,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Boyup Brook WA"
+        },
+        {
+          "id": "casuarina-lighthouse",
+          "sort": "1903-01-01",
+          "dateLabel": "1903",
+          "title": "The Bunbury lighthouse",
+          "place": "Casuarina Point, Bunbury",
+          "hook": "In 1903 a cast-iron lighthouse went up on Casuarina Point at Bunbury, carrying an 1879 lantern from Fremantle's Arthur Head.",
+          "more": [
+            "In 1959 the tower was raised by 6 metres because new fuel tanks blocked its light. The old lantern was built into the present lighthouse in 1970, the black and white chequered tower that stands there now."
+          ],
+          "image": {
+            "src": "images/bunbury-lighthouse.jpg",
+            "alt": "A black and white chequered lighthouse by the sea",
+            "caption": "The Bunbury lighthouse on Casuarina Point.",
+            "credit": "Photograph: Calistemon, 2 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarina_Point_Lighthouse_seen_from_Marlston_Hill_Lookout,_October_2023_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Lighthouses of Australia: Casuarina Point Lighthouse",
+              "url": "https://lighthouses.org.au/wa/casuarina-point-lighthouse/"
+            }
+          ],
+          "mapsQuery": "Bunbury Lighthouse, Casuarina Point, Bunbury WA"
+        },
+        {
+          "id": "cape-naturaliste-lighthouse",
+          "sort": "1904-01-01",
+          "dateLabel": "1904",
+          "title": "Cape Naturaliste Lighthouse",
+          "place": "Cape Naturaliste",
+          "hook": "Cape Naturaliste Lighthouse was first lit in 1904.",
+          "more": [
+            "The 20 metre limestone tower still uses its first lens, made by Chance Brothers. It was automated in 1978, though keepers lived there until 1996."
+          ],
+          "image": {
+            "src": "images/cape-naturaliste-lighthouse.jpg",
+            "alt": "A white lighthouse above coastal scrub",
+            "caption": "Cape Naturaliste Lighthouse, October 2023.",
+            "credit": "Photograph: Calistemon, 5 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Naturaliste_Lighthouse,_October_2023_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Explore Parks WA: Cape Naturaliste Lighthouse",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/cape-naturaliste-lighthouse"
+            },
+            {
+              "label": "Wikipedia: Cape Naturaliste Lighthouse",
+              "url": "https://en.wikipedia.org/wiki/Cape_Naturaliste_Lighthouse"
+            }
+          ],
+          "mapsQuery": "Cape Naturaliste Lighthouse, Naturaliste WA"
         },
         {
           "id": "pemberton-mill",

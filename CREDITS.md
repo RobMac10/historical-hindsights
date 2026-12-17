@@ -2786,3 +2786,518 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Credit: Photograph: Nachoman-au, 18 February 2006.
 - Licence: CC BY-SA 3.0
 - Source: https://commons.wikimedia.org/wiki/File:C.Y._O%27Connor_in_the_surf.jpg
+
+## Fremantle: the Catalpa Memorial card (v41, local only)
+
+### The Catalpa Memorial at Rockingham (catalpa-memorial)
+
+- The Catalpa Memorial on the Rockingham foreshore, October 2024.
+- File: images/catalpa-memorial-rockingham-october-2024.jpg
+- Credit: Photograph: Calistemon, 23 October 2024.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Catalpa_rescue_monument,_Rockingham,_October_2024_03.jpg
+
+## Perth: new cards (v41, local only)
+
+### The Old Mill at Mill Point (old-mill)
+
+- The Old Mill at Mill Point during roof repairs, August 2019.
+- File: images/old-mill-south-perth.jpg
+- Credit: Photograph: Sam Wilson, 17 August 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:2019-08-17_The_Old_Mill,_roof_renovations_2.jpg
+
+### The Old Court House (old-court-house)
+
+- The Old Court House in Stirling Gardens, Perth.
+- File: images/old-court-house-perth.jpg
+- Credit: Photograph: Moondyne, 17 June 2006.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Old_Courthouse,_Perth.jpg
+
+### Tranby House (tranby)
+
+- Tranby House at Maylands.
+- File: images/tranby-house-maylands.jpg
+- Credit: Photograph: Gnangarra, 19 December 2006.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Tranby_house_07_gnangarra.jpg
+
+### Government House (government-house)
+
+- Government House, Perth, as printed in the 1892 book Western Australia.
+- File: images/government-house-perth-1892.jpg
+- Credit: Photograph: Unknown author, 1892.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:W.-Australia(1892)_p137_THE_GOVERNMENT_HOUSE_IN_PERTH,_WESTERN_AUSTRALIA.jpg
+
+### Woodbridge (woodbridge)
+
+- Guildford Grammar School, seen from the grounds of Woodbridge.
+- File: images/guildford-grammar-from-woodbridge.jpg
+- Credit: Photograph: Calistemon, 11 August 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Guildford_Grammar_School_seen_from_Woodbridge_House,_August_2026_02.jpg
+
+### The Old Observatory (old-observatory)
+
+- The Old Observatory building in West Perth.
+- File: images/old-perth-observatory.jpg
+- Credit: Photograph: Nachoman-au, 15 October 2005.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Old_Perth_Observatory.jpg
+
+### Mundaring Weir (mundaring-weir)
+
+- The wall of Mundaring Weir, September 2024.
+- File: images/mundaring-weir-wall.jpg
+- Credit: Photograph: JarrahTree, 28 September 2024.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Mundaring_weir_wall_in_September_2024.jpg
+
+### London Court (london-court)
+
+- The Hay Street entrance to London Court.
+- File: images/london-court-perth.jpg
+- Credit: Photograph: SeanMack, 2006.
+- Licence: CC BY 2.5
+- Source: https://commons.wikimedia.org/wiki/File:London_Court_Perth,_smc.jpg
+
+
+## Fremantle: new cards (v41, local only)
+
+### Wadjemup Lighthouse (wadjemup-lighthouse)
+
+- Wadjemup Lighthouse, April 2026.
+- File: images/wadjemup-lighthouse.jpg
+- Credit: Photograph: Calistemon, 19 April 2026.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Wadjemup_Lighthouse,_April_2026_02.jpg
+
+### Rockingham's timber jetty (rockingham-jetty)
+
+- The jetty at Rockingham today, October 2021. The 1872 timber jetty is long gone.
+- File: images/rockingham-jetty-2021.jpg
+- Credit: Photograph: Calistemon, 27 October 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Rockingham_Jetty,_October_2021.jpg
+
+### Woodman Point Quarantine Station (woodman-point)
+
+- Buildings of the old quarantine station at Woodman Point.
+- File: images/woodman-point-quarantine-station.jpg
+- Credit: Photograph: Gnangarra.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Woodman_pt_QS_gnangarra-2001.jpg
+
+### Fremantle Town Hall (fremantle-town-hall)
+
+- Fremantle Town Hall in Kings Square.
+- File: images/fremantle-town-hall.jpg
+- Credit: Photograph: Rob, 5 April 2005.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Fremantle_Town_Hall.jpg
+
+### Fremantle Markets (fremantle-markets)
+
+- The South Terrace entrance to the Fremantle Markets.
+- File: images/fremantle-markets-south-terrace.jpg
+- Credit: Photograph: Orderinchaos, 27 December 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Fremantle_Market_entrance_from_South_Tce.jpg
+
+### Fremantle railway station (fremantle-station)
+
+- Fremantle railway station.
+- File: images/fremantle-railway-station.jpg
+- Credit: Photograph: Hugh Llewelyn, 11 April 2006.
+- Licence: CC BY-SA 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Fremantle_Railway_Station_(6332571198).jpg
+
+### Leighton Battery (leighton-battery)
+
+- A gun at Leighton Battery on Buckland Hill.
+- File: images/leighton-battery-gun.jpg
+- Credit: Photograph: Frederik Vanrenterghem, 20 September 2012.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Leighton_Battery.jpg
+
+### The Kwinana oil refinery (kwinana-refinery)
+
+- The BP refinery seen from BHP Jetty Number 1, Kwinana Beach.
+- File: images/kwinana-bp-refinery.jpg
+- Credit: Photograph: Calistemon, 6 December 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:BHP_Jetty_Number_1,_Kwinana_Beach,_with_the_BP_refinery_in_the_background,_December_2023.jpg
+
+### HMAS Stirling (hmas-stirling)
+
+- HMAS Stalwart at HMAS Stirling, August 2024.
+- File: images/hmas-stalwart-at-stirling.jpg
+- Credit: Photograph: Calistemon, 2024.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:HMAS_Stalwart_(A304)_at_HMAS_Stirling,_August_2024_01.jpg
+
+
+## Murray: new cards (v41, local only)
+
+### Jarrahdale timber mills (jarrahdale)
+
+- The locomotive Rockingham shunting timber wagons at Jarrahdale.
+- File: images/jarrahdale-locomotive-rockingham.jpg
+- Credit: Photograph: Unknown Author, 1900.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Locomotive_Rockingham_shunting_wagons_at_Jarrahdale_yard.jpg
+
+### Serpentine (serpentine)
+
+- Serpentine railway station, November 2019.
+- File: images/serpentine-railway-station.jpg
+- Credit: Photograph: Calistemon, 17 November 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Serpentine_railway_station,_November_2019_03.jpg
+
+### Waroona, once Drakesbrook (waroona)
+
+- The hall at Waroona.
+- File: images/waroona-hall.jpg
+- Credit: Photograph: Gnangarra, 5 December 2008.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:Waroona_hall_gnangarra.jpg
+
+### Bauxite and the Pinjarra refinery (pinjarra-refinery)
+
+- Looking out towards the Pinjarra alumina refinery, September 2020.
+- File: images/pinjarra-alumina-refinery.jpg
+- Credit: Photograph: Calistemon, 12 September 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Pinjarra_Alumina_Refinery,_September_2020_01.jpg
+
+### Hotham Valley Tourist Railway (hotham-valley-railway)
+
+- W920 at Dwellingup.
+- File: images/w920-dwellingup.jpg
+- Credit: Photograph: Calistemon, 21 November 2019.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:W920_of_the_Hotham_Valley_Railway_at_Dwellingup,_November_2019.jpg
+
+
+## South West: new cards (v41, local only)
+
+### Australind (australind)
+
+- A plan of Australind, about 1840.
+- File: images/australind-plan-1840.jpg
+- Credit: Plan: M. Waller Clifton, about 1840.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Plan_of_Australind_Western_Australia_c._1840.jpg
+
+### Harvey and the May Gibbs hut (harvey-town)
+
+- Harvey railway station.
+- File: images/harvey-railway-station.jpg
+- Credit: Photograph: Orderinchaos, 22 October 2006.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OIC_harvey_station.jpg
+
+### Greenbushes (greenbushes)
+
+- Blackwood Road, Greenbushes, photographed in 1920.
+- File: images/greenbushes-blackwood-road.jpg
+- Credit: Photograph: Ernest Lund Mitchell, 1920.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Greenbushes_WA_Blackwood_Road.jpg
+
+### Boyup Brook (boyup-brook)
+
+- The Boyup Brook Visitor Centre, April 2022.
+- File: images/boyup-brook-visitor-centre.jpg
+- Credit: Photograph: Calistemon, 12 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Boyup_Brook_Visitor_Centre,_April_2022_04.jpg
+
+### The Bunbury lighthouse (casuarina-lighthouse)
+
+- The Bunbury lighthouse on Casuarina Point.
+- File: images/bunbury-lighthouse.jpg
+- Credit: Photograph: Calistemon, 2 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Casuarina_Point_Lighthouse_seen_from_Marlston_Hill_Lookout,_October_2023_02.jpg
+
+### Cape Naturaliste Lighthouse (cape-naturaliste-lighthouse)
+
+- Cape Naturaliste Lighthouse, October 2023.
+- File: images/cape-naturaliste-lighthouse.jpg
+- Credit: Photograph: Calistemon, 5 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Cape_Naturaliste_Lighthouse,_October_2023_04.jpg
+
+
+## Collie: new cards (v41, local only)
+
+### Collie Court House (collie-court-house)
+
+- Collie Court House, April 2022.
+- File: images/collie-court-house.jpg
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Collie_Court_House,_April_2022_06.jpg
+
+### The Collie railway roundhouse (collie-roundhouse)
+
+- A WAGR F class steam locomotive on display at the Collie Railway Memorial, April 2022.
+- File: images/collie-steam-locomotive.jpg
+- Credit: Photograph: Calistemon, 11 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:WAGR_F_class_at_Collie_Railway_Memorial,_April_2022_04.jpg
+
+
+## Great Southern: new cards (v41, local only)
+
+### The Old Farm at Strawberry Hill (strawberry-hill)
+
+- The Old Farm at Strawberry Hill.
+- File: images/old-farm-strawberry-hill.jpg
+- Credit: Photograph: Hughesdarren, 13 September 2015.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Oldfarmstrawberryhill.JPG
+
+### Breaksea Island Lighthouse (breaksea-lighthouse)
+
+- Breaksea Island Lighthouse, seen across the water, April 2022.
+- File: images/breaksea-island-lighthouse.jpg
+- Credit: Photograph: Calistemon, 22 April 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Breaksea_Island_Lighthouse,_April_2022_01.jpg
+
+### The Denmark timber mills (denmark-mills)
+
+- The Denmark Historical Museum.
+- File: images/denmark-historical-museum.jpg
+- Credit: Photograph: Loomhigh223555.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Denmark_Historical_Museum_Western_Australia.jpg
+
+### Hopetoun (hopetoun)
+
+- The old jetty site at Hopetoun, January 2024.
+- File: images/hopetoun-jetty-site.jpg
+- Credit: Photograph: Calistemon, 22 January 2024.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Hopetoun_Jetty_site,_January_2024.jpg
+
+### Esperance's Tanker Jetty (esperance-tanker-jetty)
+
+- The jetty at Esperance, January 2024.
+- File: images/esperance-jetty-2024.jpg
+- Credit: Photograph: Calistemon, 21 January 2024.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Tanker_Jetty,_Esperance,_January_2024_01.jpg
+
+
+## Wheatbelt: new cards (v41, local only)
+
+### The Pinnacles (pinnacles)
+
+- The Pinnacles in Nambung National Park.
+- File: images/pinnacles-nambung.jpg
+- Credit: Photograph: W. Bulach, 4 May 2007.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:1184_Nambung_National_Park.jpg
+
+### Beverley (beverley)
+
+- Beverley Town Hall, 2018.
+- File: images/beverley-town-hall.jpg
+- Credit: Photograph: Bahnfrend, 30 March 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Beverley_Town_Hall,_2018_(01).jpg
+
+### Narrogin, the railway town (narrogin)
+
+- A locomotive leaving the Narrogin yard.
+- File: images/narrogin-rail-yard.jpg
+- Credit: Photograph: JarrahTree, 25 September 2013.
+- Licence: CC BY 2.5 au
+- Source: https://commons.wikimedia.org/wiki/File:DAZ_1901_leaving_the_Narrogin_yard.JPG
+
+### Moora (moora)
+
+- Moora Post Office, 2016.
+- File: images/moora-post-office.jpg
+- Credit: Photograph: Bahnfrend, 6 March 2016.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Moora_Post_Office,_2016.JPG
+
+### The Giant Ram at Wagin (wagin-ram)
+
+- The Giant Ram at Wagin, April 2021.
+- File: images/wagin-giant-ram.jpg
+- Credit: Photograph: Calistemon, 6 April 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Giant_Ram,_Wagin,_April_2021_02.jpg
+
+
+## Geraldton: new cards (v41, local only)
+
+### Coalseam, where WA coal was first found (coalseam)
+
+- Johnson Shaft in Coalseam Conservation Park, September 2021.
+- File: images/johnson-shaft-coalseam.jpg
+- Credit: Photograph: Calistemon, 10 September 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Johnson_Shaft,_Coalseam_Conservation_Park,_September_2021_01.jpg
+
+### Dongara (dongara)
+
+- The Royal Steam Roller Flour Mill at Dongara.
+- File: images/dongara-flour-mill.jpg
+- Credit: Photograph: Orderinchaos, 11 July 2007.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OIC_dongara_royal_steam_roller_flour_mill_2.jpg
+
+### Mount Magnet (mount-magnet)
+
+- The Mount Magnet Shire Office, built in 1898.
+- File: images/mount-magnet-shire-office.jpg
+- Credit: Photograph: Wsr15, 7 October 2016.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Shire_of_Mount_Magnet_071016.jpg
+
+### The Hamelin Pool stromatolites (hamelin-pool)
+
+- Stromatolites in Hamelin Pool.
+- File: images/hamelin-pool-stromatolites.jpg
+- Credit: Photograph: Phil Whitehouse from London, United Kingdom, 2004.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Hamelin_Pool_(Stromatolites)_(2051681803).jpg
+
+### The Murchison Radio-astronomy Observatory (murchison-radio-observatory)
+
+- A tile from the 32T, the prototype for the Murchison Widefield Array.
+- File: images/mwa-tile.jpg
+- Credit: Photograph: Natasha Hurley-Walker, 12 September 2011.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:MWA_32T_Tile.jpg
+
+
+## Pilbara: new cards (v41, local only)
+
+### Nullagine (nullagine)
+
+- The Conglomerate Hotel sign at Nullagine, 1969.
+- File: images/nullagine-conglomerate-hotel-sign.jpg
+- Credit: Photograph: wilford peloquin, 1 July 1969.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:69-07_Centralian_Tours_311_Conglomerate_Hotel,_Australia_1969_(51239610743).jpg
+
+### The Point Samson jetty (point-samson)
+
+- Boats at Point Samson.
+- File: images/point-samson-harbour.jpg
+- Credit: Photograph: Nachoman-au, 1 August 2003.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Point_Samson,_Western_Australia.jpg
+
+### Wittenoom and blue asbestos (wittenoom)
+
+- A government warning sign at Wittenoom.
+- File: images/wittenoom-warning-sign.jpg
+- Credit: Photograph: Five Years, 2011.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Govt_Warning_-_Wittenoom_WA.JPG
+
+### Karratha (karratha)
+
+- Karratha from the air.
+- File: images/karratha-aerial.jpg
+- Credit: Photograph: Glen Dillon, 12 September 2008.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Karratha_Western_Australia_Aerial2.jpg
+
+### North West Shelf gas (north-west-shelf)
+
+- A flare at the Woodside gas plant, Karratha.
+- File: images/woodside-gas-plant-flare.jpg
+- Credit: Photograph: Jim Bendon from Karratha, Australia, 2 March 2013.
+- Licence: CC BY-SA 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Woodside_flame_(8521276106).jpg
+
+
+## Kimberley: new cards (v41, local only)
+
+### The Wyndham meatworks (wyndham-meatworks)
+
+- The view over Wyndham and the Cambridge Gulf.
+- File: images/wyndham-cambridge-gulf.jpg
+- Credit: Photograph: W. Bulach, 20 May 2007.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:1_Hafenstadt_Wyndham_-_Kimberleys_Australien.jpg
+
+### The crossing at Fitzroy Crossing (fitzroy-crossing)
+
+- The road bridge over the Fitzroy River at Fitzroy Crossing.
+- File: images/fitzroy-river-bridge.jpg
+- Credit: Photograph: Dan arndt, 2 August 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Fitzroy_River,_Western_Australia_02.jpg
+
+
+## Goldfields: new cards (v41, local only)
+
+### Broad Arrow (broad-arrow)
+
+- The Broad Arrow Tavern.
+- File: images/broad-arrow-tavern.jpg
+- Credit: Photograph: Chuq, 27 October 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Broad_Arrow_Tavern,_Western_Australia_-_exterior.jpg
+
+### Kookynie (kookynie)
+
+- The Grand Hotel at Kookynie, February 1966.
+- File: images/kookynie-grand-hotel.jpg
+- Credit: Photograph: Frank Stamford, 1966.
+- Licence: CC BY 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Grand_Hotel,_Kookynie,_Western_Australia,_February_1966_(53390244633).jpg
+
+### Leonora (leonora)
+
+- A Leonora tram at the Gwalia Museum, 2018.
+- File: images/leonora-tram.jpg
+- Credit: Photograph: Bahnfrend, 17 November 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Leonora_tram_body,_Gwalia_Museum,_2018_(02).jpg
+
+### The Canning Stock Route (canning-stock-route)
+
+- A sign at the start of the Canning Stock Route.
+- File: images/canning-stock-route-sign.jpg
+- Credit: Photograph: Calistemon, 22 September 2009.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Canning_Stock_Route.jpg
+
+### Boulder and its Town Hall (boulder-town-hall)
+
+- Boulder Town Hall on Burt Street.
+- File: images/boulder-town-hall-burt-street.jpg
+- Credit: Photograph: MaryWShields, 28 February 2015.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Boulder_Town_Hall_WA.jpg
+
+### Wiluna, at the end of the stock route (wiluna)
+
+- The main street of Wiluna.
+- File: images/wiluna-main-street.jpg
+- Credit: Photograph: Gazjo at English Wikipedia, 2007.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Wiluna_Main_Street.JPG
+
+### The Trans-Australian Railway (trans-australian-railway)
+
+- Looking east along the Trans-Australian line from Cook.
+- File: images/trans-australian-line-cook.jpg
+- Credit: Photograph: User 17177 on Wikimedia Commons, 2005.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Looking_east_on_the_trans_australia_line_from_cook.jpg
+

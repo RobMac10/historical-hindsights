@@ -247,6 +247,125 @@
           "culturalNote": true
         },
         {
+          "id": "old-mill",
+          "sort": "1835-01-01",
+          "dateLabel": "1835",
+          "title": "The Old Mill at Mill Point",
+          "place": "Mill Point, South Perth",
+          "hook": "In 1835 Governor Stirling laid the foundation stone of a windmill on Mill Point, built for William Kernot Shenton to grind the colony's flour.",
+          "more": [
+            "Paul and James Lockyer built it and William Steele ran it. It was the colony's first wind-powered industry, turning out up to 680 kilograms of flour a day until milling stopped in 1859.",
+            "When the Narrows Bridge was planned in the 1950s, the road was moved in 1957 to save the mill. It is the oldest colonial building still standing in Perth."
+          ],
+          "image": {
+            "src": "images/old-mill-south-perth.jpg",
+            "alt": "A white mill building among trees and garden beds",
+            "caption": "The Old Mill at Mill Point during roof repairs, August 2019.",
+            "credit": "Photograph: Sam Wilson, 17 August 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-08-17_The_Old_Mill,_roof_renovations_2.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Old Mill",
+              "url": "https://en.wikipedia.org/wiki/Old_Mill,_Perth"
+            },
+            {
+              "label": "City of South Perth: a brief history of the Old Mill",
+              "url": "https://southperth.wa.gov.au/discover/services/a-brief-history-of-the-old-mill"
+            }
+          ],
+          "mapsQuery": "The Old Mill, Mill Point Road, South Perth WA"
+        },
+        {
+          "id": "old-court-house",
+          "sort": "1836-12-01",
+          "dateLabel": "1836",
+          "title": "The Old Court House",
+          "place": "Stirling Gardens, Perth",
+          "hook": "Perth's oldest public building was finished in December 1836, designed by the civil engineer Henry Reveley.",
+          "more": [
+            "The first Quarter Sessions sat there on 2 February 1837. It opened for church services on Good Friday, 24 March 1837, and was used as a church until 1842.",
+            "From 20 September 1847 it was Perth Boys' School. It still stands in Stirling Gardens, among the office towers."
+          ],
+          "image": {
+            "src": "images/old-court-house-perth.jpg",
+            "alt": "A small pale building with columns at the front, in a garden",
+            "caption": "The Old Court House in Stirling Gardens, Perth.",
+            "credit": "Photograph: Moondyne, 17 June 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Courthouse,_Perth.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Old Court House",
+              "url": "https://en.wikipedia.org/wiki/Old_Court_House,_Perth"
+            },
+            {
+              "label": "WA Government media statement, 2003: Perth heritage recognised",
+              "url": "https://www.wa.gov.au/government/media-statements/Gallop%20Labor%20Government/Perth-heritage-recognised-by-permanent-listings-20030227"
+            }
+          ],
+          "mapsQuery": "Old Court House Law Museum, Stirling Gardens, Perth WA"
+        },
+        {
+          "id": "tranby",
+          "sort": "1839-06-01",
+          "dateLabel": "1839",
+          "title": "Tranby House",
+          "place": "Maylands, on the Swan River",
+          "hook": "Joseph Hardey's Wesleyan group arrived on the ship Tranby in February 1830 and farmed a bend of the Swan River they called Peninsula Farm.",
+          "more": [
+            "Floods took their first houses. The house that stands today was finished by June 1839, and it is one of the oldest houses in Western Australia."
+          ],
+          "image": {
+            "src": "images/tranby-house-maylands.jpg",
+            "alt": "A long low white house with a shady verandah",
+            "caption": "Tranby House at Maylands.",
+            "credit": "Photograph: Gnangarra, 19 December 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tranby_house_07_gnangarra.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Tranby House",
+              "url": "https://en.wikipedia.org/wiki/Tranby_House"
+            }
+          ],
+          "mapsQuery": "Tranby House, Johnson Road, Maylands WA"
+        },
+        {
+          "id": "government-house",
+          "sort": "1859-03-17",
+          "dateLabel": "17 March 1859",
+          "title": "Government House",
+          "place": "St Georges Terrace, Perth",
+          "hook": "The foundation stone of Government House was laid on 17 March 1859, on ground governors had used since 1829.",
+          "more": [
+            "Built from 1859 to 1864, largely by convict labour, it cost £15,000. Edmund Henderson designed it in the Jacobean Revival style, with towers and pointed arches.",
+            "Governor John Hampton moved in in 1863. A ballroom designed by Hillson Beasley was added in the 1890s."
+          ],
+          "image": {
+            "src": "images/government-house-perth-1892.jpg",
+            "alt": "An old engraving of a large building with towers",
+            "caption": "Government House, Perth, as printed in the 1892 book Western Australia.",
+            "credit": "Photograph: Unknown author, 1892.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:W.-Australia(1892)_p137_THE_GOVERNMENT_HOUSE_IN_PERTH,_WESTERN_AUSTRALIA.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Government House",
+              "url": "https://en.wikipedia.org/wiki/Government_House,_Perth"
+            },
+            {
+              "label": "WA Government: Government House and grounds",
+              "url": "https://www.wa.gov.au/government/document-collections/government-house-and-grounds"
+            }
+          ],
+          "mapsQuery": "Government House, St Georges Terrace, Perth WA"
+        },
+        {
           "id": "town-hall",
           "sort": "1870-06-01",
           "dateLabel": "1870",
@@ -319,6 +438,33 @@
           "mapsQuery": "Sir James Mitchell Park, South Perth WA"
         },
         {
+          "id": "woodbridge",
+          "sort": "1885-01-01",
+          "dateLabel": "1885",
+          "title": "Woodbridge",
+          "place": "Guildford",
+          "hook": "Charles Harper built Woodbridge on the Swan River at Guildford in 1885, and it was called the handsomest private house in the colony.",
+          "more": [
+            "Harper was a farmer, a member of parliament and a part-owner of The West Australian. He bought the land in 1883, part of Governor Stirling's 1829 grant.",
+            "In 1896 he started a school in the billiard room of the house. That school grew into Guildford Grammar School, next door."
+          ],
+          "image": {
+            "src": "images/guildford-grammar-from-woodbridge.jpg",
+            "alt": "School buildings across a wide green playing field",
+            "caption": "Guildford Grammar School, seen from the grounds of Woodbridge.",
+            "credit": "Photograph: Calistemon, 11 August 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guildford_Grammar_School_seen_from_Woodbridge_House,_August_2026_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "National Trust WA: Woodbridge",
+              "url": "https://www.nationaltrustwa.com.au/places-to-visit/woodbridge/"
+            }
+          ],
+          "mapsQuery": "Woodbridge House, Ford Street, Woodbridge WA"
+        },
+        {
           "id": "the-strike",
           "sort": "1892-09-17",
           "dateLabel": "1892",
@@ -350,6 +496,37 @@
           "mapsQuery": "The Perth Mint, 310 Hay Street, East Perth WA"
         },
         {
+          "id": "old-observatory",
+          "sort": "1896-10-01",
+          "dateLabel": "1896",
+          "title": "The Old Observatory",
+          "place": "Mount Eliza, West Perth",
+          "hook": "The foundation stone of the Perth Observatory was laid in October 1896, and John Forrest opened it in 1900.",
+          "more": [
+            "William Ernest Cooke was the first Government Astronomer. The observatory kept Western Australia's standard time and its weather records, and a time cannon still sits in the grounds.",
+            "George Temple Poole designed the residence. The dome came down in the 1960s to make room for Dumas House, and the observatory moved to Bickley in 1965. The National Trust now looks after the old building."
+          ],
+          "image": {
+            "src": "images/old-perth-observatory.jpg",
+            "alt": "A brick building with a square tower",
+            "caption": "The Old Observatory building in West Perth.",
+            "credit": "Photograph: Nachoman-au, 15 October 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Perth_Observatory.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Perth Observatory",
+              "url": "https://en.wikipedia.org/wiki/Perth_Observatory"
+            },
+            {
+              "label": "National Trust WA: Old Observatory",
+              "url": "https://www.nationaltrustwa.com.au/explore-and-learn/our-place-portfolio/old-observatory/"
+            }
+          ],
+          "mapsQuery": "Old Observatory, 4 Havelock Street, West Perth WA"
+        },
+        {
           "id": "perth-synagogue",
           "sort": "1897-01-01",
           "dateLabel": "1897",
@@ -376,6 +553,37 @@
             }
           ],
           "mapsQuery": "Perth Hebrew Congregation, Menora WA"
+        },
+        {
+          "id": "mundaring-weir",
+          "sort": "1903-01-01",
+          "dateLabel": "1903",
+          "title": "Mundaring Weir",
+          "place": "Helena River, Mundaring",
+          "hook": "Mundaring Weir was finished in 1903 to hold back the Helena River and send water east to the goldfields.",
+          "more": [
+            "It was the start of C. Y. O'Connor's Goldfields Water Supply Scheme, 39 kilometres from Perth. The wall was raised between the late 1940s and November 1951.",
+            "In 2004 the lake behind the wall was named Lake C. Y. O'Connor."
+          ],
+          "image": {
+            "src": "images/mundaring-weir-wall.jpg",
+            "alt": "A tall concrete dam wall with a walkway along the top",
+            "caption": "The wall of Mundaring Weir, September 2024.",
+            "credit": "Photograph: JarrahTree, 28 September 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mundaring_weir_wall_in_September_2024.jpg",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Mundaring Weir",
+              "url": "https://en.wikipedia.org/wiki/Mundaring_Weir"
+            },
+            {
+              "label": "inHerit: Mundaring Weir",
+              "url": "https://inherit.dplh.wa.gov.au/Public/Inventory/Details/b16aaa2c-70cb-438c-ac87-dfb319ea26fc"
+            }
+          ],
+          "mapsQuery": "Mundaring Weir, Mundaring WA"
         },
         {
           "id": "his-majestys",
@@ -657,6 +865,32 @@
             }
           ],
           "mapsQuery": "Edith Cowan Memorial, Kings Park Road, West Perth WA"
+        },
+        {
+          "id": "london-court",
+          "sort": "1937-01-01",
+          "dateLabel": "1937",
+          "title": "London Court",
+          "place": "Between Hay Street Mall and St Georges Terrace, Perth",
+          "hook": "In 1937 the gold financier Claude de Bernales built London Court, a mock Tudor arcade of shops and flats in the middle of Perth.",
+          "more": [
+            "It runs from the Hay Street Mall to St Georges Terrace. The National Trust classified it in 1978, and it went on the State Register in 1996."
+          ],
+          "image": {
+            "src": "images/london-court-perth.jpg",
+            "alt": "A mock Tudor archway with a clock above it",
+            "caption": "The Hay Street entrance to London Court.",
+            "credit": "Photograph: SeanMack, 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Court_Perth,_smc.jpg",
+            "licence": "CC BY 2.5"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: London Court",
+              "url": "https://en.wikipedia.org/wiki/London_Court"
+            }
+          ],
+          "mapsQuery": "London Court, Perth WA"
         },
         {
           "id": "double-sunrise",

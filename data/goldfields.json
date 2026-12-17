@@ -162,6 +162,33 @@
           ]
         },
         {
+          "id": "broad-arrow",
+          "sort": "1893-01-01",
+          "dateLabel": "1893",
+          "title": "Broad Arrow",
+          "place": "Broad Arrow",
+          "hook": "Gold was found at a place first called Kurawah in 1893, and Broad Arrow grew into a busy gold town.",
+          "more": [
+            "The goldfield was gazetted on 11 November 1896, and the town became a municipality in 1897. The railway reached it on 6 November 1897, and for a few years it had its own newspaper, the Broad Arrow Standard.",
+            "Today the Broad Arrow Tavern is almost all that is left."
+          ],
+          "image": {
+            "src": "images/broad-arrow-tavern.jpg",
+            "alt": "An old country pub on a dirt car park",
+            "caption": "The Broad Arrow Tavern.",
+            "credit": "Photograph: Chuq, 27 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broad_Arrow_Tavern,_Western_Australia_-_exterior.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Broad Arrow",
+              "url": "https://en.wikipedia.org/wiki/Broad_Arrow,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Broad Arrow Tavern, Broad Arrow WA"
+        },
+        {
           "id": "hannan",
           "sort": "1893-06-01",
           "dateLabel": "June 1893",
@@ -359,6 +386,32 @@
           "mapsQuery": "Warden Finnerty's Residence, Coolgardie WA"
         },
         {
+          "id": "kookynie",
+          "sort": "1895-01-01",
+          "dateLabel": "1895",
+          "title": "Kookynie",
+          "place": "Kookynie",
+          "hook": "Gold was found near Kookynie in 1895, and by 1905 about 1,500 people lived there.",
+          "more": [
+            "The town was gazetted in 1900, and by 1905 it had electric light. Today it is almost a ghost town, with 99 people at the 2021 census."
+          ],
+          "image": {
+            "src": "images/kookynie-grand-hotel.jpg",
+            "alt": "A wide old hotel with a long verandah on red dirt",
+            "caption": "The Grand Hotel at Kookynie, February 1966.",
+            "credit": "Photograph: Frank Stamford, 1966.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Hotel,_Kookynie,_Western_Australia,_February_1966_(53390244633).jpg",
+            "licence": "CC BY 2.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Kookynie",
+              "url": "https://en.wikipedia.org/wiki/Kookynie,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Kookynie WA"
+        },
+        {
           "id": "tin-camels",
           "sort": "1895-06-01",
           "dateLabel": "Norseman, 1890s",
@@ -508,6 +561,32 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camel_team_Coolgardie.jpg",
             "licence": "Public domain"
           }
+        },
+        {
+          "id": "leonora",
+          "sort": "1897-01-01",
+          "dateLabel": "1897",
+          "title": "Leonora",
+          "place": "Leonora",
+          "hook": "By 1897 Leonora had grown into a town beside the Sons of Gwalia gold mine.",
+          "more": [
+            "John Forrest had named Mount Leonora on 21 June 1869, after his niece. A tramway ran between Leonora and Gwalia from 1901 to 1921, and the railway from Kalgoorlie arrived in 1903."
+          ],
+          "image": {
+            "src": "images/leonora-tram.jpg",
+            "alt": "An old red and cream tram car inside a museum",
+            "caption": "A Leonora tram at the Gwalia Museum, 2018.",
+            "credit": "Photograph: Bahnfrend, 17 November 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonora_tram_body,_Gwalia_Museum,_2018_(02).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Leonora",
+              "url": "https://en.wikipedia.org/wiki/Leonora,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Leonora WA"
         },
         {
           "id": "crescent",
@@ -988,6 +1067,41 @@
           "mapsQuery": "Menzies Town Hall, Menzies WA"
         },
         {
+          "id": "canning-stock-route",
+          "sort": "1906-01-01",
+          "dateLabel": "1906–1910",
+          "title": "The Canning Stock Route",
+          "place": "Wiluna to Halls Creek",
+          "hook": "In 1906 the surveyor Alfred Canning set out from Wiluna to find a way to drive cattle south through the deserts from the Kimberley.",
+          "more": [
+            "Canning's party reached Halls Creek and returned to Wiluna in July 1907. To find water, they captured Aboriginal men, chained them by the neck and forced them to lead the party to water. Aboriginal people's accounts, shared through the National Museum's Yiwarra Kuju exhibition, tell that some of the chained men were fed salt beef or salt water so their thirst would make them lead the party to water.",
+            "In 1908 a Royal Commission looked into how the party treated Aboriginal people. Canning then led the building of 48 wells along the route, from March 1908 to April 1910. The wells were repaired in 1929–31, and about 20 droves went down the 1,850 kilometre route until 1959."
+          ],
+          "image": {
+            "src": "images/canning-stock-route-sign.jpg",
+            "alt": "A yellow road sign warning travellers about the Canning Stock Route",
+            "caption": "A sign at the start of the Canning Stock Route.",
+            "credit": "Photograph: Calistemon, 22 September 2009.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canning_Stock_Route.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Canning Stock Route",
+              "url": "https://en.wikipedia.org/wiki/Canning_Stock_Route"
+            },
+            {
+              "label": "Australian Geographic, 2010: Canning Stock Route, the Aboriginal story",
+              "url": "https://www.australiangeographic.com.au/news/2010/07/canning-stock-route-the-aboriginal-story/"
+            },
+            {
+              "label": "The Guardian, 2015: the history behind the Canning name",
+              "url": "https://www.theguardian.com/australia-news/postcolonial-blog/2015/sep/05/a-dark-chapter-of-history-is-tied-up-in-the-name-of-the-canning-electorate"
+            }
+          ],
+          "mapsQuery": "Canning Stock Route, Wiluna WA"
+        },
+        {
           "id": "varischetti",
           "sort": "1907-03-19",
           "dateLabel": "19 March 1907",
@@ -1079,6 +1193,98 @@
             }
           ],
           "mapsQuery": "Boulder Town Hall, Burt Street, Boulder WA"
+        },
+        {
+          "id": "boulder-town-hall",
+          "sort": "1908-01-01",
+          "dateLabel": "1908",
+          "title": "Boulder and its Town Hall",
+          "place": "Burt Street, Boulder",
+          "hook": "Boulder Town Hall was built on Burt Street in 1908, when Boulder was a town of its own beside Kalgoorlie.",
+          "more": [
+            "Boulder grew up on the Golden Mile and had 2,936 people in 1901. Burt Street still has its old Masonic Hall (1901) and Court House.",
+            "Boulder and Kalgoorlie joined into one city in 1989."
+          ],
+          "image": {
+            "src": "images/boulder-town-hall-burt-street.jpg",
+            "alt": "A grand red and white town hall with a clock tower",
+            "caption": "Boulder Town Hall on Burt Street.",
+            "credit": "Photograph: MaryWShields, 28 February 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boulder_Town_Hall_WA.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Boulder",
+              "url": "https://en.wikipedia.org/wiki/Boulder,_Western_Australia"
+            },
+            {
+              "label": "inHerit: Boulder Town Hall and Offices",
+              "url": "https://inherit.dplh.wa.gov.au/public/inventory/printsinglerecord/65869a8a-b055-464c-8dce-eb2224bc0df2"
+            }
+          ],
+          "mapsQuery": "Boulder Town Hall, Burt Street, Boulder WA"
+        },
+        {
+          "id": "wiluna",
+          "sort": "1910-04-01",
+          "dateLabel": "1910",
+          "title": "Wiluna, at the end of the stock route",
+          "place": "Wiluna",
+          "hook": "In April 1910 Canning's well-building party arrived back at Wiluna, the gold town at the southern end of the Canning Stock Route.",
+          "more": [
+            "Wiluna sits on the edge of the Western Desert, where the stock route and the Gunbarrel Highway begin. The Canning-Gunbarrel Discovery Centre, in the restored old hospital, tells the story of the town's gold mining and droving days."
+          ],
+          "image": {
+            "src": "images/wiluna-main-street.jpg",
+            "alt": "A wide red dirt main street lined with trees",
+            "caption": "The main street of Wiluna.",
+            "credit": "Photograph: Gazjo at English Wikipedia, 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiluna_Main_Street.JPG",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Shire of Wiluna: tourism",
+              "url": "https://www.wiluna.wa.gov.au/about/tourism.aspx"
+            },
+            {
+              "label": "Wikipedia: Wiluna",
+              "url": "https://en.wikipedia.org/wiki/Wiluna,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Wiluna WA"
+        },
+        {
+          "id": "trans-australian-railway",
+          "sort": "1917-10-17",
+          "dateLabel": "1917",
+          "title": "The Trans-Australian Railway",
+          "place": "Kalgoorlie to Port Augusta",
+          "hook": "In 1917 the railway across the Nullarbor was finished, joining Kalgoorlie to Port Augusta in South Australia.",
+          "more": [
+            "The survey was finished in 1909, and building began in September 1912, working from both ends through the years of the First World War.",
+            "The line includes the longest stretch of completely straight railway track in the world."
+          ],
+          "image": {
+            "src": "images/trans-australian-line-cook.jpg",
+            "alt": "A straight railway line running to the horizon",
+            "caption": "Looking east along the Trans-Australian line from Cook.",
+            "credit": "Photograph: User 17177 on Wikimedia Commons, 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Looking_east_on_the_trans_australia_line_from_cook.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Trans-Australian Railway",
+              "url": "https://en.wikipedia.org/wiki/Trans-Australian_Railway"
+            },
+            {
+              "label": "National Museum of Australia: Trans-Australian Railway",
+              "url": "https://www.nma.gov.au/exhibitions/glorious-days/nation-building/trans-australian-railway"
+            }
+          ],
+          "mapsQuery": "Kalgoorlie Railway Station, Kalgoorlie WA"
         },
         {
           "id": "golden-eagle",
@@ -1269,77 +1475,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:69-1400_Kambalda,_Australia_1969_(51216478074).jpg",
             "licence": "CC BY 2.0"
           }
-        },
-        {
-          "id": "skylab",
-          "sort": "1979-07-12",
-          "dateLabel": "12 July 1979",
-          "title": "Skylab lands at Esperance",
-          "place": "Esperance Museum, Esperance",
-          "hook": "At about 12:30 in the morning on 12 July 1979, the old American space station Skylab broke up over Esperance. It split into about twenty large pieces and several small ones, which fell around the town, its farms and Rawlinna, a railway outpost.",
-          "more": [
-            "The Esperance Museum collected pieces. It now holds oxygen tanks, metal fragments, huge titanium nitrogen spheres, insulation foam, the main hatch, circuit boards and the Skylab freezer.",
-            "The Shire of Esperance fined NASA $400 for littering. NASA never paid. In 2009 a radio presenter, Scott Barley, raised the money from his listeners and paid it for them, in time for the 30th anniversary.",
-            "A model of Skylab stands on a pedestal outside the museum, with a billboard that says: \"In 1979, a spaceship crashed over Esperance. We fined them $400 for littering. Paid in Full.\""
-          ],
-          "image": {
-            "src": "images/esperance-museum-building-and-skylab.jpg",
-            "alt": "A small model of a space station on a pedestal on the lawn in front of a low museum building",
-            "caption": "The Skylab model on its pedestal outside the Esperance Museum, photographed on 30 January 2015.",
-            "credit": "Photograph: Orderinchaos, 30 January 2015.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esperance_Museum_building_and_skylab.jpg",
-            "licence": "CC BY-SA 4.0"
-          },
-          "links": [
-            {
-              "label": "Esperance Museum, Skylab",
-              "url": "https://esperancemuseum.com.au/skylab/"
-            },
-            {
-              "label": "Guinness World Records, first fine for littering from space",
-              "url": "https://www.guinnessworldrecords.com/world-records/114725-first-fine-for-littering-from-space"
-            }
-          ],
-          "mapsQuery": "Esperance Museum, Esperance WA",
-          "readWithKids": [
-            {
-              "title": "Catch a Falling Star",
-              "author": "Meg McKinlay",
-              "year": "2019",
-              "note": "A novel about a girl in Western Australia in 1979, the year Skylab fell to Earth.",
-              "cover": "images/covers/catch-a-falling-star-2019.jpg",
-              "coverAlt": "Front cover of Catch a Falling Star by Meg McKinlay",
-              "url": "https://trove.nla.gov.au/search/category/books?keyword=Catch%20a%20Falling%20Star%20McKinlay"
-            }
-          ],
-          "anecdotes": [
-            {
-              "title": "A tank in the scrub",
-              "paragraphs": [
-                "One morning in 1993, Geoff Grewar and his wife Pauline were flying a small plane over their farm when they spotted a gleaming object in the scrub below. At first it looked like a parked car.",
-                "It was an oxygen tank from Skylab, which had lain there since 1979. \"It was so eerie,\" Mrs Grewar said. \"To find this oxygen tank that had come out of the sky, in the middle of vast open paddocks.\""
-              ],
-              "sources": [
-                {
-                  "label": "ABC News: A space station crash landed over Esperance 40 years ago",
-                  "url": "https://www.abc.net.au/news/2019-07-12/four-decades-on-from-skylabs-descent-from-space/11249626"
-                }
-              ]
-            },
-            {
-              "title": "The best fireworks display",
-              "paragraphs": [
-                "Retired farmer Brendan Freeman and a group of others had stayed up to watch for Skylab. \"We were just sipping the last of our coffee and we were startled by some sonic booms,\" he said, and he rushed onto his verandah.",
-                "\"We watched this fiery apparition rocketing through the sky,\" he said. \"It was the best fireworks display you would ever see.\""
-              ],
-              "sources": [
-                {
-                  "label": "ABC News: A space station crash landed over Esperance 40 years ago",
-                  "url": "https://www.abc.net.au/news/2019-07-12/four-decades-on-from-skylabs-descent-from-space/11249626"
-                }
-              ]
-            }
-          ]
         },
         {
           "id": "twoup",

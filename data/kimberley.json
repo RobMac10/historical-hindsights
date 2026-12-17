@@ -418,6 +418,33 @@
           "mapsQuery": "Streeter's Jetty, Dampier Terrace, Broome WA"
         },
         {
+          "id": "kalumburu-mission",
+          "sort": "1908-08-15",
+          "dateLabel": "15 August 1908",
+          "title": "The Kalumburu mission",
+          "place": "Kalumburu, north Kimberley",
+          "hook": "On 15 August 1908 Benedictine monks from New Norcia began the Drysdale River Mission at Pago, near Napier Broome Bay.",
+          "more": [
+            "Kalumburu began as an outstation of the mission in 1932 and became the main mission station in 1937. Its church was finished in 1936.",
+            "In the Second World War an air force base stood at the mission. On 27 September 1943 Japanese planes bombed it, killing six people: the mission's superior, Father Thomas Gil, an Aboriginal mother and four children. Visitors today need a permit to enter Kalumburu."
+          ],
+          "links": [
+            {
+              "label": "Find and Connect: Kalumburu Mission",
+              "url": "https://www.findandconnect.gov.au/entity/kalumburu-mission/"
+            },
+            {
+              "label": "Kalumburu Mission: the bombing of Kalumburu",
+              "url": "https://www.kalumburumission.org.au/main/bombing.html"
+            },
+            {
+              "label": "Kalumburu community: tourism and permits",
+              "url": "https://kalumburu.org/tourism/"
+            }
+          ],
+          "mapsQuery": "Kalumburu WA"
+        },
+        {
           "id": "beagle-bay",
           "sort": "1915-06-01",
           "dateLabel": "1915 to 1918",
@@ -527,6 +554,63 @@
               ]
             }
           ]
+        },
+        {
+          "id": "wyndham-meatworks",
+          "sort": "1919-01-01",
+          "dateLabel": "1919",
+          "title": "The Wyndham meatworks",
+          "place": "Wyndham",
+          "hook": "The Wyndham meatworks was finished in 1919, after building began in 1913 and stalled during the First World War.",
+          "more": [
+            "Wyndham itself had begun in 1886 as the port for the Halls Creek goldfield. The meatworks processed Kimberley cattle, and from 1947 to 1965 beef was flown in from inland stations under the Air Beef Scheme.",
+            "The meatworks closed in 1985."
+          ],
+          "image": {
+            "src": "images/wyndham-cambridge-gulf.jpg",
+            "alt": "Looking down over mudflats and a winding gulf to distant hills",
+            "caption": "The view over Wyndham and the Cambridge Gulf.",
+            "credit": "Photograph: W. Bulach, 20 May 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_Hafenstadt_Wyndham_-_Kimberleys_Australien.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Wyndham",
+              "url": "https://en.wikipedia.org/wiki/Wyndham,_Western_Australia"
+            },
+            {
+              "label": "Australian Abattoirs: Wyndham",
+              "url": "https://australianabattoirs.com/2013/06/16/wyndham/"
+            }
+          ],
+          "mapsQuery": "Wyndham Port, Wyndham WA"
+        },
+        {
+          "id": "fitzroy-crossing",
+          "sort": "1935-01-01",
+          "dateLabel": "1935",
+          "title": "The crossing at Fitzroy Crossing",
+          "place": "Fitzroy Crossing",
+          "hook": "In 1935 a low concrete crossing was built over the Fitzroy River, at the spot that gave the town its name.",
+          "more": [
+            "Alexander Forrest travelled through in 1879. The crossing was raised in 1958, and in 1974 a new bridge opened about 3 kilometres south."
+          ],
+          "image": {
+            "src": "images/fitzroy-river-bridge.jpg",
+            "alt": "A long low bridge on concrete legs over a river",
+            "caption": "The road bridge over the Fitzroy River at Fitzroy Crossing.",
+            "credit": "Photograph: Dan arndt, 2 August 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroy_River,_Western_Australia_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Fitzroy Crossing",
+              "url": "https://en.wikipedia.org/wiki/Fitzroy_Crossing,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Fitzroy Crossing WA"
         },
         {
           "id": "ord-station",
@@ -644,6 +728,29 @@
             }
           ],
           "mapsQuery": "Prison Boab Tree, Derby WA"
+        },
+        {
+          "id": "iron-islands",
+          "sort": "1951-01-01",
+          "dateLabel": "1951",
+          "title": "The iron islands",
+          "place": "Cockatoo and Koolan Islands, Yampi Sound",
+          "hook": "In 1951 BHP began mining iron ore on Cockatoo Island and shipping it to the steelworks at Port Kembla.",
+          "more": [
+            "Pearling luggers had used the island's heavy ironstone as ballast in the 1880s. Mining on Cockatoo ran until 1984.",
+            "Next door, Koolan Island was mined by BHP until 1994, giving 68 million tonnes of high-grade ore."
+          ],
+          "links": [
+            {
+              "label": "Wikipedia: Cockatoo Island (Western Australia)",
+              "url": "https://en.wikipedia.org/wiki/Cockatoo_Island_(Western_Australia)"
+            },
+            {
+              "label": "Wikipedia: Koolan Island",
+              "url": "https://en.wikipedia.org/wiki/Koolan_Island"
+            }
+          ],
+          "mapsQuery": "Cockatoo Island, Yampi Sound WA"
         },
         {
           "id": "rfds-derby",

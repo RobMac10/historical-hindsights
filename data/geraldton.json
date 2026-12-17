@@ -182,6 +182,32 @@
           "mapsQuery": "Turtle Bay, Dirk Hartog Island WA"
         },
         {
+          "id": "coalseam",
+          "sort": "1846-01-01",
+          "dateLabel": "1846",
+          "title": "Coalseam, where WA coal was first found",
+          "place": "Coalseam Conservation Park, near Mingenew",
+          "hook": "In 1846 Augustus, Francis and Henry Gregory found coal in the banks of the Irwin River, the first coal found in Western Australia.",
+          "more": [
+            "The colony had been searching for coal since 1839. The place is now Coalseam Conservation Park, where an old mine shaft can still be seen."
+          ],
+          "image": {
+            "src": "images/johnson-shaft-coalseam.jpg",
+            "alt": "A deep round hole in pale rocky ground",
+            "caption": "Johnson Shaft in Coalseam Conservation Park, September 2021.",
+            "credit": "Photograph: Calistemon, 10 September 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johnson_Shaft,_Coalseam_Conservation_Park,_September_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Coalseam Conservation Park",
+              "url": "https://en.wikipedia.org/wiki/Coalseam_Conservation_Park"
+            }
+          ],
+          "mapsQuery": "Coalseam Conservation Park, Mingenew WA"
+        },
+        {
           "id": "lynton",
           "sort": "1853-01-01",
           "dateLabel": "1853",
@@ -207,6 +233,78 @@
             }
           ],
           "mapsQuery": "Lynton Convict Hiring Depot, Port Gregory Road, Yallabatharra WA"
+        },
+        {
+          "id": "dongara",
+          "sort": "1853-01-01",
+          "dateLabel": "1853",
+          "title": "Dongara",
+          "place": "Dongara",
+          "hook": "In 1853 a harbourmaster, Edward Downes, was stationed at the mouth of the Irwin River, and a farming town grew there.",
+          "more": [
+            "The Irwin Arms opened in 1866–67, and the Irwin road board was formed in 1871. The tall Royal Steam Roller Flour Mill still stands in the town."
+          ],
+          "image": {
+            "src": "images/dongara-flour-mill.jpg",
+            "alt": "A tall stone mill building with many windows",
+            "caption": "The Royal Steam Roller Flour Mill at Dongara.",
+            "credit": "Photograph: Orderinchaos, 11 July 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_dongara_royal_steam_roller_flour_mill_2.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Dongara",
+              "url": "https://en.wikipedia.org/wiki/Dongara,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Dongara WA"
+        },
+        {
+          "id": "mount-magnet",
+          "sort": "1854-01-01",
+          "dateLabel": "1854",
+          "title": "Mount Magnet",
+          "place": "Mount Magnet",
+          "hook": "In 1854 the surveyor Robert Austin named a hill West Mount Magnet because its iron upset his compass.",
+          "more": [
+            "Mount Magnet became one of the first gold towns in the Murchison, and it is the longest surviving gold mining settlement in the state. Hill 50 Gold Mines started mining Hill 50 in 1936.",
+            "The hill's Aboriginal name, Warramboo, was restored in 1972."
+          ],
+          "image": {
+            "src": "images/mount-magnet-shire-office.jpg",
+            "alt": "A red and cream brick building with an arched doorway",
+            "caption": "The Mount Magnet Shire Office, built in 1898.",
+            "credit": "Photograph: Wsr15, 7 October 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shire_of_Mount_Magnet_071016.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Mount Magnet",
+              "url": "https://en.wikipedia.org/wiki/Mount_Magnet,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Mount Magnet WA"
+        },
+        {
+          "id": "geraldton-port",
+          "sort": "1857-01-01",
+          "dateLabel": "1857",
+          "title": "Geraldton's port",
+          "place": "Geraldton",
+          "hook": "Geraldton's first jetty was built in 1857, reaching 244 metres out from Gregory Street.",
+          "more": [
+            "Ships had used Champion Bay since HMS Champion anchored there in 1840, and lead ore was shipped out from 1849. A new 290 metre jetty was finished in 1893.",
+            "Wharf building began in 1928, and the first reinforced concrete berth in the state opened there in 1931."
+          ],
+          "links": [
+            {
+              "label": "Mid West Ports: history of the Geraldton Port",
+              "url": "https://www.midwestports.com.au/our-port/history-of-the-geraldton-port.aspx"
+            }
+          ],
+          "mapsQuery": "Geraldton Port, Geraldton WA"
         },
         {
           "id": "gwalla",
@@ -934,6 +1032,37 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishermen%27s_Memorial_Lookout_%26_Obelisk,_Port_Denison,_September_2021_01.jpg",
             "licence": "CC BY-SA 4.0"
           }
+        },
+        {
+          "id": "hamelin-pool",
+          "sort": "1991-01-01",
+          "dateLabel": "1991",
+          "title": "The Hamelin Pool stromatolites",
+          "place": "Hamelin Pool, Shark Bay",
+          "hook": "Hamelin Pool has the most varied and plentiful living marine stromatolites in the world, rocky mounds built by tiny living things.",
+          "more": [
+            "They are one of the reasons Shark Bay became a World Heritage Site in 1991, the first in Western Australia. Stromatolites like these are a link to some of the earliest life on Earth.",
+            "The old Hamelin Pool Telegraph Station stands next to the reserve."
+          ],
+          "image": {
+            "src": "images/hamelin-pool-stromatolites.jpg",
+            "alt": "Dark rounded mounds under clear shallow water",
+            "caption": "Stromatolites in Hamelin Pool.",
+            "credit": "Photograph: Phil Whitehouse from London, United Kingdom, 2004.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamelin_Pool_(Stromatolites)_(2051681803).jpg",
+            "licence": "CC BY 2.0"
+          },
+          "links": [
+            {
+              "label": "Explore Parks WA: Hamelin Pool Stromatolites",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/hamelin-pool-stromatolites"
+            },
+            {
+              "label": "Wikipedia: Hamelin Pool Marine Nature Reserve",
+              "url": "https://en.wikipedia.org/wiki/Hamelin_Pool_Marine_Nature_Reserve"
+            }
+          ],
+          "mapsQuery": "Hamelin Pool Stromatolites, Shark Bay WA"
         }
       ]
     },
@@ -961,6 +1090,33 @@
             }
           ],
           "mapsQuery": "Carnarvon Civic Centre, Camel Lane, Carnarvon WA"
+        },
+        {
+          "id": "murchison-radio-observatory",
+          "sort": "2009-01-01",
+          "dateLabel": "2009",
+          "title": "The Murchison Radio-astronomy Observatory",
+          "place": "Near Boolardy Station, Murchison",
+          "hook": "In 2009 CSIRO set up a radio telescope site in the quiet of the Murchison, far from the noise of phones and towns.",
+          "more": [
+            "A radio quiet zone was declared there in April 2005. Two telescopes, ASKAP and the Murchison Widefield Array, were working by 2012.",
+            "The site is one of the two homes of the international Square Kilometre Array. Its name is Inyarrimanha Ilgari Bundara."
+          ],
+          "image": {
+            "src": "images/mwa-tile.jpg",
+            "alt": "A flat metal frame of antennas on red earth",
+            "caption": "A tile from the 32T, the prototype for the Murchison Widefield Array.",
+            "credit": "Photograph: Natasha Hurley-Walker, 12 September 2011.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:MWA_32T_Tile.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Murchison Radio-astronomy Observatory",
+              "url": "https://en.wikipedia.org/wiki/Murchison_Radio-astronomy_Observatory"
+            }
+          ],
+          "mapsQuery": "Murchison Radio-astronomy Observatory WA"
         },
         {
           "id": "junction-flood",

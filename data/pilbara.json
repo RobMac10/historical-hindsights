@@ -187,6 +187,32 @@
           "mapsQuery": "Roebourne Old Gaol Museum, Roebourne WA"
         },
         {
+          "id": "nullagine",
+          "sort": "1886-01-01",
+          "dateLabel": "1886",
+          "title": "Nullagine",
+          "place": "Nullagine",
+          "hook": "Gold was found at Nullagine in 1886, and a small gold town grew in the eastern Pilbara.",
+          "more": [
+            "Town lots were released in 1897, and the townsite was gazetted in 1899."
+          ],
+          "image": {
+            "src": "images/nullagine-conglomerate-hotel-sign.jpg",
+            "alt": "An old painted sign reading Conglomerate Hotel",
+            "caption": "The Conglomerate Hotel sign at Nullagine, 1969.",
+            "credit": "Photograph: wilford peloquin, 1 July 1969.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:69-07_Centralian_Tours_311_Conglomerate_Hotel,_Australia_1969_(51239610743).jpg",
+            "licence": "CC BY 2.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Nullagine",
+              "url": "https://en.wikipedia.org/wiki/Nullagine,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Nullagine WA"
+        },
+        {
           "id": "marble-bar",
           "sort": "1893-01-01",
           "dateLabel": "1893",
@@ -216,6 +242,37 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marble_Bar_1898.jpg",
             "licence": "Public domain"
           }
+        },
+        {
+          "id": "point-samson",
+          "sort": "1902-01-01",
+          "dateLabel": "1902–03",
+          "title": "The Point Samson jetty",
+          "place": "Point Samson",
+          "hook": "A deep-water jetty was built at Point Samson in 1902–03 to replace the old port at Cossack.",
+          "more": [
+            "For years it was one of the busiest ports in the state. Blue asbestos from Wittenoom was trucked there for shipping until 1966, and the port worked until 1976.",
+            "Cyclone Orson badly damaged the jetty in 1989, and it was removed in 1991. A small section was rebuilt on land to remember it."
+          ],
+          "image": {
+            "src": "images/point-samson-harbour.jpg",
+            "alt": "Fishing boats moored in a small harbour",
+            "caption": "Boats at Point Samson.",
+            "credit": "Photograph: Nachoman-au, 1 August 2003.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Point_Samson,_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "City of Karratha: Point Samson",
+              "url": "https://www.karratha.wa.gov.au/recreation-and-sports/point-samson"
+            },
+            {
+              "label": "Wikipedia: Point Samson",
+              "url": "https://en.wikipedia.org/wiki/Point_Samson,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Point Samson WA"
         },
         {
           "id": "marble-bar-heat",
@@ -298,6 +355,33 @@
             }
           ],
           "mapsQuery": "Comet Gold Mine, Hillside Road, Marble Bar WA"
+        },
+        {
+          "id": "wittenoom",
+          "sort": "1937-01-01",
+          "dateLabel": "1937",
+          "title": "Wittenoom and blue asbestos",
+          "place": "Wittenoom Gorge",
+          "hook": "In 1937 Lang Hancock pegged claims for blue asbestos in Wittenoom Gorge, and a mining town grew there.",
+          "more": [
+            "The townsite was gazetted on 2 May 1950. The asbestos dust made many miners and townspeople very sick, and the mine closed in 1966.",
+            "The town was officially abolished in March 2007, and the last residents had to leave by 2023. It is a contaminated site, and the government warns people not to go there."
+          ],
+          "image": {
+            "src": "images/wittenoom-warning-sign.jpg",
+            "alt": "A government sign warning of asbestos dust",
+            "caption": "A government warning sign at Wittenoom.",
+            "credit": "Photograph: Five Years, 2011.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Govt_Warning_-_Wittenoom_WA.JPG",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Wittenoom",
+              "url": "https://en.wikipedia.org/wiki/Wittenoom,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Wittenoom WA"
         },
         {
           "id": "strike",
@@ -496,6 +580,32 @@
           ]
         },
         {
+          "id": "karratha",
+          "sort": "1968-01-01",
+          "dateLabel": "1968",
+          "title": "Karratha",
+          "place": "Karratha",
+          "hook": "Karratha was built in 1968 as a home for the workers of Hamersley Iron.",
+          "more": [
+            "The name comes from the cattle station of the same name. In the 1980s the town grew again with the North West Shelf gas project."
+          ],
+          "image": {
+            "src": "images/karratha-aerial.jpg",
+            "alt": "An aerial view of a town beside the sea",
+            "caption": "Karratha from the air.",
+            "credit": "Photograph: Glen Dillon, 12 September 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karratha_Western_Australia_Aerial2.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Karratha",
+              "url": "https://en.wikipedia.org/wiki/Karratha,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Karratha WA"
+        },
+        {
           "id": "red-dog",
           "sort": "1979-11-21",
           "dateLabel": "1979 and 1980",
@@ -578,6 +688,37 @@
               ]
             }
           ]
+        },
+        {
+          "id": "north-west-shelf",
+          "sort": "1984-01-01",
+          "dateLabel": "1984",
+          "title": "North West Shelf gas",
+          "place": "Burrup Peninsula, near Karratha",
+          "hook": "In 1984 gas from the North West Shelf began flowing to homes and industry in Western Australia.",
+          "more": [
+            "Gas was found offshore in the early 1970s, and work on the Karratha Gas Plant began in 1980. The first shipload of liquefied natural gas left for Japan in 1989.",
+            "It is the biggest project of its kind in Australia."
+          ],
+          "image": {
+            "src": "images/woodside-gas-plant-flare.jpg",
+            "alt": "A tall flare stack with a flame at the top",
+            "caption": "A flare at the Woodside gas plant, Karratha.",
+            "credit": "Photograph: Jim Bendon from Karratha, Australia, 2 March 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woodside_flame_(8521276106).jpg",
+            "licence": "CC BY-SA 2.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: North West Shelf Project",
+              "url": "https://en.wikipedia.org/wiki/North_West_Shelf_Project"
+            },
+            {
+              "label": "Energy Club WA: a history of the North West Shelf",
+              "url": "https://energyclubwa.org.au/archived-news/enews-archive/2020-news-articles/august-2020-enewsletter-pages/a-history-of-the-north-west-shelf"
+            }
+          ],
+          "mapsQuery": "Karratha Gas Plant, Burrup WA"
         },
         {
           "id": "cossack-art",

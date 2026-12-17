@@ -230,6 +230,36 @@
           }
         },
         {
+          "id": "collie-court-house",
+          "sort": "1913-01-01",
+          "dateLabel": "1913",
+          "title": "Collie Court House",
+          "place": "Wittenoom Street, Collie",
+          "hook": "Collie Court House was built in 1913 and is still used as a court today.",
+          "more": [
+            "Hillson Beasley, the state's chief architect, designed it. It stands on the corner of Wittenoom and Pendleton Streets and has been on the State Register since 2001."
+          ],
+          "image": {
+            "src": "images/collie-court-house.jpg",
+            "alt": "A red brick court house with arched entrances",
+            "caption": "Collie Court House, April 2022.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collie_Court_House,_April_2022_06.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: List of State Register of Heritage Places in the Shire of Collie",
+              "url": "https://en.wikipedia.org/wiki/List_of_State_Register_of_Heritage_Places_in_the_Shire_of_Collie"
+            },
+            {
+              "label": "Shire of Collie: Local Heritage Survey (2018)",
+              "url": "https://www.collie.wa.gov.au/wp-content/uploads/2022/06/Adopted-Local-Heritage-Survey-8-June-2018-Amended.pdf"
+            }
+          ],
+          "mapsQuery": "Collie Court House, 43 Wittenoom Street, Collie WA"
+        },
+        {
           "id": "omeara",
           "sort": "1916-08-09",
           "dateLabel": "9 to 12 August 1916",
@@ -513,6 +543,32 @@
             }
           ],
           "mapsQuery": "72 Forrest Street, Collie WA"
+        },
+        {
+          "id": "collie-roundhouse",
+          "sort": "1950-01-01",
+          "dateLabel": "1950s",
+          "title": "The Collie railway roundhouse",
+          "place": "Collie",
+          "hook": "In the 1950s a roundhouse was built at Collie for the steam engines that hauled coal from the town.",
+          "more": [
+            "It went out of use in the 1970s when diesels took over. It is the only railway roundhouse left in Western Australia, with a 100-foot turntable, and it was heritage listed in 2019."
+          ],
+          "image": {
+            "src": "images/collie-steam-locomotive.jpg",
+            "alt": "A black steam locomotive under a shelter",
+            "caption": "A WAGR F class steam locomotive on display at the Collie Railway Memorial, April 2022.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAGR_F_class_at_Collie_Railway_Memorial,_April_2022_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Government media statement, 2019: Collie Railway Roundhouse heritage listed",
+              "url": "https://www.wa.gov.au/government/media-statements/McGowan-Labor-Government/Collie-Railway-Roundhouse-and-turntable-heritage-listed-20190716"
+            }
+          ],
+          "mapsQuery": "Collie Railway Roundhouse, Collie WA"
         },
         {
           "id": "institute",

@@ -64,6 +64,36 @@
             }
           ],
           "mapsQuery": "Bilya Koort Boodja, Northam WA"
+        },
+        {
+          "id": "pinnacles",
+          "sort": "-500",
+          "dateLabel": "Deep Time",
+          "title": "The Pinnacles",
+          "place": "Nambung National Park, near Cervantes",
+          "hook": "Thousands of yellow limestone pillars stand in the sand at the Pinnacles, some as tall as 3.5 metres.",
+          "more": [
+            "The limestone came from seashells. Over a very long time the shells broke down into lime-rich sand, which the wind blew inland into high dunes, and the pillars formed from those beds."
+          ],
+          "image": {
+            "src": "images/pinnacles-nambung.jpg",
+            "alt": "Tall yellow rock pillars standing in sand",
+            "caption": "The Pinnacles in Nambung National Park.",
+            "credit": "Photograph: W. Bulach, 4 May 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1184_Nambung_National_Park.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: The Pinnacles (Western Australia)",
+              "url": "https://en.wikipedia.org/wiki/The_Pinnacles_(Western_Australia)"
+            },
+            {
+              "label": "Explore Parks WA: Pinnacles Desert Discovery",
+              "url": "https://exploreparks.dbca.wa.gov.au/site/pinnacles-desert-discovery"
+            }
+          ],
+          "mapsQuery": "The Pinnacles, Nambung National Park WA"
         }
       ]
     },
@@ -201,6 +231,33 @@
           ]
         },
         {
+          "id": "beverley",
+          "sort": "1886-01-01",
+          "dateLabel": "1886",
+          "title": "Beverley",
+          "place": "Beverley",
+          "hook": "Beverley grew once the Great Southern Railway reached it in 1886.",
+          "more": [
+            "The townsite was set aside in 1831 after Ensign Robert Dale explored the Avon valley, and the town was established in 1868.",
+            "In 1929 locals built the aeroplane Silver Centenary for the state's centenary, from chalk drawings on the floor of the town powerhouse. It is the oldest surviving aircraft built in Western Australia."
+          ],
+          "image": {
+            "src": "images/beverley-town-hall.jpg",
+            "alt": "A white art deco town hall",
+            "caption": "Beverley Town Hall, 2018.",
+            "credit": "Photograph: Bahnfrend, 30 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beverley_Town_Hall,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Beverley",
+              "url": "https://en.wikipedia.org/wiki/Beverley,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Beverley WA"
+        },
+        {
           "id": "southern-cross",
           "sort": "1888-01-01",
           "dateLabel": "January 1888",
@@ -231,6 +288,59 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slwa_b1976225_1.jpg",
             "licence": "Public domain"
           }
+        },
+        {
+          "id": "narrogin",
+          "sort": "1889-07-01",
+          "dateLabel": "1889",
+          "title": "Narrogin, the railway town",
+          "place": "Narrogin",
+          "hook": "The Great Southern Railway reached Narrogin in July 1889, and the town grew around it.",
+          "more": [
+            "The place was recorded as Narroging in 1869. Narrogin was declared a town in June 1897 and became a municipality on 13 April 1906.",
+            "In the age of steam it was one of the biggest railway centres in the south of the state."
+          ],
+          "image": {
+            "src": "images/narrogin-rail-yard.jpg",
+            "alt": "A yellow diesel locomotive leaving a railway yard",
+            "caption": "A locomotive leaving the Narrogin yard.",
+            "credit": "Photograph: JarrahTree, 25 September 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:DAZ_1901_leaving_the_Narrogin_yard.JPG",
+            "licence": "CC BY 2.5 au"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Narrogin",
+              "url": "https://en.wikipedia.org/wiki/Narrogin"
+            }
+          ],
+          "mapsQuery": "Narrogin WA"
+        },
+        {
+          "id": "moora",
+          "sort": "1895-01-01",
+          "dateLabel": "1895",
+          "title": "Moora",
+          "place": "Moora",
+          "hook": "Moora began as a station on the Midland Railway, and the townsite was gazetted in 1895.",
+          "more": [
+            "Floods have hit the town hard. Heavy rain left it underwater in 1932, and in March 1999 the Moore River broke its banks after ex-Cyclone Elaine, and 1,000 people were evacuated."
+          ],
+          "image": {
+            "src": "images/moora-post-office.jpg",
+            "alt": "A small white post office on a street corner",
+            "caption": "Moora Post Office, 2016.",
+            "credit": "Photograph: Bahnfrend, 6 March 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moora_Post_Office,_2016.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Wikipedia: Moora",
+              "url": "https://en.wikipedia.org/wiki/Moora,_Western_Australia"
+            }
+          ],
+          "mapsQuery": "Moora WA"
         },
         {
           "id": "cunderdin",
@@ -746,6 +856,32 @@
             }
           ],
           "mapsQuery": "Corrigin Dog Cemetery, Brookton Highway, Corrigin WA"
+        },
+        {
+          "id": "wagin-ram",
+          "sort": "1985-05-09",
+          "dateLabel": "9 May 1985",
+          "title": "The Giant Ram at Wagin",
+          "place": "Wetlands Park, Wagin",
+          "hook": "On 9 May 1985 a giant merino ram, 9 metres tall and 13 metres long, was put in place at Wagin.",
+          "more": [
+            "The ram is named Baart and was made by Andrew Hickson. It stands in Wetlands Park."
+          ],
+          "image": {
+            "src": "images/wagin-giant-ram.jpg",
+            "alt": "A huge white ram statue above a Wagin sign",
+            "caption": "The Giant Ram at Wagin, April 2021.",
+            "credit": "Photograph: Calistemon, 6 April 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Ram,_Wagin,_April_2021_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Shire of Wagin: Giant Ram and Wetlands Park",
+              "url": "https://www.wagin.wa.gov.au/explore-wagin/what-to-do/giant-ram-wetlands-park.aspx"
+            }
+          ],
+          "mapsQuery": "Giant Ram, Wagin WA"
         },
         {
           "id": "tin-horses",

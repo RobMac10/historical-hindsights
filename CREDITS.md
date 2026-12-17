@@ -1947,15 +1947,16 @@ Fremantle Prison Break (Scholastic Australia, 2019) was added beside the two Cat
 - Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0
 - Source: https://commons.wikimedia.org/wiki/File:Perth_(AU),_The_Bell_Tower_--_2019_--_0320-4.jpg
 - Changes: resized for the web. No other changes. The same photograph is also the picture for the Bell Tower story in Perth.
-- The region pictures on the home page region cards and at the top of each region page are photographs already used in this companion, and each keeps its own credit above. They are:
-  - Albany and the Great Southern: the seadragon mural on the Albany grain terminal.
-  - Fremantle: the Round House on Arthur Head.
-  - Perth: the Matagarup Bridge over the Swan River.
-  - Pinjarra and the Murray: the Murray River at Pinjarra.
-  - Bunbury, Busselton and the South West: Daisy, the Cow on the Corner, Brunswick Junction.
-  - Geraldton and Carnarvon: the Point Moore Lighthouse.
-  - The Pilbara: the Red Dog statue at Dampier.
-  - The Kimberley: Sun Pictures, Broome.
-  - Kalgoorlie, Menzies and Lake Ballard: the timber headframe at the Sons of Gwalia.
-  - Collie: the bronze pit pony at the old Western Collieries No. 1 Mine entrance.
-  - The Wheatbelt: the painted silos at Northam.
+- The region pictures on the home page region cards and at the top of each region page are close-up photographs of a memorial, monument or commemorative statue from that region's own stories. Each is cropped so the memorial fills the card, and each is in full colour. They are:
+  - Albany and the Great Southern: the Desert Mounted Corps Memorial on Mount Clarence, Albany. Photograph: Calistemon, 23 April 2022. CC BY-SA 4.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:Desert_Mounted_Corps_Memorial,_Albany,_April_2022_01.jpg
+  - Fremantle: the bronze fisherman in To the Fishermen, at the Fishing Boat Harbour. Photograph: BPUltimate98, 26 August 2019. CC BY-SA 4.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:Fisherman_Statue_Fremantle.jpg
+  - Perth: The Strike, by Greg James, outside the Perth Mint. Photograph: Alexey V. Kurochkin, 29 October 2019. CC BY-SA 4.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:Statue_The_Strike_by_Greg_James_near_Perth_Mint_(IMGP7557p1).jpg
+  - Pinjarra and the Murray: the Coolup War Memorial, a plain Celtic cross. Photograph: Calistemon, 20 December 2023. CC BY-SA 4.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:Coolup_War_Memorial,_December_2023_02.jpg
+  - Bunbury, Busselton and the South West: the bronze bust of Nicolas Baudin on the Busselton foreshore. Photograph: Kgbo, 27 June 2022. CC BY-SA 4.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:Nicolas_Baudin_Bust,_Busselton,_WA,_2022,_01.jpg
+  - Geraldton and Carnarvon: the Dome of Souls at the HMAS Sydney II Memorial, Geraldton. Photograph: DaHuzyBru, 20 October 2023. CC BY-SA 4.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:HMAS_Sydney_II_Memorial,_Geraldton,_October_2023_06.jpg
+  - The Pilbara: the Red Dog statue at the entrance to Dampier. Photograph: Nachoman-au, 31 July 2003. CC BY-SA 3.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:Dampier_Red_Dog,_Western_Australia.jpg
+  - The Kimberley: the Cultured Pearl Memorial in Chinatown, Broome. Photograph: Rocket910, 26 September 2018. CC BY-SA 4.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:Chinatown_statues,_Broome,_Western_Australia_01.jpg
+  - Kalgoorlie, Menzies and Lake Ballard: the Paddy Hannan bronze on Hannan Street, Kalgoorlie. Photograph: SurveyorMJF, 30 May 2016. CC BY-SA 4.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:Paddy_Hannan_by_John_McLeod.jpg
+  - Collie: the bronze pit pony at the old Western Collieries No. 1 Mine entrance. Photograph: Calistemon, 11 April 2022. CC BY-SA 4.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:Coal_Mining_Memorial,_Collie,_April_2022.jpg
+  - The Wheatbelt: the Corrigin dog monument at Corrigin. Photograph: Gnangarra, 18 March 2006. CC BY 2.5 AU, https://creativecommons.org/licenses/by/2.5/au/deed.en. Cropped. Source: https://commons.wikimedia.org/wiki/File:Corrigin_dog.jpg
+  - The Coolup, Geraldton and Corrigin photographs are not used elsewhere in this companion. The others are crops of photographs already used in its stories.

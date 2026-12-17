@@ -720,6 +720,7 @@ function renderCredits() {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:HMAS_Sydney_II_Memorial,_Geraldton,_October_2023_12.jpg"
   });
   add(BELL_TOWER.creditEntry);
+  REGION_ORDER.forEach((id) => add(REGION_PHOTOS[id]));
   const items = [...seen.values()].map((image) => `<li>
     <img src="${esc(image.src)}" alt="">
     <strong>${esc(image.caption)}</strong>
@@ -1002,17 +1003,17 @@ const BELL_TOWER = {
 };
 
 const REGION_PHOTOS = {
-  "great-southern": ["great-southern", "seadragon", "50% 45%"],
-  fremantle: ["fremantle", "round-house", "50% 45%"],
-  perth: ["perth", "matagarup-bridge", "50% 50%"],
-  murray: ["murray", "river", "50% 50%"],
-  "south-west": ["south-west", "daisy-cow", "50% 45%"],
-  geraldton: ["geraldton", "point-moore", "50% 40%"],
-  pilbara: ["pilbara", "red-dog", "50% 50%"],
-  kimberley: ["kimberley", "sun-pictures", "50% 50%"],
-  goldfields: ["goldfields", "gwalia-end", "50% 45%"],
-  collie: ["collie", "pit-pony-statue", "50% 50%"],
-  wheatbelt: ["wheatbelt", "northam", "50% 50%"]
+  "great-southern": {"src": "images/memorial-great-southern.jpg", "alt": "Bronze horsemen of the Desert Mounted Corps Memorial silhouetted against a blue sky, with the Australian flag.", "caption": "The Desert Mounted Corps Memorial on Mount Clarence, Albany.", "credit": "Photograph: Calistemon, 23 April 2022. Cropped.", "licence": "CC BY-SA 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_Mounted_Corps_Memorial,_Albany,_April_2022_01.jpg", "pos": "50% 50%", "bannerPos": "50% 20%"},
+  "fremantle": {"src": "images/memorial-fremantle.jpg", "alt": "A bronze fisherman leaning over a cray pot, with a blue fishing boat and the harbour behind.", "caption": "A bronze fisherman hauling a pot, part of To the Fishermen, Fremantle.", "credit": "Photograph: BPUltimate98, 26 August 2019. Cropped.", "licence": "CC BY-SA 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fisherman_Statue_Fremantle.jpg", "pos": "50% 50%", "bannerPos": "50% 50%"},
+  "perth": {"src": "images/memorial-perth.jpg", "alt": "A bronze of two prospectors, one kneeling and one standing, outside the Perth Mint.", "caption": "The Strike, by Greg James, outside the Perth Mint.", "credit": "Photograph: Alexey V. Kurochkin, 29 October 2019. Cropped.", "licence": "CC BY-SA 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_The_Strike_by_Greg_James_near_Perth_Mint_(IMGP7557p1).jpg", "pos": "50% 50%", "bannerPos": "50% 50%"},
+  "murray": {"src": "images/memorial-murray.jpg", "alt": "A tall grey stone Celtic cross against a blue sky with white clouds.", "caption": "The Coolup War Memorial, a plain Celtic cross unveiled in 1924.", "credit": "Photograph: Calistemon, 20 December 2023. Cropped.", "licence": "CC BY-SA 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coolup_War_Memorial,_December_2023_02.jpg", "pos": "50% 50%", "bannerPos": "50% 15%"},
+  "south-west": {"src": "images/memorial-south-west.jpg", "alt": "The green bronze head of Nicolas Baudin, with the sea and Busselton Jetty behind.", "caption": "The bronze bust of Nicolas Baudin on the Busselton foreshore.", "credit": "Photograph: Kgbo, 27 June 2022. Cropped.", "licence": "CC BY-SA 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Baudin_Bust,_Busselton,_WA,_2022,_01.jpg", "pos": "50% 50%", "bannerPos": "50% 35%"},
+  "geraldton": {"src": "images/memorial-geraldton.jpg", "alt": "The openwork steel Dome of Souls on white columns above the sea at the HMAS Sydney II Memorial.", "caption": "The Dome of Souls at the HMAS Sydney II Memorial, Geraldton.", "credit": "Photograph: DaHuzyBru, 20 October 2023. Cropped.", "licence": "CC BY-SA 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMAS_Sydney_II_Memorial,_Geraldton,_October_2023_06.jpg", "pos": "50% 50%", "bannerPos": "50% 30%"},
+  "pilbara": {"src": "images/memorial-pilbara.jpg", "alt": "A bronze dog standing on a large red rock.", "caption": "The Red Dog statue at the entrance to Dampier.", "credit": "Photograph: Nachoman-au, 31 July 2003. Cropped.", "licence": "CC BY-SA 3.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dampier_Red_Dog,_Western_Australia.jpg", "pos": "50% 50%", "bannerPos": "50% 0%"},
+  "kimberley": {"src": "images/memorial-kimberley.jpg", "alt": "Three bronze men on red stone plinths under a blue sky.", "caption": "The Cultured Pearl Memorial in Chinatown, Broome, honouring Tokuichi Kuribayashi, Hiroshi Iwaki and Keith Dureau.", "credit": "Photograph: Rocket910, 26 September 2018. Cropped.", "licence": "CC BY-SA 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinatown_statues,_Broome,_Western_Australia_01.jpg", "pos": "50% 50%", "bannerPos": "50% 15%"},
+  "goldfields": {"src": "images/memorial-goldfields.jpg", "alt": "A bronze of a seated bearded prospector in a hat, on Hannan Street.", "caption": "The Paddy Hannan bronze on Hannan Street, Kalgoorlie.", "credit": "Photograph: SurveyorMJF, 30 May 2016. Cropped.", "licence": "CC BY-SA 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paddy_Hannan_by_John_McLeod.jpg", "pos": "50% 50%", "bannerPos": "50% 50%"},
+  "collie": {"src": "images/memorial-collie.jpg", "alt": "A bronze pit pony with a coal skip and a bronze miner.", "caption": "The bronze pit pony at the old Western Collieries No. 1 Mine entrance, Collie.", "credit": "Photograph: Calistemon, 11 April 2022. Cropped.", "licence": "CC BY-SA 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coal_Mining_Memorial,_Collie,_April_2022.jpg", "pos": "50% 50%", "bannerPos": "50% 50%"},
+  "wheatbelt": {"src": "images/memorial-wheatbelt.jpg", "alt": "A large bronze dog sitting under trees, with dappled light across its back.", "caption": "The Corrigin dog monument, beside the dog cemetery at Corrigin.", "credit": "Photograph: Gnangarra, 18 March 2006. Cropped.", "licence": "CC BY 2.5 AU", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corrigin_dog.jpg", "pos": "85% 50%", "bannerPos": "50% 10%"}
 };
 
 function findRegionPoint(regionId, pointId) {
@@ -1025,10 +1026,7 @@ function findRegionPoint(regionId, pointId) {
 }
 
 function regionPhoto(id) {
-  const ref = REGION_PHOTOS[id];
-  if (!ref) return null;
-  const point = findRegionPoint(ref[0], ref[1]);
-  return point && point.image ? Object.assign({}, point.image, { pos: ref[2] }) : null;
+  return REGION_PHOTOS[id] || null;
 }
 
 // Small stopped clock badge: 11:59 pm, 31 December 2028.
@@ -1044,7 +1042,7 @@ function addRegionBanner(id) {
   if (!pic || !shellEl || shellEl.querySelector(".region-banner")) return;
   const fig = document.createElement("figure");
   fig.className = "region-banner";
-  fig.innerHTML = '<img src="' + esc(pic.src) + '" alt="' + esc(pic.alt || "") + '" style="object-position:' + esc(pic.pos || "50% 50%") + '">' +
+  fig.innerHTML = '<img src="' + esc(pic.src) + '" alt="' + esc(pic.alt || "") + '" style="object-position:' + esc(pic.bannerPos || pic.pos || "50% 50%") + '">' +
     (pic.caption ? '<figcaption>' + esc(pic.caption) + '</figcaption>' : "");
   const head = shellEl.querySelector(".page-head");
   if (head) head.insertAdjacentElement("afterend", fig);

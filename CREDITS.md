@@ -1960,3 +1960,191 @@ Fremantle Prison Break (Scholastic Australia, 2019) was added beside the two Cat
   - Collie: the bronze pit pony at the old Western Collieries No. 1 Mine entrance. Photograph: Calistemon, 11 April 2022. CC BY-SA 4.0. Cropped. Source: https://commons.wikimedia.org/wiki/File:Coal_Mining_Memorial,_Collie,_April_2022.jpg
   - The Wheatbelt: the Corrigin dog monument at Corrigin. Photograph: Gnangarra, 18 March 2006. CC BY 2.5 AU, https://creativecommons.org/licenses/by/2.5/au/deed.en. Cropped. Source: https://commons.wikimedia.org/wiki/File:Corrigin_dog.jpg
   - The Coolup, Geraldton and Corrigin photographs are not used elsewhere in this companion. The others are crops of photographs already used in its stories.
+
+## The remains of the Hamelin Bay jetty in the mid 1960s.
+
+Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
+
+- File: images/hamelin-bay-jetty-remains-1960s.jpg
+- Description on Commons: Remains of Hamelin Bay jetty in mid 1960s (scan from slide)
+- Credit: Photograph: JarrahTree, mid 1960s.
+- Licence: CC BY 2.5 AU
+- Source: https://commons.wikimedia.org/wiki/File:Hamelin_bay_1960s.jpg
+
+## South West gallery: photos added to blank cards (v37, local only)
+
+### The whalers of Geographe Bay (whalers)
+
+- The cairn commemorating the Castle Bay Whaling Station, at Little Meelup Beach near Dunsborough on Geographe Bay.
+- File: images/castle-bay-whaling-station-cairn.jpg
+- Credit: Photograph: Calistemon, 25 February 2021.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Castle_Bay_Whaling_Station_cairn,_February_2021_02.jpg
+
+### The Group Settlers Horse and Carriage (group-settlement)
+
+- Fibreglass cow statues in Cowaramup, the group settlement town. This is not the horse and carriage sculpture.
+- File: images/cow-statue-cowaramup.jpg
+- Credit: Photograph: Mitch Ames, 9 April 2013.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Cow_statue,_Cowaramup,_Western_Australia_02.jpg
+
+### The butter factory (butter-factory)
+
+- Brockman Street, the main street of Manjimup, in January 2022. The butter factory icon is not shown.
+- File: images/brockman-street-manjimup-january-2022-01.jpg
+- Credit: Photograph: Calistemon, 15 January 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Brockman_Street,_Manjimup,_January_2022_01.jpg
+
+### The Cream Truck (cream-truck)
+
+- The South Western Highway through Walpole, March 2026. The Cream Truck icon is not shown.
+- File: images/south-western-highway-walpole-2026.jpg
+- Credit: Photograph: Elrondil, 20 March 2026.
+- Licence: CC BY 4.0
+- Source: https://commons.wikimedia.org/wiki/File:2026-03-20-Walpole-01.jpg
+
+### Thuong Tiec, Marinko Tomas (tomas)
+
+- The main street of Nannup, January 2023. The Marinko Tomas memorial is not shown.
+- File: images/nannup-main-street-january-2023-01.jpg
+- Credit: Photograph: Calistemon, 14 January 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Vasse_Highway,_main_street_of_Nannup,_Western_Australia,_January_2023_01.jpg
+
+### The Nannup Tiger (nannup-tiger)
+
+- The Blackwood River at Nannup, January 2023. The Nannup Tiger sculpture is not shown.
+- File: images/blackwood-river-at-nannup-january-2023-04.jpg
+- Credit: Photograph: Calistemon, 14 January 2023.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Blackwood_River_at_Nannup,_January_2023_04.jpg
+
+### The forest becomes a gallery (understory)
+
+- The Northcliffe Public Library and Visitor Centre. The Understory trail starts and ends here. The trail's sculptures are not shown.
+- File: images/northcliffe-visitor-centre.jpg
+- Credit: Photograph: Loomhigh223555.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Northcliffe_Public_Library_and_Visitors_Centre.jpg
+
+### Heritage Connections (heritage-connections)
+
+- Manjimup Heritage Park, January 2022. The Heritage Connections icons are not shown.
+- File: images/manjimup-heritage-park-january-2022-03.jpg
+- Credit: Photograph: Calistemon, 15 January 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Manjimup_Heritage_Park,_January_2022_03.jpg
+
+### The Cattle Trails (cattle-trails)
+
+- A Willamette steam hauler, a timber industry machine, at Manjimup Heritage Park, January 2022. The Cattle Trails icon is not shown.
+- File: images/willamette-steam-hauler-manjimup-heritage-park.jpg
+- Credit: Photograph: Calistemon, 15 January 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Willamette_Steam_Hauler,_Manjimup_Heritage_Park,_January_2022_01.jpg
+
+### The Pemberton Artscape (artscape)
+
+- Brockman Street, Pemberton, in wet weather, April 2005. The Artscape balustrade is not shown.
+- File: images/brockman-street-pemberton.jpg
+- Credit: Photograph: Orderinchaos, 21 April 2005.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OIC_pemberton_brockman_street_wet_weather.jpg
+
+### Bunbury paints its walls (rediscover)
+
+- Public art at the corner of Victoria Street and Symmons Street, Bunbury, January 2019. It is not one of the ReDiscover murals.
+- File: images/public-art-victoria-symmons-bunbury.jpg
+- Credit: Photograph: Evad37, 7 January 2019.
+- Licence: CC0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art_at_Victoria_St_&_Symmons_St,_Bunbury.JPG
+
+### The Apple Picker (apple-picker)
+
+- Brockman Street, Manjimup, in January 2022. The Apple Picker is not shown.
+- File: images/brockman-street-manjimup-january-2022-03.jpg
+- Credit: Photograph: Calistemon, 15 January 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Brockman_Street,_Manjimup,_January_2022_03.jpg
+
+### Local Whales (local-whales)
+
+- Busselton Jetty, September 2015. The whale paintings on the jetty planks are not shown.
+- File: images/busselton-jetty-2015-03.jpg
+- Credit: Photograph: Bahnfrend, 28 September 2015.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Busselton_Jetty,_2015_(03).JPG
+
+### Busselton, a History (bromell-busselton)
+
+- Busselton Jetty from the beach at sunset, June 2022. The foreshore drawing is not shown.
+- File: images/busselton-jetty-june-2022-03.jpg
+- Credit: Photograph: Kgbo (Chris Olszewski), 26 June 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Busselton_Jetty,_Busselton,_WA,_June_2022,_03.jpg
+
+### Bridgetown starts an art trail (bridgetown-trail)
+
+- "From Life To Life" by Fredrick White, 2007, near the Bridgetown Road Bridge, one of Bridgetown's public artworks.
+- File: images/from-life-to-life-bridgetown.jpg
+- Credit: Photograph: Orderinchaos, 28 July 2020.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:From_Life_To_Life_(Fredrick_White_2007)_at_Bridgetown.jpg
+
+### A tree for those who came without one (migrant-tree)
+
+- Victoria Street, the main street of Bunbury, in 2007. The South West Migrant Memorial is not shown.
+- File: images/bunbury-main-street.jpg
+- Credit: Photograph: Bram Souffreau, 1 February 2007.
+- Licence: CC BY-SA 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Bunbury_main_street.jpg
+
+### The Bunbury street art map (trail-bunbury)
+
+- The Rose Hotel at the corner of Wellington and Victoria Streets, Bunbury, June 2018.
+- File: images/wellington-victoria-streets-bunbury-2018.jpg
+- Credit: Photograph: Nick-D, 20 June 2018.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Corner_of_Wellington_and_Victoria_Streets_in_Bunbury_June_2018.jpg
+
+### The Busselton Urban Art Trail (trail-busselton)
+
+- The entrance to Busselton Jetty, April 2005.
+- File: images/busselton-jetty-entrance-2005.jpg
+- Credit: Photograph: Orderinchaos, 16 April 2005.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OIC_busselton_2005_jetty_entrance.jpg
+
+### The Margaret River Art Trails (trail-margaret-river)
+
+- The Margaret River Hotel on Bussell Highway, Margaret River, September 2015. The main-street mural is not shown.
+- File: images/margaret-river-hotel-2015.jpg
+- Credit: Photograph: Bahnfrend, 28 September 2015.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Margaret_River_Hotel,_2015.JPG
+
+### The Heritage Connections Drive Trail (trail-heritage-connections)
+
+- Brockman Street, Manjimup, in January 2022. The Heritage Connections icons are not shown.
+- File: images/brockman-street-manjimup-january-2022-04.jpg
+- Credit: Photograph: Calistemon, 15 January 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Brockman_Street,_Manjimup,_January_2022_04.jpg
+
+### The Pemberton Heritage Trail (trail-pemberton)
+
+- The base of the Gloucester Tree near Pemberton, December 2008.
+- File: images/gloucester-tree-base-pemberton.jpg
+- Credit: Photograph: Bjørn Christian Tørrissen, 8 December 2008.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Pemberton_Gloucester_Tree_Base.jpg
+
+### The Nannup Sculpture Walk (trail-nannup)
+
+- The Nannup Hotel on the main street of Nannup, June 2022. The sculptures on the walk are not shown.
+- File: images/nannup-main-street-2022-04.jpg
+- Credit: Photograph: Kgbo, 28 June 2022.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Vasse_Highway,_main_street_of_Nannup,_Western_Australia,_2022,_04.jpg

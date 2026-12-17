@@ -151,7 +151,15 @@
               "url": "https://www.busselton.wa.gov.au/discover/arts-culture-and-heritage/arts-and-culture/urban-art-work.aspx"
             }
           ],
-          "mapsQuery": "Busselton Jetty, Busselton WA"
+          "mapsQuery": "Busselton Jetty, Busselton WA",
+          "image": {
+            "src": "images/castle-bay-whaling-station-cairn.jpg",
+            "alt": "A stone cairn with a plaque on a rocky point above the beach and the sea.",
+            "caption": "The cairn commemorating the Castle Bay Whaling Station, at Little Meelup Beach near Dunsborough on Geographe Bay.",
+            "credit": "Photograph: Calistemon, 25 February 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Bay_Whaling_Station_cairn,_February_2021_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "jetty",
@@ -397,7 +405,15 @@
               "url": "https://margaretriverarttrails.com.au/artworks/group-settlers-horse-and-carriage/"
             }
           ],
-          "mapsQuery": "Pioneer Park, Cowaramup WA"
+          "mapsQuery": "Pioneer Park, Cowaramup WA",
+          "image": {
+            "src": "images/cow-statue-cowaramup.jpg",
+            "alt": "Two fibreglass cows, one black and white cow standing in front of another, beside a road in Cowaramup.",
+            "caption": "Fibreglass cow statues in Cowaramup, the group settlement town. This is not the horse and carriage sculpture.",
+            "credit": "Photograph: Mitch Ames, 9 April 2013.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cow_statue,_Cowaramup,_Western_Australia_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "butter-factory",
@@ -421,7 +437,15 @@
               "url": "https://www.tonywindberg.com/heritage-connections"
             }
           ],
-          "mapsQuery": "Butter Factory Heritage Connections icon, Manjimup WA"
+          "mapsQuery": "Butter Factory Heritage Connections icon, Manjimup WA",
+          "image": {
+            "src": "images/brockman-street-manjimup-january-2022-01.jpg",
+            "alt": "A wide street in Manjimup with a median strip, shops and trees under a cloudy sky.",
+            "caption": "Brockman Street, the main street of Manjimup, in January 2022. The butter factory icon is not shown.",
+            "credit": "Photograph: Calistemon, 15 January 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brockman_Street,_Manjimup,_January_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "nizam",
@@ -485,7 +509,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "image": {
+            "src": "images/south-western-highway-walpole-2026.jpg",
+            "alt": "The South Western Highway curving through Walpole, with shops and a parked truck on the right.",
+            "caption": "The South Western Highway through Walpole, March 2026. The Cream Truck icon is not shown.",
+            "credit": "Photograph: Elrondil, 20 March 2026.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-03-20-Walpole-01.jpg",
+            "licence": "CC BY 4.0"
+          }
         },
         {
           "id": "gloucester-tree",
@@ -535,7 +567,15 @@
               "url": "https://southernforestsandvalleys.com/trail/nannup-sculpture-walk-trail/"
             }
           ],
-          "mapsQuery": "Marinko Tomas memorial, Nannup WA"
+          "mapsQuery": "Marinko Tomas memorial, Nannup WA",
+          "image": {
+            "src": "images/nannup-main-street-january-2023-01.jpg",
+            "alt": "The main street of Nannup curving past trees, with a palm tree and parked cars.",
+            "caption": "The main street of Nannup, January 2023. The Marinko Tomas memorial is not shown.",
+            "credit": "Photograph: Calistemon, 14 January 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasse_Highway,_main_street_of_Nannup,_Western_Australia,_January_2023_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "daisy-cow",
@@ -626,7 +666,15 @@
               "coverAlt": "Front cover of The Last Tiger by Mark Greenwood",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=The%20Last%20Tiger%20Greenwood"
             }
-          ]
+          ],
+          "image": {
+            "src": "images/blackwood-river-at-nannup-january-2023-04.jpg",
+            "alt": "The Blackwood River at Nannup, calm water reflecting trees and grass on the banks.",
+            "caption": "The Blackwood River at Nannup, January 2023. The Nannup Tiger sculpture is not shown.",
+            "credit": "Photograph: Calistemon, 14 January 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackwood_River_at_Nannup,_January_2023_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "understory",
@@ -650,7 +698,15 @@
               "url": "https://understory.com.au/rising-from-the-ashes/"
             }
           ],
-          "mapsQuery": "Understory Art and Nature Trail, Northcliffe WA"
+          "mapsQuery": "Understory Art and Nature Trail, Northcliffe WA",
+          "image": {
+            "src": "images/northcliffe-visitor-centre.jpg",
+            "alt": "The glass entrance doors of the Northcliffe library and visitor centre, with timber posts and flower beds.",
+            "caption": "The Northcliffe Public Library and Visitor Centre. The Understory trail starts and ends here. The trail's sculptures are not shown.",
+            "credit": "Photograph: Loomhigh223555.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northcliffe_Public_Library_and_Visitors_Centre.jpg",
+            "licence": "CC0"
+          }
         },
         {
           "id": "heritage-connections",
@@ -673,7 +729,15 @@
               "url": "https://southernforestsandvalleys.com/trail/heritage-connections-drive-trail/"
             }
           ],
-          "mapsQuery": "Manjimup Visitor Centre, Manjimup WA"
+          "mapsQuery": "Manjimup Visitor Centre, Manjimup WA",
+          "image": {
+            "src": "images/manjimup-heritage-park-january-2022-03.jpg",
+            "alt": "Manjimup Heritage Park from above, with paths, lawns, trees and old buildings.",
+            "caption": "Manjimup Heritage Park, January 2022. The Heritage Connections icons are not shown.",
+            "credit": "Photograph: Calistemon, 15 January 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manjimup_Heritage_Park,_January_2022_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "cattle-trails",
@@ -692,7 +756,15 @@
               "url": "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections"
             }
           ],
-          "mapsQuery": "Cattle Trails Heritage Connections icon, Middleton Road, Manjimup WA"
+          "mapsQuery": "Cattle Trails Heritage Connections icon, Middleton Road, Manjimup WA",
+          "image": {
+            "src": "images/willamette-steam-hauler-manjimup-heritage-park.jpg",
+            "alt": "An old steam hauler with big wheels and gears, displayed at Manjimup Heritage Park.",
+            "caption": "A Willamette steam hauler, a timber industry machine, at Manjimup Heritage Park, January 2022. The Cattle Trails icon is not shown.",
+            "credit": "Photograph: Calistemon, 15 January 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willamette_Steam_Hauler,_Manjimup_Heritage_Park,_January_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "artscape",
@@ -713,7 +785,15 @@
               "url": "https://www.pembertonartsgroup.org.au/public-art.html"
             }
           ],
-          "mapsQuery": "Pemberton Artscape, Brockman Street, Pemberton WA"
+          "mapsQuery": "Pemberton Artscape, Brockman Street, Pemberton WA",
+          "image": {
+            "src": "images/brockman-street-pemberton.jpg",
+            "alt": "Brockman Street in Pemberton on a wet day, with shop fronts along the left side and forested hills behind.",
+            "caption": "Brockman Street, Pemberton, in wet weather, April 2005. The Artscape balustrade is not shown.",
+            "credit": "Photograph: Orderinchaos, 21 April 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_pemberton_brockman_street_wet_weather.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "rediscover",
@@ -737,7 +817,15 @@
               "url": "https://visitbunburygeographe.com.au/blog/rediscover-bunbury/"
             }
           ],
-          "mapsQuery": "Bunbury CBD murals, Bunbury WA"
+          "mapsQuery": "Bunbury CBD murals, Bunbury WA",
+          "image": {
+            "src": "images/public-art-victoria-symmons-bunbury.jpg",
+            "alt": "A public artwork in a roundabout in Bunbury: a curved metal form on two posts, with a painted torii gate behind.",
+            "caption": "Public art at the corner of Victoria Street and Symmons Street, Bunbury, January 2019. It is not one of the ReDiscover murals.",
+            "credit": "Photograph: Evad37, 7 January 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_at_Victoria_St_&_Symmons_St,_Bunbury.JPG",
+            "licence": "CC0"
+          }
         },
         {
           "id": "apple-picker",
@@ -754,7 +842,15 @@
               "url": "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections/apple-picker"
             }
           ],
-          "mapsQuery": "Apple Picker Heritage Connections icon, Manjin Park, Manjimup WA"
+          "mapsQuery": "Apple Picker Heritage Connections icon, Manjin Park, Manjimup WA",
+          "image": {
+            "src": "images/brockman-street-manjimup-january-2022-03.jpg",
+            "alt": "Shops with awnings on Brockman Street, Manjimup, under a cloudy sky.",
+            "caption": "Brockman Street, Manjimup, in January 2022. The Apple Picker is not shown.",
+            "credit": "Photograph: Calistemon, 15 January 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brockman_Street,_Manjimup,_January_2022_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "local-whales",
@@ -773,7 +869,15 @@
               "url": "https://www.busselton.wa.gov.au/discover/arts-culture-and-heritage/arts-and-culture/urban-art-work/local-whales.aspx"
             }
           ],
-          "mapsQuery": "Busselton Jetty, Busselton WA"
+          "mapsQuery": "Busselton Jetty, Busselton WA",
+          "image": {
+            "src": "images/busselton-jetty-2015-03.jpg",
+            "alt": "Busselton Jetty running out over clear water to the blue-roofed buildings at its shore end, with a sandy beach in front.",
+            "caption": "Busselton Jetty, September 2015. The whale paintings on the jetty planks are not shown.",
+            "credit": "Photograph: Bahnfrend, 28 September 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busselton_Jetty,_2015_(03).JPG",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "bromell-busselton",
@@ -792,7 +896,15 @@
               "url": "https://www.busselton.wa.gov.au/discover/arts-culture-and-heritage/arts-and-culture/urban-art-work/busselton-a-history.aspx"
             }
           ],
-          "mapsQuery": "Equinox Café, 1 Foreshore Parade, Busselton WA"
+          "mapsQuery": "Equinox Café, 1 Foreshore Parade, Busselton WA",
+          "image": {
+            "src": "images/busselton-jetty-june-2022-03.jpg",
+            "alt": "Busselton Jetty stretching across the water from a beach at sunset, under pink and gold clouds.",
+            "caption": "Busselton Jetty from the beach at sunset, June 2022. The foreshore drawing is not shown.",
+            "credit": "Photograph: Kgbo (Chris Olszewski), 26 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busselton_Jetty,_Busselton,_WA,_June_2022,_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "bridgetown-trail",
@@ -815,7 +927,15 @@
               "url": "https://southernforestsandvalleys.com/operator/street-scene/"
             }
           ],
-          "mapsQuery": "Bridgetown Visitor Centre, Bridgetown WA"
+          "mapsQuery": "Bridgetown Visitor Centre, Bridgetown WA",
+          "image": {
+            "src": "images/from-life-to-life-bridgetown.jpg",
+            "alt": "A tall, dark red teardrop-shaped sculpture standing on a mound among trees.",
+            "caption": "\"From Life To Life\" by Fredrick White, 2007, near the Bridgetown Road Bridge, one of Bridgetown's public artworks.",
+            "credit": "Photograph: Orderinchaos, 28 July 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:From_Life_To_Life_(Fredrick_White_2007)_at_Bridgetown.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "migrant-tree",
@@ -838,7 +958,15 @@
               "url": "https://www.bunbury.wa.gov.au/bunbury-brighter/itineraries-in-bunbury/a-walk-through-time"
             }
           ],
-          "mapsQuery": "South West Migrant Memorial, Cobblestone Drive, Bunbury WA"
+          "mapsQuery": "South West Migrant Memorial, Cobblestone Drive, Bunbury WA",
+          "image": {
+            "src": "images/bunbury-main-street.jpg",
+            "alt": "Victoria Street in Bunbury, lined with trees and shop verandahs, with cars parked along the kerb.",
+            "caption": "Victoria Street, the main street of Bunbury, in 2007. The South West Migrant Memorial is not shown.",
+            "credit": "Photograph: Bram Souffreau, 1 February 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunbury_main_street.jpg",
+            "licence": "CC BY-SA 2.0"
+          }
         },
         {
           "id": "whale-bone",
@@ -930,7 +1058,15 @@
               "url": "https://www.bunbury.wa.gov.au/bunbury-brighter/itineraries-in-bunbury/a-walk-through-time"
             }
           ],
-          "mapsQuery": "Bunbury Visitor Centre, Bunbury WA"
+          "mapsQuery": "Bunbury Visitor Centre, Bunbury WA",
+          "image": {
+            "src": "images/wellington-victoria-streets-bunbury-2018.jpg",
+            "alt": "The Rose Hotel on the corner of Wellington and Victoria Streets in Bunbury, under a grey sky.",
+            "caption": "The Rose Hotel at the corner of Wellington and Victoria Streets, Bunbury, June 2018.",
+            "credit": "Photograph: Nick-D, 20 June 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corner_of_Wellington_and_Victoria_Streets_in_Bunbury_June_2018.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "trail-busselton",
@@ -947,7 +1083,15 @@
               "url": "https://www.busselton.wa.gov.au/discover/arts-culture-and-heritage/arts-and-culture/urban-art-work.aspx"
             }
           ],
-          "mapsQuery": "Busselton Jetty, Busselton WA"
+          "mapsQuery": "Busselton Jetty, Busselton WA",
+          "image": {
+            "src": "images/busselton-jetty-entrance-2005.jpg",
+            "alt": "The timber walkway at the entrance to Busselton Jetty, lined with colourful flags.",
+            "caption": "The entrance to Busselton Jetty, April 2005.",
+            "credit": "Photograph: Orderinchaos, 16 April 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_busselton_2005_jetty_entrance.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "trail-margaret-river",
@@ -968,7 +1112,15 @@
               "url": "https://www.margaretriver.com/things-to-do/arts-culture/urban-art-in-coastal-towns/"
             }
           ],
-          "mapsQuery": "Margaret River Visitor Centre, Margaret River WA"
+          "mapsQuery": "Margaret River Visitor Centre, Margaret River WA",
+          "image": {
+            "src": "images/margaret-river-hotel-2015.jpg",
+            "alt": "The Margaret River Hotel, a two-storey building with a wide verandah, on Bussell Highway.",
+            "caption": "The Margaret River Hotel on Bussell Highway, Margaret River, September 2015. The main-street mural is not shown.",
+            "credit": "Photograph: Bahnfrend, 28 September 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Margaret_River_Hotel,_2015.JPG",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "trail-heritage-connections",
@@ -985,7 +1137,15 @@
               "url": "https://southernforestsandvalleys.com/trail/heritage-connections-drive-trail/"
             }
           ],
-          "mapsQuery": "Manjimup Visitor Centre, Manjimup WA"
+          "mapsQuery": "Manjimup Visitor Centre, Manjimup WA",
+          "image": {
+            "src": "images/brockman-street-manjimup-january-2022-04.jpg",
+            "alt": "A modern building with a wide roof canopy on Brockman Street, Manjimup.",
+            "caption": "Brockman Street, Manjimup, in January 2022. The Heritage Connections icons are not shown.",
+            "credit": "Photograph: Calistemon, 15 January 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brockman_Street,_Manjimup,_January_2022_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "trail-pemberton",
@@ -1002,7 +1162,15 @@
               "url": "https://southernforestsandvalleys.com/trail/pemberton-heritage-trail/"
             }
           ],
-          "mapsQuery": "Pemberton Visitor Centre, Pemberton WA"
+          "mapsQuery": "Pemberton Visitor Centre, Pemberton WA",
+          "image": {
+            "src": "images/gloucester-tree-base-pemberton.jpg",
+            "alt": "The thick, reddish trunk of the Gloucester Tree rising among karri forest near Pemberton.",
+            "caption": "The base of the Gloucester Tree near Pemberton, December 2008.",
+            "credit": "Photograph: Bjørn Christian Tørrissen, 8 December 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pemberton_Gloucester_Tree_Base.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "trail-nannup",
@@ -1019,7 +1187,15 @@
               "url": "https://southernforestsandvalleys.com/trail/nannup-sculpture-walk-trail/"
             }
           ],
-          "mapsQuery": "Nannup Visitor Centre, Nannup WA"
+          "mapsQuery": "Nannup Visitor Centre, Nannup WA",
+          "image": {
+            "src": "images/nannup-main-street-2022-04.jpg",
+            "alt": "The Nannup Hotel, a two-storey timber hotel with a long balcony, on the main street of Nannup.",
+            "caption": "The Nannup Hotel on the main street of Nannup, June 2022. The sculptures on the walk are not shown.",
+            "credit": "Photograph: Kgbo, 28 June 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasse_Highway,_main_street_of_Nannup,_Western_Australia,_2022,_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "trail-hamelin",
@@ -1036,7 +1212,15 @@
               "url": "https://museum.wa.gov.au/sites/default/files/Hamelin.pdf"
             }
           ],
-          "mapsQuery": "Hamelin Bay, Leeuwin-Naturaliste National Park WA"
+          "mapsQuery": "Hamelin Bay, Leeuwin-Naturaliste National Park WA",
+          "image": {
+            "src": "images/hamelin-bay-jetty-remains-1960s.jpg",
+            "alt": "The broken timber jetty of the old Hamelin Bay timber port running out into clear turquoise water, with swimmers and a dog on the beach.",
+            "caption": "The remains of the Hamelin Bay jetty in the mid 1960s.",
+            "credit": "Photograph: JarrahTree, mid 1960s.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamelin_bay_1960s.jpg",
+            "licence": "CC BY 2.5 AU"
+          }
         }
       ]
     }

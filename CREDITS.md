@@ -1930,3 +1930,32 @@ Fremantle Prison Break (Scholastic Australia, 2019) was added beside the two Cat
 - Credit: NASA.
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:Apollo_11,_Onto_a_New_World_-_Flickr_-_NASA_on_The_Commons.jpg
+
+## 2029 Bicentenary Edition: font
+
+- File: `fonts/outfit-latin.woff2`
+- Font: Outfit, by The Outfit Project Authors.
+- Licence: SIL Open Font License 1.1
+- Source: https://github.com/Outfitio/Outfit-Fonts
+
+
+## 2029 Bicentenary Edition: the main image
+
+- File: `images/perth-au-the-bell-tower-2019-0320-4.jpg`
+- What it shows: The Bell Tower, home of the Swan Bells, at Barrack Square, Perth, at night, lit green and red. It is the full-width main image at the top of the home page and on the cover.
+- Credit: Photograph: Dietmar Rabich, taken on 4 October 2019 at 21:16.
+- Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0
+- Source: https://commons.wikimedia.org/wiki/File:Perth_(AU),_The_Bell_Tower_--_2019_--_0320-4.jpg
+- Changes: resized for the web. No other changes. The same photograph is also the picture for the Bell Tower story in Perth.
+- The region pictures on the home page region cards and at the top of each region page are photographs already used in this companion, and each keeps its own credit above. They are:
+  - Albany and the Great Southern: the seadragon mural on the Albany grain terminal.
+  - Fremantle: the Round House on Arthur Head.
+  - Perth: the Matagarup Bridge over the Swan River.
+  - Pinjarra and the Murray: the Murray River at Pinjarra.
+  - Bunbury, Busselton and the South West: Daisy, the Cow on the Corner, Brunswick Junction.
+  - Geraldton and Carnarvon: the Point Moore Lighthouse.
+  - The Pilbara: the Red Dog statue at Dampier.
+  - The Kimberley: Sun Pictures, Broome.
+  - Kalgoorlie, Menzies and Lake Ballard: the timber headframe at the Sons of Gwalia.
+  - Collie: the bronze pit pony at the old Western Collieries No. 1 Mine entrance.
+  - The Wheatbelt: the painted silos at Northam.

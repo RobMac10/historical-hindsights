@@ -122,20 +122,34 @@ function render() {
 function renderHome() {
   const view = location.hash === "#/metro" ? "metro" : location.hash === "#/south" ? "south" : "all";
   const zoomed = view !== "all";
-  document.title = "Historical Hindsights";
+  document.title = "Historical Hindsights: 2029 Bicentenary Edition";
   const list = REGION_ORDER.map((id) => {
     const region = regions[id];
     const ready = region.status === "ready";
-    return `<li><a class="${ready ? "ready" : ""}" href="#/region/${esc(id)}${ready ? "/gallery" : ""}">
+    const pic = regionPhoto(id);
+    return `<li><a class="${ready ? "ready" : ""}${pic ? " has-photo" : ""}" href="#/region/${esc(id)}${ready ? "/gallery" : ""}">
+      ${pic ? `<img class="region-thumb" src="${esc(pic.src)}" alt="" style="object-position:${esc(pic.pos || "50% 50%")}">` : ""}
       <span class="num">${esc(numLabel(region))}</span>
       <span class="region-copy"><strong>${esc(region.name)}</strong><small>${ready ? `${regionCount(region).total} Arty Facts` : "Coming soon"}</small></span>
     </a></li>`;
   }).join("");
 
   app.innerHTML = `<div class="shell">
-    <header>
-      <p class="eyebrow">Western Australia</p>
+    <header class="home-hero hero-photo">
+      <img class="hero-photo-img" src="${BELL_TOWER.src}" alt="${esc(BELL_TOWER.alt)}" fetchpriority="high">
+      <div class="hero-photo-shade" aria-hidden="true"></div>
+      <div class="hero-photo-body">
+      <div class="hero-top">
+        <div class="hero-text">
+          <p class="eyebrow">Western Australia</p>
+          <p class="edition-badge"><span>2029 Bicentenary Edition</span></p>
+        </div>
+        ${clockBadgeHTML()}
+      </div>
       <h1>Historical Hindsights</h1>
+      <p class="years-line"><span>1829</span><span class="yy-track" aria-hidden="true"></span><span>2029</span></p>
+      </div>
+      <p class="hero-photo-credit">${esc(BELL_TOWER.shortCredit)}</p>
       <p class="deck">Settlement from Deep Time to Quick Time. A companion to the public art and memorials, region by region.</p>
       <p class="deck arty-facts-line">Arty Facts are the statues, murals, museums and buildings that hold each story.</p>
       <p class="classroom-cta"><a class="primary classroom-button" href="#/classroom">How to use me in the classroom</a> <a class="primary classroom-button" href="#/teaching">Ways of teaching</a> <a class="primary classroom-button funfacts-button" href="#/didyouknow">${FUNFACTS_ICON}<span>Did You Know?</span></a></p>
@@ -227,7 +241,7 @@ function drawMap(view) {
     const name = regions[region.id] ? regions[region.id].name : region.id;
     const delay = `${(region.number - 1) * 0.08}s`;
     return `<a href="#/region/${esc(region.id)}/gallery" data-pick="${esc(region.id)}" aria-label="${esc(numLabel(regions[region.id] || region))}. ${esc(name)}">
-      <path class="map-region${ready ? " ready" : ""}" data-region="${esc(region.id)}" d="${region.d}" fill="${COLOURS[region.id] || "#c4b39a"}" fill-opacity="${ready ? "0.95" : "0.55"}" stroke="#241c16" stroke-width="${view === "metro" ? "0.014" : ready ? "0.055" : "0.03"}" style="animation-delay:${delay}"></path>
+      <path class="map-region${ready ? " ready" : ""}" data-region="${esc(region.id)}" d="${region.d}" fill="${COLOURS[region.id] || "#c4b39a"}" fill-opacity="${ready ? "0.95" : "0.55"}" stroke="#07122a" stroke-width="${view === "metro" ? "0.014" : ready ? "0.055" : "0.03"}" style="animation-delay:${delay}"></path>
     </a>`;
   }).join("");
   const badges = mapData.regions.map((region) => {
@@ -241,7 +255,7 @@ function drawMap(view) {
     return `<a class="badge${ready ? " ready" : ""}" data-region="${esc(region.id)}" style="left:${left}%;top:${top}%;animation-delay:${delay}" href="#/region/${esc(region.id)}/gallery" data-pick="${esc(region.id)}" aria-label="${esc(numLabel(regions[region.id] || region))}. ${esc(name)}">${esc(numLabel(regions[region.id] || region))}</a>`;
   }).join("");
   frame.innerHTML = `<svg viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="Map of Western Australia divided into eleven regions">
-    <rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#f7f1e6"></rect>
+    <rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#0a1a36"></rect>
     ${paths}
   </svg>${badges}`;
   placeBadges(frame, view);
@@ -705,6 +719,7 @@ function renderCredits() {
     licence: "",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:HMAS_Sydney_II_Memorial,_Geraldton,_October_2023_12.jpg"
   });
+  add(BELL_TOWER.creditEntry);
   const items = [...seen.values()].map((image) => `<li>
     <img src="${esc(image.src)}" alt="">
     <strong>${esc(image.caption)}</strong>
@@ -964,12 +979,92 @@ function renderFunFacts() {
   window.scrollTo(0, 0);
 }
 
+
+// 2029 Bicentenary Edition: a clock stopped at 11:59 pm on 31 December 2028, just before 2029 begins.
+const NYE_CLOCK_SMALL = `<svg class="nye-clock-svg nye-clock-small" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="18.5" fill="#0a1a36" stroke="#e8c36a" stroke-width="2"/><line class="ck-major" x1="20.00" y1="6.60" x2="20.00" y2="3.80"/><line class="ck-minor" x1="21.52" y1="5.58" x2="21.69" y2="3.89"/><line class="ck-minor" x1="23.01" y1="5.82" x2="23.37" y2="4.15"/><line class="ck-minor" x1="24.48" y1="6.21" x2="25.01" y2="4.59"/><line class="ck-minor" x1="25.90" y1="6.75" x2="26.59" y2="5.20"/><line class="ck-major" x1="26.70" y1="8.40" x2="28.10" y2="5.97"/><line class="ck-minor" x1="28.52" y1="8.27" x2="29.52" y2="6.89"/><line class="ck-minor" x1="29.70" y1="9.22" x2="30.84" y2="7.96"/><line class="ck-minor" x1="30.78" y1="10.30" x2="32.04" y2="9.16"/><line class="ck-minor" x1="31.73" y1="11.48" x2="33.11" y2="10.48"/><line class="ck-major" x1="31.60" y1="13.30" x2="34.03" y2="11.90"/><line class="ck-minor" x1="33.25" y1="14.10" x2="34.80" y2="13.41"/><line class="ck-minor" x1="33.79" y1="15.52" x2="35.41" y2="14.99"/><line class="ck-minor" x1="34.18" y1="16.99" x2="35.85" y2="16.63"/><line class="ck-minor" x1="34.42" y1="18.48" x2="36.11" y2="18.31"/><line class="ck-major" x1="33.40" y1="20.00" x2="36.20" y2="20.00"/><line class="ck-minor" x1="34.42" y1="21.52" x2="36.11" y2="21.69"/><line class="ck-minor" x1="34.18" y1="23.01" x2="35.85" y2="23.37"/><line class="ck-minor" x1="33.79" y1="24.48" x2="35.41" y2="25.01"/><line class="ck-minor" x1="33.25" y1="25.90" x2="34.80" y2="26.59"/><line class="ck-major" x1="31.60" y1="26.70" x2="34.03" y2="28.10"/><line class="ck-minor" x1="31.73" y1="28.52" x2="33.11" y2="29.52"/><line class="ck-minor" x1="30.78" y1="29.70" x2="32.04" y2="30.84"/><line class="ck-minor" x1="29.70" y1="30.78" x2="30.84" y2="32.04"/><line class="ck-minor" x1="28.52" y1="31.73" x2="29.52" y2="33.11"/><line class="ck-major" x1="26.70" y1="31.60" x2="28.10" y2="34.03"/><line class="ck-minor" x1="25.90" y1="33.25" x2="26.59" y2="34.80"/><line class="ck-minor" x1="24.48" y1="33.79" x2="25.01" y2="35.41"/><line class="ck-minor" x1="23.01" y1="34.18" x2="23.37" y2="35.85"/><line class="ck-minor" x1="21.52" y1="34.42" x2="21.69" y2="36.11"/><line class="ck-major" x1="20.00" y1="33.40" x2="20.00" y2="36.20"/><line class="ck-minor" x1="18.48" y1="34.42" x2="18.31" y2="36.11"/><line class="ck-minor" x1="16.99" y1="34.18" x2="16.63" y2="35.85"/><line class="ck-minor" x1="15.52" y1="33.79" x2="14.99" y2="35.41"/><line class="ck-minor" x1="14.10" y1="33.25" x2="13.41" y2="34.80"/><line class="ck-major" x1="13.30" y1="31.60" x2="11.90" y2="34.03"/><line class="ck-minor" x1="11.48" y1="31.73" x2="10.48" y2="33.11"/><line class="ck-minor" x1="10.30" y1="30.78" x2="9.16" y2="32.04"/><line class="ck-minor" x1="9.22" y1="29.70" x2="7.96" y2="30.84"/><line class="ck-minor" x1="8.27" y1="28.52" x2="6.89" y2="29.52"/><line class="ck-major" x1="8.40" y1="26.70" x2="5.97" y2="28.10"/><line class="ck-minor" x1="6.75" y1="25.90" x2="5.20" y2="26.59"/><line class="ck-minor" x1="6.21" y1="24.48" x2="4.59" y2="25.01"/><line class="ck-minor" x1="5.82" y1="23.01" x2="4.15" y2="23.37"/><line class="ck-minor" x1="5.58" y1="21.52" x2="3.89" y2="21.69"/><line class="ck-major" x1="6.60" y1="20.00" x2="3.80" y2="20.00"/><line class="ck-minor" x1="5.58" y1="18.48" x2="3.89" y2="18.31"/><line class="ck-minor" x1="5.82" y1="16.99" x2="4.15" y2="16.63"/><line class="ck-minor" x1="6.21" y1="15.52" x2="4.59" y2="14.99"/><line class="ck-minor" x1="6.75" y1="14.10" x2="5.20" y2="13.41"/><line class="ck-major" x1="8.40" y1="13.30" x2="5.97" y2="11.90"/><line class="ck-minor" x1="8.27" y1="11.48" x2="6.89" y2="10.48"/><line class="ck-minor" x1="9.22" y1="10.30" x2="7.96" y2="9.16"/><line class="ck-minor" x1="10.30" y1="9.22" x2="9.16" y2="7.96"/><line class="ck-minor" x1="11.48" y1="8.27" x2="10.48" y2="6.89"/><line class="ck-major" x1="13.30" y1="8.40" x2="11.90" y2="5.97"/><line class="ck-minor" x1="14.10" y1="6.75" x2="13.41" y2="5.20"/><line class="ck-minor" x1="15.52" y1="6.21" x2="14.99" y2="4.59"/><line class="ck-minor" x1="16.99" y1="5.82" x2="16.63" y2="4.15"/><line class="ck-minor" x1="18.48" y1="5.58" x2="18.31" y2="3.89"/><line class="ck-hour" x1="20" y1="21.5" x2="20" y2="11.5" transform="rotate(359.5 20 20)"/><line class="ck-minute" x1="20" y1="22" x2="20" y2="6.6" transform="rotate(354 20 20)"/><circle cx="20" cy="20" r="1.8" fill="#e8c36a"/></svg>`;
+function nyeClockHTML(extra) {
+  return `<figure class="nye-clock${extra || ""}"><svg class="nye-clock-svg" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><defs><radialGradient id="cg2" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#16305a"/><stop offset="1" stop-color="#081530"/></radialGradient></defs><circle class="ck-glow" cx="60" cy="60" r="57"/><circle cx="60" cy="60" r="56" fill="none" stroke="#e8c36a" stroke-width="3.2"/><circle cx="60" cy="60" r="52.5" fill="url(#cg2)"/><circle cx="60" cy="60" r="49.5" fill="none" stroke="#e8c36a" stroke-opacity="0.35" stroke-width="0.8"/><line class="ck-major" x1="60.00" y1="18.50" x2="60.00" y2="12.00"/><line class="ck-minor" x1="64.65" y1="15.74" x2="65.02" y2="12.26"/><line class="ck-minor" x1="69.25" y1="16.47" x2="69.98" y2="13.05"/><line class="ck-minor" x1="73.75" y1="17.68" x2="74.83" y2="14.35"/><line class="ck-minor" x1="78.10" y1="19.35" x2="79.52" y2="16.15"/><line class="ck-major" x1="80.75" y1="24.06" x2="84.00" y2="18.43"/><line class="ck-minor" x1="86.16" y1="24.00" x2="88.21" y2="21.17"/><line class="ck-minor" x1="89.78" y1="26.93" x2="92.12" y2="24.33"/><line class="ck-minor" x1="93.07" y1="30.22" x2="95.67" y2="27.88"/><line class="ck-minor" x1="96.00" y1="33.84" x2="98.83" y2="31.79"/><line class="ck-major" x1="95.94" y1="39.25" x2="101.57" y2="36.00"/><line class="ck-minor" x1="100.65" y1="41.90" x2="103.85" y2="40.48"/><line class="ck-minor" x1="102.32" y1="46.25" x2="105.65" y2="45.17"/><line class="ck-minor" x1="103.53" y1="50.75" x2="106.95" y2="50.02"/><line class="ck-minor" x1="104.26" y1="55.35" x2="107.74" y2="54.98"/><line class="ck-major" x1="101.50" y1="60.00" x2="108.00" y2="60.00"/><line class="ck-minor" x1="104.26" y1="64.65" x2="107.74" y2="65.02"/><line class="ck-minor" x1="103.53" y1="69.25" x2="106.95" y2="69.98"/><line class="ck-minor" x1="102.32" y1="73.75" x2="105.65" y2="74.83"/><line class="ck-minor" x1="100.65" y1="78.10" x2="103.85" y2="79.52"/><line class="ck-major" x1="95.94" y1="80.75" x2="101.57" y2="84.00"/><line class="ck-minor" x1="96.00" y1="86.16" x2="98.83" y2="88.21"/><line class="ck-minor" x1="93.07" y1="89.78" x2="95.67" y2="92.12"/><line class="ck-minor" x1="89.78" y1="93.07" x2="92.12" y2="95.67"/><line class="ck-minor" x1="86.16" y1="96.00" x2="88.21" y2="98.83"/><line class="ck-major" x1="80.75" y1="95.94" x2="84.00" y2="101.57"/><line class="ck-minor" x1="78.10" y1="100.65" x2="79.52" y2="103.85"/><line class="ck-minor" x1="73.75" y1="102.32" x2="74.83" y2="105.65"/><line class="ck-minor" x1="69.25" y1="103.53" x2="69.98" y2="106.95"/><line class="ck-minor" x1="64.65" y1="104.26" x2="65.02" y2="107.74"/><line class="ck-major" x1="60.00" y1="101.50" x2="60.00" y2="108.00"/><line class="ck-minor" x1="55.35" y1="104.26" x2="54.98" y2="107.74"/><line class="ck-minor" x1="50.75" y1="103.53" x2="50.02" y2="106.95"/><line class="ck-minor" x1="46.25" y1="102.32" x2="45.17" y2="105.65"/><line class="ck-minor" x1="41.90" y1="100.65" x2="40.48" y2="103.85"/><line class="ck-major" x1="39.25" y1="95.94" x2="36.00" y2="101.57"/><line class="ck-minor" x1="33.84" y1="96.00" x2="31.79" y2="98.83"/><line class="ck-minor" x1="30.22" y1="93.07" x2="27.88" y2="95.67"/><line class="ck-minor" x1="26.93" y1="89.78" x2="24.33" y2="92.12"/><line class="ck-minor" x1="24.00" y1="86.16" x2="21.17" y2="88.21"/><line class="ck-major" x1="24.06" y1="80.75" x2="18.43" y2="84.00"/><line class="ck-minor" x1="19.35" y1="78.10" x2="16.15" y2="79.52"/><line class="ck-minor" x1="17.68" y1="73.75" x2="14.35" y2="74.83"/><line class="ck-minor" x1="16.47" y1="69.25" x2="13.05" y2="69.98"/><line class="ck-minor" x1="15.74" y1="64.65" x2="12.26" y2="65.02"/><line class="ck-major" x1="18.50" y1="60.00" x2="12.00" y2="60.00"/><line class="ck-minor" x1="15.74" y1="55.35" x2="12.26" y2="54.98"/><line class="ck-minor" x1="16.47" y1="50.75" x2="13.05" y2="50.02"/><line class="ck-minor" x1="17.68" y1="46.25" x2="14.35" y2="45.17"/><line class="ck-minor" x1="19.35" y1="41.90" x2="16.15" y2="40.48"/><line class="ck-major" x1="24.06" y1="39.25" x2="18.43" y2="36.00"/><line class="ck-minor" x1="24.00" y1="33.84" x2="21.17" y2="31.79"/><line class="ck-minor" x1="26.93" y1="30.22" x2="24.33" y2="27.88"/><line class="ck-minor" x1="30.22" y1="26.93" x2="27.88" y2="24.33"/><line class="ck-minor" x1="33.84" y1="24.00" x2="31.79" y2="21.17"/><line class="ck-major" x1="39.25" y1="24.06" x2="36.00" y2="18.43"/><line class="ck-minor" x1="41.90" y1="19.35" x2="40.48" y2="16.15"/><line class="ck-minor" x1="46.25" y1="17.68" x2="45.17" y2="14.35"/><line class="ck-minor" x1="50.75" y1="16.47" x2="50.02" y2="13.05"/><line class="ck-minor" x1="55.35" y1="15.74" x2="54.98" y2="12.26"/><text class="ck-num" x="60" y="27">12</text><text class="ck-num" x="95" y="64.5">3</text><text class="ck-num" x="60" y="102">6</text><text class="ck-num" x="25" y="64.5">9</text><line class="ck-hour" x1="60" y1="66" x2="60" y2="33" transform="rotate(359.5 60 60)"/><line class="ck-minute" x1="60" y1="68" x2="60" y2="19" transform="rotate(354 60 60)"/><circle cx="60" cy="60" r="3.6" fill="#e8c36a"/><circle cx="60" cy="60" r="1.5" fill="#081530"/></svg><figcaption><span class="nye-date">31 December 2028</span><span class="nye-time">11:59 pm</span></figcaption></figure>`;
+}
+
+
+// 2029 Bicentenary Edition: the Bell Tower at night as the main image, and a picture for each region.
+const BELL_TOWER = {
+  src: "images/perth-au-the-bell-tower-2019-0320-4.jpg",
+  alt: "The Bell Tower, home of the Swan Bells, at Barrack Square, Perth, at night, lit green and red.",
+  shortCredit: "The Bell Tower, Perth, at night. Photograph: Dietmar Rabich, 2019. CC BY-SA 4.0.",
+  creditEntry: {
+    src: "images/perth-au-the-bell-tower-2019-0320-4.jpg#hero",
+    caption: "The main image on the home page and the cover. The Bell Tower, home of the Swan Bells, at Barrack Square, Perth, at night.",
+    credit: "Photograph: Dietmar Rabich, 4 October 2019.",
+    licence: "CC BY-SA 4.0.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Perth_(AU),_The_Bell_Tower_--_2019_--_0320-4.jpg"
+  }
+};
+
+const REGION_PHOTOS = {
+  "great-southern": ["great-southern", "seadragon", "50% 45%"],
+  fremantle: ["fremantle", "round-house", "50% 45%"],
+  perth: ["perth", "matagarup-bridge", "50% 50%"],
+  murray: ["murray", "river", "50% 50%"],
+  "south-west": ["south-west", "daisy-cow", "50% 45%"],
+  geraldton: ["geraldton", "point-moore", "50% 40%"],
+  pilbara: ["pilbara", "red-dog", "50% 50%"],
+  kimberley: ["kimberley", "sun-pictures", "50% 50%"],
+  goldfields: ["goldfields", "gwalia-end", "50% 45%"],
+  collie: ["collie", "pit-pony-statue", "50% 50%"],
+  wheatbelt: ["wheatbelt", "northam", "50% 50%"]
+};
+
+function findRegionPoint(regionId, pointId) {
+  const region = regions[regionId];
+  if (!region || !region.sections) return null;
+  for (const section of region.sections) {
+    for (const point of section.points) if (point.id === pointId) return point;
+  }
+  return null;
+}
+
+function regionPhoto(id) {
+  const ref = REGION_PHOTOS[id];
+  if (!ref) return null;
+  const point = findRegionPoint(ref[0], ref[1]);
+  return point && point.image ? Object.assign({}, point.image, { pos: ref[2] }) : null;
+}
+
+// Small stopped clock badge: 11:59 pm, 31 December 2028.
+function clockBadgeHTML() {
+  return '<div class="clock-badge">' + NYE_CLOCK_SMALL + '<span class="clock-badge-text"><span class="nye-date">31 December 2028</span><span class="nye-time">11:59 pm</span></span></div>';
+}
+
+
+// 2029 Bicentenary Edition: a picture banner at the top of each region page and gallery.
+function addRegionBanner(id) {
+  const pic = regionPhoto(id);
+  const shellEl = app.querySelector(".shell");
+  if (!pic || !shellEl || shellEl.querySelector(".region-banner")) return;
+  const fig = document.createElement("figure");
+  fig.className = "region-banner";
+  fig.innerHTML = '<img src="' + esc(pic.src) + '" alt="' + esc(pic.alt || "") + '" style="object-position:' + esc(pic.pos || "50% 50%") + '">' +
+    (pic.caption ? '<figcaption>' + esc(pic.caption) + '</figcaption>' : "");
+  const head = shellEl.querySelector(".page-head");
+  if (head) head.insertAdjacentElement("afterend", fig);
+  else shellEl.insertBefore(fig, shellEl.firstChild);
+}
+
 renderRegion = (function (original) {
   return function (id) {
     original(id);
     bindTimeline();
+    addRegionBanner(id);
   };
 })(renderRegion);
+
+renderGallery = (function (original) {
+  return function (id) {
+    original(id);
+    addRegionBanner(id);
+  };
+})(renderGallery);
 
 const ERAS = [
   { label: "Deep Time", range: "Before the ships", test: (p, s) => s === "deep" },
@@ -1058,13 +1153,27 @@ function bindSlider(zoomed) {
 }
 
 function renderCover() {
-  document.title = "Historical Hindsights";
-  app.innerHTML = `<div class="cover-screen">
-    <img class="cover-img" src="images/cover-web.jpg" alt="Historical Hindsights. Settlement from Deep Time to Quick Time. A stereoscope holds a card of the Waiting Woman at the HMAS Sydney II Memorial in Geraldton, in front of an outline of Western Australia.">
+  document.title = "Historical Hindsights: 2029 Bicentenary Edition";
+  app.innerHTML = `<div class="cover-screen cover-photo-screen">
+    <div class="cover-hero hero-photo">
+      <img class="hero-photo-img" src="${BELL_TOWER.src}" alt="${esc(BELL_TOWER.alt)}" fetchpriority="high">
+      <div class="hero-photo-shade" aria-hidden="true"></div>
+      <div class="cover-edition hero-photo-body">
+        ${clockBadgeHTML()}
+        <p class="edition-badge"><span>2029 Bicentenary Edition</span></p>
+        <h1>Historical Hindsights</h1>
+        <p class="years-line"><span>1829</span><span class="yy-track" aria-hidden="true"></span><span>2029</span></p>
+      </div>
+      <p class="hero-photo-credit">${esc(BELL_TOWER.shortCredit)}</p>
+    </div>
     <div class="cover-actions">
       <a class="primary cover-go" href="#/">Open the map</a>
       <a class="ghost" href="#/whole">Whole State timeline</a>
     </div>
+    <figure class="cover-original">
+    <img class="cover-img" src="images/cover-web.jpg" alt="Historical Hindsights. Settlement from Deep Time to Quick Time. A stereoscope holds a card of the Waiting Woman at the HMAS Sydney II Memorial in Geraldton, in front of an outline of Western Australia.">
+    <figcaption>The book cover</figcaption>
+    </figure>
     <p class="fine cover-credit">Cover photographs: Holmes stereoscope by Dave Pape, public domain. HMAS Sydney II Memorial, Geraldton, by DaHuzyBru, CC BY-SA 4.0. <a href="#/credits">Image credits</a></p>
   </div>`;
 }

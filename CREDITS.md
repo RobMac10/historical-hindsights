@@ -1976,7 +1976,7 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 ### The whalers of Geographe Bay (whalers)
 
 - The cairn commemorating the Castle Bay Whaling Station, at Little Meelup Beach near Dunsborough on Geographe Bay.
-- File: images/castle-bay-whaling-station-cairn.jpg
+- File: images/castle-bay-whaling-station-cairn-upright.jpg
 - Credit: Photograph: Calistemon, 25 February 2021.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Castle_Bay_Whaling_Station_cairn,_February_2021_02.jpg
@@ -2040,7 +2040,7 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 ### The Cattle Trails (cattle-trails)
 
 - A Willamette steam hauler, a timber industry machine, at Manjimup Heritage Park, January 2022. The Cattle Trails icon is not shown.
-- File: images/willamette-steam-hauler-manjimup-heritage-park.jpg
+- File: images/willamette-steam-hauler-manjimup-heritage-park-upright.jpg
 - Credit: Photograph: Calistemon, 15 January 2022.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Willamette_Steam_Hauler,_Manjimup_Heritage_Park,_January_2022_01.jpg

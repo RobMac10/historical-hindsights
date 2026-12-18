@@ -78,8 +78,8 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=47").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=47`).then((r) => r.json()))
+      fetch("data/map.json?v=48").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=48`).then((r) => r.json()))
     ]);
     mapData = map;
     loaded.forEach((region) => {
@@ -217,7 +217,7 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=47" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=48" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
 
@@ -237,6 +237,7 @@ function renderHome() {
       <p class="years-line"><span>1829</span><span class="yy-track" aria-hidden="true"></span><span>2029</span></p>
       </div>
       <p class="hero-photo-credit">${esc(BELL_TOWER.shortCredit)}</p>
+      ${searchBoxHTML()}
       <p class="deck">Settlement from Deep Time to Quick Time. A companion to the public art and memorials, region by region.</p>
       <p class="deck arty-facts-line">Arty Facts are the statues, murals, museums and buildings that hold each story.</p>
       <p class="classroom-cta"><a class="primary classroom-button" href="#/classroom">How to use me in the classroom</a> <a class="primary classroom-button" href="#/teaching">Ways of teaching</a> <a class="primary classroom-button funfacts-button" href="#/didyouknow">${FUNFACTS_ICON}<span>Did You Know?</span></a></p>
@@ -268,6 +269,7 @@ function renderHome() {
   bindMapPick();
   showRegionPanel();
   bindSlider(zoomed);
+  bindSearch();
   document.querySelectorAll(".map-tools button[data-view]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const v = btn.dataset.view;
@@ -1641,3 +1643,120 @@ document.addEventListener("click", (event) => {
   const credit = caption[1] ? caption[1].childNodes[0].textContent.trim() : "";
   openLightbox([{ src: img.getAttribute("src"), alt: img.getAttribute("alt"), caption: caption[0] ? caption[0].textContent : "", credit, licence: "", sourceUrl: link ? link.href : "" }], 0, hit);
 });
+
+/* Search across every region's cards, from the box on the Contents page. */
+const SEARCH_ICON = '<svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="15.4" y1="15.4" x2="21" y2="21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
+let searchQuery = "";
+let searchIndex = null;
+
+function searchBoxHTML() {
+  return `<div class="search-wrap">
+    <form class="search-box" role="search" aria-label="Search">
+      <label class="search-label" for="searchInput">Search</label>
+      <div class="search-row">
+        ${SEARCH_ICON}
+        <input id="searchInput" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search places, people or stories" value="${esc(searchQuery)}" aria-controls="searchResults">
+        <button type="button" class="search-clear" id="searchClear" aria-label="Clear search"${searchQuery ? "" : " hidden"}>&times;</button>
+      </div>
+    </form>
+    <div class="search-results" id="searchResults" aria-live="polite"></div>
+  </div>`;
+}
+
+function searchNorm(text) {
+  return String(text ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, " ");
+}
+
+// All region files are already loaded at start, so the index is built once, in memory.
+function buildSearchIndex() {
+  if (searchIndex) return searchIndex;
+  const rows = [];
+  REGION_ORDER.forEach((id) => {
+    const region = regions[id];
+    if (!region || !region.sections) return;
+    region.sections.forEach((section) => {
+      section.points.forEach((point) => {
+        const anecdotes = (point.anecdotes || []).map((a) => [a.title || "", ...(a.paragraphs || [])].join(" ")).join(" ");
+        const more = Array.isArray(point.more) ? point.more.join(" ") : (point.more || "");
+        const title = searchNorm(point.title);
+        rows.push({
+          regionId: id,
+          regionName: region.shortName || region.name,
+          id: point.id,
+          title: point.title || "",
+          when: [point.dateLabel, point.place].filter(Boolean).join(" \u00b7 "),
+          titleNorm: title,
+          headNorm: searchNorm([point.title, point.place, point.dateLabel, region.name, region.shortName].filter(Boolean).join(" ")),
+          allNorm: searchNorm([point.title, point.place, point.dateLabel, point.hook, more, anecdotes, region.name, region.shortName].filter(Boolean).join(" "))
+        });
+      });
+    });
+  });
+  searchIndex = rows;
+  return rows;
+}
+
+function searchCards(query) {
+  const words = searchNorm(query).trim().split(" ").filter(Boolean);
+  if (!words.length) return [];
+  const hits = [];
+  buildSearchIndex().forEach((row, order) => {
+    if (!words.every((w) => row.allNorm.includes(w))) return;
+    const rank = words.every((w) => row.titleNorm.includes(w)) ? 0 : words.every((w) => row.headNorm.includes(w)) ? 1 : 2;
+    hits.push({ row, rank, order });
+  });
+  hits.sort((a, b) => a.rank - b.rank || a.order - b.order);
+  return hits.map((h) => h.row);
+}
+
+function paintSearchResults() {
+  const box = document.getElementById("searchResults");
+  const clear = document.getElementById("searchClear");
+  if (!box) return;
+  if (clear) clear.hidden = !searchQuery;
+  if (!searchNorm(searchQuery).trim()) { box.innerHTML = ""; return; }
+  const hits = searchCards(searchQuery);
+  if (!hits.length) {
+    box.innerHTML = `<p class="search-count">No matching cards found</p>`;
+    return;
+  }
+  const items = hits.map((row) => `<li><a class="search-hit" href="#/region/${esc(row.regionId)}/${esc(row.id)}">
+      <strong>${esc(row.title)}</strong>
+      <span class="search-hit-region">${esc(row.regionName)}</span>
+      ${row.when ? `<span class="search-hit-when">${esc(row.when)}</span>` : ""}
+    </a></li>`).join("");
+  box.innerHTML = `<p class="search-count">${hits.length} ${hits.length === 1 ? "result" : "results"}</p><ol class="search-list">${items}</ol>`;
+}
+
+function bindSearch() {
+  const input = document.getElementById("searchInput");
+  const clear = document.getElementById("searchClear");
+  if (!input) return;
+  input.form.addEventListener("submit", (event) => { event.preventDefault(); input.blur(); });
+  input.addEventListener("input", () => {
+    searchQuery = input.value;
+    // The phone's own clear button on a search field empties it too.
+    paintSearchResults();
+    showSearchResults();
+  });
+  clear.addEventListener("click", () => {
+    searchQuery = "";
+    input.value = "";
+    paintSearchResults();
+    input.focus();
+  });
+  paintSearchResults();
+}
+
+function showSearchResults() {
+  const box = document.getElementById("searchResults");
+  const dock = document.querySelector(".dock");
+  if (!box || !box.innerHTML) return;
+  const limit = window.innerHeight - (dock ? dock.offsetHeight : 0) - 12;
+  const rect = box.getBoundingClientRect();
+  if (rect.top > limit - 120 || rect.bottom > limit) {
+    const input = document.getElementById("searchInput");
+    const top = window.scrollY + input.getBoundingClientRect().top - 12;
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  }
+}

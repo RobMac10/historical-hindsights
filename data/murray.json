@@ -695,7 +695,6 @@
           "more": [
             "He chose two local animals that are rarely seen in the wild: a tiny western pygmy possum and a female red-tailed black cockatoo."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Mandurah Mail: North Dandalup artwork",
@@ -706,7 +705,15 @@
               "url": "https://www.australiansiloarttrail.com/north-dandalup-water-tank-art"
             }
           ],
-          "mapsQuery": "North Dandalup water tank mural, North Dandalup WA"
+          "mapsQuery": "North Dandalup water tank mural, North Dandalup WA",
+          "image": {
+            "src": "images/north-dandalup-whittakers-steam-train.jpg",
+            "alt": "An old postcard of a steam locomotive hauling timber logs to the Whittaker Bros mill at North Dandalup",
+            "caption": "A steam locomotive hauling logs to the Whittaker Bros mill at North Dandalup, 1908–1944. The mural on the water tank includes a steam train from the town’s timber days.",
+            "credit": "Postcard from the John P. Charrington collection, State Library of Western Australia (b1970247), via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Whittakers_24,_North_Dandalup_Mill.jpg",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "giants",

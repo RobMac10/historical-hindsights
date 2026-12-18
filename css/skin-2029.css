@@ -504,9 +504,8 @@ body.has-top-bar .story-top { top: calc(54px + env(safe-area-inset-top)); }
 /* The sticky Contents bar replaces the old Contents link at the top of each page. */
 body.has-top-bar a.back[href="#/"] { display: none; }
 
-/* v48: Search on the Contents page */
-.search-wrap { position: relative; margin: 0.8rem 1rem 0.2rem; }
-.home-hero .search-label { color: #f0cf86; }
+/* v49: Search under the regional map on the Contents page */
+.search-wrap { position: relative; margin: 0.9rem 0 0.2rem; }
 .search-box { margin: 0; }
 .search-label {
   display: block;
@@ -584,5 +583,5 @@ body.has-top-bar a.back[href="#/"] { display: none; }
 .search-hit-region { color: #f0cf86; font-size: 0.9rem; font-weight: 600; }
 .search-hit-when { color: #b9c3d6; font-size: 0.88rem; }
 @media (min-width: 42rem) {
-  .home-hero .search-wrap { width: min(100%, var(--max)); margin-left: auto; margin-right: auto; }
+  .map-block .search-wrap { width: min(100%, var(--max)); margin-left: auto; margin-right: auto; }
 }

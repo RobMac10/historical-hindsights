@@ -78,8 +78,8 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=48").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=48`).then((r) => r.json()))
+      fetch("data/map.json?v=49").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=49`).then((r) => r.json()))
     ]);
     mapData = map;
     loaded.forEach((region) => {
@@ -217,7 +217,7 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=48" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=49" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
 
@@ -237,7 +237,6 @@ function renderHome() {
       <p class="years-line"><span>1829</span><span class="yy-track" aria-hidden="true"></span><span>2029</span></p>
       </div>
       <p class="hero-photo-credit">${esc(BELL_TOWER.shortCredit)}</p>
-      ${searchBoxHTML()}
       <p class="deck">Settlement from Deep Time to Quick Time. A companion to the public art and memorials, region by region.</p>
       <p class="deck arty-facts-line">Arty Facts are the statues, murals, museums and buildings that hold each story.</p>
       <p class="classroom-cta"><a class="primary classroom-button" href="#/classroom">How to use me in the classroom</a> <a class="primary classroom-button" href="#/teaching">Ways of teaching</a> <a class="primary classroom-button funfacts-button" href="#/didyouknow">${FUNFACTS_ICON}<span>Did You Know?</span></a></p>
@@ -250,8 +249,8 @@ function renderHome() {
       </div>
       <div class="map-frame" id="mapFrame"></div>
       <div class="region-panel" id="regionPanel" aria-live="polite"></div>
-      ${sliderHTML()}
-      <p class="map-note">Numbers follow the order of settlement. Region areas are approximate. Slide through time to light up the regions with stories up to that era.</p>
+      ${searchBoxHTML()}
+      <p class="map-note">Numbers follow the order of settlement. Region areas are approximate.</p>
     </div>
     <ol class="region-list">${mapCard}${list}</ol>
     <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/teaching">Ways of teaching</a> · <a href="#/didyouknow">Did You Know?</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
@@ -268,7 +267,6 @@ function renderHome() {
   drawMap(view);
   bindMapPick();
   showRegionPanel();
-  bindSlider(zoomed);
   bindSearch();
   document.querySelectorAll(".map-tools button[data-view]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -843,7 +841,7 @@ function renderClassroom() {
     <h2>Planning an excursion or a school camp stop</h2>
     <p>To plan an excursion or a school camp stop, open the region you are visiting and look through its cards in time order. Each card gives the date, the place and a short account of the story. Where a place can be found, the card links to photos on Google Maps, so you can see where the artwork stands and plan the stops in the order you will walk them.</p>
     <h2>Following the history in order</h2>
-    <p>To follow the history in order, use the <a href="#/whole">Whole State timeline</a>, which puts the stories from every region together in date order. The time slider on the map does the same job in pictures. Move it from Deep Time to 2000 to 2026, and watch the regions with stories light up as the years pass.</p>
+    <p>To follow the history in order, use the <a href="#/whole">Whole State timeline</a>, which puts the stories from every region together in date order.</p>
     <h2>Looking closely at a primary source</h2>
     <p>To look closely at a primary source, open one of the two document cards, Paddy Hannan's miner's right or the poem at the Palace Hotel in Kalgoorlie, and show the words one line at a time. For any card with a photograph, show the picture full screen and zoom in, so the class can look at the details. Then open the sources listed on the card, and let the students check the story against the public records.</p>
     <h2>Comparing two regions</h2>

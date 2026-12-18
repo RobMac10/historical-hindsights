@@ -78,8 +78,8 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=45").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=45`).then((r) => r.json()))
+      fetch("data/map.json?v=46").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=46`).then((r) => r.json()))
     ]);
     mapData = map;
     loaded.forEach((region) => {
@@ -217,7 +217,7 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=45" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=46" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
 

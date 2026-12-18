@@ -582,7 +582,18 @@
               "url": "https://lighthouses.org.au/wa/breaksea-island-lighthouse/"
             }
           ],
-          "mapsQuery": "Breaksea Island, King George Sound WA"
+          "mapsQuery": "Breaksea Island, King George Sound WA",
+          "readWithKids": [
+            {
+              "title": "Lighthouse Girl",
+              "author": "Dianne Wolfer, illustrated by Brian Simmonds",
+              "year": "2010",
+              "note": "Based on the true story of Fay Howe on Breaksea Island as the first convoy gathered in 1914.",
+              "cover": "images/covers/lighthouse-girl-2010.jpg",
+              "coverAlt": "Front cover of Lighthouse Girl by Dianne Wolfer",
+              "url": "https://trove.nla.gov.au/search/category/books?keyword=Lighthouse%20Girl%20Wolfer"
+            }
+          ]
         },
         {
           "id": "mount-barker-police",

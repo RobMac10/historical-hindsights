@@ -134,7 +134,6 @@
           "more": [
             "At the time it was the longest cattle drive Australian drovers had made. The Duracks took up land on the Ord, and Solomon Emanuel's family took up land on the Fitzroy. The Argyle Homestead Museum says the Duracks succeeded because of the trust and cooperation of the Miriuwung and Gajerrong people, whose land it was."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Australian Dictionary of Biography: Patrick Durack",
@@ -145,7 +144,15 @@
               "url": "https://argylehomesteadmuseum.com.au/"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "image": {
+            "src": "images/patrick-durack-1880-1897.jpg",
+            "alt": "Two historical portraits of Patrick \"Patsy\" Durack side by side: 1880 on the left with a dark beard, and 1897 on the right with a white beard",
+            "caption": "Patrick ‘Patsy’ Durack in 1880, three years before the Kimberley cattle trek began (left), and in 1897 (right).",
+            "credit": "Historical portraits of Patrick Durack (1880 and 1897), photographers unknown, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patrick_Durack_1880.jpg",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "pearling",

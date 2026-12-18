@@ -718,6 +718,43 @@
           "mapsQuery": "Fremantle Train Station, Fremantle WA"
         },
         {
+          "id": "taylor-fountain",
+          "sort": "1905-10-01",
+          "dateLabel": "1905",
+          "title": "The Taylor Memorial Drinking Fountain",
+          "place": "Market and Phillimore Streets, opposite Fremantle railway station",
+          "hook": "The Taylor Memorial Drinking Fountain and Horse Trough stands across from Fremantle railway station, near the corner of Market and Phillimore Streets.",
+          "more": [
+            "John Taylor of London had it made by Doulton and Company in Lambeth, in memory of his sons Ernest and Peter, who died in Western Australia. The pieces arrived in Fremantle in October 1905 and were put together opposite the railway station.",
+            "It was designed with drinking places for people, horses, dogs and other small animals. The plaque reads: \"Erected by John Taylor of London in Memory of His Sons ERNEST & PETER who died in Western Australia.\"",
+            "A long-standing Fremantle myth says the two sons died of thirst in the north of Western Australia. The Heritage Council of Western Australia notes that this tale is speculation and myth, though a family story records that a third brother, John Foulkes Taylor, nearly died of thirst on John Forrest’s 1883 Kimberley expedition.",
+            "It was restored in 1983, when local potter Joan Campbell remade the missing pieces, and it was moved about two metres onto a new concrete base. It has been on the State Register of Heritage Places since 28 August 2001."
+          ],
+          "image": {
+            "src": "images/taylor-fountain-fremantle-2022.jpg",
+            "alt": "A tall glazed green stoneware fountain with a horse trough in front",
+            "caption": "The Taylor Memorial Drinking Fountain and Horse Trough, Fremantle, 2022.",
+            "credit": "Photograph: Kgbo, 3 July 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taylor_Memorial_Drinking_Fountain_and_Horse_Trough,_Fremantle,_WA,_2022_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Heritage Council of WA: Taylor Memorial Drinking Fountain and Horse Trough",
+              "url": "https://inherit.dplh.wa.gov.au/Public/Inventory/Details/fee0fed7-9c65-4644-93a9-9d8013b56ff0"
+            },
+            {
+              "label": "City of Fremantle Local History Centre: Taylor Memorial Drinking Fountain & Horse Trough",
+              "url": "https://history.fremantle.wa.gov.au/nodes/view/52144"
+            },
+            {
+              "label": "Fremantle Shipping News: A testament to a father’s love",
+              "url": "https://fremantleshippingnews.com.au/2024/08/28/a-testament-to-a-fathers-love/"
+            }
+          ],
+          "mapsQuery": "Taylor Memorial Drinking Fountain, Market Street, Fremantle WA"
+        },
+        {
           "id": "bloody-sunday",
           "sort": "1919-05-04",
           "dateLabel": "4 May 1919",

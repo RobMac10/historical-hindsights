@@ -385,14 +385,21 @@
             "A stone obelisk remembers those drowned in the 1908 cyclone. The cyclones of 1887 and 1935 each killed at least 140 men. Many headstones are carved from coloured beach rock.",
             "This app shows no photographs of the graves."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Broome Visitor Centre: Broome's Japanese and Chinese Cemeteries",
               "url": "https://www.visitbroome.com.au/activities/japanesecemetarybroome"
             }
           ],
-          "mapsQuery": "Japanese Cemetery, Port Drive, Broome WA"
+          "mapsQuery": "Japanese Cemetery, Port Drive, Broome WA",
+          "image": {
+            "src": "images/broome-pearling-collage.jpg",
+            "alt": "Collage of three historical Broome pearling photographs: Japanese pearl divers on a lugger about 1914 on the left, a diver holding his helmet with crew about 1900 top right, and pearling luggers at Broome about 1926 bottom right",
+            "caption": "Broome pearling crews and luggers: Japanese pearl divers on a lugger about 1914 (left), a diver with his helmet and crew about 1900 (top right), and pearling luggers at Broome about 1926 (bottom right).",
+            "credit": "National Library of Australia (Australian Inland Mission collection; R. A. Bourne, ca. 1926).",
+            "sourceUrl": "https://catalogue.nla.gov.au/catalog/654526",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "streeters-jetty",

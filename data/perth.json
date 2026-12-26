@@ -710,7 +710,6 @@
             "Families paid for the plaques and at first looked after their own tree. Many of the oaks did not thrive in Perth's soil and were replaced, so the dedication now says the plaque is the memorial, not the tree.",
             "Since 1984, students from Carine Senior High School have placed a flower and a small flag on every plaque each Anzac Day. Families still add new plaques."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Honour Avenues Kings Park: history",
@@ -721,7 +720,15 @@
               "url": "https://www.bgpa.wa.gov.au/memorials"
             }
           ],
-          "mapsQuery": "May Drive, Kings Park, Perth WA"
+          "mapsQuery": "May Drive, Kings Park, Perth WA",
+          "image": {
+            "src": "images/kings-park-honour-avenue-lovekin-drive.jpg",
+            "alt": "Lovekin Drive Honour Avenue in Kings Park, Perth, showing tall eucalypts lined with white memorial plaque posts beside each tree",
+            "caption": "Lovekin Drive Honour Avenue in Kings Park, lined with individual soldier memorial plaques beside each tree.",
+            "credit": "Photograph: Gnangarra, 18 September 2006. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lovekin_drv_kp_gnangarra.jpg",
+            "licence": "CC BY 2.5 au"
+          }
         },
         {
           "id": "midland-peace",

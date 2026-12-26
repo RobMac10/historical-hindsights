@@ -1830,14 +1830,21 @@
           "more": [
             "The tiles are set into the bench seats in Alison Hartman Gardens, the circular garden where the Mokare statue now stands."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "City of Albany, Public Art Trail map",
               "url": "https://artsandculture.albany.wa.gov.au/Profiles/arts/Assets/ClientData/A4_Public_Art_Trail_Map.pdf"
             }
           ],
-          "mapsQuery": "Albany Library, York Street, Albany WA"
+          "mapsQuery": "Albany Library, York Street, Albany WA",
+          "image": {
+            "src": "images/alison-hartman-gardens-albany-library.jpg",
+            "alt": "Alison Hartman Gardens in Albany with a timber-and-stone bench inlaid with ceramic tiles in the foreground, painted upright panels beside it, and the Albany Public Library building behind",
+            "caption": "Alison Hartman Gardens beside the Albany Public Library, showing the tiled bench seat and painted panels.",
+            "credit": "Photograph: Calistemon, 23 April 2022. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_terminus_of_Munda_Biddi_Trail_and_Bibbulmun_Track_in_Alison_Hartman_Gardens_with_Albany_Public_Library_in_the_background,_April_2022.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "all-ages-playground",
@@ -1972,7 +1979,15 @@
               "url": "https://sciart.com.au/bremer-bay-genestreaming-journey-sculpture/"
             }
           ],
-          "mapsQuery": "Genestreaming sculpture, Denmark WA"
+          "mapsQuery": "Genestreaming sculpture, Denmark WA",
+          "image": {
+            "src": "images/genestreaming-journey-sculpture.jpg",
+            "alt": "A circular Genestreaming Journey sculpture made of tall curved timber and green-edged panels painted with Australian flora and fauna, surrounded by native plants",
+            "caption": "A Genestreaming Journey sculpture on display at Gardens by the Bay's Western Australian flora exhibition in Singapore in 2024, showing the curved evolutionary-tree design by Ben Beeton.",
+            "credit": "Photograph: chooyutshing, 1 October 2024. Flickr.",
+            "sourceUrl": "https://www.flickr.com/photos/25802865@N08/54054417965",
+            "licence": "CC BY 2.0"
+          }
         },
         {
           "id": "rocky-gully-first-years",

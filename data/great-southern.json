@@ -518,7 +518,6 @@
           "more": [
             "The farm's stone cottages are still there. Boobook was built in 1854 as sheep pens and later made into the Girls' Room. Currawong was built in 1864 as the Boys' Room. Max Wellstead, the fourth generation, restored them, and they now hold the Wellstead Museum and cafe."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Bremer Bay, Wellstead Museum and Cafe",
@@ -529,7 +528,15 @@
               "url": "https://rivercare.southcoastwa.au/infodata/gairdnerc/stories/page1.htm"
             }
           ],
-          "mapsQuery": "Wellstead Museum, Bremer Bay WA"
+          "mapsQuery": "Wellstead Museum, Bremer Bay WA",
+          "image": {
+            "src": "images/wellstead-estuary-bremer-bay.jpg",
+            "alt": "Old paperbark trees with twisted grey trunks and green leaves leaning over the shallow water of the Wellstead Estuary at Bremer Bay, with low bush along the far shore",
+            "caption": "Wellstead Estuary at Bremer Bay, 5 March 2018. Old paperbark trees lean over the water of the estuary named for the Wellstead family.",
+            "credit": "Photograph: Bahnfrend, 5 March 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wellstead_Estuary,_2018_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "convict-gaol",

@@ -181,14 +181,21 @@
           "more": [
             "The tree belongs to the survey that took place just weeks after the colony was proclaimed. It is on the State Register of Heritage Places."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Western Australian Government: 200-year-old boundary tree heritage-listed",
               "url": "https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/200-year-old-boundary-tree-heritage-listed-20151015"
             }
           ],
-          "mapsQuery": "Memorial Avenue, Baskerville WA"
+          "mapsQuery": "Memorial Avenue, Baskerville WA",
+          "image": {
+            "src": "images/stirling-tree-collage.jpg",
+            "alt": "Side-by-side view of the historic Swan River Colony ribbon land-grants map showing Swan Locations 4 and 5 and a mature flooded gum (Eucalyptus rudis) near the Swan River at Bassendean",
+            "caption": "Left: Historic Swan River Colony ribbon land-grants map, showing Swan Locations 4 and 5 at the top east of the Swan River. Right: A mature flooded gum (Eucalyptus rudis) near the Swan River at Bassendean. The Stirling Tree itself is not shown.",
+            "credit": "Left: John Arrowsmith, from the survey data of John Septimus Roe, 1839, Wikimedia Commons (Public domain). Right: Photograph: Calistemon, 11 April 2026, Wikimedia Commons (CC BY-SA 4.0).",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swan_River_Colony_land_grants_map.png",
+            "licence": "Public domain / CC BY-SA 4.0"
+          }
         },
         {
           "id": "stirling",

@@ -933,7 +933,6 @@
           "more": [
             "There is no permanent artwork for the night. The City of Perth and the Western Australian Museum both keep the story, and the airport control tower has been lit for the anniversary."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "City of Perth: City of Light",
@@ -958,7 +957,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "image": {
+            "src": "images/perth-at-night-from-space-iss063e055126.jpg",
+            "alt": "Perth at night seen from the International Space Station, with the city lights spread along the coast and the Swan River winding through the glow, against the dark land and sea",
+            "caption": "Perth at night, seen from the International Space Station on 23 July 2020. The city lights spread along the coast, and the Swan River winds through the glow.",
+            "credit": "NASA / International Space Station Expedition 63 (ISS063-E-055126, 23 July 2020, Public Domain)",
+            "sourceUrl": "https://www.nasa.gov/image-article/perth-australia/",
+            "licence": ""
+          }
         },
         {
           "id": "perry-lakes-scoreboard",

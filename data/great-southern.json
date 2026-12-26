@@ -1594,7 +1594,15 @@
               "url": "https://www.katanning.wa.gov.au/services/rate-payers-residents/fly-your-flag-project.aspx"
             }
           ],
-          "mapsQuery": "Lions Park, Katanning WA"
+          "mapsQuery": "Lions Park, Katanning WA",
+          "image": {
+            "src": "images/katanning-lions-park-flags-collage.jpg",
+            "alt": "Collage of nine flags in three rows: Australia, the Australian Aboriginal flag and Christmas Island on the top row; Malaysia, China and Afghanistan (2013 to 2021) in the middle row; Myanmar, the Philippines and India on the bottom row",
+            "caption": "These flags represent several of the communities among the more than forty nationalities living in Katanning. The Australian flag and the Aboriginal flag fly permanently on the twenty poles in Lions Park, and the other flags are rotated several times a year.",
+            "credit": "Flags: Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/Category:SVG_sovereign_state_flags",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "ravensthorpe",

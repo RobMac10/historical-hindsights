@@ -947,14 +947,21 @@
           "more": [
             "It now honours people from the Boer War, the First and Second World Wars, Korea and Vietnam. In 2018 and 2019 it was the setting for Field of Light, which is in Our Time."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Australian War Memorial, Albany Avenue of Honour",
               "url": "https://placesofpride.awm.gov.au/memorials/245011"
             }
           ],
-          "mapsQuery": "Albany Avenue of Honour, Apex Drive, Mount Clarence, Albany WA"
+          "mapsQuery": "Albany Avenue of Honour, Apex Drive, Mount Clarence, Albany WA",
+          "image": {
+            "src": "images/albany-avenue-of-honour-collage.jpg",
+            "alt": "Collage of three photographs: the tree-lined road of Albany's Avenue of Honour on Mount Clarence top left, the Albany Heritage Park entrance wall with four flags top right, and sunrise over King George Sound from Mount Clarence across the bottom",
+            "caption": "Albany's Avenue of Honour on Mount Clarence (top left), the Albany Heritage Park entrance (top right), and sunrise over King George Sound from Mount Clarence (bottom).",
+            "credit": "Photographs: Jerrye & Roy Klotz MD, 6 February 2013 (CC BY-SA 3.0); DaHuzyBru, 10 January 2025 (CC BY-SA 4.0); ted071252, 8 July 2009 (CC BY 3.0). Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:MOUNT_CLARENCE_ROAD_-_ALBANY.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "town-hall-tablet",

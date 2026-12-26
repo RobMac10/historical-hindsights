@@ -1454,7 +1454,15 @@
               "url": "https://www.abc.net.au/news/2011-01-04/the-stone-is-cut-and-the-replica-is-fully-planned/1893470"
             }
           ],
-          "mapsQuery": "Esperance Stonehenge, Esperance WA"
+          "mapsQuery": "Esperance Stonehenge, Esperance WA",
+          "image": {
+            "src": "images/esperance-sunset.jpg",
+            "alt": "Golden sunrise clouds reflected over calm water at Esperance, Western Australia, with dark coastal dunes in the foreground and low hills on the horizon",
+            "caption": "Sunrise over Esperance, Western Australia. See the links below for photographs of Esperance Stonehenge.",
+            "credit": "Photograph: Travel & Shit, 15 April 2007. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esperance,_Western_Australia_(13292908535).jpg",
+            "licence": "CC BY-SA 2.0"
+          }
         },
         {
           "id": "granite-skywalk",

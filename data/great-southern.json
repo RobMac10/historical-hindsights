@@ -1693,7 +1693,15 @@
               "url": "https://www.publicsilotrail.com/katanning/the-artists/"
             }
           ],
-          "mapsQuery": "Katanning Art Trail, Katanning WA"
+          "mapsQuery": "Katanning Art Trail, Katanning WA",
+          "image": {
+            "src": "images/katanning-public-library-art-gallery.jpg",
+            "alt": "The grey-and-white Katanning Public Library and Art Gallery building with its arched entrance under a clear blue sky",
+            "caption": "Katanning Public Library and Art Gallery on Austral Terrace, a civic hub for Katanning's arts community. See the links below for photographs of the 2017 PUBLIC Silo Trail murals.",
+            "credit": "Photograph: Bahnfrend, 5 March 2018. Wikimedia Commons.",
+            "licence": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_Public_Library_%26_Art_Gallery,_2018_(01).jpg"
+          }
         },
         {
           "id": "katanning-art-trail",

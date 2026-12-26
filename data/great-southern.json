@@ -1784,7 +1784,15 @@
               "url": "https://form.net.au/work/field-of-light"
             }
           ],
-          "mapsQuery": "Albany Avenue of Honour, Apex Drive, Mount Clarence, Albany WA"
+          "mapsQuery": "Albany Avenue of Honour, Apex Drive, Mount Clarence, Albany WA",
+          "image": {
+            "src": "images/field-of-light-avenue-of-honour-albany.jpg",
+            "alt": "Hundreds of glowing glass spheres on thin stems lighting the dark slope of Mount Clarence in Albany, with fine optic-fibre lines weaving across the ground",
+            "caption": "Bruce Munro's Field of Light: Avenue of Honour glowing on Mount Clarence, Albany.",
+            "credit": "Photograph: David Jones, 7 January 2019. Flickr.",
+            "sourceUrl": "https://www.flickr.com/photos/45457437@N00/48003715112",
+            "licence": "CC BY 2.0"
+          }
         },
         {
           "id": "esperance-welcome",

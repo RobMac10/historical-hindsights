@@ -1622,7 +1622,15 @@
               "url": "https://www.publicsilotrail.com/ravensthorpe/"
             }
           ],
-          "mapsQuery": "Ravensthorpe silos mural, Ravensthorpe WA"
+          "mapsQuery": "Ravensthorpe silos mural, Ravensthorpe WA",
+          "image": {
+            "src": "images/ravensthorpe-banksia-baxteri-collage.jpg",
+            "alt": "Collage of three photographs of Banksia baxteri: a young bud among pointed leaves on the left, a yellow flower in full bloom against blue sky at top right, and a wild bush with yellow blooms, brown aging flowers and grey seedpods below a granite dome at bottom right",
+            "caption": "These photographs show Banksia baxteri (Bird's Nest Banksia), the south-coast plant painted on the Ravensthorpe silos, from a young bud (left) to full bloom (top right) and a wild bush with aging flowers and seedpods (bottom right).",
+            "credit": "Photographs: Allthingsnative, 2020 (CC BY-SA 4.0); Gnangarra, 2007 (CC BY 2.5 au); Jean and Fred, 2019 (CC BY 2.0). Wikimedia Commons.",
+            "licence": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Banksia_baxteri"
+          }
         },
         {
           "id": "silo-trail",

@@ -1500,7 +1500,6 @@
             "The mural was the idea of a group of local people, led by Len Glamuzina, who wanted Spearwood's history remembered after the housing boom of the 1980s covered the gardens.",
             "Further along Spearwood Avenue, near the Beeliar Road roundabout, stand three metal sculptures by Dawn and Phillip Gamblen, made with local Croatian community representatives. They honour the market-gardening history that Cockburn shares with its sister city, Split in Croatia. The checkerboard of the Croatian flag and the Split coat of arms is cut with the shapes of market-garden crops."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "City of Cockburn: Drive Thru Art Gallery",
@@ -1515,7 +1514,15 @@
               "url": "https://www.cockburn.wa.gov.au/Adventure-and-Leisure/Libraries-History-Art-and-Culture/Sister-Cities-and-Friendship-Way"
             }
           ],
-          "mapsQuery": "Spearwood Heritage Walls, Rockingham Road and Spearwood Avenue, Spearwood WA"
+          "mapsQuery": "Spearwood Heritage Walls, Rockingham Road and Spearwood Avenue, Spearwood WA",
+          "image": {
+            "src": "images/spearwood-subdivision-1910.jpg",
+            "alt": "1910 auction poster for the subdivision of Spearwood, showing Spearwood Avenue, Spearwood Railway Station and 62 market garden lots",
+            "caption": "1910 Spearwood subdivision poster advertising 62 garden lots along Spearwood Avenue next to Spearwood Railway Station.",
+            "credit": "Learmonth, Duffy & Co. and Crossland & Hardy, 1910, State Library of Western Australia.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spearwood_subdivision_slwa_b4502438_2.png",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "escape-artist",

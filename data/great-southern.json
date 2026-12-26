@@ -1723,7 +1723,15 @@
               "url": "https://www.katanning.wa.gov.au/explore/things-to-see-and-do/public-in-katanning.aspx"
             }
           ],
-          "mapsQuery": "Katanning Art Trail, Katanning WA"
+          "mapsQuery": "Katanning Art Trail, Katanning WA",
+          "image": {
+            "src": "images/katanning-art-trail-streets-collage.jpg",
+            "alt": "Left: Clive Street, Katanning, with the cream Federal Hotel and the red-brick Post Office beyond it. Right: Austral Terrace, Katanning, with the Royal Exchange Hotel and heritage shopfronts under a blue sky",
+            "caption": "Clive Street (left) and Austral Terrace (right), two of the main streets along Katanning's walking and driving art trail.",
+            "credit": "Photographs: Bahnfrend, 5 March 2018. Wikimedia Commons.",
+            "licence": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Katanning,_Western_Australia"
+          }
         },
         {
           "id": "seadragon",

@@ -2119,11 +2119,11 @@
           ],
           "mapsQuery": "Katanning Heritage Trail, Katanning WA",
           "image": {
-            "src": "images/katanning-town-hall-2018.jpg",
-            "alt": "A white two-storey Federation-era town hall with a decorated front",
-            "caption": "The Katanning Town Hall on Austral Terrace, one of the buildings on the trail, March 2018.",
-            "credit": "Photograph: Bahnfrend, 5 March 2018.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katanning_Town_Hall,_2018_(01).jpg",
+            "src": "images/katanning-heritage-trail-collage.jpg",
+            "alt": "Collage of three Katanning landmarks: the red brick 1891 Premier Roller Flour Mill top left, the white Katanning Town Hall bottom left, and the bronze F. H. Piesse Memorial statue on its stone pedestal on the right",
+            "caption": "Three stops on the Katanning Heritage Trail: the 1891 Premier Roller Flour Mill (top left), the Katanning Town Hall (bottom left), and the F. H. Piesse Memorial (right).",
+            "credit": "Photographs: Calistemon (2021) and Bahnfrend (2018), Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Katanning,_Western_Australia",
             "licence": "CC BY-SA 4.0"
           }
         },

@@ -1282,7 +1282,6 @@
             "The Cocos Malays are descended from workers brought to the Cocos Islands in the 19th century to harvest coconuts for copra.",
             "The mosque is a place of worship. Please ask at the Katanning visitor centre before you visit."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Katanning Hub, Katanning Mosque",
@@ -1297,7 +1296,15 @@
               "url": "https://www.abc.net.au/news/2017-01-02/back-roads-alep-mydie-thrives-in-diverse-katanning-community/8064604"
             }
           ],
-          "mapsQuery": "Katanning Mosque, Katanning WA"
+          "mapsQuery": "Katanning Mosque, Katanning WA",
+          "image": {
+            "src": "images/home-island-mosque-cocos-islands.jpg",
+            "alt": "The white Home Island Mosque with its gold dome and palm fronds on the Cocos (Keeling) Islands",
+            "caption": "Home Island Mosque on the Cocos (Keeling) Islands, home of the Cocos Malay community whose members began settling in Katanning in 1974 (not the Katanning Mosque building).",
+            "credit": "Photograph: David Stanley, 10 June 2015. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Home_Island_Mosque.jpg",
+            "licence": "CC BY 2.0"
+          }
         },
         {
           "id": "uredale-trail",

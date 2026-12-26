@@ -1091,7 +1091,6 @@
           "more": [
             "The Borneo POW Memorial on Marri Walk opened in 2005. It names 137 Western Australians who died in Borneo camps. The families of the men set it up, as the Borneo POW Relatives Association of Western Australia."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Monument Australia: Sandakan Prisoner of War Memorial",
@@ -1102,7 +1101,15 @@
               "url": "https://www.bgpa.wa.gov.au/memorials"
             }
           ],
-          "mapsQuery": "Marri Walk, Kings Park, Perth WA"
+          "mapsQuery": "Marri Walk, Kings Park, Perth WA",
+          "image": {
+            "src": "images/sandakan-pow-survivors-1945.jpg",
+            "alt": "Three Australian survivors of the Sandakan Death March photographed at Labuan, North Borneo, in 1945",
+            "caption": "Three of the six Australian survivors of the Sandakan Death March in North Borneo, photographed at Labuan in 1945.",
+            "credit": "Photograph: John Thomas Harrison, 1945. Australian War Memorial (OG3553), via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SandakanDeathMarch-Survivors_AWM-OG3553.jpg",
+            "licence": "Public domain"
+          }
         },
         {
           "id": "ore-obelisk",

@@ -1620,7 +1620,15 @@
               "coverAlt": "Front cover of Football Stories: Kerr by Simon Mugford",
               "url": "https://trove.nla.gov.au/search/category/books?keyword=Football%20Stories%20Kerr%20Mugford"
             }
-          ]
+          ],
+          "image": {
+            "src": "images/sam-kerr-matildas.jpg",
+            "alt": "Sam Kerr in the gold Matildas kit with the captain's armband dribbling forward with the ball",
+            "caption": "Sam Kerr captaining the Matildas. See the links below for photographs of Fieldey's mural on Norfolk Street.",
+            "credit": "Photograph: LittleBlinky, 9 November 2019. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:AusChi2_-_Kerr3_(51556197043).jpg",
+            "licence": "CC BY-SA 2.0"
+          }
         },
         {
           "id": "bullhead",

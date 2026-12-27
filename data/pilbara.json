@@ -343,7 +343,14 @@
           "more": [
             "The mine's chimney stack is about 75 metres high. The museum's manager says about 40 tonnes of gold came out of the mine between 1937 and 1955. Beside it is a small museum of local gemstones, rocks and mining machinery."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/marble-bar-151a-1976.jpg",
+            "alt": "A black and white photograph of people sitting on the ground beside a corrugated iron building, with cars and trees along the street.",
+            "caption": "Marble Bar's main street in July 1976, near the historic Comet Gold Mine.",
+            "credit": "Photograph: Wilford Peloquin, July 1976.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:151a_Marble_Bar,_July_1976_(51772275631).jpg",
+            "licence": "CC BY 2.0"
+          },
           "links": [
             {
               "label": "WAnderland: Comet Gold Mine and Tourist Centre",
@@ -474,7 +481,14 @@
           "more": [
             "A twelve-metre steel cut-out of the couple stands at the northern entrance to Newman, looking over the town and the mine."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/mount-whaleback-mine-2016.jpg",
+            "alt": "A deep red open-cut mine with terraced walls and a track running down into the pit.",
+            "caption": "The Mount Whaleback open-cut iron ore mine near Newman, on the ridge Stan Hilditch found in 1957.",
+            "credit": "Photograph: Bahnfrend, 11 April 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Whaleback_mine,_2016_(01).JPG",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Shire of East Pilbara: Newman",
@@ -770,7 +784,14 @@
           "more": [
             "Where people once stood trial, local artists now show and sell their work. The Hedland Art Awards were held in the Courthouse Gallery, and Spinifex Hill Artists held their first show there in 2009."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/port-hedland-customs-house.jpg",
+            "alt": "A brown brick Customs House with tall windows, parked cars and a garden bed in front.",
+            "caption": "Port Hedland's historic Customs House, on the corner of Richardson Street and The Esplanade, near the old courthouse that became a gallery.",
+            "credit": "Photograph: Bahnfrend, 27 April 2012.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Customs_House,_Port_Hedland,_2012.JPG",
+            "licence": "CC BY-SA 3.0"
+          },
           "links": [
             {
               "label": "Visit Port Hedland: Port Hedland sights",
@@ -860,7 +881,8 @@
               "url": "https://yinjaa-barni.com.au/"
             }
           ],
-          "mapsQuery": "Yinjaa-Barni Art, Roebourne WA"
+          "mapsQuery": "Yinjaa-Barni Art, Roebourne WA",
+          "culturalNote": true
         },
         {
           "id": "martumili",
@@ -883,7 +905,8 @@
               "url": "https://artark.com.au/blogs/news/martumili-artists-aboriginal-art-centre"
             }
           ],
-          "mapsQuery": "East Pilbara Arts Centre, Newman Drive, Newman WA"
+          "mapsQuery": "East Pilbara Arts Centre, Newman Drive, Newman WA",
+          "culturalNote": true
         },
         {
           "id": "spinifex-hill",
@@ -906,7 +929,8 @@
               "url": "https://form.net.au/spinifex-hill-studio"
             }
           ],
-          "mapsQuery": "Spinifex Hill Studio, South Hedland WA"
+          "mapsQuery": "Spinifex Hill Studio, South Hedland WA",
+          "culturalNote": true
         },
         {
           "id": "onslow-anzac",
@@ -918,7 +942,14 @@
           "more": [
             "The Federal Minister for Veterans' Affairs dedicated it on 15 September 2008."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/onslow-coast-aerial.jpg",
+            "alt": "An aerial view of a long sandy spit beside clear blue-green water, with small boats moored offshore.",
+            "caption": "The Onslow coastline from the air, where the town's ANZAC War Memorial looks out over the sea.",
+            "credit": "Photograph: Rachie-Wright, 15 August 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:DJI_0380_-_Onslow_-_RWDW.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Smith Sculptors: The Onslow War Memorial, dedication",
@@ -952,7 +983,8 @@
               "url": "https://www.wa.gov.au/government/media-statements/McGowan%20Labor%20Government/Restoration-of-historic-Roebourne-landmark-complete-20190115"
             }
           ],
-          "mapsQuery": "Ganalili Centre, Roebourne WA"
+          "mapsQuery": "Ganalili Centre, Roebourne WA",
+          "culturalNote": true
         },
         {
           "id": "resilience",
@@ -964,7 +996,14 @@
           "more": [
             "It was made for the FIVE project, which used art to support the mental health of fly-in fly-out workers. It includes banded ironstone from the local mine."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/paraburdoo-iron-ore-mine.jpg",
+            "alt": "An aerial view of a red open-cut mine with winding roads across the ranges.",
+            "caption": "The Paraburdoo iron ore mine in the Hamersley Range, the mining town where the Resilience sculpture stands.",
+            "credit": "Photograph: Calistemon, 15 October 2011.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paraburdoo_mine_1.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
           "links": [
             {
               "label": "Visit Ashburton: Paraburdoo attractions",
@@ -1013,7 +1052,14 @@
           "place": "Karratha",
           "hook": "The Red Earth Arts Precinct opened in Karratha in April 2018. It has a theatre, a cinema, an outdoor amphitheatre and a gallery. The City of Karratha's art collection, which includes many winning works from the Cossack Art Awards, is housed there.",
           "more": [],
-          "noPhoto": "",
+          "image": {
+            "src": "images/karratha-dusk-panorama.jpg",
+            "alt": "A wide view of a town at dusk, with low buildings, a road and pale hills on the horizon.",
+            "caption": "Karratha at dusk beneath the Pilbara hills, home to the Red Earth Arts Precinct.",
+            "credit": "Photograph: Nachoman-au, 31 July 2003.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karratha,_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
           "links": [
             {
               "label": "Red Earth Arts Precinct",
@@ -1047,7 +1093,8 @@
               "url": "https://form.net.au/work/tracks-we-share"
             }
           ],
-          "noMap": true
+          "noMap": true,
+          "culturalNote": true
         },
         {
           "id": "trail-cossack",
@@ -1143,7 +1190,14 @@
           "place": "Marble Bar",
           "hook": "Eighteen stops around the town, from the Old Government Buildings to the remains of early mines, each with a sign. Pick up the map at the museum and visitor centre on Station Street.",
           "more": [],
-          "noPhoto": "",
+          "image": {
+            "src": "images/marble-bar-iron-clad-1976.jpg",
+            "alt": "People sitting on the grass outside a corrugated iron building, beside a sign for souvenirs, ice cream, pies and drinks.",
+            "caption": "Marble Bar in July 1976, with people resting outside a shop selling souvenirs, ice cream, pies and drinks.",
+            "credit": "Photograph: Wilford Peloquin, 2 July 1976.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:152_Marble_Bar,_July_1976_(51772923289).jpg",
+            "licence": "CC BY 2.0"
+          },
           "links": [
             {
               "label": "Shire of East Pilbara: Marble Bar",

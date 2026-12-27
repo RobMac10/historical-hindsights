@@ -824,7 +824,14 @@
           "place": "Bedingfeld Park, Pinjarra",
           "hook": "In 2026 Shakey added an Anzac memorial mural at Bedingfeld Park, with residents joining in to paint. It shows the community remembering its own history in its own park.",
           "more": [],
-          "noPhoto": "",
+          "image": {
+            "src": "images/pinjarra-war-memorial.jpg",
+            "alt": "A white stone cross war memorial on a round paved platform, with four small stone markers around it and trees behind",
+            "caption": "The Pinjarra War Memorial in the heart of Pinjarra, where the community's Anzac remembrance continues at Bedingfeld Park.",
+            "credit": "Photograph: Calistemon, 20 April 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinjarra_War_Memorial,_April_2020_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Shakey: Bedingfeld Park Anzac memorial",

@@ -1146,7 +1146,14 @@
           "more": [
             "The story of the bone is told where boats still gather."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/castle-bay-whaling-cairn.jpg",
+            "alt": "Stone cairn marking the historic Castle Bay Whaling Station site near Dunsborough, set among coastal rocks and native bush under a clear blue sky",
+            "caption": "The stone cairn at Castle Bay Whaling Station near Dunsborough, on the Geographe Bay coast where the 1840s whaling story connects to Quindalup.",
+            "credit": "Photo: Calistemon, 25 February 2021 (Wikimedia Commons)",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Bay_Whaling_Station_cairn,_February_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "City of Busselton: Whaling History",
@@ -1172,7 +1179,8 @@
               "url": "https://margaretriverarttrails.com.au/artworks/wadandi-boodjarra/"
             }
           ],
-          "mapsQuery": "Wadandi Boodjarra mural, 139 Bussell Highway, Margaret River WA"
+          "mapsQuery": "Wadandi Boodjarra mural, 139 Bussell Highway, Margaret River WA",
+          "culturalNote": true
         },
         {
           "id": "underwater",

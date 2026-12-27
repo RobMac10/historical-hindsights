@@ -2194,7 +2194,14 @@
           "more": [
             "The site is open on Sunday afternoons, and tickets are booked online."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/east-perth-cemeteries-chapel.jpg",
+            "alt": "Red-brick St Bartholomew's Chapel at East Perth Cemeteries with iron-fenced early colonial graves in the foreground",
+            "caption": "St Bartholomew's Chapel and early colonial graves at East Perth Cemeteries.",
+            "credit": "Photograph: Sam Wilson, 14 August 2022. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Perth_Cemeteries_2022-08-14_(02).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "East Perth Cemeteries",

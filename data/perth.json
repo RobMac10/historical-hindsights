@@ -1316,7 +1316,6 @@
           "more": [
             "It is one of eight identical busts funded by the state government in 2001 for the coastal towns Baudin charted."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Monument Australia: Nicolas Baudin",
@@ -1327,7 +1326,15 @@
               "url": "https://www.wapublicartinventory.com/inventory/bust-of-baudin"
             }
           ],
-          "mapsQuery": "Fraser Point Reserve, Riverside Drive, East Perth WA"
+          "mapsQuery": "Fraser Point Reserve, Riverside Drive, East Perth WA",
+          "image": {
+            "src": "images/baudin-expedition-plaque-wa.jpg",
+            "alt": "Bronze map plaque for the Baudin Expedition to Terra Australis 1800 to 1804, mapping Western Australian French place names including the Swan River and Heirisson Island",
+            "caption": "Bronze map plaque accompanying the 2001 Western Australian Baudin busts, naming the Swan River and Heirisson Island among the French place names along the coast.",
+            "credit": "Photograph: Chris Olszewski, 27 June 2022. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Baudin_Bust,_Busselton,_WA,_2022,_04.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "bali-burns",

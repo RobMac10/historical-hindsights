@@ -1907,7 +1907,14 @@
           "more": [
             "Lieutenant-Colonel Noel Brazier raised the regiment at Guildford in October 1914, and the town's own horsemen gathered in the square where the memorial now stands."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/10th-light-horse-ludd-1918.jpg",
+            "alt": "A 10th Light Horse Regiment trooper in a plumed slouch hat standing beside lines of saddles, swords, and horses in camp at Ludd, September 1918",
+            "caption": "The 10th Light Horse Regiment in camp at Ludd, Palestine, September 1918. The 2023 bronze memorial is not shown.",
+            "credit": "Photograph: Australian War Memorial (J02468), September 1918. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:10th_Light_Horse_Regiment_Ludd_September_1918_(AWM_J02468).JPG",
+            "licence": "Public domain"
+          },
           "links": [
             {
               "label": "Monument Australia: 10th Light Horse Regiment",

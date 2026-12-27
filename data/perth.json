@@ -544,7 +544,6 @@
             "The gold rush of the 1890s brought many Jewish families to Perth. The congregation became the main home of Jewish life in Western Australia.",
             "The Brisbane Street synagogue was pulled down in 1975, and the congregation moved to a new synagogue in Menora. The stained glass memorial windows from Brisbane Street were set into a wall of the new building."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Perth Hebrew Congregation: history",
@@ -563,7 +562,15 @@
               "url": "https://archive.sro.wa.gov.au/front-view-of-the-perth-synagogue-brisbane-street-c-1940"
             }
           ],
-          "mapsQuery": "Perth Hebrew Congregation, Menora WA"
+          "mapsQuery": "Perth Hebrew Congregation, Menora WA",
+          "image": {
+            "src": "images/perth-synagogue-collage.jpg",
+            "alt": "Side-by-side photographs showing a 1902 heritage corner on Brisbane Street in Perth on the left and the former 1902 Fremantle Synagogue on the right",
+            "caption": "Left: 1902 heritage streetscape on Brisbane Street, Perth. Right: the former Fremantle Synagogue (1902), Western Australia's surviving gold-rush era synagogue.",
+            "credit": "Left: -wuppertaler (CC BY 4.0). Right: Calistemon, July 2023 (CC BY-SA 4.0). Both via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Former_Fremantle_Synagogue,_July_2023.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "mundaring-weir",

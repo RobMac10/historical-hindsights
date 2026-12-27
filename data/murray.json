@@ -618,7 +618,14 @@
           "more": [
             "The mosaics show the river, Sandy Banks, a G-class steam locomotive and the words Town of Friendship."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/murray-river-pinjarra-2022.jpg",
+            "alt": "The Murray River at Pinjarra framed by gum trees and a timber jetty at golden hour",
+            "caption": "The Murray River at Pinjarra, June 2022. The town square clock and mosaics are not shown.",
+            "credit": "Photograph: Kgbo, 22 June 2022. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murray_River_in_Pinjarra,_Western_Australia,_2022,_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Visit Pinjarra: Pinjarra Heritage Walk Trail",

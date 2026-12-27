@@ -1251,7 +1251,6 @@
           "more": [
             "A garden rake sits on one side of the base and a fishing net on the other. The sculpture honours Wanneroo's market-gardening and fishing heritage. The rake stands for gardening, growth and cultivation, and the net for harvest and life."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Collections WA: Looking West, City of Wanneroo Public Art Collection",
@@ -1266,7 +1265,15 @@
               "url": "https://www.wanneroo.wa.gov.au/things-to-do/arts-and-culture/public-art-collection"
             }
           ],
-          "mapsQuery": "Looking West sculpture, Dundebar Road, Wanneroo WA"
+          "mapsQuery": "Looking West sculpture, Dundebar Road, Wanneroo WA",
+          "image": {
+            "src": "images/wanneroo-market-gardens.jpg",
+            "alt": "Market gardens in Wanneroo, Western Australia, with rows of green crops and farm tractors under a sunset sky",
+            "caption": "Market gardens in Wanneroo, the growing heritage honoured by Jon Tarry's Looking West sculpture.",
+            "credit": "Photograph: Around_And_About, 9 September 2017. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanneroo_market_gardens.jpg",
+            "licence": "CC BY-SA 3.0"
+          }
         },
         {
           "id": "swan-bells",

@@ -78,8 +78,8 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=90").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=90`).then((r) => r.json()))
+      fetch("data/map.json?v=91").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=91`).then((r) => r.json()))
     ]);
     mapData = map;
     loaded.forEach((region) => {
@@ -217,7 +217,7 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=90" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=91" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
 
@@ -579,7 +579,7 @@ function primaryLink(point) {
 
 function placeholderHTML(point, kind) {
   if (point.culturalNote) {
-    const note = point.noPhoto || "No picture is shown here, out of respect.";
+    const note = "No picture is shown here, out of respect.";
     return kind === "story"
       ? `<div class="no-photo cultural-note"><p>${esc(note)}</p></div>`
       : `<div class="story-photo story-empty cultural-note"><p>${esc(note)}</p></div>`;

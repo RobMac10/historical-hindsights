@@ -481,7 +481,14 @@
             "Twice a year came Divvy Day, when shareholders were paid a share of what they had spent in the last six months. The Co-op's delivery horses and wagons were followed by bicycles, vans and then shopper buses.",
             "A mural of three panels from 1997 tells the story."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/collie-main-street-1.jpg",
+            "alt": "A wide main street lined with old two-storey shopfronts and verandahs, with a few cars parked along the kerb.",
+            "caption": "Collie's main street, photographed on 29 July 2006.",
+            "credit": "Photograph: SeanMack, 29 July 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collie_WA_SMC_main_street1.JPG",
+            "licence": "CC BY 2.5"
+          },
           "links": [
             {
               "label": "Collie Mural Trail, the Co-operative Society mural",
@@ -531,7 +538,14 @@
           "more": [
             "The mural, The Girl in the Shop Window, is in Forrest Street. The artists tell the story as they heard it from long-term locals and archives."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/collie-main-street-2.jpg",
+            "alt": "Old shopfronts with awnings along a main street corner, with cars parked at the kerb under a cloudy sky.",
+            "caption": "Shopfronts on Collie's main street, photographed on 29 July 2006.",
+            "credit": "Photograph: SeanMack, 29 July 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collie_WA_SMC_main_street2.JPG",
+            "licence": "CC BY 2.5"
+          },
           "links": [
             {
               "label": "Collie Mural Trail, the trail map",
@@ -611,7 +625,14 @@
             "Hotchin left school at eleven. He was the first chairman of the Art Gallery of Western Australia, and he started art collections in other country towns too.",
             "The town's art collection had no purpose-built home until Collie Art Gallery opened in 2015."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/collie-115-throssell-street.jpg",
+            "alt": "A two-storey heritage building with an upstairs balcony and verandah, with shopfronts at street level.",
+            "caption": "The heritage-listed building at 115 Throssell Street, Collie, photographed on 11 April 2022.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heritage_listed_building_at_115_Throssell_Street,_Collie,_April_2022.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Collie Art Gallery, about us",
@@ -661,7 +682,14 @@
             "The government signed a $575 million contract in 1994. Over three years, the number of workers on site peaked at more than 600, and an electrical fire delayed it by four months.",
             "The minister said it made the cheapest electricity in the State."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/collie-premier-coal-mine.jpg",
+            "alt": "A wide panorama of an open-cut coal mine, with bare earth, tracks and low hills under a blue sky with white clouds.",
+            "caption": "The Premier coal mine near Collie, seen from the lookout on Coalfields Highway, photographed on 11 April 2022.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_the_Premier_coal_mine,_Collie,_April_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "WA Government, official opening of the Collie Power Station",
@@ -714,7 +742,14 @@
           "more": [
             "Jan Wallace first lobbied the shire for a home for the town's art collection in the 1970s. Local legend says she took her baby to council meetings in a bassinet. He was in his forties when the gallery opened."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/collie-throssell-street-row.jpg",
+            "alt": "A long row of old two-storey buildings with upstairs verandahs along a wide street.",
+            "caption": "Heritage-listed buildings on Throssell Street, Collie, photographed on 11 April 2022.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heritage_listed_buildings_on_Throssell_Street,_Collie,_April_2022_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Collie Art Gallery, about us",
@@ -761,7 +796,14 @@
             "The trail grew out of the State Government's Just Transition for Collie, with more than $115 million committed in 2020.",
             "Leave at least half a day to see it."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/collie-visitor-centre-2022.jpg",
+            "alt": "The Collie Visitor Centre, a low building with a curved roof, with a statue of a miner standing in front.",
+            "caption": "The Collie Visitor Centre, where the town walk of the Collie Mural Trail starts, photographed on 11 April 2022.",
+            "credit": "Photograph: Calistemon, 11 April 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collie_Visitor_Centre,_April_2022_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Collie Mural Trail, the trail map",

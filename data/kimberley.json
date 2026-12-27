@@ -328,7 +328,14 @@
           "more": [
             "The University of Western Australia's Collected records list Sun Chang Sing's market garden in Broome, and the men who worked there."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/roebuck-bay-hotel-broome.jpg",
+            "alt": "A two-storey hotel with a wide verandah beside a red brick footpath, with trees and a blue sky.",
+            "caption": "The Roebuck Bay Hotel on Dampier Terrace, Broome, in January 2019.",
+            "credit": "Photograph: Bahnfrend, 11 January 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roebuck_Bay_Hotel,_2019_(01).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "UWA Collected: Sun Chang Sing's Market Garden, Broome",
@@ -442,6 +449,14 @@
             "Kalumburu began as an outstation of the mission in 1932 and became the main mission station in 1937. Its church was finished in 1936.",
             "In the Second World War an air force base stood at the mission. On 27 September 1943 Japanese planes bombed it, killing six people: the mission's superior, Father Thomas Gil, an Aboriginal mother and four children. Visitors today need a permit to enter Kalumburu."
           ],
+          "image": {
+            "src": "images/kalumburu-mission-garden.jpg",
+            "alt": "A grassy garden with rows of young plants, with trees and low buildings behind.",
+            "caption": "The mission garden and buildings at Kalumburu, 2009.",
+            "credit": "Photograph: CSIRO, 2009.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10573_Aboriginal_health_8.jpg",
+            "licence": "CC BY 3.0"
+          },
           "links": [
             {
               "label": "Find and Connect: Kalumburu Mission",
@@ -754,6 +769,14 @@
             "Pearling luggers had used the island's heavy ironstone as ballast in the 1880s. Mining on Cockatoo ran until 1984.",
             "Next door, Koolan Island was mined by BHP until 1994, giving 68 million tonnes of high-grade ore."
           ],
+          "image": {
+            "src": "images/koolan-island-cliffs.jpg",
+            "alt": "Steep red and brown cliffs rising from blue water, with a small boat near the shore.",
+            "caption": "The red ironstone cliffs of Koolan Island above the water, 2017.",
+            "credit": "Photograph: Hiraffe, 22 July 2017.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koolan_Island_mining_operations_(2017).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Wikipedia: Cockatoo Island (Western Australia)",
@@ -777,7 +800,14 @@
             "Between 2011 and 2015 the base was upgraded from an aircraft hangar to a transfer centre for staff and patients.",
             "In 2017 the RFDS said it would move the Derby crews to its new base in Broome, 220 kilometres away, by 2018."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/rfds-wa-air-ambulances.jpg",
+            "alt": "Three white and red Royal Flying Doctor Service planes parked on an airport apron under a cloudy sky.",
+            "caption": "Royal Flying Doctor Service air ambulances at the service's base at Jandakot Airport, near Perth, in November 2021.",
+            "credit": "Photograph: Calistemon, 8 November 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_ambulances_of_the_Royal_Flying_Doctor_Service_at_Jandakot_Airport,_November_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Broome Advertiser: Derby base to close after six decades (2017)",
@@ -844,7 +874,8 @@
               "url": "https://www.findandconnect.gov.au/entity/mowanjum/"
             }
           ],
-          "mapsQuery": "Mowanjum Aboriginal Art and Culture Centre, Derby WA"
+          "mapsQuery": "Mowanjum Aboriginal Art and Culture Centre, Derby WA",
+          "culturalNote": true
         },
         {
           "id": "ksota",
@@ -856,7 +887,14 @@
           "more": [
             "The school later moved to Derby District High School, and in 2002 into a new building of its own. Today teachers give lessons over the internet, helped by a home tutor with each child."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/school-of-the-air-1960s.jpg",
+            "alt": "A black and white photograph of two children wearing headphones, sitting at a radio set with a microphone.",
+            "caption": "Two children taking a School of the Air lesson by radio in Queensland, about 1960.",
+            "credit": "Photograph: Queensland State Archives, about 1960.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:School_of_the_Air.jpg",
+            "licence": "Public domain"
+          },
           "links": [
             {
               "label": "Kimberley School of the Air: about us",
@@ -996,7 +1034,8 @@
               "url": "https://www.waringarriarts.com.au/our-projects/boab-project-waringarri-artsource-landcorp"
             }
           ],
-          "mapsQuery": "Waringarri Aboriginal Arts, Kununurra WA"
+          "mapsQuery": "Waringarri Aboriginal Arts, Kununurra WA",
+          "culturalNote": true
         },
         {
           "id": "argyle",
@@ -1142,7 +1181,8 @@
               "url": "https://warmunart.com.au/about/history/"
             }
           ],
-          "mapsQuery": "Warmun Art Centre, Warmun WA"
+          "mapsQuery": "Warmun Art Centre, Warmun WA",
+          "culturalNote": true
         },
         {
           "id": "west-kimberley",
@@ -1176,7 +1216,8 @@
               "url": "https://warmunart.com.au/about/timeline/"
             }
           ],
-          "mapsQuery": "Warmun Art Centre, Warmun WA"
+          "mapsQuery": "Warmun Art Centre, Warmun WA",
+          "culturalNote": true
         },
         {
           "id": "derby-marsh",
@@ -1188,7 +1229,14 @@
           "more": [
             "The idea came from the Derby artist Mark Norval. The Shire says the marsh art is best seen at sunrise or sunset."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/derby-jetty-tidal-flats.jpg",
+            "alt": "A long jetty on tall posts stretching across calm tidal water, with rocks in the foreground and a cloudy sky.",
+            "caption": "The jetty and tidal flats at Derby, May 2007.",
+            "credit": "Photograph: W. Bulach, 17 May 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_2013_Anlegesteg_(Jetty)_in_Derby,_Westaustralien.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Shire of Derby/West Kimberley: Sculptures on the Marsh",
@@ -1207,7 +1255,14 @@
           "more": [
             "The word Munumburra describes that coming together."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/wyndham-five-rivers-view.jpg",
+            "alt": "A view over trees and a small town to wide mudflats and water, with hills on the horizon.",
+            "caption": "Wyndham and the mudflats of the five rivers, seen from above the town, May 2007.",
+            "credit": "Photograph: W. Bulach, 20 May 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_2077_Wyndham,_Western_Australia.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "ABC Kimberley Breakfast: Wyndham mural brightens community",
@@ -1287,7 +1342,14 @@
             "The artists are Alex and Nicole Mikle of Safehaven Studios. Twice a year the symbol on top lines up with the moon.",
             "Chinatown has more public art, among them Divers Quarters, the Sam Male statue, a Yawuru artwork and the Pearling Timeline."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/broome-chinatown-precinct.jpg",
+            "alt": "A row of old shopfronts with verandahs along a red brick footpath, with trees and a blue sky.",
+            "caption": "Shops along Broome's Chinatown precinct, September 2018.",
+            "credit": "Photograph: Rocket910, 26 September 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinatown_Precinct,_Broome,_Western_Australia_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Chinatown Broome: May 2021 newsletter",

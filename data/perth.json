@@ -1874,7 +1874,14 @@
           "more": [
             "It is Aboriginal art on a building made possible by gold."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/perth-mint-entrance-2025.jpg",
+            "alt": "The stone entrance archway and upper colonnade of the Perth Mint on Hay Street",
+            "caption": "The main entrance of the Perth Mint, January 2025. The mosaic is not shown.",
+            "credit": "Photograph: Elrondil, 29 January 2025. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-01-29-perth-mint-04.jpg",
+            "licence": "CC BY 4.0"
+          },
           "links": [
             {
               "label": "The Perth Mint: reconciliation",

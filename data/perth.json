@@ -1830,7 +1830,8 @@
               "url": "https://www.yoursaycanning.com.au/wanjuqueenspark/news_feed/skhkac-footpath-art-along-treasure-road"
             }
           ],
-          "mapsQuery": "Queens Park Recreation Centre, Treasure Road, Queens Park WA"
+          "mapsQuery": "Queens Park Recreation Centre, Treasure Road, Queens Park WA",
+          "culturalNote": true
         },
         {
           "id": "targets",

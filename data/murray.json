@@ -361,7 +361,14 @@
             "The memorial is a large orb with tall glass panels, made by Aboriginal artist Peter Farmer with Little Rhino Designs. The panels carry designs for the six seasons of the south-west, made in community workshops, and they are lit from within at night over the estuary.",
             "In May 2023 the Coodanup Giant was rebuilt and named for him. Now two artworks, one in glass and one in timber, carry his name around the estuary where he lived."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/yaburgurt-winjan-cirkelstone.jpg",
+            "alt": "Yaburgurt Winjan Cirkelstone, a large reclining timber Giant sculpture on the Coodanup foreshore beside its information plaque",
+            "caption": "Yaburgurt Winjan Cirkelstone at Coodanup Foreshore Reserve, Mandurah, June 2023.",
+            "credit": "Photograph: Orderinchaos, 27 June 2023. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giants_of_Mandurah_-_Yaburgurt_Winjan_Cirkelstone_-_1.jpg",
+            "licence": "CC BY 4.0"
+          },
           "links": [
             {
               "label": "Monument Australia: Yaburgurt",

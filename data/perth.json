@@ -1378,7 +1378,6 @@
           "more": [
             "They were the Midland Redevelopment Authority's first major permanent commission. The workshops closed as an industry and reopened as a subject."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Western Australian Government: Artworks interpret the stories from the Midland Railway Workshops",
@@ -1389,7 +1388,15 @@
               "url": "https://www.monumentaustralia.org/themes/technology/industry/display/98985-midland-railway-workshops-sculptures"
             }
           ],
-          "mapsQuery": "Yelverton Drive, Midland WA"
+          "mapsQuery": "Yelverton Drive, Midland WA",
+          "image": {
+            "src": "images/midland-railway-workshops-foundry.jpg",
+            "alt": "The red-brick Foundry building at the Midland Railway Workshops in Perth, with tall perforated chimney stack",
+            "caption": "The Foundry at the Midland Railway Workshops, where offcuts and foundry boxes supplied material for Kath Wheatley's figures.",
+            "credit": "Photograph: Calistemon, 11 August 2026. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foundry_at_the_Midland_Railway_Workshops,_August_2026_02.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "bali-memorial",

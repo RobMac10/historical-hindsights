@@ -332,7 +332,14 @@
             "Horrocks had been the medical attendant at the Lynton depot, a convict transported for forgery. He settled in Northampton and employed sixty ticket-of-leave men in his copper business. He also petitioned for the state's first public railway, which opened in 1879, fourteen years after he died.",
             "Regular services ended in 1913. Cyclones and time have left only low stone walls on the hill above Northampton. In 2021 a large steel panel was installed at the site of the Gwalla station, recreating the lost railway precinct building by building."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/northampton-hampton-street.jpg",
+            "alt": "A country main street lined with old buildings, parked cars and power poles under a blue sky.",
+            "caption": "Hampton Street in historic Northampton, the mining town where Joseph Horrocks built the Gwalla Church in 1864.",
+            "credit": "Photograph: Orderinchaos, 6 July 2007.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northampton_Hampton_St.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
           "links": [
             {
               "label": "Shire of Northampton: Heritage List (PDF)",
@@ -1254,7 +1261,14 @@
           "place": "Carnarvon",
           "hook": "Carnarvon's main street has a clock built like a windmill, made in 2017 to honour the district's pastoralists. Inside it is the plaque from the Lions clock of 1967.",
           "more": [],
-          "noPhoto": "",
+          "image": {
+            "src": "images/carnarvon-aerial-1930s.jpg",
+            "alt": "A black and white aerial photograph of a coastal town, with the wing and struts of a biplane in the foreground.",
+            "caption": "Carnarvon seen from the air in the 1930s, when windmills and plantations shaped the growing Gascoyne town.",
+            "credit": "Photograph: unknown photographer, about 1930. H.M. Wilson Archives.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnarvon_from_the_air,_1930s_(cropped).png",
+            "licence": "Public domain"
+          },
           "links": [
             {
               "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
@@ -1306,7 +1320,14 @@
             "When the first settlers arrived there was no town, no telephones and no power, and for the first year the children went to school in a shearing shed.",
             "The plaque says the memorial is \"a tribute to the determination, perseverance and fellowship of these early settlers, and the private settlers and business owners who followed.\""
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/lake-indoon-eneabba.jpg",
+            "alt": "A dirt track leading to a wide, pale lake bed under a blue sky, with a Lake Indoon sign beside it.",
+            "caption": "Lake Indoon in the Eneabba district, where returned servicemen cleared sandplain farms under the War Service Land Settlement scheme.",
+            "credit": "Photograph: malagaguy, 22 March 2008.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Indoon_-_panoramio.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
           "links": [
             {
               "label": "Virtual War Memorial Australia: Eneabba War Service Land Settlement Memorial",
@@ -1355,7 +1376,14 @@
           "more": [
             "One earlier design, Tuna Run by Meagan Plummer, was put back in memory of its painter."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/geraldton-marine-terrace-art.jpg",
+            "alt": "Colourful metal sculptures of cows in a mulched garden bed beside a red car.",
+            "caption": "Public street art along Marine Terrace in Geraldton, near the painted bollards of the city centre.",
+            "credit": "Photograph: Orderinchaos, 26 May 2014.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_geraldton_marine_terrace_cows.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
           "links": [
             {
               "label": "City of Greater Geraldton: Bollards receive fresh new look",

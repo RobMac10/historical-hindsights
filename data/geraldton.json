@@ -172,7 +172,14 @@
             "They buried a bottle with the proclamation at the foot of a shrub, with two silver coins near it. It was the first formal European claim to Western Australia, but France never settled there.",
             "In January 1998 a search party found a lead cap with a French coin of 1766. On 1 April 1998 a WA Museum team found an intact bottle with a matching cap and a coin of 1767. The parchment has never been found. The WA Museum holds the bottle and coins."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/saint-alouarn-coin-cap.jpg",
+            "alt": "A lead bottle cap and a silver coin of Louis XV on a black background.",
+            "caption": "The lead bottle cap and French silver coin of Louis XV found on Dirk Hartog Island in 1998, confirming Saint-Aloüarn's 1772 claim.",
+            "credit": "Photograph: Mack McCarthy, 2006.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_monaie_et_capsule_en_plomb_Saint_Alo%C3%BCarn_Australie_fran%C3%A7aise.png",
+            "licence": "CC BY-SA 2.5"
+          },
           "links": [
             {
               "label": "Western Australian Museum: De Saint Aloüarn",
@@ -298,6 +305,14 @@
             "Ships had used Champion Bay since HMS Champion anchored there in 1840, and lead ore was shipped out from 1849. A new 290 metre jetty was finished in 1893.",
             "Wharf building began in 1928, and the first reinforced concrete berth in the state opened there in 1931."
           ],
+          "image": {
+            "src": "images/geraldton-harbour-2010.jpg",
+            "alt": "A wooden boat moored in Geraldton harbour, with masts and waterfront buildings behind it.",
+            "caption": "A wooden boat moored in Geraldton's harbour, where shipping has anchored in Champion Bay since 1840.",
+            "credit": "Photograph: Dinkum, 18 October 2010.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geraldton_harbor.JPG",
+            "licence": "CC0"
+          },
           "links": [
             {
               "label": "Mid West Ports: history of the Geraldton Port",
@@ -642,7 +657,14 @@
           "more": [
             "In 1924, with Keith Anderson, he started the Gascoyne Transport Company to carry goods to the stations, and he sold it in 1926. The business carried on as the Gascoyne Trading Company, which marked its hundredth year in 2024."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/charles-kingsford-smith-1925.jpg",
+            "alt": "A black and white portrait of Charles Kingsford Smith in RAAF uniform and a peaked cap.",
+            "caption": "Charles Kingsford Smith in RAAF uniform around 1925, shortly after his early Western Australian airmail years.",
+            "credit": "Photograph: Fairfax Corporation, about 1925. National Library of Australia.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_Kingsford_Smith_1925.jpg",
+            "licence": "Public domain"
+          },
           "links": [
             {
               "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
@@ -758,7 +780,14 @@
           "place": "Meekatharra",
           "hook": "Meekatharra's Royal Flying Doctor base was set up in 1945 through local fundraising: wool sales, gymkhanas and sports days. It first flew with a local pilot's Tiger Moth under charter.",
           "more": [],
-          "noPhoto": "",
+          "image": {
+            "src": "images/rfds-drover-aircraft.jpg",
+            "alt": "A Royal Flying Doctor Service De Havilland Drover aircraft displayed outdoors among trees.",
+            "caption": "A Royal Flying Doctor Service De Havilland Drover aircraft, preserved at the Central Australian Aviation Museum.",
+            "credit": "Photograph: Bahnfrend, 3 July 2015.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:RFDS_De_Havilland_Australia_DHA-3_Drover_VH-FDC_CAAM,_2015.JPG",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Royal Flying Doctor Service Western Australia",
@@ -789,7 +818,14 @@
             "Rhonda Finch of Lorna Glen Station and the Country Women's Association talked the Education Department into starting it. At first there was one teacher, John Smedley, who already knew most of the children from his travels as the district's visiting teacher.",
             "The base radio operator lent his studio, a room, a desk and a chair. On 27 November 1959 the parents held their first P&C meeting, on air."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/meekatharra-town-view.jpg",
+            "alt": "A view from a lookout across the red earth and scattered buildings of Meekatharra.",
+            "caption": "Looking across Meekatharra, where Western Australia's first School of the Air began broadcasting to station children in 1959.",
+            "credit": "Photograph: Calistemon, 10 April 2011.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meekatharra,_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
           "links": [
             {
               "label": "Meekatharra School of the Air: our history",
@@ -1078,7 +1114,14 @@
           "place": "Civic Centre, Camel Lane, Carnarvon",
           "hook": "Markham Boston's murals on the Civic Centre show the working jetty world of the 1900s: the ships, wool bales and camel trains in the street named after the camels.",
           "more": [],
-          "noPhoto": "",
+          "image": {
+            "src": "images/mv-kybra-carnarvon-jetty.jpg",
+            "alt": "A black and white photograph of the vessel MV Kybra alongside a long wooden jetty.",
+            "caption": "The State Shipping Service vessel MV Kybra alongside Carnarvon's One Mile Jetty, about 1935.",
+            "credit": "Photograph: unknown photographer, about 1935. State Library of Western Australia (b2392712).",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kybra_alongside_jetty_slwa_b2392712_1.png",
+            "licence": "Public domain"
+          },
           "links": [
             {
               "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
@@ -1161,7 +1204,8 @@
               "url": "https://artgallery.cgg.wa.gov.au/profiles/artgallery/assets/clientdata/public_art_walk_trail_map_brochure_2026.pdf"
             }
           ],
-          "mapsQuery": "Ilgarijiri sculpture, Foreshore Drive, Geraldton WA"
+          "mapsQuery": "Ilgarijiri sculpture, Foreshore Drive, Geraldton WA",
+          "culturalNote": true
         },
         {
           "id": "denham-wall",
@@ -1171,7 +1215,14 @@
           "place": "Denham, Shark Bay",
           "hook": "Shark Bay has its own Sydney memorial. At Denham, a glass and steel wall by Smith Sculptors forms the image of a ship from the etched names of all 645 crew, set over poppies.",
           "more": [],
-          "noPhoto": "",
+          "image": {
+            "src": "images/denham-knight-terrace.jpg",
+            "alt": "Knight Terrace in Denham, a waterfront street with buildings, palm trees and a footpath.",
+            "caption": "Knight Terrace along the waterfront at Denham, facing Shark Bay.",
+            "credit": "Photograph: Calistemon, 9 July 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denham,_Western_Australia,_July_2020_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Smith Sculptors: HMAS Sydney II Memorial Wall, Denham",
@@ -1278,7 +1329,14 @@
           "more": [
             "It was installed in 2019, failed, was reinstalled, and was then vandalised."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/geraldton-foreshore-horizon.jpg",
+            "alt": "Turquoise water of Champion Bay seen from the rocky Geraldton foreshore under a blue sky.",
+            "caption": "Looking out over Champion Bay from the Geraldton foreshore.",
+            "credit": "Photograph: DaHuzyBru, 20 October 2023.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geraldton_Foreshore_October_2023_07.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "City of Greater Geraldton: Public Art Walk Trail map (PDF)",
@@ -1314,7 +1372,14 @@
           "place": "Carnarvon",
           "hook": "Miranda Plum's mural shows a mango tree for the gifts of the earth beside a whale for the gifts of the sea, their roots joined together, in a town that feeds Perth from its plantations and boats.",
           "more": [],
-          "noPhoto": "",
+          "image": {
+            "src": "images/carnarvon-fascine-waterfront.jpg",
+            "alt": "The Carnarvon Fascine waterfront, with a path and grass beside the water and buildings across the bay.",
+            "caption": "The Carnarvon Fascine waterfront, where the town's public art trail runs beside the water.",
+            "credit": "Photograph: Calistemon, 10 July 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnarvon_Fascine,_July_2020.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
@@ -1333,7 +1398,14 @@
           "more": [
             "She spent about a month on the tanks, painting the town's plants, animals and scenes from its gold mining and station days. The murals were finalists in the Australian Street Art Awards."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/sandstone-post-office.jpg",
+            "alt": "The former Sandstone Post Office and Telegraph Building, a brick building with a wide verandah.",
+            "caption": "The former Sandstone Post Office and Telegraph Building in the Murchison goldfields town.",
+            "credit": "Photograph: Auxodium III, 3 March 2025.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandstone_Post_Office_and_Telegraph_Building.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Australian Silo Art Trail: Sandstone water tank art",
@@ -1432,7 +1504,14 @@
           "place": "Carnarvon",
           "hook": "The Carnarvon trail takes in the murals, the windmill clock and the art around the town.",
           "more": [],
-          "noPhoto": "",
+          "image": {
+            "src": "images/carnarvon-fascine-boardwalk.jpg",
+            "alt": "A palm-lined boardwalk along the Carnarvon Fascine, with clear water beside it.",
+            "caption": "The palm-lined boardwalk along the Carnarvon Fascine.",
+            "credit": "Photograph: SnobbishFlea, 17 May 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnarvon_Fascine.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Carnarvon Visitor Centre: Carnarvon Mural and Art Trail",
@@ -1460,7 +1539,8 @@
               "url": "https://library.cgg.wa.gov.au/Profiles/library/Assets/ClientData/Yamaji.pdf"
             }
           ],
-          "mapsQuery": "Geraldton Visitor Centre, Geraldton WA"
+          "mapsQuery": "Geraldton Visitor Centre, Geraldton WA",
+          "culturalNote": true
         }
       ]
     }

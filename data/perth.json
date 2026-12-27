@@ -1208,7 +1208,6 @@
           "more": [
             "Around it are 53 brass plaques for women's groups across the state."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Monument Australia: Centenary of Women's Suffrage",
@@ -1219,7 +1218,15 @@
               "url": "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Pioneer-Women%27s-Memorial-in-King%27s-Park-to-mark-the-Centenary-of-Women%27s-Suffrage-19991121"
             }
           ],
-          "mapsQuery": "Water Garden, Forrest Drive, Kings Park, Perth WA"
+          "mapsQuery": "Water Garden, Forrest Drive, Kings Park, Perth WA",
+          "image": {
+            "src": "images/edith-cowan-1900.jpg",
+            "alt": "Studio portrait of Western Australian suffragist and social reformer Edith Cowan, c. 1900",
+            "caption": "Edith Cowan, c. 1900. Western Australian women won the vote in 1899.",
+            "credit": "Photograph: unknown photographer, c. 1895–1900, restored by Adam Cuerden. State Library of Western Australia (BA2843/29), via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edith_Cowan_1900.jpg",
+            "licence": "Public domain"
+          }
         }
       ]
     },

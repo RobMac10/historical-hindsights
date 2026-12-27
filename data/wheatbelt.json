@@ -439,7 +439,6 @@
             "Mukinbudin was gazetted as a town in 1922, and the railway reached Mukinbudin and Lake Brown in October 1923. Lake Brown and Bonnie Rock were also gazetted as townsites, but the Great Depression and other troubles led to both being given up for Mukinbudin.",
             "Before the wheat farmers, pastoralists took up huge sheep leases in the 1870s. The first wheat farmers came in 1910."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Shire of Mukinbudin, places of interest",
@@ -454,7 +453,15 @@
               "url": "https://www.wanowandthen.com/Mukinbudin.html"
             }
           ],
-          "mapsQuery": "Pope's Hill Memorial, Koorda-Bullfinch Road, Mukinbudin WA"
+          "mapsQuery": "Pope's Hill Memorial, Koorda-Bullfinch Road, Mukinbudin WA",
+          "image": {
+            "src": "images/mukinbudin-bonnie-rock-farms.jpg",
+            "alt": "A green crop beside a sandy track, with yellow-flowering shrubs and open farmland stretching to the horizon",
+            "caption": "Farms near Bonnie Rock, in the Shire of Mukinbudin.",
+            "credit": "Photograph: Orderinchaos, 18 September 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonnie_Rock_nearby_farms.jpg",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "facey",
@@ -634,14 +641,21 @@
           "more": [
             "The silo was falling down from summer storms and termites. With help from Lotteries WA, CBH and the community, it was taken apart, restored and put up again in Mukinbudin."
           ],
-          "noPhoto": "",
           "links": [
             {
               "label": "Shire of Mukinbudin, places of interest",
               "url": "https://www.mukinbudin.wa.gov.au/tourism/explore/places-of-interest.aspx"
             }
           ],
-          "mapsQuery": "Mukinbudin WA"
+          "mapsQuery": "Mukinbudin WA",
+          "image": {
+            "src": "images/mukinbudin-railway-silos.jpg",
+            "alt": "The Mukinbudin railway station building beside the railway tracks, with grain silos and loading equipment in the distance",
+            "caption": "Mukinbudin railway station, looking down the tracks toward the grain silos.",
+            "credit": "Photograph: Bahnfrend, 29 December 2014.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mukinbudin_railway_station,_2014(2).JPG",
+            "licence": "CC BY-SA 4.0"
+          }
         },
         {
           "id": "northam-camp",

@@ -1467,7 +1467,14 @@
           "more": [
             "The other column is stone from Donnybrook in Western Australia, two homes in one block. This is a different work from Southern Crossing at Fremantle."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/monument-to-migrants-perth.jpg",
+            "alt": "The Monument to Migrants at Ozone Reserve, East Perth, showing a bronze man, woman and child with luggage inside a metal globe on a stone pedestal",
+            "caption": "The Monument to Migrants at Ozone Reserve, beside Lake Vasto, East Perth.",
+            "credit": "Photograph: Calistemon, 27 March 2022. Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monument_to_Migrants,_Perth,_March_2022_03.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Office of Multicultural Interests: East Perth multicultural trail (PDF)",

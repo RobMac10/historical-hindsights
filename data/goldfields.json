@@ -986,7 +986,14 @@
             "High Holy Day services were held in Kalgoorlie's municipal buildings from 1896 until the synagogue was ready.",
             "The Australian Jewish Historical Society found little sign of anti-Jewish feeling on the goldfields. Some Jewish residents took part in local politics."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/kalgoorlie-town-hall-2016.jpg",
+            "alt": "The Kalgoorlie Town Hall, a two-storey heritage building with cream and pink walls, arched windows and a clock, on a street corner",
+            "caption": "The Kalgoorlie Town Hall, on the corner of Hannan and Wilson Streets, photographed on 21 May 2016. High Holy Day services were held in Kalgoorlie's municipal buildings before the synagogue was built.",
+            "credit": "Photograph: Bahnfrend, 21 May 2016.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalgoorlie_Town_Hall,_2016.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "Australian Jewish Historical Society: 1894 Rosh Hashanah in Coolgardie",
@@ -1663,7 +1670,14 @@
             "Gold was found at Laverton in 1896, in the area then called British Flag. The town is named after a doctor, Charles Laver, who travelled to London many times to raise money for mining ventures.",
             "The Hall of Fame also covers the pioneers and women of the same era, the gold rush, pastoral history and the nickel boom of 1969."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/laverton-1930.jpg",
+            "alt": "A black and white photograph of Laverton in 1930, with scattered houses and sheds across open country and a leaning tree on the rocky slope in front",
+            "caption": "Laverton on 19 December 1930, seen from the rocky slope above the town.",
+            "credit": "Photograph: Donna Barber, 19 December 1930.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laverton,_Western_Australia,_19_December_1930.jpg",
+            "licence": "CC BY 2.0"
+          },
           "links": [
             {
               "label": "Shire of Laverton, the Great Beyond Visitor Centre",
@@ -1724,7 +1738,14 @@
             "Langtrees 181 stopped being a brothel in 2012 and became a boutique hotel, then a tapas restaurant and bar.",
             "Questa Casa runs tours for adults only. Nobody under 18 is allowed in."
           ],
-          "noPhoto": "",
+          "image": {
+            "src": "images/hannan-street-kalgoorlie-2018.jpg",
+            "alt": "A wide view down Hannan Street, Kalgoorlie, lined with old two-storey buildings with verandahs and balconies, and a clock tower in the distance",
+            "caption": "Hannan Street, Kalgoorlie, photographed on 25 July 2018, with its old buildings and verandahs. This is Hannan Street, not Hay Street.",
+            "credit": "Photograph: Bahnfrend, 25 July 2018.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hannan_Street,_Kalgoorlie,_2018_(02).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
           "links": [
             {
               "label": "ABC News, the last brothel on Hay Street, 9 July 2019",

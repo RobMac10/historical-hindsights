@@ -585,3 +585,19 @@ body.has-top-bar a.back[href="#/"] { display: none; }
 @media (min-width: 42rem) {
   .map-block .search-wrap { width: min(100%, var(--max)); margin-left: auto; margin-right: auto; }
 }
+
+/* Dedication on the opening cover screen */
+.cover-photo-screen .dedication {
+  margin: -0.25rem auto 0;
+  padding: 0 1.4rem;
+  max-width: 24rem;
+  text-align: center;
+  font-style: italic;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: #f3e6c4;
+  text-wrap: balance;
+}
+@media (max-width: 420px) {
+  .cover-photo-screen .dedication { font-size: 0.94rem; padding: 0 1.2rem; }
+}

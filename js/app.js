@@ -78,8 +78,8 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=94").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=94`).then((r) => r.json()))
+      fetch("data/map.json?v=95").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=95`).then((r) => r.json()))
     ]);
     mapData = map;
     loaded.forEach((region) => {
@@ -217,7 +217,7 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=94" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=95" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
 
@@ -1261,6 +1261,7 @@ function renderCover() {
       </div>
       <p class="hero-photo-credit">${esc(BELL_TOWER.shortCredit)}</p>
     </div>
+    <p class="dedication">For Declan and Kate — intrepid travellers who know that the best part of any journey is stopping to see what a place has to say.</p>
     <div class="cover-actions">
       <a class="primary cover-go" href="#/">Open the map</a>
       <a class="ghost" href="#/whole">Whole State timeline</a>

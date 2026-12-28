@@ -787,3 +787,16 @@ a.rwk-button:focus-visible { outline: 3px solid var(--accent-dark); outline-offs
 .funfacts-region li { padding: 0.45rem 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 0.1rem; }
 .funfacts-region li a { font-weight: 600; }
 .funfacts-story { font-size: 0.9rem; color: var(--muted); }
+
+/* Dedication on the opening cover screen */
+.dedication {
+  margin: -0.25rem auto 0;
+  padding: 0 1.4rem;
+  max-width: 24rem;
+  text-align: center;
+  font-style: italic;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: #f3e6c4;
+  text-wrap: balance;
+}

@@ -800,3 +800,23 @@ a.rwk-button:focus-visible { outline: 3px solid var(--accent-dark); outline-offs
   color: #f3e6c4;
   text-wrap: balance;
 }
+
+/* One-line intro on the opening cover screen */
+.cover-blurb {
+  margin: -0.35rem auto -0.35rem;
+  padding: 0 1.2rem;
+  max-width: 38ch;
+  text-align: center;
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #ffffff;
+  text-wrap: balance;
+}
+@media (max-width: 420px) {
+  .cover-blurb { font-size: 0.96rem; padding: 0 1.1rem; }
+  /* Trim a little sky from the cover photo so the buttons stay above the fold on phones */
+  .cover-photo-screen .cover-hero { min-height: min(72vh, 44rem); }
+}

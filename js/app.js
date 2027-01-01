@@ -1868,11 +1868,12 @@ function renderTours() {
         const picture = href
           ? '<a class="council-photo-link" href="' + href + '" aria-label="Read the story: ' + esc(item.title) + '">' + img + '</a>'
           : img;
+        const caption = !item.card && photo.caption ? '<span class="council-photo-caption">' + esc(photo.caption) + '</span>' : "";
         const credit = esc(photo.credit || "") + (photo.licence ? ' ' + esc(photo.licence) + '.' : "");
         const source = photo.sourceUrl
           ? ' <a href="' + esc(photo.sourceUrl) + '" target="_blank" rel="noopener noreferrer">Source</a>'
           : "";
-        photoHTML = '<figure class="council-photo">' + picture + '<figcaption>' + credit.trim() + source + '</figcaption></figure>';
+        photoHTML = '<figure class="council-photo">' + picture + '<figcaption>' + caption + credit.trim() + source + '</figcaption></figure>';
       }
       return `<li class="council-item" id="council-artwork-${item.number}">
         <div class="council-item-head">

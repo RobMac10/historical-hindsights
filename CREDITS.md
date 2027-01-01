@@ -3327,3 +3327,19 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Northern_shore_of_Lake_Monger,_October_2021_01.jpg
 
+### The truck that sank in Lake Monger (lake-monger-sunken-truck)
+
+- The foreshore of Lake Monger, about 1914, many decades before the freeway was built. This photograph does not show the truck.
+- File: images/lake-monger-foreshore-c1914.jpg
+- Credit: Photograph: Louis Edward Shapcott, State Library of Western Australia, via Wikimedia Commons.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Lake_Monger_foreshore_c._1914.jpg
+
+### Kanga, the Leederville Hotel ghost (kanga-leederville-hotel)
+
+- The Leederville Hotel and its corner tower, photographed on 24 November 2021.
+- File: images/leederville-hotel-2021.jpg
+- Credit: Photograph: Gnangcomapp, 24 November 2021, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Leederville_hotel.jpg
+

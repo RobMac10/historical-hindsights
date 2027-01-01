@@ -2326,6 +2326,75 @@
           "mapsQuery": "East Perth Cemeteries, Bronte Street, East Perth WA"
         }
       ]
+    },
+    {
+      "id": "folklore",
+      "title": "Folklore and legends",
+      "points": [
+        {
+          "id": "lake-monger-sunken-truck",
+          "sort": "1978-01-01",
+          "dateLabel": "Folklore and legends · Late 1970s",
+          "title": "The truck that sank in Lake Monger",
+          "place": "Eastern edge of Galup (formerly Lake Monger), Perth",
+          "hook": "A local woman told the Town of Cambridge oral history project about a truck that reversed too far at the edge of Lake Monger and sank into the lake.",
+          "more": [
+            "She said the freeway was built sometime around 1977, 1978 or 1979. Workers had to get rid of rubble from the freeway foundations, so they tipped it onto the eastern edge of Lake Monger to build up a border where there hadn't been one.",
+            "According to her, the first truck reversed too far. Its back wheels went into the lake, followed by the rest of the truck, and the workers hadn't realised how deep the mud was.",
+            "She said a second truck was hitched with a rail to the first truck's front axle to pull it out. It pulled off only the axle and the two front wheels, and the first truck sank deeper into the lake. She later described the sunken truck as \"minus wheels and axle\".",
+            "She also said she had phoned the City of Perth, which once owned the lake, and found that it didn't know about the truck.",
+            "Where this story comes from, and why it is unproven: A local woman recalled this story in an interview on 9 May 2018 for the Town of Cambridge oral history collection, held by Cambridge Library. A copy of the interview was to be donated to the Battye Library at the State Library of Western Australia. It is one person's recollection, recorded about forty years later, with only an approximate date. The interview gives no other record confirming that the truck sank there."
+          ],
+          "image": {
+            "src": "images/lake-monger-foreshore-c1914.jpg",
+            "alt": "Black and white photograph of a tree and the foreshore beside Lake Monger, about 1914",
+            "caption": "The foreshore of Lake Monger, about 1914, many decades before the freeway was built. This photograph does not show the truck.",
+            "credit": "Photograph: Louis Edward Shapcott, State Library of Western Australia, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Monger_foreshore_c._1914.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Town of Cambridge oral history interview, Cambridge Library, 9 May 2018, via State Library of Western Australia (PDF)",
+              "url": "https://purl.slwa.wa.gov.au/slwa_b6105277_2.pdf"
+            }
+          ],
+          "mapsQuery": "Galup, Lake Monger, Western Australia",
+          "folklore": true
+        },
+        {
+          "id": "kanga-leederville-hotel",
+          "sort": "1986-01-01",
+          "dateLabel": "Folklore and legends",
+          "title": "Kanga, the Leederville Hotel ghost",
+          "place": "Leederville Hotel, Leederville",
+          "hook": "According to local tradition, a man known as Kanga haunts the Leederville Hotel, which was built just before the end of the nineteenth century.",
+          "more": [
+            "Local tradition says Kanga managed the local betting shop for thirty or forty years. He lived in the hotel's tower bedroom and seems to have died in the hotel. The story gives no date for his death, and no violence is attached to it.",
+            "Staff and residents are said to feel his presence or see a shadow or an outline, especially in the kitchen and along the corridors. People also report cool breezes, footsteps and noises at night. His presence is said to be strongest on the stairs to the tower and in the tower room.",
+            "One tale says he made the massive jarrah bar shake along its whole length while a show was on.",
+            "The 1986 alarm story: For about eight months, the hotel alarm often went off at night. The manager searched for intruders and found no one, and the story says electricians found no fault either. The staff blamed Kanga for setting off the infrared alarm during his night walks.",
+            "The staff left a note and a pen in the tower room. The note said: 'We know you like to walk around the hotel. We know you like to look and make sure everything is safe and secure, but please try not to set off the alarms.' According to the story, the pen was in exactly the same place the next morning and the pad had disappeared. It says the alarms have never mysteriously gone off at night since then.",
+            "Where this story comes from, and why it is unproven: This is one version of a local tradition, collected by G. Seal for the Western Australian Folklore Archive. Curtin University's Folklore Unit published it in Legends of the West, a project with The West Australian and ABC Radio. It rests on reported experiences and retold tales, and the entry gives no evidence that a ghost was responsible."
+          ],
+          "image": {
+            "src": "images/leederville-hotel-2021.jpg",
+            "alt": "The brick Leederville Hotel with its corner tower, photographed from Newcastle Street",
+            "caption": "The Leederville Hotel and its corner tower, photographed on 24 November 2021.",
+            "credit": "Photograph: Gnangcomapp, 24 November 2021, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leederville_hotel.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Curtin University Folklore Unit: Legends of the West, Kanga - the Leederville Hotel Ghost",
+              "url": "https://john.curtin.edu.au/folklore/legends.html"
+            }
+          ],
+          "mapsQuery": "Leederville Hotel, 742 Newcastle Street, Leederville WA",
+          "folklore": true
+        }
+      ]
     }
   ],
   "numberLabel": "2b"

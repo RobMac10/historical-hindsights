@@ -78,8 +78,8 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=97").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=97`).then((r) => r.json()))
+      fetch("data/map.json?v=98").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=98`).then((r) => r.json()))
     ]);
     mapData = map;
     loaded.forEach((region) => {
@@ -217,7 +217,7 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=97" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=98" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
 
@@ -473,7 +473,7 @@ function timelineButton(region, point) {
     <span class="when">${esc(point.dateLabel)}</span>
     <span class="what">${esc(point.title)}</span>
     <span class="where">${esc(point.place || "")}</span>
-    <span class="tag">Arty Facts</span>${readWithKidsBooks(point).length ? ' <span class="tag tag-books">Books to read with kids</span>' : ""}
+    <span class="tag">${(point.folklore ? 'Folklore and legends' : 'Arty Facts')}</span>${readWithKidsBooks(point).length ? ' <span class="tag tag-books">Books to read with kids</span>' : ""}
   </button></li>`;
 }
 
@@ -550,7 +550,7 @@ function renderBooks(regionId, pointId) {
     '<div class="story-top">' +
       '<a class="back" href="' + storyHref + '">Back to the story' + '</a>' +    '</div>' +
     '<div class="story-body">' +
-      '<p class="eyebrow">Arty Facts</p>' +
+      '<p class="eyebrow">' + (point.folklore ? 'Folklore and legends' : 'Arty Facts') + '</p>' +
       '<h1>Read with kids</h1>' +
       '<p class="when">' + esc(point.title) + (point.place ? " · " + esc(point.place) : "") + '</p>' +
       '<ul class="book-list">' + tiles + '</ul>' +
@@ -616,7 +616,7 @@ function renderStory(regionId, pointId) {
     </div>
     ${image}
     <div class="story-body">
-      <p class="eyebrow">Arty Facts</p>
+      <p class="eyebrow">${(point.folklore ? 'Folklore and legends' : 'Arty Facts')}</p>
       <h1>${esc(point.title)}</h1>
       <p class="when">${esc(point.dateLabel)}${point.place ? ` · ${esc(point.place)}` : ""}</p>
       <p class="hook">${esc(point.hook)}</p>
@@ -742,7 +742,8 @@ function renderWhole(booksOnly) {
   const sections = [
     { id: "deep", title: "Deep Time" },
     { id: "quick", title: "Quick Time" },
-    { id: "our", title: "Our Time" }
+    { id: "our", title: "Our Time" },
+    { id: "folklore", title: "Folklore and legends" }
   ];
   const blocks = sections.map((section) => {
     const points = rows
@@ -1349,19 +1350,22 @@ function renderGallery(id) {
   if (!region || region.status !== "ready") return renderRegion(id);
   document.title = `${region.shortName}, in pictures — Historical Hindsights`;
   const c = regionCount(region);
-  const rows = chronological(region);
+  const ordered = chronological(region);
+  const rows = ordered.filter((row) => !row.point.folklore).concat(ordered.filter((row) => row.point.folklore));
+  const folkloreEra = { label: "Folklore and legends", range: "Stories that are not proven" };
+  const galleryEra = (index) => index === ERAS.length ? folkloreEra : ERAS[index];
   const items = [];
   const eraSeen = [];
   let last = -1;
   const cards = rows.map((row, i) => {
     const point = row.point;
     const href = `#/region/${esc(region.id)}/${esc(point.id)}`;
-    const era = eraOf(point, row.section.id);
+    const era = point.folklore ? ERAS.length : eraOf(point, row.section.id);
     let divider = "";
     if (era !== last) {
       last = era;
       eraSeen.push({ era, id: `era-${era}` });
-      divider = `<h2 class="era-divider" id="era-${era}">${esc(ERAS[era].label)}<small>${esc(ERAS[era].range)}</small></h2>`;
+      divider = `<h2 class="era-divider" id="era-${era}">${esc(galleryEra(era).label)}<small>${esc(galleryEra(era).range)}</small></h2>`;
     }
     let media;
     if (point.image) {
@@ -1386,12 +1390,12 @@ function renderGallery(id) {
         ${mapsButton(point)}
         ${(point.links || []).length ? `<p class="card-links"><span>Sources:</span> ${point.links.map((link) => link.url ? `<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>` : `<span>${esc(link.label)}</span>`).join(" · ")}</p>` : ""}
         ${readWithKidsHTML(point, region.id)}
-        <p class="tag-row"><span class="tag">Arty Facts</span> <a class="text-link" href="${href}">Open this story on its own page</a></p>
+        <p class="tag-row"><span class="tag">${(point.folklore ? 'Folklore and legends' : 'Arty Facts')}</span> <a class="text-link" href="${href}">Open this story on its own page</a></p>
       </div>
     </article>`;
   }).join("");
   const jump = eraSeen.length > 1
-    ? `<nav class="era-jump" aria-label="Jump to a time">${eraSeen.map((e) => `<a href="#/region/${esc(region.id)}/gallery" data-jump="${e.id}">${esc(ERAS[e.era].label)}</a>`).join("")}</nav>`
+    ? `<nav class="era-jump" aria-label="Jump to a time">${eraSeen.map((e) => `<a href="#/region/${esc(region.id)}/gallery" data-jump="${e.id}">${esc(galleryEra(e.era).label)}</a>`).join("")}</nav>`
     : "";
   app.innerHTML = `<div class="shell wide">
     <a class="back" href="#/">Contents</a>
@@ -1687,7 +1691,7 @@ function buildSearchIndex() {
           when: [point.dateLabel, point.place].filter(Boolean).join(" \u00b7 "),
           titleNorm: title,
           headNorm: searchNorm([point.title, point.place, point.dateLabel, region.name, region.shortName].filter(Boolean).join(" ")),
-          allNorm: searchNorm([point.title, point.place, point.dateLabel, point.hook, more, anecdotes, region.name, region.shortName].filter(Boolean).join(" "))
+          allNorm: searchNorm([point.folklore ? 'Folklore and legends' : '', point.title, point.place, point.dateLabel, point.hook, more, anecdotes, region.name, region.shortName].filter(Boolean).join(" "))
         });
       });
     });

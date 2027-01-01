@@ -1175,7 +1175,8 @@
           "related": {
             "before": "Families also camped on the Canning River foreshore at Salter Point: see ",
             "label": "The Depression camps on the Canning River foreshore",
-            "after": "."
+            "after": ".",
+            "url": "#/region/perth/canning-bridge-depression-camps"
           },
           "links": [
             {
@@ -1218,7 +1219,8 @@
           "related": {
             "before": "Another riverside camp story from the Depression is at ",
             "label": "Chidley Point in Mosman Park",
-            "after": "."
+            "after": ".",
+            "url": "#/region/perth/chidley-point-depression-camps"
           },
           "links": [
             {
@@ -1238,8 +1240,11 @@
           "dateLabel": "6 March 1931",
           "title": "The unemployed march to the Treasury Building",
           "place": "St Georges Terrace, outside the Treasury Building, Perth",
-          "hook": "Look at this photograph from 1931. A huge crowd of unemployed men fills St Georges Terrace, with onlookers lining the footpaths. They have marched from the Esplanade to the Treasury Building to put their case to Premier James Mitchell.",
+          "hook": "On 6 March 1931, unemployed people marched to the Treasury Building, right at the spot from which every distance to and from Perth is measured.",
           "more": [
+            "This spot is called Point Zero. It is on the south-east corner of the Old Treasury, also known as the State Buildings, at St Georges Terrace and Cathedral Avenue, the site of Western Australia's first General Post Office. Since 1925, all distances to and from Perth have been measured from here, and a plaque marking this was laid in 1975.",
+            "A new marker was put in when the buildings were refurbished in 2015, and the photograph at the top of this story shows the marker in 2016. Engineering Heritage Australia reports that the marker shown on its website was removed about 2020 and has not been replaced. Cathedral Square's website still describes Point Zero as the marker at this corner.",
+            "That day in 1931, a huge crowd of unemployed men filled St Georges Terrace, with onlookers lining the footpaths. They had marched from the Esplanade to the Treasury Building to put their case to Premier James Mitchell.",
             "The Great Depression hit Western Australia hard. By June 1930 the West Australian reported that an estimated 3,250 men were out of work between Midland Junction and Fremantle, and that was only part of the true number. There was no unemployment benefit as we know it today. Married men could apply for sustenance, and single men relied mostly on charity.",
             "To advertise the protest, someone chalked a notice on the base of the Alexander Forrest statue, outside what is now Stirling Gardens: \"Unemployed Demonstration, 1.30pm Friday, March 6, Police cordially invited\". Handbills headed \"Solidarity or Starvation\" called on the unemployed to \"Parade their poverty\".",
             "On 6 March the unemployed gathered on the Esplanade. Between 2,000 and 3,000 people then marched to the Treasury Building to wait while a deputation put their demands to the Premier. They asked for three shilling meals a day instead of two sixpenny ones, for beds and rations for single men without homes, and for unemployed people new to Perth not to have to wait seven days for sustenance. They also asked that going to Blackboy camp be voluntary, and that nobody be forced to work for sustenance.",
@@ -1247,19 +1252,22 @@
             "Mitchell dismissed the demand for three shilling meals a day as \"hopeless\". Six years later, on 29 July 1937, the same James Mitchell opened London Court, the mock Tudor arcade built with gold boom money in the middle of the Depression years."
           ],
           "image": {
-            "src": "images/unemployed-march-treasury-perth-1931.jpg",
-            "alt": "Black and white photograph of a large crowd of men in hats filling a wide city street, with old cars and buildings along the side",
-            "caption": "Unemployed men marching along St Georges Terrace to the Treasury Building to see Premier James Mitchell, 6 March 1931.",
-            "credit": "Unknown photographer, 1931, State Library of Western Australia, via Wikimedia Commons.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unemployed_marching_to_see_Mitchell,_1931.jpg",
-            "licence": "Public domain"
-          },
-          "related": {
-            "before": "For the gold boom side of the story, see ",
-            "label": "London Court",
-            "after": ", which James Mitchell opened in 1937."
+            "src": "images/perth-point-zero-2016.jpg",
+            "alt": "A cross-shaped set of plaques in the pavement beside a stone building, labelled Point Zero and 0 miles kilometres, with a plaque saying Point Zero was adopted in 1925",
+            "caption": "Point Zero at the corner of St Georges Terrace and Cathedral Avenue, August 2016.",
+            "credit": "Photograph: Orderinchaos, 27 August 2016, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perth_point_zero.jpg",
+            "licence": "CC BY-SA 4.0"
           },
           "links": [
+            {
+              "label": "Cathedral Square: Point Zero",
+              "url": "https://cathedral-square.com.au/businesses/point-zero/"
+            },
+            {
+              "label": "Engineering Heritage Australia: Point Zero",
+              "url": "https://heritage.engineersaustralia.org.au/wiki/Place:Point_Zero"
+            },
             {
               "label": "Commons Library: The 1931 Perth Treasury Building Riot",
               "url": "https://commonslibrary.org/the-1931-perth-treasury-building-riot-unemployed-workers-during-the-great-depression/"
@@ -1273,7 +1281,43 @@
               "url": "https://purl.slwa.wa.gov.au/slwa_b1910398"
             }
           ],
-          "mapsQuery": "Old Treasury Buildings, St Georges Terrace, Perth WA"
+          "mapsQuery": "Old Treasury Buildings, St Georges Terrace, Perth WA",
+          "gallery": {
+            "title": "The march to the Treasury Building in 1931",
+            "images": [
+              {
+                "src": "images/unemployed-march-treasury-perth-1931.jpg",
+                "alt": "Black and white photograph of a large crowd of men in hats filling a wide city street, with old cars and buildings along the side",
+                "caption": "Unemployed men marching along St Georges Terrace to the Treasury Building to see Premier James Mitchell, 6 March 1931.",
+                "credit": "Unknown photographer, 1931, State Library of Western Australia, via Wikimedia Commons.",
+                "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unemployed_marching_to_see_Mitchell,_1931.jpg",
+                "licence": "Public domain"
+              }
+            ]
+          },
+          "followOn": [
+            [
+              "Some families who lost their homes during the Depression lived in camps beside the rivers. Read about ",
+              {
+                "label": "the Depression camps on the Canning River foreshore",
+                "url": "#/region/perth/canning-bridge-depression-camps"
+              },
+              " and ",
+              {
+                "label": "the Depression camps and caves at Chidley Point",
+                "url": "#/region/perth/chidley-point-depression-camps"
+              },
+              "."
+            ],
+            [
+              "For the gold boom side of the story, see ",
+              {
+                "label": "London Court",
+                "url": "#/region/perth/london-court"
+              },
+              ", which James Mitchell opened in 1937."
+            ]
+          ]
         },
         {
           "id": "cowan",
@@ -1415,7 +1459,17 @@
               }
             ]
           },
-          "mapsQuery": "London Court, Perth WA"
+          "mapsQuery": "London Court, Perth WA",
+          "followOn": [
+            [
+              "If you'd like to read about how other people in Perth lived through the Depression, start with ",
+              {
+                "label": "the unemployed march to the Treasury Building in 1931",
+                "url": "#/region/perth/treasury-building-march-1931"
+              },
+              "."
+            ]
+          ]
         },
         {
           "id": "talbot-hobbs-memorial",

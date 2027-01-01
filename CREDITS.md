@@ -3529,6 +3529,12 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 
 ### The unemployed march to the Treasury Building (treasury-building-march-1931)
 
+- Point Zero at the corner of St Georges Terrace and Cathedral Avenue, August 2016.
+- File: images/perth-point-zero-2016.jpg
+- Credit: Photograph: Orderinchaos, 27 August 2016, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- Source: https://commons.wikimedia.org/wiki/File:Perth_point_zero.jpg
+
 - Unemployed men marching along St Georges Terrace to the Treasury Building to see Premier James Mitchell, 6 March 1931.
 - File: images/unemployed-march-treasury-perth-1931.jpg
 - Credit: Unknown photographer, 1931, State Library of Western Australia, via Wikimedia Commons.

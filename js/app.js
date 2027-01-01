@@ -635,6 +635,11 @@ function relatedStoryHTML(related) {
   return '<p class="related-story">' + esc(related.before) + '<a href="' + esc(related.url) + '">' + esc(related.label) + '</a>' + esc(related.after || '') + '</p>';
 }
 
+function followOnHTML(followOn) {
+  if (!followOn) return '';
+  return followOn.map(parts => '<p class="related-story story-follow-on">' + parts.map(part => typeof part === 'string' ? esc(part) : '<a href="' + esc(part.url) + '">' + esc(part.label) + '</a>').join('') + '</p>').join('');
+}
+
 function storyNoteHTML(note) {
   if (!note) return '';
   return '<aside class="opening-note story-note"><h2>' + esc(note.title) + '</h2><p>' + esc(note.text) + '</p></aside>';
@@ -692,6 +697,7 @@ function renderStory(regionId, pointId) {
       ${more ? `<div class="more"><h2>More</h2>${more}</div>` : ""}
       ${storyGalleryHTML(point.gallery)}
       ${storyNoteHTML(point.note)}
+      ${followOnHTML(point.followOn)}
       ${mapsButton(point)}
       ${links ? `<h2>Sources</h2><ul class="sources">${links}</ul>` : ""}
       ${storyExtrasHTML(regionId, pointId, point)}

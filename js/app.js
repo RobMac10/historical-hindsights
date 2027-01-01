@@ -182,6 +182,7 @@ function addTopBar() {
 
 const renderPage = render;
 render = function () {
+  clearCouncilMaps();
   renderPage();
   addTopBar();
 };
@@ -202,7 +203,6 @@ function render() {
   if (head === "teaching") return renderTeaching();
   if (head === "didyouknow") return renderFunFacts();
   if (head === "zoommap") return renderZoomMap();
-  if (head === "tours" && a) return renderTour(a);
   if (head === "tours") return renderTours();
   renderHome();
 }
@@ -225,9 +225,10 @@ function renderHome() {
       <img class="region-thumb" src="images/zoom-map-card.jpg?v=101" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
-  const toursCard = toursData ? `<li><a class="ready tours-card" href="#/tours">
-      <span class="num tours-num" aria-hidden="true">${TOURS_ICON}</span>
-      <span class="region-copy"><strong>Public art tours</strong><small>${toursData.tours.length} walks and drives to public artworks</small></span>
+  const councilCount = toursData ? toursData.areas.reduce((n, area) => n + area.items.length, 0) : 0;
+  const toursCard = toursData ? `<li class="tours-card-item"><a class="ready has-photo tours-card" href="#/tours">
+      <img class="region-thumb" src="${esc(toursData.image.src)}?v=101" alt="">
+      <span class="region-copy"><strong>Local council history in art</strong><small>${councilCount} places in Perth and Fremantle to explore</small><small class="tours-card-credit">© OpenStreetMap contributors</small></span>
     </a></li>` : "";
 
   app.innerHTML = `<div class="shell">
@@ -261,7 +262,7 @@ function renderHome() {
       ${searchBoxHTML()}
       <p class="map-note">Numbers follow the order of settlement. Region areas are approximate.</p>
     </div>
-    <ol class="region-list">${mapCard}${toursCard}${list}</ol>
+    <ol class="region-list">${toursCard}${mapCard}${list}</ol>
     <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/teaching">Ways of teaching</a> · <a href="#/didyouknow">Did You Know?</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
     <section class="about-app" aria-labelledby="about-app-h">
       <h2 id="about-app-h">About this app</h2>
@@ -891,6 +892,7 @@ function renderCredits() {
   });
   add(BELL_TOWER.creditEntry);
   REGION_ORDER.forEach((id) => add(REGION_PHOTOS[id]));
+  if (toursData && toursData.image) add(toursData.image);
   const items = [...seen.values()].map((image) => `<li>
     <img src="${esc(image.src)}" alt="">
     <strong>${esc(image.caption)}</strong>
@@ -1838,103 +1840,95 @@ function showSearchResults() {
 }
 
 
-// Public art tours: a list of walks and drives, each with a map of numbered stops.
-const TOURS_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.4" fill="currentColor"/></svg>';
+// Local council history in art: one list of public artworks, grouped by area.
+let councilMapObserver = null;
+let councilMaps = [];
 
-function tourStopHref(stop) {
-  return stop.card ? `#/region/${esc(stop.card.region)}/${esc(stop.card.id)}` : "";
+function clearCouncilMaps() {
+  if (councilMapObserver) councilMapObserver.disconnect();
+  councilMapObserver = null;
+  councilMaps.forEach((map) => map.remove());
+  councilMaps = [];
 }
 
 function renderTours() {
   if (!toursData) return renderHome();
-  document.title = "Public art tours — Historical Hindsights";
-  const items = toursData.tours.map((tour, i) => `<li><a class="ready" href="#/tours/${esc(tour.id)}">
-      <span class="num">${i + 1}</span>
-      <span class="region-copy"><strong>${esc(tour.title)}</strong><small>${esc(tour.mode)} · ${tour.stops.length} stops</small></span>
-    </a></li>`).join("");
+  document.title = `${toursData.title} — Historical Hindsights`;
+  const image = toursData.image;
+  const all = toursData.areas.flatMap((area) => area.items);
+  const areas = toursData.areas.map((area) => {
+    const items = area.items.map((item) => {
+      const href = item.card ? `#/region/${esc(item.card.region)}/${esc(item.card.id)}` : "";
+      const title = href ? `<a class="tour-stop-title" href="${href}">${esc(item.title)}</a>` : esc(item.title);
+      const action = href
+        ? `<a class="tour-stop-link" href="${href}">Read the story</a>`
+        : (item.link ? `<a class="tour-stop-link" href="${esc(item.link.url)}" target="_blank" rel="noopener noreferrer">${esc(item.link.label)}</a>` : "");
+      return `<li class="council-item" id="council-artwork-${item.number}">
+        <div class="council-item-head">
+          <span class="council-num" aria-hidden="true">${item.number}</span>
+          <div><h3>${title}</h3><p class="tour-stop-place">${esc(item.place)}</p></div>
+        </div>
+        ${item.note ? `<p class="tour-stop-note">${esc(item.note)}</p>` : ""}
+        <div class="council-mini-map" id="council-map-${item.number}" role="region" aria-label="Map showing ${esc(item.title)}"></div>
+        ${action ? `<p class="tour-stop-action">${action}</p>` : ""}
+      </li>`;
+    }).join("");
+    return `<section class="council-area"><h2>${esc(area.name)}</h2><ol class="council-list">${items}</ol></section>`;
+  }).join("");
+
   app.innerHTML = `<div class="shell tours-page">
     <header class="page-head">
       <p class="eyebrow">Western Australia</p>
       <h1>${esc(toursData.title)}</h1>
-      <p class="deck">${esc(toursData.intro)}</p>
     </header>
-    <ol class="region-list tours-list">${items}</ol>
+    <figure class="council-overview">
+      <img src="${esc(image.src)}?v=101" alt="${esc(image.alt)}" width="1080" height="1178">
+      <figcaption>${esc(image.caption)} The numbers match the list below.
+        <span class="council-credit">© <a href="${esc(image.sourceUrl)}" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors</span>
+      </figcaption>
+    </figure>
+    <p class="deck council-intro">${esc(toursData.intro)}</p>
+    ${areas}
     <p class="zoom-map-back"><a class="primary" href="#/">Back to contents</a></p>
   </div>`;
-}
 
-function renderTour(id) {
-  const tour = toursData && toursData.tours.find((t) => t.id === id);
-  if (!tour) return renderTours();
-  document.title = `${tour.title} — Historical Hindsights`;
-  const stops = tour.stops.map((stop, i) => {
-    const n = i + 1;
-    const href = tourStopHref(stop);
-    const title = href ? `<a class="tour-stop-title" href="${href}">${esc(stop.title)}</a>` : `<span class="tour-stop-title">${esc(stop.title)}</span>`;
-    const action = href
-      ? `<a class="tour-stop-link" href="${href}">Read the story</a>`
-      : (stop.link ? `<a class="tour-stop-link" href="${esc(stop.link.url)}" target="_blank" rel="noopener noreferrer">${esc(stop.link.label)}</a>` : "");
-    return `<li class="tour-stop" id="tour-stop-${n}">
-      <span class="tour-stop-num" aria-hidden="true">${n}</span>
-      <div class="tour-stop-body">
-        <h2>${title}</h2>
-        <p class="tour-stop-place">${esc(stop.place)}</p>
-        ${stop.travel ? `<p class="tour-stop-travel">${esc(stop.travel)}</p>` : ""}
-        ${stop.note ? `<p class="tour-stop-note">${esc(stop.note)}</p>` : ""}
-        ${action ? `<p class="tour-stop-action">${action}</p>` : ""}
-      </div>
-    </li>`;
-  }).join("");
-  app.innerHTML = `<div class="shell tours-page tour-page">
-    <a class="back" href="#/tours">All public art tours</a>
-    <header class="page-head">
-      <p class="eyebrow">Public art tours · ${esc(tour.mode)}</p>
-      <h1>${esc(tour.title)}</h1>
-      <p class="deck">${esc(tour.intro)}</p>
-    </header>
-    <section class="real-map tour-map" aria-label="Map of the stops">
-      <div class="real-map-frame" id="tourMap" role="region" aria-label="Map showing the stops in order" tabindex="0"></div>
-      <p class="map-note">The numbers on the map match the stops below. Tap a number to see the stop.</p>
-    </section>
-    <h2 class="tour-stops-heading">Stops in order</h2>
-    <ol class="tour-stops">${stops}</ol>
-    <p class="zoom-map-back"><a class="primary" href="#/tours">All public art tours</a></p>
-  </div>`;
-  drawTourMap(tour);
-}
-
-function drawTourMap(tour) {
-  const el = document.getElementById("tourMap");
-  if (!el) return;
-  if (typeof L === "undefined") {
-    el.innerHTML = '<p class="real-map-fallback">The map needs an internet connection. The stops are listed below.</p>';
-    return;
-  }
-  const map = L.map(el, { scrollWheelZoom: false, worldCopyJump: false });
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 18,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
-  }).addTo(map);
-  const pts = tour.stops.map((s) => [s.lat, s.lng]);
-  if (pts.length > 1) {
-    L.polyline(pts, { color: "#8c3d2f", weight: 3, opacity: 0.75, dashArray: "6 8" }).addTo(map);
-  }
-  tour.stops.forEach((stop, i) => {
-    const n = i + 1;
-    const icon = L.divIcon({ className: "tour-marker", html: `<span>${n}</span>`, iconSize: [32, 32], iconAnchor: [16, 16] });
-    const marker = L.marker([stop.lat, stop.lng], { icon, title: `${n}. ${stop.title}`, alt: `Stop ${n}: ${stop.title}` }).addTo(map);
-    marker.bindTooltip(`${n}. ${esc(stop.title)}`, { direction: "top", offset: [0, -14] });
-    marker.on("click", () => {
-      const li = document.getElementById(`tour-stop-${n}`);
-      if (li) li.scrollIntoView({ behavior: "smooth", block: "center" });
-    });
-  });
-  const fit = () => {
-    map.invalidateSize();
-    map.fitBounds(L.latLngBounds(pts), { padding: [36, 36], maxZoom: 16 });
+  const draw = (el) => {
+    if (el.dataset.ready) return;
+    el.dataset.ready = "1";
+    const item = all.find((x) => el.id === `council-map-${x.number}`);
+    if (!item) return;
+    if (typeof L === "undefined") {
+      el.innerHTML = '<p class="real-map-fallback">The map needs an internet connection.</p>';
+      return;
+    }
+    const map = L.map(el, {
+      scrollWheelZoom: false,
+      dragging: false,
+      touchZoom: false,
+      doubleClickZoom: false,
+      keyboard: true,
+      worldCopyJump: false
+    }).setView([item.lat, item.lng], 15);
+    councilMaps.push(map);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+    }).addTo(map);
+    const icon = L.divIcon({ className: "tour-marker", html: `<span>${item.number}</span>`, iconSize: [32, 32], iconAnchor: [16, 16] });
+    L.marker([item.lat, item.lng], { icon, title: item.title, alt: item.title, keyboard: false }).addTo(map);
   };
-  fit();
-  map.on("focus click", () => map.scrollWheelZoom.enable());
-  map.on("blur", () => map.scrollWheelZoom.disable());
-  window.addEventListener("resize", () => { if (document.body.contains(el)) map.invalidateSize(); });
+  const els = [...app.querySelectorAll(".council-mini-map")];
+  if ("IntersectionObserver" in window) {
+    councilMapObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          councilMapObserver.unobserve(entry.target);
+          draw(entry.target);
+        }
+      });
+    }, { rootMargin: "200px 0px" });
+    els.forEach((el) => councilMapObserver.observe(el));
+  } else {
+    els.forEach(draw);
+  }
 }

@@ -3436,3 +3436,13 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Credit: Photograph: Nachoman-au, 31 December 2005, via Wikimedia Commons.
 - Licence: CC BY-SA 3.0
 - Source: https://commons.wikimedia.org/wiki/File:John_Curtin,_Fremantle,_Western_Australia.jpg
+
+## Local council history in art
+
+### Map of public artwork locations
+
+- Road map of Perth and Fremantle showing the locations of the public artworks.
+- File: images/local-council-history-map.jpg
+- Credit: Map data © OpenStreetMap contributors. Map rendered from OpenStreetMap tiles, with numbered markers added.
+- Licence: Open Database Licence (ODbL). https://www.openstreetmap.org/copyright
+- Source: https://www.openstreetmap.org/copyright

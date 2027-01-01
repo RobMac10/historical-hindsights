@@ -1,13 +1,18 @@
 {
-  "title": "Public art tours",
-  "intro": "Here are five tours of public artworks that tell local history. Some stops open a full story in this app. Others have a short note and a link to a council or official page, where you can see the artwork.",
-  "tours": [
+  "title": "Local council history in art",
+  "intro": "Here are public artworks that tell the history of places in Perth and Fremantle, grouped by area. Tap a title to read its story, or follow the link to another website to find out more.",
+  "image": {
+    "src": "images/local-council-history-map.jpg",
+    "alt": "Road map of Perth and Fremantle with numbered markers for each place in the list",
+    "caption": "Locations of the places in this list across Perth and Fremantle.",
+    "credit": "Map data © OpenStreetMap contributors. Map rendered from OpenStreetMap tiles.",
+    "sourceUrl": "https://www.openstreetmap.org/copyright",
+    "licence": "Open Database Licence (ODbL)."
+  },
+  "areas": [
     {
-      "id": "perth-city",
-      "title": "Perth city walk",
-      "mode": "Walk",
-      "intro": "Walk from the Hay Street Mall west along St Georges Terrace to Barracks Arch, meeting a street acrobat, a statue from a lost rooftop and a bronze photographer along the way. Eliza at Matilda Bay is a longer walk from there, or a short drive.",
-      "stops": [
+      "name": "Perth city",
+      "items": [
         {
           "title": "Percy Button in the Hay Street Mall",
           "place": "Hay Street Mall, south side, east of London Court, Perth",
@@ -16,7 +21,8 @@
           "card": {
             "region": "perth",
             "id": "percy-buttons"
-          }
+          },
+          "number": 1
         },
         {
           "title": "The AMP statue: from William Street to Floreat Waters",
@@ -26,7 +32,8 @@
           "card": {
             "region": "perth",
             "id": "amp-statue"
-          }
+          },
+          "number": 2
         },
         {
           "title": "The Unidentified Photographer",
@@ -36,27 +43,14 @@
           "card": {
             "region": "perth",
             "id": "unidentified-photographer"
-          }
-        },
-        {
-          "title": "Eliza, diving into Matilda Bay",
-          "place": "Matilda Bay, off Mounts Bay Road, Crawley",
-          "lat": -31.972765,
-          "lng": 115.829178,
-          "card": {
-            "region": "perth",
-            "id": "eliza-crawley-baths"
           },
-          "travel": "A longer walk from Barracks Arch, or a short drive."
+          "number": 3
         }
       ]
     },
     {
-      "id": "subiaco-nedlands",
-      "title": "Subiaco and Nedlands",
-      "mode": "Drive",
-      "intro": "Drive from the Subiaco war memorial to Market Square, then west to Nedlands and Mount Claremont, and finish at Galup (Lake Monger). You'll see memorials, old trolley-bus poles with banners, and the lake.",
-      "stops": [
+      "name": "Subiaco and Wembley",
+      "items": [
         {
           "title": "Age Shall Not Weary Them",
           "place": "Subiaco Fallen Soldiers Memorial, Rokeby Road, Subiaco",
@@ -65,7 +59,8 @@
           "card": {
             "region": "perth",
             "id": "age-shall-not-weary-them"
-          }
+          },
+          "number": 4
         },
         {
           "title": "An Gorta Mór, the Irish Famine memorial",
@@ -76,7 +71,35 @@
           "link": {
             "label": "WA Public Art Inventory: An Gorta Mór",
             "url": "https://www.wapublicartinventory.com/inventory/an-gorta-mor"
-          }
+          },
+          "number": 5
+        },
+        {
+          "title": "Lake Monger (Galup)",
+          "place": "Galup (formerly Lake Monger), Perth",
+          "lat": -31.9294,
+          "lng": 115.8265,
+          "card": {
+            "region": "perth",
+            "id": "lake-monger-galup"
+          },
+          "number": 6
+        }
+      ]
+    },
+    {
+      "name": "Crawley, Nedlands and Mount Claremont",
+      "items": [
+        {
+          "title": "Eliza, diving into Matilda Bay",
+          "place": "Matilda Bay, off Mounts Bay Road, Crawley",
+          "lat": -31.972765,
+          "lng": 115.829178,
+          "card": {
+            "region": "perth",
+            "id": "eliza-crawley-baths"
+          },
+          "number": 7
         },
         {
           "title": "The Trolley Pole Banners",
@@ -87,7 +110,8 @@
           "link": {
             "label": "City of Nedlands: Trolley Poles, Tony Pankiw",
             "url": "https://www.nedlands.wa.gov.au/public-art/trolley-poles-tony-pankiw"
-          }
+          },
+          "number": 8
         },
         {
           "title": "Windows into the Past",
@@ -98,26 +122,14 @@
           "link": {
             "label": "City of Nedlands: Windows into the Past, Tony Pankiw",
             "url": "https://www.nedlands.wa.gov.au/public-art/windows-into-the-past-tony-pankiw"
-          }
-        },
-        {
-          "title": "Lake Monger (Galup)",
-          "place": "Galup (formerly Lake Monger), Perth",
-          "lat": -31.9294,
-          "lng": 115.8265,
-          "card": {
-            "region": "perth",
-            "id": "lake-monger-galup"
-          }
+          },
+          "number": 9
         }
       ]
     },
     {
-      "id": "fremantle",
-      "title": "Fremantle walk",
-      "mode": "Walk",
-      "intro": "Take a short walk in Fremantle from the John Curtin statue in Kings Square to the Marmion Memorial in Mayor's Park, a few streets to the north.",
-      "stops": [
+      "name": "Fremantle",
+      "items": [
         {
           "title": "The John Curtin statue",
           "place": "John Curtin Place, Kings Square, Fremantle",
@@ -126,7 +138,8 @@
           "card": {
             "region": "fremantle",
             "id": "john-curtin-statue"
-          }
+          },
+          "number": 10
         },
         {
           "title": "The Marmion Memorial",
@@ -136,16 +149,14 @@
           "card": {
             "region": "fremantle",
             "id": "marmion-memorial"
-          }
+          },
+          "number": 11
         }
       ]
     },
     {
-      "id": "along-the-river",
-      "title": "Along the river",
-      "mode": "Drive",
-      "intro": "Drive along the Swan River from Como Beach to Burswood. Both stops remember ways people once travelled, by tram to the Como jetty and by boat through the Burswood Canal.",
-      "stops": [
+      "name": "Como and Burswood",
+      "items": [
         {
           "title": "The Como Jetty and Tram Artwork",
           "place": "Melville Parade, Como, river side of the Preston Street intersection",
@@ -155,7 +166,8 @@
           "link": {
             "label": "WA Public Art Inventory: Como Jetty and Tram Artwork",
             "url": "https://www.wapublicartinventory.com/inventory/como-jetty-and-tram-artwork"
-          }
+          },
+          "number": 12
         },
         {
           "title": "The Burswood Canal mosaic",
@@ -166,35 +178,8 @@
           "link": {
             "label": "WA Public Art Inventory: Burswood Canal 1831–1845",
             "url": "https://www.wapublicartinventory.com/inventory/burswoodcanal"
-          }
-        }
-      ]
-    },
-    {
-      "id": "south-west",
-      "title": "South West drive",
-      "mode": "Drive",
-      "intro": "Drive south from Waroona to Busselton. At Waroona you'll find a memorial to an old school, and in Busselton you'll meet bronze figures from the early years of settlement.",
-      "stops": [
-        {
-          "title": "The Drakesbrook School Memorial Footprint",
-          "place": "Drakesbrook Centennial Park, South Western Highway, Waroona",
-          "lat": -32.852779,
-          "lng": 115.924473,
-          "card": {
-            "region": "murray",
-            "id": "drakesbrook-school-memorial"
-          }
-        },
-        {
-          "title": "The Busselton Settlement Art Project",
-          "place": "Queen Street and the ArtGeo Cultural Complex, Busselton",
-          "lat": -33.647093,
-          "lng": 115.343541,
-          "card": {
-            "region": "south-west",
-            "id": "busselton-settlement-art"
-          }
+          },
+          "number": 13
         }
       ]
     }

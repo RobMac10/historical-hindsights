@@ -639,6 +639,34 @@
           "mapsQuery": "Murray River Square, Pinjarra WA"
         },
         {
+          "id": "drakesbrook-school-memorial",
+          "sort": "2006-01-01",
+          "dateLabel": "2006",
+          "title": "The Drakesbrook School Memorial Footprint",
+          "place": "Drakesbrook Centennial Park, South Western Highway, Waroona",
+          "hook": "A paved footprint in Centennial Park marks where the old Drakesbrook schoolhouse stood, with balls and play shapes set into the ground.",
+          "more": [
+            "Gary Aitken was the lead artist and Jeanne-Marie Hawkins the community artist. The memorial was made in 2006, with the Shire of Waroona, ALCOA, Fremantle Arts and the Waroona Historical Society.",
+            "The school opened on 26 January 1898 as a one-room school and closed in 1988. The restored building burned down on 26 July 2005.",
+            "The memorial remembers the games the children played."
+          ],
+          "image": {
+            "src": "images/drakesbrook-school-memorial-2021.jpg",
+            "alt": "A rectangular paved area in a park, with a border, stone balls and a small marker",
+            "caption": "The Drakesbrook School Memorial Footprint in Centennial Park, October 2021.",
+            "credit": "Photograph: Calistemon, 22 October 2021.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drakesbrook_School_site,_October_2021_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "Monument Australia: Drakesbrook School Memorial Footprint",
+              "url": "https://monumentaustralia.org/themes/culture/education/display/93364-drakesbrook-school-memorial-footprint"
+            }
+          ],
+          "mapsQuery": "Drakesbrook Centennial Park, Waroona WA"
+        },
+        {
           "id": "yarloop",
           "sort": "2016-01-07",
           "dateLabel": "7 January 2016",

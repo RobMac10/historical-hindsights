@@ -3350,3 +3350,102 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Credit: Unknown photographer, State Library of Western Australia, via Wikimedia Commons.
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:AMP_Chambers,_Perth.jpg
+
+
+## Council public art cards
+
+### The Unidentified Photographer (unidentified-photographer)
+
+- The Unidentified Photographer beside Barracks Arch, October 2019.
+- File: images/unidentified-photographer-barracks-arch-2019.jpg
+- Credit: Photograph: Alexey V. Kurochkin, 30 October 2019, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Unidentified_Photographer_statue_at_the_Barracks_Arch,_Perth,_WA_2019_Oct_30_(7558).jpg
+
+### The Burswood Canal mosaic (burswood-canal-mosaic)
+
+- Burswood and the canal, from an 1838 plan of Perth Water. The mosaic is not shown.
+- File: images/burswood-canal-1838-plan.jpg
+- Credit: Unknown maker, 1838, via Wikimedia Commons.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Burswood_peninsula_-_being_a_part_of_the_1838_plan.jpg
+
+### The Como Jetty and Tram Artwork (como-jetty-tram-artwork)
+
+- The preserved ferry tram on Mill Point Road, South Perth. It ran between Como and Mends Street from 1922 to 1950.
+- File: images/south-perth-ferry-tram.jpg
+- Credit: Photograph: Orderinchaos, 4 February 2022, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:South_Perth_Ferry_Tram.jpg
+
+### Percy Button in the Hay Street Mall (percy-buttons)
+
+- The statue of Percy Button in the Hay Street Mall, January 2024.
+- File: images/percy-button-statue-hay-street-2024.jpg
+- Credit: Photograph: Gnangarra, 31 January 2024, via Wikimedia Commons.
+- Licence: CC BY 2.5 AU
+- Source: https://commons.wikimedia.org/wiki/File:Perth_west_Jan2024_gn-26.jpg
+
+### Eliza, diving into Matilda Bay (eliza-crawley-baths)
+
+- Eliza in Matilda Bay, January 2011.
+- File: images/eliza-matilda-bay-2011.jpg
+- Credit: Photograph: Moondyne, 12 January 2011, via Wikimedia Commons.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Eliza_(artwork)_001.jpg
+
+### The Trolley Pole Banners (trolley-pole-banners)
+
+- Perth trolley bus number 57 in Wellington Street, 1951. The Nedlands banners are not shown.
+- File: images/perth-trolleybus-57-1951.jpg
+- Credit: Unknown photographer, 1951, via Wikimedia Commons.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Perth_trolleybus_number_57_-_1951.jpg
+
+### Age Shall Not Weary Them (age-shall-not-weary-them)
+
+- Age Shall Not Weary Them on the steps of the Subiaco memorial, June 2020.
+- File: images/age-shall-not-weary-them-subiaco-2020.jpg
+- Credit: Photograph: Pauldavidbourke, 8 June 2020, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:AgeShallNotWearyThem.jpg
+
+### Windows into the Past (windows-into-the-past)
+
+- Annie Dorrington, 1901. The sculpture in the park named for her is not shown.
+- File: images/annie-dorrington-1901.jpg
+- Credit: Unknown photographer, 1901, via Wikimedia Commons.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Annie_Dorrington.jpg
+
+### The Busselton Settlement Art Project (busselton-settlement-art)
+
+- The Pioneer Woman bronze in Busselton, April 2025.
+- File: images/busselton-pioneer-woman-2025.jpg
+- Credit: Photograph: GnuKleaArh, 13 April 2025, via Wikimedia Commons.
+- Licence: CC BY 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Statue_of_Pioneer_Woman_(Busselton_WA).jpg
+
+### The Drakesbrook School Memorial Footprint (drakesbrook-school-memorial)
+
+- The Drakesbrook School Memorial Footprint in Centennial Park, October 2021.
+- File: images/drakesbrook-school-memorial-2021.jpg
+- Credit: Photograph: Calistemon, 22 October 2021, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Drakesbrook_School_site,_October_2021_01.jpg
+
+### The Marmion Memorial (marmion-memorial)
+
+- The base of the Marmion Memorial in Mayor's Park, March 2025.
+- File: images/marmion-memorial-fremantle-2025.jpg
+- Credit: Photograph: Sam Wilson, 8 March 2025, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Marmion_memorial_north_side.jpg
+
+### The John Curtin statue (john-curtin-statue)
+
+- The statue of John Curtin in Fremantle, December 2005.
+- File: images/john-curtin-statue-fremantle-2005.jpg
+- Credit: Photograph: Nachoman-au, 31 December 2005, via Wikimedia Commons.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:John_Curtin,_Fremantle,_Western_Australia.jpg

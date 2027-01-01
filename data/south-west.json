@@ -877,6 +877,34 @@
           }
         },
         {
+          "id": "busselton-settlement-art",
+          "sort": "2009-01-01",
+          "dateLabel": "2009",
+          "title": "The Busselton Settlement Art Project",
+          "place": "Queen Street and the ArtGeo Cultural Complex, Busselton",
+          "hook": "Six life-size bronzes stand in Busselton, showing the people who lived and worked here from the early years of settlement.",
+          "more": [
+            "In 2009 the City of Busselton marked 175 years since the town was founded. The City commissioned Greg James to make six life-size bronze figures.",
+            "The figures are a leader of the local Aboriginal people, John Garrett Bussell, a whaler's wife, a timber worker, a pioneer woman and a Spanish settler. Together they tell the story of the local Aboriginal people, the first settler families, and the whaling and timber work that built the district.",
+            "The pioneer woman holds a basket and shades her eyes. The bronzes were installed over the following years, from 2009 to 2019."
+          ],
+          "image": {
+            "src": "images/busselton-pioneer-woman-2025.jpg",
+            "alt": "A bronze statue of a woman in a long dress and hat, holding a basket and shading her eyes",
+            "caption": "The Pioneer Woman bronze in Busselton, April 2025.",
+            "credit": "Photograph: GnuKleaArh, 13 April 2025.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Pioneer_Woman_(Busselton_WA).jpg",
+            "licence": "CC BY 4.0"
+          },
+          "links": [
+            {
+              "label": "City of Busselton: Busselton Settlement Art Project",
+              "url": "https://www.busselton.wa.gov.au/discover/arts-culture-and-heritage/busselton-settlement-art-project.aspx"
+            }
+          ],
+          "mapsQuery": "Pioneer Woman statue, Queen Street, Busselton WA"
+        },
+        {
           "id": "heritage-connections",
           "sort": "2010-01-01",
           "dateLabel": "2010",

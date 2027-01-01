@@ -79,9 +79,9 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=102").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=102`).then((r) => r.json())),
-      fetch("data/tours.json?v=102").then((r) => (r.ok ? r.json() : null)).catch(() => null)
+      fetch("data/map.json?v=103").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=103`).then((r) => r.json())),
+      fetch("data/tours.json?v=103").then((r) => (r.ok ? r.json() : null)).catch(() => null)
     ]);
     toursData = loaded.pop() || null;
     mapData = map;
@@ -222,12 +222,12 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=102" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=103" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
   const councilCount = toursData ? toursData.areas.reduce((n, area) => n + area.items.length, 0) : 0;
   const toursCard = toursData ? `<li class="tours-card-item"><a class="ready has-photo tours-card" href="#/tours">
-      <img class="region-thumb" src="${esc(toursData.image.src)}?v=102" alt="">
+      <img class="region-thumb" src="${esc(toursData.image.src)}?v=103" alt="">
       <span class="region-copy"><strong>Local council history in art</strong><small>${councilCount} places in Perth and Fremantle to explore</small><small class="tours-card-credit">© OpenStreetMap contributors</small></span>
     </a></li>` : "";
 
@@ -1882,7 +1882,7 @@ function renderTours() {
       <h1>${esc(toursData.title)}</h1>
     </header>
     <figure class="council-overview">
-      <img src="${esc(image.src)}?v=102" alt="${esc(image.alt)}" width="1400" height="1558">
+      <img src="${esc(image.src)}?v=103" alt="${esc(image.alt)}" width="1400" height="1558">
       <figcaption>${esc(image.caption)} The numbers match the list below.
         <span class="council-credit">© <a href="${esc(image.sourceUrl)}" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors</span>
       </figcaption>

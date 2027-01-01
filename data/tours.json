@@ -1,0 +1,202 @@
+{
+  "title": "Public art tours",
+  "intro": "Here are five tours of public artworks that tell local history. Some stops open a full story in this app. Others have a short note and a link to a council or official page, where you can see the artwork.",
+  "tours": [
+    {
+      "id": "perth-city",
+      "title": "Perth city walk",
+      "mode": "Walk",
+      "intro": "Walk from the Hay Street Mall west along St Georges Terrace to Barracks Arch, meeting a street acrobat, a statue from a lost rooftop and a bronze photographer along the way. Eliza at Matilda Bay is a longer walk from there, or a short drive.",
+      "stops": [
+        {
+          "title": "Percy Button in the Hay Street Mall",
+          "place": "Hay Street Mall, south side, east of London Court, Perth",
+          "lat": -31.954692,
+          "lng": 115.859498,
+          "card": {
+            "region": "perth",
+            "id": "percy-buttons"
+          }
+        },
+        {
+          "title": "The AMP statue: from William Street to Floreat Waters",
+          "place": "Site of AMP Chambers, 140 St Georges Terrace, corner of William Street, Perth",
+          "lat": -31.954163,
+          "lng": 115.856367,
+          "card": {
+            "region": "perth",
+            "id": "amp-statue"
+          }
+        },
+        {
+          "title": "The Unidentified Photographer",
+          "place": "Traffic island beside Barracks Arch, Perth",
+          "lat": -31.952295,
+          "lng": 115.849033,
+          "card": {
+            "region": "perth",
+            "id": "unidentified-photographer"
+          }
+        },
+        {
+          "title": "Eliza, diving into Matilda Bay",
+          "place": "Matilda Bay, off Mounts Bay Road, Crawley",
+          "lat": -31.972765,
+          "lng": 115.829178,
+          "card": {
+            "region": "perth",
+            "id": "eliza-crawley-baths"
+          },
+          "travel": "A longer walk from Barracks Arch, or a short drive."
+        }
+      ]
+    },
+    {
+      "id": "subiaco-nedlands",
+      "title": "Subiaco and Nedlands",
+      "mode": "Drive",
+      "intro": "Drive from the Subiaco war memorial to Market Square, then west to Nedlands and Mount Claremont, and finish at Galup (Lake Monger). You'll see memorials, old trolley-bus poles with banners, and the lake.",
+      "stops": [
+        {
+          "title": "Age Shall Not Weary Them",
+          "place": "Subiaco Fallen Soldiers Memorial, Rokeby Road, Subiaco",
+          "lat": -31.95279,
+          "lng": 115.824077,
+          "card": {
+            "region": "perth",
+            "id": "age-shall-not-weary-them"
+          }
+        },
+        {
+          "title": "An Gorta Mór, the Irish Famine memorial",
+          "place": "Market Square, south side near Roberts Road, Subiaco",
+          "lat": -31.945205,
+          "lng": 115.826669,
+          "note": "In Market Square, Subiaco, a bronze grieving woman sits at the centre of a spiral path of green and red granite. Charles Smith and Joan Walsh-Smith made the memorial, which was inaugurated on 9 October 2017. It remembers the Irish famine of 1845 to 1852, and the Irish people who were driven from Ireland, including those who came to Western Australia.",
+          "link": {
+            "label": "WA Public Art Inventory: An Gorta Mór",
+            "url": "https://www.wapublicartinventory.com/inventory/an-gorta-mor"
+          }
+        },
+        {
+          "title": "The Trolley Pole Banners",
+          "place": "Stirling Highway at Louise Street, Nedlands",
+          "lat": -31.979673,
+          "lng": 115.800041,
+          "note": "Six old trolley-bus poles along Stirling Highway now carry banners of boats, planes, baths, trams and a trolley bus. Tony Pankiw made the banners, and the Nedlands Cultural and Community Society gifted them to the City of Nedlands in 2007. The poles are among the few leftovers of the trolley-bus route along Stirling Highway.",
+          "link": {
+            "label": "City of Nedlands: Trolley Poles, Tony Pankiw",
+            "url": "https://www.nedlands.wa.gov.au/public-art/trolley-poles-tony-pankiw"
+          }
+        },
+        {
+          "title": "Windows into the Past",
+          "place": "Annie Dorrington Park, next to Montgomery Hall, Mount Claremont",
+          "lat": -31.961518,
+          "lng": 115.781468,
+          "note": "Two peaked roof shapes stand in Annie Dorrington Park, next to Montgomery Hall, with pictures cut into the metal. Tony Pankiw made the sculpture, which the City of Nedlands commissioned in 2019. The small roof carries motifs of the artist Annie Dorrington, and the larger roof shows what the hall has held over the years, from dances and movie nights to weddings.",
+          "link": {
+            "label": "City of Nedlands: Windows into the Past, Tony Pankiw",
+            "url": "https://www.nedlands.wa.gov.au/public-art/windows-into-the-past-tony-pankiw"
+          }
+        },
+        {
+          "title": "Lake Monger (Galup)",
+          "place": "Galup (formerly Lake Monger), Perth",
+          "lat": -31.9294,
+          "lng": 115.8265,
+          "card": {
+            "region": "perth",
+            "id": "lake-monger-galup"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fremantle",
+      "title": "Fremantle walk",
+      "mode": "Walk",
+      "intro": "Take a short walk in Fremantle from the John Curtin statue in Kings Square to the Marmion Memorial in Mayor's Park, a few streets to the north.",
+      "stops": [
+        {
+          "title": "The John Curtin statue",
+          "place": "John Curtin Place, Kings Square, Fremantle",
+          "lat": -32.05408,
+          "lng": 115.74785,
+          "card": {
+            "region": "fremantle",
+            "id": "john-curtin-statue"
+          }
+        },
+        {
+          "title": "The Marmion Memorial",
+          "place": "Mayor's Park, 61 Adelaide Street, Fremantle",
+          "lat": -32.050212,
+          "lng": 115.749962,
+          "card": {
+            "region": "fremantle",
+            "id": "marmion-memorial"
+          }
+        }
+      ]
+    },
+    {
+      "id": "along-the-river",
+      "title": "Along the river",
+      "mode": "Drive",
+      "intro": "Drive along the Swan River from Como Beach to Burswood. Both stops remember ways people once travelled, by tram to the Como jetty and by boat through the Burswood Canal.",
+      "stops": [
+        {
+          "title": "The Como Jetty and Tram Artwork",
+          "place": "Melville Parade, Como, river side of the Preston Street intersection",
+          "lat": -31.993764,
+          "lng": 115.8552,
+          "note": "A steel and timber boat sculpture stands where the Como Beach tram once stopped, beside the path to the jetty. Malcolm McGregor made the artwork in 2002, and it is partly made from timbers salvaged from Woolloomooloo wharf in Sydney. Paving along the footbridge carries the same theme out to the viewing platform over the river.",
+          "link": {
+            "label": "WA Public Art Inventory: Como Jetty and Tram Artwork",
+            "url": "https://www.wapublicartinventory.com/inventory/como-jetty-and-tram-artwork"
+          }
+        },
+        {
+          "title": "The Burswood Canal mosaic",
+          "place": "Balbuk Way, Burswood",
+          "lat": -31.952541,
+          "lng": 115.896732,
+          "note": "A mosaic on Balbuk Way remembers the Burswood Canal, one of the earliest public works of the young Swan River Colony. Jenny Dawson and Sandra Hill made the mosaic in 2000 for the City of Belmont. Work on the canal began in 1831, and it cut across the bend in the river at Burswood.",
+          "link": {
+            "label": "WA Public Art Inventory: Burswood Canal 1831–1845",
+            "url": "https://www.wapublicartinventory.com/inventory/burswoodcanal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "south-west",
+      "title": "South West drive",
+      "mode": "Drive",
+      "intro": "Drive south from Waroona to Busselton. At Waroona you'll find a memorial to an old school, and in Busselton you'll meet bronze figures from the early years of settlement.",
+      "stops": [
+        {
+          "title": "The Drakesbrook School Memorial Footprint",
+          "place": "Drakesbrook Centennial Park, South Western Highway, Waroona",
+          "lat": -32.852779,
+          "lng": 115.924473,
+          "card": {
+            "region": "murray",
+            "id": "drakesbrook-school-memorial"
+          }
+        },
+        {
+          "title": "The Busselton Settlement Art Project",
+          "place": "Queen Street and the ArtGeo Cultural Complex, Busselton",
+          "lat": -33.647093,
+          "lng": 115.343541,
+          "card": {
+            "region": "south-west",
+            "id": "busselton-settlement-art"
+          }
+        }
+      ]
+    }
+  ]
+}

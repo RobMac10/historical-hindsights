@@ -3381,22 +3381,6 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Unidentified_Photographer_statue_at_the_Barracks_Arch,_Perth,_WA_2019_Oct_30_(7558).jpg
 
-### The Burswood Canal mosaic (burswood-canal-mosaic)
-
-- Burswood and the canal, from an 1838 plan of Perth Water. The mosaic is not shown.
-- File: images/burswood-canal-1838-plan.jpg
-- Credit: Unknown maker, 1838, via Wikimedia Commons.
-- Licence: Public domain
-- Source: https://commons.wikimedia.org/wiki/File:Burswood_peninsula_-_being_a_part_of_the_1838_plan.jpg
-
-### The Como Jetty and Tram Artwork (como-jetty-tram-artwork)
-
-- The preserved ferry tram on Mill Point Road, South Perth. It ran between Como and Mends Street from 1922 to 1950.
-- File: images/south-perth-ferry-tram.jpg
-- Credit: Photograph: Orderinchaos, 4 February 2022, via Wikimedia Commons.
-- Licence: CC BY-SA 4.0
-- Source: https://commons.wikimedia.org/wiki/File:South_Perth_Ferry_Tram.jpg
-
 ### Percy Button in the Hay Street Mall (percy-buttons)
 
 - The statue of Percy Button in the Hay Street Mall, January 2024.
@@ -3413,14 +3397,6 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Licence: CC BY-SA 3.0
 - Source: https://commons.wikimedia.org/wiki/File:Eliza_(artwork)_001.jpg
 
-### The Trolley Pole Banners (trolley-pole-banners)
-
-- Perth trolley bus number 57 in Wellington Street, 1951. The Nedlands banners are not shown.
-- File: images/perth-trolleybus-57-1951.jpg
-- Credit: Unknown photographer, 1951, via Wikimedia Commons.
-- Licence: Public domain
-- Source: https://commons.wikimedia.org/wiki/File:Perth_trolleybus_number_57_-_1951.jpg
-
 ### Age Shall Not Weary Them (age-shall-not-weary-them)
 
 - Age Shall Not Weary Them on the steps of the Subiaco memorial, June 2020.
@@ -3428,14 +3404,6 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Credit: Photograph: Pauldavidbourke, 8 June 2020, via Wikimedia Commons.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:AgeShallNotWearyThem.jpg
-
-### Windows into the Past (windows-into-the-past)
-
-- Annie Dorrington, 1901. The sculpture in the park named for her is not shown.
-- File: images/annie-dorrington-1901.jpg
-- Credit: Unknown photographer, 1901, via Wikimedia Commons.
-- Licence: Public domain
-- Source: https://commons.wikimedia.org/wiki/File:Annie_Dorrington.jpg
 
 ### The Busselton Settlement Art Project (busselton-settlement-art)
 

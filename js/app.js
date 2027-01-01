@@ -41,6 +41,7 @@ const ENDING = {
 
 let mapData = null;
 let regions = {};
+let toursData = null;
 let lineState = { shown: 0, total: 0 };
 
 // On the full state map the south-west numbers sit on top of each other.
@@ -79,8 +80,10 @@ async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
       fetch("data/map.json?v=100").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=100`).then((r) => r.json()))
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=100`).then((r) => r.json())),
+      fetch("data/tours.json?v=100").then((r) => (r.ok ? r.json() : null)).catch(() => null)
     ]);
+    toursData = loaded.pop() || null;
     mapData = map;
     loaded.forEach((region) => {
       regions[region.id] = region;
@@ -199,6 +202,8 @@ function render() {
   if (head === "teaching") return renderTeaching();
   if (head === "didyouknow") return renderFunFacts();
   if (head === "zoommap") return renderZoomMap();
+  if (head === "tours" && a) return renderTour(a);
+  if (head === "tours") return renderTours();
   renderHome();
 }
 
@@ -220,6 +225,10 @@ function renderHome() {
       <img class="region-thumb" src="images/zoom-map-card.jpg?v=100" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
+  const toursCard = toursData ? `<li><a class="ready tours-card" href="#/tours">
+      <span class="num tours-num" aria-hidden="true">${TOURS_ICON}</span>
+      <span class="region-copy"><strong>Public art tours</strong><small>${toursData.tours.length} walks and drives to public artworks</small></span>
+    </a></li>` : "";
 
   app.innerHTML = `<div class="shell">
     <header class="home-hero hero-photo">
@@ -252,7 +261,7 @@ function renderHome() {
       ${searchBoxHTML()}
       <p class="map-note">Numbers follow the order of settlement. Region areas are approximate.</p>
     </div>
-    <ol class="region-list">${mapCard}${list}</ol>
+    <ol class="region-list">${mapCard}${toursCard}${list}</ol>
     <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/teaching">Ways of teaching</a> · <a href="#/didyouknow">Did You Know?</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
     <section class="about-app" aria-labelledby="about-app-h">
       <h2 id="about-app-h">About this app</h2>
@@ -1826,4 +1835,106 @@ function showSearchResults() {
     const top = window.scrollY + input.getBoundingClientRect().top - 12;
     window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
   }
+}
+
+
+// Public art tours: a list of walks and drives, each with a map of numbered stops.
+const TOURS_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.4" fill="currentColor"/></svg>';
+
+function tourStopHref(stop) {
+  return stop.card ? `#/region/${esc(stop.card.region)}/${esc(stop.card.id)}` : "";
+}
+
+function renderTours() {
+  if (!toursData) return renderHome();
+  document.title = "Public art tours — Historical Hindsights";
+  const items = toursData.tours.map((tour, i) => `<li><a class="ready" href="#/tours/${esc(tour.id)}">
+      <span class="num">${i + 1}</span>
+      <span class="region-copy"><strong>${esc(tour.title)}</strong><small>${esc(tour.mode)} · ${tour.stops.length} stops</small></span>
+    </a></li>`).join("");
+  app.innerHTML = `<div class="shell tours-page">
+    <header class="page-head">
+      <p class="eyebrow">Western Australia</p>
+      <h1>${esc(toursData.title)}</h1>
+      <p class="deck">${esc(toursData.intro)}</p>
+    </header>
+    <ol class="region-list tours-list">${items}</ol>
+    <p class="zoom-map-back"><a class="primary" href="#/">Back to contents</a></p>
+  </div>`;
+}
+
+function renderTour(id) {
+  const tour = toursData && toursData.tours.find((t) => t.id === id);
+  if (!tour) return renderTours();
+  document.title = `${tour.title} — Historical Hindsights`;
+  const stops = tour.stops.map((stop, i) => {
+    const n = i + 1;
+    const href = tourStopHref(stop);
+    const title = href ? `<a class="tour-stop-title" href="${href}">${esc(stop.title)}</a>` : `<span class="tour-stop-title">${esc(stop.title)}</span>`;
+    const action = href
+      ? `<a class="tour-stop-link" href="${href}">Read the story</a>`
+      : (stop.link ? `<a class="tour-stop-link" href="${esc(stop.link.url)}" target="_blank" rel="noopener noreferrer">${esc(stop.link.label)}</a>` : "");
+    return `<li class="tour-stop" id="tour-stop-${n}">
+      <span class="tour-stop-num" aria-hidden="true">${n}</span>
+      <div class="tour-stop-body">
+        <h2>${title}</h2>
+        <p class="tour-stop-place">${esc(stop.place)}</p>
+        ${stop.travel ? `<p class="tour-stop-travel">${esc(stop.travel)}</p>` : ""}
+        ${stop.note ? `<p class="tour-stop-note">${esc(stop.note)}</p>` : ""}
+        ${action ? `<p class="tour-stop-action">${action}</p>` : ""}
+      </div>
+    </li>`;
+  }).join("");
+  app.innerHTML = `<div class="shell tours-page tour-page">
+    <a class="back" href="#/tours">All public art tours</a>
+    <header class="page-head">
+      <p class="eyebrow">Public art tours · ${esc(tour.mode)}</p>
+      <h1>${esc(tour.title)}</h1>
+      <p class="deck">${esc(tour.intro)}</p>
+    </header>
+    <section class="real-map tour-map" aria-label="Map of the stops">
+      <div class="real-map-frame" id="tourMap" role="region" aria-label="Map showing the stops in order" tabindex="0"></div>
+      <p class="map-note">The numbers on the map match the stops below. Tap a number to see the stop.</p>
+    </section>
+    <h2 class="tour-stops-heading">Stops in order</h2>
+    <ol class="tour-stops">${stops}</ol>
+    <p class="zoom-map-back"><a class="primary" href="#/tours">All public art tours</a></p>
+  </div>`;
+  drawTourMap(tour);
+}
+
+function drawTourMap(tour) {
+  const el = document.getElementById("tourMap");
+  if (!el) return;
+  if (typeof L === "undefined") {
+    el.innerHTML = '<p class="real-map-fallback">The map needs an internet connection. The stops are listed below.</p>';
+    return;
+  }
+  const map = L.map(el, { scrollWheelZoom: false, worldCopyJump: false });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 18,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+  }).addTo(map);
+  const pts = tour.stops.map((s) => [s.lat, s.lng]);
+  if (pts.length > 1) {
+    L.polyline(pts, { color: "#8c3d2f", weight: 3, opacity: 0.75, dashArray: "6 8" }).addTo(map);
+  }
+  tour.stops.forEach((stop, i) => {
+    const n = i + 1;
+    const icon = L.divIcon({ className: "tour-marker", html: `<span>${n}</span>`, iconSize: [32, 32], iconAnchor: [16, 16] });
+    const marker = L.marker([stop.lat, stop.lng], { icon, title: `${n}. ${stop.title}`, alt: `Stop ${n}: ${stop.title}` }).addTo(map);
+    marker.bindTooltip(`${n}. ${esc(stop.title)}`, { direction: "top", offset: [0, -14] });
+    marker.on("click", () => {
+      const li = document.getElementById(`tour-stop-${n}`);
+      if (li) li.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  });
+  const fit = () => {
+    map.invalidateSize();
+    map.fitBounds(L.latLngBounds(pts), { padding: [36, 36], maxZoom: 16 });
+  };
+  fit();
+  map.on("focus click", () => map.scrollWheelZoom.enable());
+  map.on("blur", () => map.scrollWheelZoom.disable());
+  window.addEventListener("resize", () => { if (document.body.contains(el)) map.invalidateSize(); });
 }

@@ -1559,38 +1559,6 @@
           }
         },
         {
-          "id": "burswood-canal-mosaic",
-          "sort": "2000-01-01",
-          "dateLabel": "2000",
-          "title": "The Burswood Canal mosaic",
-          "place": "Balbuk Way, Burswood",
-          "hook": "A mosaic on Balbuk Way remembers the Burswood Canal, one of the earliest public works of the young Swan River Colony.",
-          "more": [
-            "Jenny Dawson and Sandra Hill made the mosaic in 2000 for the City of Belmont.",
-            "Work on the canal began in 1831. Boats used the Swan River as the main road, and the canal cut across the bend at Burswood. A stretch of the old canal still lies near Goodwood Parade.",
-            "The picture here is part of an 1838 plan of Perth Water. It shows the river bend and the canal. The mosaic itself is not shown."
-          ],
-          "image": {
-            "src": "images/burswood-canal-1838-plan.jpg",
-            "alt": "Part of an 1838 plan showing the Swan River bend at Burswood and a canal marked across it",
-            "caption": "Burswood and the canal, from an 1838 plan of Perth Water. The mosaic is not shown.",
-            "credit": "Unknown maker, 1838, via Wikimedia Commons.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burswood_peninsula_-_being_a_part_of_the_1838_plan.jpg",
-            "licence": "Public domain"
-          },
-          "links": [
-            {
-              "label": "WA Public Art Inventory: Burswood Canal 1831–1845",
-              "url": "https://www.wapublicartinventory.com/inventory/burswoodcanal"
-            },
-            {
-              "label": "inHerit: Old Burswood Canal",
-              "url": "https://inherit.dplh.wa.gov.au/Public/Inventory/Details/5a2ef6c4-0c5b-4a89-bc30-dcddec96d468"
-            }
-          ],
-          "mapsQuery": "Balbuk Way, Burswood WA"
-        },
-        {
           "id": "swan-bells",
           "sort": "2000-12-10",
           "dateLabel": "2000",
@@ -1650,34 +1618,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Baudin_Bust,_Busselton,_WA,_2022,_04.jpg",
             "licence": "CC BY-SA 4.0"
           }
-        },
-        {
-          "id": "como-jetty-tram-artwork",
-          "sort": "2002-01-01",
-          "dateLabel": "2002",
-          "title": "The Como Jetty and Tram Artwork",
-          "place": "Melville Parade, Como, river side of the Preston Street intersection",
-          "hook": "A steel and timber boat sculpture stands where the Como Beach tram once stopped, beside the path to the jetty.",
-          "more": [
-            "Malcolm McGregor made the artwork in 2002. The Main Roads WA contractor HWE Clough commissioned it during work on the busway and footbridges. The City of South Perth lists it among the public art at Como Beach.",
-            "The sculpture is partly made from timbers salvaged from Woolloomooloo wharf in Sydney. Paving along the footbridge carries the same theme out to the viewing platform over the river.",
-            "The ferry tram in the picture was built in 1899 and ran between Como and Mends Street from 1922 to 1950. It is kept on Mill Point Road in South Perth. The sculpture itself is not shown."
-          ],
-          "image": {
-            "src": "images/south-perth-ferry-tram.jpg",
-            "alt": "A cream and green tram displayed inside a glass shelter beside a road",
-            "caption": "The preserved ferry tram on Mill Point Road, South Perth. It ran between Como and Mends Street from 1922 to 1950.",
-            "credit": "Photograph: Orderinchaos, 4 February 2022.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Perth_Ferry_Tram.jpg",
-            "licence": "CC BY-SA 4.0"
-          },
-          "links": [
-            {
-              "label": "WA Public Art Inventory: Como Jetty and Tram Artwork",
-              "url": "https://www.wapublicartinventory.com/inventory/como-jetty-and-tram-artwork"
-            }
-          ],
-          "mapsQuery": "Melville Parade and Preston Street, Como WA"
         },
         {
           "id": "bali-burns",
@@ -1827,34 +1767,6 @@
             }
           ],
           "mapsQuery": "Percy Button statue, Hay Street Mall, Perth WA"
-        },
-        {
-          "id": "trolley-pole-banners",
-          "sort": "2007-01-02",
-          "dateLabel": "2007",
-          "title": "The Trolley Pole Banners",
-          "place": "Stirling Highway at Louise Street, Marita Street and Waroongah Street, Nedlands",
-          "hook": "Six old trolley-bus poles along Stirling Highway now carry banners of boats, planes, baths, trams and a trolley bus.",
-          "more": [
-            "Tony Pankiw made the banners. The Nedlands Cultural and Community Society gifted the series to the City of Nedlands in 2007.",
-            "The poles are among the few leftovers of the trolley-bus route along Stirling Highway. The banners show Carnaby boats, Catalina flying boats, the Nedlands Baths and jetty, trams at the baths, a trolley bus in Nedlands, and yachts on the Swan River.",
-            "The picture here is a Perth trolley bus in 1951. The banners are not shown."
-          ],
-          "image": {
-            "src": "images/perth-trolleybus-57-1951.jpg",
-            "alt": "A trolley bus numbered 57 on a city street, with poles reaching up to overhead wires",
-            "caption": "Perth trolley bus number 57 in Wellington Street, 1951. The Nedlands banners are not shown.",
-            "credit": "Unknown photographer, 1951, via Wikimedia Commons.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perth_trolleybus_number_57_-_1951.jpg",
-            "licence": "Public domain"
-          },
-          "links": [
-            {
-              "label": "City of Nedlands: Trolley Poles, Tony Pankiw",
-              "url": "https://www.nedlands.wa.gov.au/public-art/trolley-poles-tony-pankiw"
-            }
-          ],
-          "mapsQuery": "Stirling Highway and Louise Street, Nedlands WA"
         },
         {
           "id": "eliza-crawley-baths",
@@ -2067,30 +1979,6 @@
           "mapsQuery": "Wireless Hill Park, Ardross WA"
         },
         {
-          "id": "an-gorta-mor",
-          "sort": "2017-10-09",
-          "dateLabel": "2017",
-          "title": "An Gorta Mór, the Irish Famine memorial",
-          "place": "Market Square, south side near Roberts Road, Subiaco",
-          "hook": "In Market Square, Subiaco, a bronze grieving woman sits at the centre of a spiral path of green and red granite.",
-          "more": [
-            "Charles Smith and Joan Walsh-Smith designed and made the memorial. The Western Australian Irish Famine Commemoration raised the funds, and the City of Subiaco contributed $25,000. It was inaugurated on 9 October 2017.",
-            "An Gorta Mór means the Great Hunger. The memorial remembers the Irish famine of 1845 to 1852, and the Irish people who were driven from Ireland, including those who came to Western Australia.",
-            "The green granite stands for Ireland and the red granite for Australia. A famine prayer is set into the path."
-          ],
-          "links": [
-            {
-              "label": "Irish Bride Ships: WA Famine memorial",
-              "url": "https://www.irishbrideshipswa.com.au/wa-famine-memorial/"
-            },
-            {
-              "label": "WA Public Art Inventory: An Gorta Mór",
-              "url": "https://www.wapublicartinventory.com/inventory/an-gorta-mor"
-            }
-          ],
-          "mapsQuery": "Market Square Park, Subiaco WA"
-        },
-        {
           "id": "wirin",
           "sort": "2018-03-03",
           "dateLabel": "2018",
@@ -2248,34 +2136,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Nicky_Winmar.jpg",
             "licence": "CC BY-SA 4.0"
           }
-        },
-        {
-          "id": "windows-into-the-past",
-          "sort": "2020-01-01",
-          "dateLabel": "2020",
-          "title": "Windows into the Past",
-          "place": "Annie Dorrington Park, Mount Claremont",
-          "hook": "Two peaked roof shapes stand in Annie Dorrington Park, next to Montgomery Hall, with pictures cut into the metal.",
-          "more": [
-            "Tony Pankiw made the sculpture. The City of Nedlands commissioned it in 2019 and acquired it in 2020.",
-            "The small roof carries motifs of the artist Annie Dorrington, who lived for a time at Montgomery Hall and was one of the artists who helped design the Australian flag.",
-            "The larger roof shows what the hall has held over the years: dances, theatre, movie nights, children on scooters and weddings. People can sit on parts of the sculpture."
-          ],
-          "image": {
-            "src": "images/annie-dorrington-1901.jpg",
-            "alt": "A black and white portrait of a woman in profile, wearing a light dress",
-            "caption": "Annie Dorrington, 1901. The sculpture in the park named for her is not shown.",
-            "credit": "Unknown photographer, 1901, via Wikimedia Commons.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annie_Dorrington.jpg",
-            "licence": "Public domain"
-          },
-          "links": [
-            {
-              "label": "City of Nedlands: Windows into the Past, Tony Pankiw",
-              "url": "https://www.nedlands.wa.gov.au/public-art/windows-into-the-past-tony-pankiw"
-            }
-          ],
-          "mapsQuery": "Annie Dorrington Park, Mount Claremont WA"
         },
         {
           "id": "boola-bardip",

@@ -660,3 +660,41 @@ body.has-top-bar a.back[href="#/"] { display: none; }
 .related-story a { color: var(--accent-dark); font-weight: 700; }
 .story-note h2 { margin: 0 0 .45rem; color: #f0cf86; font-size: 1.1rem; }
 .story-note { color: #f3efe4; margin-bottom: 1.3rem; }
+
+/* Public art tours */
+.tours-card .tours-num { background: var(--accent); color: #07122a; }
+.tours-card .tours-num svg { display: block; }
+.tours-page .deck { line-height: 1.55; }
+.tour-map { margin: 0.4rem 0 1.4rem; }
+.tour-map .real-map-frame { height: min(52vh, 26rem); min-height: 260px; }
+.tour-marker { background: transparent; border: 0; }
+.tour-marker span { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: #8c3d2f; color: #fffaf4; border: 2px solid #fffaf4; box-shadow: 0 1px 4px rgba(0,0,0,.45); font-weight: 700; font-size: 15px; }
+.tour-stops-heading { margin: 0.4rem 0 0.8rem; }
+.tour-stops { list-style: none; margin: 0; padding: 0; }
+.tour-stop { display: flex; gap: 0.8rem; padding: 0.9rem 0; border-top: 1px solid rgba(227,189,99,.28); }
+.tour-stop-num { flex: 0 0 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #07122a; font-weight: 700; }
+.tour-stop-body { min-width: 0; flex: 1 1 auto; }
+.tour-stop h2 { margin: 0.15rem 0 0.25rem; font-size: 1.12rem; line-height: 1.3; }
+.tour-stop-title { color: inherit; }
+a.tour-stop-title { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.tour-stop-place { margin: 0 0 0.4rem; color: var(--muted); font-size: 0.94rem; }
+.tour-stop-travel { margin: 0 0 0.4rem; font-style: italic; }
+.tour-stop-note { margin: 0 0 0.5rem; line-height: 1.55; }
+.tour-stop-action { margin: 0.2rem 0 0; }
+.tour-stop-link { color: var(--accent); font-weight: 700; display: inline-block; padding: 0.3rem 0; }
+/* Tours list: plain rows, one tour per line */
+.tours-list { display: block; }
+.tours-list li { margin: 0 0 0.6rem; }
+.tours-list a,
+.tours-list a.has-photo {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  aspect-ratio: auto;
+  height: auto;
+  min-height: 64px;
+  padding: 0.8rem 0.95rem;
+  background: #0a1a36;
+}
+.tours-list a .num { position: static; flex: 0 0 2.2rem; height: 2.2rem; }
+.tours-list a .region-copy { position: static; display: flex; flex-direction: column; gap: 0.1rem; }

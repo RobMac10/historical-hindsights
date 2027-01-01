@@ -661,6 +661,38 @@
           "mapsQuery": "Fremantle Markets, South Terrace, Fremantle WA"
         },
         {
+          "id": "marmion-memorial",
+          "sort": "1902-01-09",
+          "dateLabel": "1902",
+          "title": "The Marmion Memorial",
+          "place": "Mayor's Park, 61 Adelaide Street, Fremantle",
+          "hook": "A Celtic cross in Mayor's Park remembers W. E. Marmion, one of the first councillors of the Town of Fremantle.",
+          "more": [
+            "Pietro Giacomo Porcelli made the memorial. It was put up by public subscription and unveiled on 9 January 1902.",
+            "Marmion lived from 1846 to 1896. He sat for North Ward on the first Town Council in 1871 and was chairman in 1874. He later served in the Legislative Council and the Legislative Assembly, and in 1890 he became Commissioner of Crown Lands.",
+            "The Proclamation Tree stands nearby. It was planted in 1890."
+          ],
+          "image": {
+            "src": "images/marmion-memorial-fremantle-2025.jpg",
+            "alt": "The stone base of a memorial with a white inscribed panel, on a paved corner",
+            "caption": "The base of the Marmion Memorial in Mayor's Park, March 2025.",
+            "credit": "Photograph: Sam Wilson, 8 March 2025.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marmion_memorial_north_side.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "City of Fremantle Local History: Proclamation Tree and Marmion Memorial",
+              "url": "https://history.fremantle.wa.gov.au/nodes/view/8650"
+            },
+            {
+              "label": "WA Public Art Inventory: Marmion Memorial",
+              "url": "https://www.wapublicartinventory.com/inventory/marmion-memorial-and-proclamation-tree"
+            }
+          ],
+          "mapsQuery": "Marmion Memorial, Adelaide Street, Fremantle WA"
+        },
+        {
           "id": "oconnor-sea",
           "sort": "1902-03-10",
           "dateLabel": "10 March 1902",
@@ -1271,6 +1303,34 @@
             }
           ],
           "mapsQuery": "Southern Crossing statue, E Shed, Victoria Quay, Fremantle WA"
+        },
+        {
+          "id": "john-curtin-statue",
+          "sort": "2003-01-01",
+          "dateLabel": "2003",
+          "title": "The John Curtin statue",
+          "place": "John Curtin Place, Kings Square, Fremantle",
+          "hook": "A bronze John Curtin stands in Kings Square, Fremantle, one arm raised, in the town he represented in parliament.",
+          "more": [
+            "Joan Walsh-Smith and Charles Smith made the statue in 2003 for the City of Fremantle.",
+            "Curtin was born in Victoria and made Western Australia his home in 1917. He was elected member for Fremantle in 1928 and became prime minister in 1941. He died in office in 1945.",
+            "He is Western Australia's first and only prime minister."
+          ],
+          "image": {
+            "src": "images/john-curtin-statue-fremantle-2005.jpg",
+            "alt": "A bronze statue of a man in a suit standing on a dark plinth, one arm raised",
+            "caption": "The statue of John Curtin in Fremantle, December 2005.",
+            "credit": "Photograph: Nachoman-au, 31 December 2005.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Curtin,_Fremantle,_Western_Australia.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Statue of John Curtin",
+              "url": "https://www.wapublicartinventory.com/inventory/bon-scott-statue-f3ebt-zbcpb"
+            }
+          ],
+          "mapsQuery": "John Curtin statue, Kings Square, Fremantle WA"
         },
         {
           "id": "fishermen",

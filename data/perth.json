@@ -1435,6 +1435,34 @@
           "noMap": true
         },
         {
+          "id": "unidentified-photographer",
+          "sort": "1996-01-01",
+          "dateLabel": "1996",
+          "title": "The Unidentified Photographer",
+          "place": "St Georges Terrace, Elder Street and Malcolm Street, Perth",
+          "hook": "A life-size bronze photographer stands on the traffic island beside Barracks Arch, camera in hand, looking back at the Pensioner Barracks.",
+          "more": [
+            "Anne Neil made the sculpture in 1996. The City of Perth holds it in the city's public art collection.",
+            "The Barracks were built from 1863 to 1866 for the Enrolled Pensioner Force, the soldiers who had guarded convict ships. In 1966 the wings came down for the Mitchell Freeway, and the arch was left standing.",
+            "The photographer holds a Box Brownie and a handful of plates. Inside the Gladstone bag at his feet are bronze models of tools used by people who once worked on the Terrace."
+          ],
+          "image": {
+            "src": "images/unidentified-photographer-barracks-arch-2019.jpg",
+            "alt": "A bronze statue of a man in a cap looking down at a camera, with a bag on the ground beside him",
+            "caption": "The Unidentified Photographer beside Barracks Arch, October 2019.",
+            "credit": "Photograph: Alexey V. Kurochkin, 30 October 2019.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unidentified_Photographer_statue_at_the_Barracks_Arch,_Perth,_WA_2019_Oct_30_(7558).jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Unidentified Photographer",
+              "url": "https://www.wapublicartinventory.com/inventory/unidentified-photographer"
+            }
+          ],
+          "mapsQuery": "Unidentified Photographer statue, Barracks Arch, Perth WA"
+        },
+        {
           "id": "der-rufer",
           "sort": "1998-01-01",
           "dateLabel": "1998",
@@ -1531,6 +1559,38 @@
           }
         },
         {
+          "id": "burswood-canal-mosaic",
+          "sort": "2000-01-01",
+          "dateLabel": "2000",
+          "title": "The Burswood Canal mosaic",
+          "place": "Balbuk Way, Burswood",
+          "hook": "A mosaic on Balbuk Way remembers the Burswood Canal, one of the earliest public works of the young Swan River Colony.",
+          "more": [
+            "Jenny Dawson and Sandra Hill made the mosaic in 2000 for the City of Belmont.",
+            "Work on the canal began in 1831. Boats used the Swan River as the main road, and the canal cut across the bend at Burswood. A stretch of the old canal still lies near Goodwood Parade.",
+            "The picture here is part of an 1838 plan of Perth Water. It shows the river bend and the canal. The mosaic itself is not shown."
+          ],
+          "image": {
+            "src": "images/burswood-canal-1838-plan.jpg",
+            "alt": "Part of an 1838 plan showing the Swan River bend at Burswood and a canal marked across it",
+            "caption": "Burswood and the canal, from an 1838 plan of Perth Water. The mosaic is not shown.",
+            "credit": "Unknown maker, 1838, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burswood_peninsula_-_being_a_part_of_the_1838_plan.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Burswood Canal 1831–1845",
+              "url": "https://www.wapublicartinventory.com/inventory/burswoodcanal"
+            },
+            {
+              "label": "inHerit: Old Burswood Canal",
+              "url": "https://inherit.dplh.wa.gov.au/Public/Inventory/Details/5a2ef6c4-0c5b-4a89-bc30-dcddec96d468"
+            }
+          ],
+          "mapsQuery": "Balbuk Way, Burswood WA"
+        },
+        {
           "id": "swan-bells",
           "sort": "2000-12-10",
           "dateLabel": "2000",
@@ -1590,6 +1650,34 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Baudin_Bust,_Busselton,_WA,_2022,_04.jpg",
             "licence": "CC BY-SA 4.0"
           }
+        },
+        {
+          "id": "como-jetty-tram-artwork",
+          "sort": "2002-01-01",
+          "dateLabel": "2002",
+          "title": "The Como Jetty and Tram Artwork",
+          "place": "Melville Parade, Como, river side of the Preston Street intersection",
+          "hook": "A steel and timber boat sculpture stands where the Como Beach tram once stopped, beside the path to the jetty.",
+          "more": [
+            "Malcolm McGregor made the artwork in 2002. The Main Roads WA contractor HWE Clough commissioned it during work on the busway and footbridges. The City of South Perth lists it among the public art at Como Beach.",
+            "The sculpture is partly made from timbers salvaged from Woolloomooloo wharf in Sydney. Paving along the footbridge carries the same theme out to the viewing platform over the river.",
+            "The ferry tram in the picture was built in 1899 and ran between Como and Mends Street from 1922 to 1950. It is kept on Mill Point Road in South Perth. The sculpture itself is not shown."
+          ],
+          "image": {
+            "src": "images/south-perth-ferry-tram.jpg",
+            "alt": "A cream and green tram displayed inside a glass shelter beside a road",
+            "caption": "The preserved ferry tram on Mill Point Road, South Perth. It ran between Como and Mends Street from 1922 to 1950.",
+            "credit": "Photograph: Orderinchaos, 4 February 2022.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Perth_Ferry_Tram.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Como Jetty and Tram Artwork",
+              "url": "https://www.wapublicartinventory.com/inventory/como-jetty-and-tram-artwork"
+            }
+          ],
+          "mapsQuery": "Melville Parade and Preston Street, Como WA"
         },
         {
           "id": "bali-burns",
@@ -1713,6 +1801,90 @@
           }
         },
         {
+          "id": "percy-buttons",
+          "sort": "2006-10-12",
+          "dateLabel": "2006",
+          "title": "Percy Button in the Hay Street Mall",
+          "place": "Hay Street Mall, south side, east of London Court, Perth",
+          "hook": "A bronze acrobat stands on his hands in the Hay Street Mall. He is Percy Button, the street entertainer who turned somersaults here for spare change.",
+          "more": [
+            "Joan Walsh-Smith and Charles Smith made the sculpture in 2006 for the City of Perth. The Lord Mayor launched it on 12 October 2006.",
+            "Percy Button lived from 1892 to 1954. From the 1920s to the 1950s he performed outside the theatres that stood in what is now the mall: the Theatre Royal, the Ambassador and His Majesty's Theatre.",
+            "People knew him for his grubbiness. In November 1929 the newspaper The Mirror dressed him in a long-tailed suit and asked readers to guess who the cleaned-up man was."
+          ],
+          "image": {
+            "src": "images/percy-button-statue-hay-street-2024.jpg",
+            "alt": "A bronze statue of a man doing a handstand on a paved mall, with a hat on the ground",
+            "caption": "The statue of Percy Button in the Hay Street Mall, January 2024.",
+            "credit": "Photograph: Gnangarra, 31 January 2024.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perth_west_Jan2024_gn-26.jpg",
+            "licence": "CC BY 2.5 AU"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Percy Buttons",
+              "url": "https://www.wapublicartinventory.com/inventory/percybuttons"
+            }
+          ],
+          "mapsQuery": "Percy Button statue, Hay Street Mall, Perth WA"
+        },
+        {
+          "id": "trolley-pole-banners",
+          "sort": "2007-01-02",
+          "dateLabel": "2007",
+          "title": "The Trolley Pole Banners",
+          "place": "Stirling Highway at Louise Street, Marita Street and Waroongah Street, Nedlands",
+          "hook": "Six old trolley-bus poles along Stirling Highway now carry banners of boats, planes, baths, trams and a trolley bus.",
+          "more": [
+            "Tony Pankiw made the banners. The Nedlands Cultural and Community Society gifted the series to the City of Nedlands in 2007.",
+            "The poles are among the few leftovers of the trolley-bus route along Stirling Highway. The banners show Carnaby boats, Catalina flying boats, the Nedlands Baths and jetty, trams at the baths, a trolley bus in Nedlands, and yachts on the Swan River.",
+            "The picture here is a Perth trolley bus in 1951. The banners are not shown."
+          ],
+          "image": {
+            "src": "images/perth-trolleybus-57-1951.jpg",
+            "alt": "A trolley bus numbered 57 on a city street, with poles reaching up to overhead wires",
+            "caption": "Perth trolley bus number 57 in Wellington Street, 1951. The Nedlands banners are not shown.",
+            "credit": "Unknown photographer, 1951, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perth_trolleybus_number_57_-_1951.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "City of Nedlands: Trolley Poles, Tony Pankiw",
+              "url": "https://www.nedlands.wa.gov.au/public-art/trolley-poles-tony-pankiw"
+            }
+          ],
+          "mapsQuery": "Stirling Highway and Louise Street, Nedlands WA"
+        },
+        {
+          "id": "eliza-crawley-baths",
+          "sort": "2007-10-15",
+          "dateLabel": "2007",
+          "title": "Eliza, diving into Matilda Bay",
+          "place": "Matilda Bay, off Mounts Bay Road, Crawley",
+          "hook": "A bronze diver stands on a platform in the river at Matilda Bay, about 15 metres from the shore, arms raised and ready to dive.",
+          "more": [
+            "Tony Jones and Ben Jones made Eliza. The City of Perth commissioned the sculpture, and the Lord Mayor unveiled it on 15 October 2007.",
+            "Eliza remembers the Crawley Baths, a timber swimming place on this shore. The baths opened on 7 February 1914 and were the largest enclosed swimming water in the southern hemisphere. They were pulled down in 1964.",
+            "The statue is named after Mount Eliza, which James Stirling named for Eliza Darling, wife of the Governor of New South Wales."
+          ],
+          "image": {
+            "src": "images/eliza-matilda-bay-2011.jpg",
+            "alt": "A bronze figure of a diver standing on a post in the river, arms raised",
+            "caption": "Eliza in Matilda Bay, January 2011.",
+            "credit": "Photograph: Moondyne, 12 January 2011.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eliza_(artwork)_001.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Eliza",
+              "url": "https://www.wapublicartinventory.com/inventory/eliza"
+            }
+          ],
+          "mapsQuery": "Eliza sculpture, Matilda Bay, Crawley WA"
+        },
+        {
           "id": "monument-migrants",
           "sort": "2008-01-13",
           "dateLabel": "13 January 2008",
@@ -1771,6 +1943,38 @@
             }
           ],
           "mapsQuery": "Western Australian Museum Boola Bardip, 14 Francis Street, Perth WA"
+        },
+        {
+          "id": "age-shall-not-weary-them",
+          "sort": "2015-04-25",
+          "dateLabel": "2015",
+          "title": "Age Shall Not Weary Them",
+          "place": "Subiaco Fallen Soldiers Memorial, Rokeby Road, Subiaco",
+          "hook": "A bronze young man sits on the steps of the Subiaco Fallen Soldiers Memorial, looking down at a soldier's hat beside him.",
+          "more": [
+            "Greg James made the sculpture. The City of Subiaco commissioned it in 2015, partly funded by the Department of Veterans' Affairs, for the centenary of the landing at Anzac Cove. It was unveiled on 25 April 2015.",
+            "The memorial behind him was built in 1923 for the Subiaco residents who died in the First World War.",
+            "The young man is in ordinary clothes. The sculpture shows a young man thinking about the decision to enlist."
+          ],
+          "image": {
+            "src": "images/age-shall-not-weary-them-subiaco-2020.jpg",
+            "alt": "A bronze statue of a young man sitting on stone steps, looking down at a hat beside him",
+            "caption": "Age Shall Not Weary Them on the steps of the Subiaco memorial, June 2020.",
+            "credit": "Photograph: Pauldavidbourke, 8 June 2020.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:AgeShallNotWearyThem.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "City of Subiaco: the memorial and the sculpture",
+              "url": "https://www.subiaco.wa.gov.au/see-do/good-to-know/news/100-year-anniversary-of-memorial-79a3610b/"
+            },
+            {
+              "label": "WA Public Art Inventory: Age Shall Not Weary Them",
+              "url": "https://www.wapublicartinventory.com/inventory/age-shall-not-weary-them"
+            }
+          ],
+          "mapsQuery": "Subiaco War Memorial, Rokeby Road, Subiaco WA"
         },
         {
           "id": "first-contact",
@@ -1861,6 +2065,30 @@
             }
           ],
           "mapsQuery": "Wireless Hill Park, Ardross WA"
+        },
+        {
+          "id": "an-gorta-mor",
+          "sort": "2017-10-09",
+          "dateLabel": "2017",
+          "title": "An Gorta Mór, the Irish Famine memorial",
+          "place": "Market Square, south side near Roberts Road, Subiaco",
+          "hook": "In Market Square, Subiaco, a bronze grieving woman sits at the centre of a spiral path of green and red granite.",
+          "more": [
+            "Charles Smith and Joan Walsh-Smith designed and made the memorial. The Western Australian Irish Famine Commemoration raised the funds, and the City of Subiaco contributed $25,000. It was inaugurated on 9 October 2017.",
+            "An Gorta Mór means the Great Hunger. The memorial remembers the Irish famine of 1845 to 1852, and the Irish people who were driven from Ireland, including those who came to Western Australia.",
+            "The green granite stands for Ireland and the red granite for Australia. A famine prayer is set into the path."
+          ],
+          "links": [
+            {
+              "label": "Irish Bride Ships: WA Famine memorial",
+              "url": "https://www.irishbrideshipswa.com.au/wa-famine-memorial/"
+            },
+            {
+              "label": "WA Public Art Inventory: An Gorta Mór",
+              "url": "https://www.wapublicartinventory.com/inventory/an-gorta-mor"
+            }
+          ],
+          "mapsQuery": "Market Square Park, Subiaco WA"
         },
         {
           "id": "wirin",
@@ -2020,6 +2248,34 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Nicky_Winmar.jpg",
             "licence": "CC BY-SA 4.0"
           }
+        },
+        {
+          "id": "windows-into-the-past",
+          "sort": "2020-01-01",
+          "dateLabel": "2020",
+          "title": "Windows into the Past",
+          "place": "Annie Dorrington Park, Mount Claremont",
+          "hook": "Two peaked roof shapes stand in Annie Dorrington Park, next to Montgomery Hall, with pictures cut into the metal.",
+          "more": [
+            "Tony Pankiw made the sculpture. The City of Nedlands commissioned it in 2019 and acquired it in 2020.",
+            "The small roof carries motifs of the artist Annie Dorrington, who lived for a time at Montgomery Hall and was one of the artists who helped design the Australian flag.",
+            "The larger roof shows what the hall has held over the years: dances, theatre, movie nights, children on scooters and weddings. People can sit on parts of the sculpture."
+          ],
+          "image": {
+            "src": "images/annie-dorrington-1901.jpg",
+            "alt": "A black and white portrait of a woman in profile, wearing a light dress",
+            "caption": "Annie Dorrington, 1901. The sculpture in the park named for her is not shown.",
+            "credit": "Unknown photographer, 1901, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annie_Dorrington.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "City of Nedlands: Windows into the Past, Tony Pankiw",
+              "url": "https://www.nedlands.wa.gov.au/public-art/windows-into-the-past-tony-pankiw"
+            }
+          ],
+          "mapsQuery": "Annie Dorrington Park, Mount Claremont WA"
         },
         {
           "id": "boola-bardip",

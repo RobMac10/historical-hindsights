@@ -2863,6 +2863,12 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Licence: CC BY 2.5
 - Source: https://commons.wikimedia.org/wiki/File:London_Court_Perth,_smc.jpg
 
+- Jousting knights above the clock at the Hay Street entrance to London Court, June 2006.
+- File: images/london-court-jousting-knights-2006.jpg
+- Credit: Photograph: SeanMack, 28 June 2006, via Wikimedia Commons.
+- Licence: CC BY 2.5
+- Source: https://commons.wikimedia.org/wiki/File:London_Court_Perth,_WA,_Closeup.jpg
+
 
 ## Fremantle: new cards (v41, local only)
 

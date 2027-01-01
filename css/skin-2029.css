@@ -709,6 +709,11 @@ body.has-top-bar a.back[href="#/"] { display: none; }
 a.tour-stop-title { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .tour-stop-place { margin: 0; color: var(--muted); font-size: .94rem; }
 .tour-stop-note { margin: 0 0 .7rem; line-height: 1.55; }
+.council-photo { margin: 0 0 .55rem; }
+.council-photo-link { display: block; border-radius: .5rem; overflow: hidden; }
+.council-photo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 340px; margin: 0 auto; border-radius: .5rem; background: #07122a; }
+.council-photo figcaption { margin-top: .35rem; color: var(--muted); font-size: .8rem; line-height: 1.4; overflow-wrap: anywhere; }
+.council-photo figcaption a { color: var(--accent); }
 .tour-stop-action { margin: .45rem 0 0; }
 .tour-stop-link { color: var(--accent); font-weight: 700; display: inline-block; padding: .3rem 0; overflow-wrap: anywhere; }
 @media (min-width: 42rem) {

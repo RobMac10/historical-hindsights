@@ -3445,6 +3445,8 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 
 ## Local council history in art
 
+The list uses resized copies of the story cards' photographs, stored in images/tours/. Each copy has the same photographer, credit, licence and source as the original photograph listed in these credits.
+
 ### Map of public artwork locations
 
 - Road map of Perth and Fremantle showing the locations of the public artworks.

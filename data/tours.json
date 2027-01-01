@@ -22,7 +22,13 @@
             "region": "perth",
             "id": "percy-buttons"
           },
-          "number": 1
+          "number": 1,
+          "thumbnail": {
+            "src": "images/tours/percy-button-statue-hay-street-2024.webp",
+            "original": "images/percy-button-statue-hay-street-2024.jpg",
+            "width": 481,
+            "height": 720
+          }
         },
         {
           "title": "The AMP statue: from William Street to Floreat Waters",
@@ -33,7 +39,13 @@
             "region": "perth",
             "id": "amp-statue"
           },
-          "number": 2
+          "number": 2,
+          "thumbnail": {
+            "src": "images/tours/amp-chambers-perth-1929-large.webp",
+            "original": "images/amp-chambers-perth-1929-large.jpg",
+            "width": 720,
+            "height": 595
+          }
         },
         {
           "title": "The Unidentified Photographer",
@@ -44,7 +56,13 @@
             "region": "perth",
             "id": "unidentified-photographer"
           },
-          "number": 3
+          "number": 3,
+          "thumbnail": {
+            "src": "images/tours/unidentified-photographer-barracks-arch-2019.webp",
+            "original": "images/unidentified-photographer-barracks-arch-2019.jpg",
+            "width": 535,
+            "height": 720
+          }
         },
         {
           "title": "The Alexander Forrest statue",
@@ -55,7 +73,13 @@
             "region": "perth",
             "id": "alexander-forrest-statue"
           },
-          "number": 4
+          "number": 4,
+          "thumbnail": {
+            "src": "images/tours/alexander-forrest-statue-stirling-gardens.webp",
+            "original": "images/alexander-forrest-statue-stirling-gardens.jpg",
+            "width": 540,
+            "height": 720
+          }
         },
         {
           "title": "Memory Markers at Stirling Gardens",
@@ -66,7 +90,13 @@
             "region": "perth",
             "id": "memory-markers"
           },
-          "number": 5
+          "number": 5,
+          "thumbnail": {
+            "src": "images/tours/memory-markers-stirling-gardens.webp",
+            "original": "images/memory-markers-stirling-gardens.jpg",
+            "width": 720,
+            "height": 595
+          }
         },
         {
           "title": "The Talbot Hobbs Memorial",
@@ -77,7 +107,13 @@
             "region": "perth",
             "id": "talbot-hobbs-memorial"
           },
-          "number": 6
+          "number": 6,
+          "thumbnail": {
+            "src": "images/tours/talbot-hobbs-memorial-perth-2012.webp",
+            "original": "images/talbot-hobbs-memorial-perth-2012.jpg",
+            "width": 720,
+            "height": 540
+          }
         },
         {
           "title": "The De Vlamingh Memorial Sundial",
@@ -88,7 +124,13 @@
             "region": "perth",
             "id": "de-vlamingh-sundial"
           },
-          "number": 7
+          "number": 7,
+          "thumbnail": {
+            "src": "images/tours/de-vlamingh-sundial-perth-2008.webp",
+            "original": "images/de-vlamingh-sundial-perth-2008.jpg",
+            "width": 540,
+            "height": 720
+          }
         },
         {
           "title": "The Sir Charles Court statue",
@@ -99,7 +141,13 @@
             "region": "perth",
             "id": "charles-court-statue"
           },
-          "number": 8
+          "number": 8,
+          "thumbnail": {
+            "src": "images/tours/charles-court-statue-perth-2013.webp",
+            "original": "images/charles-court-statue-perth-2013.jpg",
+            "width": 720,
+            "height": 540
+          }
         },
         {
           "title": "The John Septimus Roe statue",
@@ -110,7 +158,13 @@
             "region": "perth",
             "id": "john-septimus-roe-statue"
           },
-          "number": 9
+          "number": 9,
+          "thumbnail": {
+            "src": "images/tours/john-septimus-roe-statue-perth-2022.webp",
+            "original": "images/john-septimus-roe-statue-perth-2022.jpg",
+            "width": 540,
+            "height": 720
+          }
         },
         {
           "title": "The Heritage Map of old East Perth",
@@ -167,7 +221,13 @@
             "region": "perth",
             "id": "age-shall-not-weary-them"
           },
-          "number": 13
+          "number": 13,
+          "thumbnail": {
+            "src": "images/tours/age-shall-not-weary-them-subiaco-2020.webp",
+            "original": "images/age-shall-not-weary-them-subiaco-2020.jpg",
+            "width": 540,
+            "height": 720
+          }
         },
         {
           "title": "An Gorta Mór, the Irish Famine memorial",
@@ -190,7 +250,13 @@
             "region": "perth",
             "id": "lake-monger-galup"
           },
-          "number": 15
+          "number": 15,
+          "thumbnail": {
+            "src": "images/tours/lake-monger-jetty-c1914.webp",
+            "original": "images/lake-monger-jetty-c1914.jpg",
+            "width": 720,
+            "height": 450
+          }
         }
       ]
     },
@@ -206,7 +272,13 @@
             "region": "perth",
             "id": "eliza-crawley-baths"
           },
-          "number": 16
+          "number": 16,
+          "thumbnail": {
+            "src": "images/tours/eliza-matilda-bay-2011.webp",
+            "original": "images/eliza-matilda-bay-2011.jpg",
+            "width": 720,
+            "height": 540
+          }
         },
         {
           "title": "The Trolley Pole Banners",
@@ -246,7 +318,13 @@
             "region": "fremantle",
             "id": "john-curtin-statue"
           },
-          "number": 19
+          "number": 19,
+          "thumbnail": {
+            "src": "images/tours/john-curtin-statue-fremantle-2005.webp",
+            "original": "images/john-curtin-statue-fremantle-2005.jpg",
+            "width": 540,
+            "height": 720
+          }
         },
         {
           "title": "The Marmion Memorial",
@@ -257,7 +335,13 @@
             "region": "fremantle",
             "id": "marmion-memorial"
           },
-          "number": 20
+          "number": 20,
+          "thumbnail": {
+            "src": "images/tours/marmion-memorial-fremantle-2025.webp",
+            "original": "images/marmion-memorial-fremantle-2025.jpg",
+            "width": 720,
+            "height": 405
+          }
         },
         {
           "title": "Pietro Porcelli at work",
@@ -268,7 +352,13 @@
             "region": "fremantle",
             "id": "pietro-porcelli-statue"
           },
-          "number": 21
+          "number": 21,
+          "thumbnail": {
+            "src": "images/tours/pietro-porcelli-statue-fremantle.webp",
+            "original": "images/pietro-porcelli-statue-fremantle.jpg",
+            "width": 540,
+            "height": 720
+          }
         },
         {
           "title": "The Hughie Edwards statue",
@@ -279,7 +369,13 @@
             "region": "fremantle",
             "id": "hughie-edwards-statue"
           },
-          "number": 22
+          "number": 22,
+          "thumbnail": {
+            "src": "images/tours/hughie-edwards-statue-fremantle.webp",
+            "original": "images/hughie-edwards-statue-fremantle.jpg",
+            "width": 480,
+            "height": 720
+          }
         }
       ]
     },
@@ -331,7 +427,13 @@
             "region": "perth",
             "id": "mary-durack-storyteller"
           },
-          "number": 26
+          "number": 26,
+          "thumbnail": {
+            "src": "images/tours/mary-durack-storyteller-burswood.webp",
+            "original": "images/mary-durack-storyteller-burswood.jpg",
+            "width": 540,
+            "height": 720
+          }
         }
       ]
     },

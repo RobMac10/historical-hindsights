@@ -1857,12 +1857,30 @@ function renderTours() {
       const action = href
         ? `<a class="tour-stop-link" href="${href}">Read the story</a>`
         : (item.link ? `<a class="tour-stop-link" href="${esc(item.link.url)}" target="_blank" rel="noopener noreferrer">${esc(item.link.label)}</a>` : "");
+      const card = item.card && regions[item.card.region] ? findPoint(regions[item.card.region], item.card.id) : null;
+      const photo = card ? card.image : item.image;
+      const thumb = photo && item.thumbnail && item.thumbnail.original === photo.src ? item.thumbnail : null;
+      let photoHTML = "";
+      if (photo && photo.src) {
+        const photoSrc = thumb ? thumb.src : photo.src;
+        const dimensions = thumb ? ' width="' + esc(thumb.width) + '" height="' + esc(thumb.height) + '"' : "";
+        const img = '<img src="' + esc(photoSrc) + '?v=106" alt="' + esc(photo.alt || item.title) + '"' + dimensions + ' loading="lazy" decoding="async">';
+        const picture = href
+          ? '<a class="council-photo-link" href="' + href + '" aria-label="Read the story: ' + esc(item.title) + '">' + img + '</a>'
+          : img;
+        const credit = esc(photo.credit || "") + (photo.licence ? ' ' + esc(photo.licence) + '.' : "");
+        const source = photo.sourceUrl
+          ? ' <a href="' + esc(photo.sourceUrl) + '" target="_blank" rel="noopener noreferrer">Source</a>'
+          : "";
+        photoHTML = '<figure class="council-photo">' + picture + '<figcaption>' + credit.trim() + source + '</figcaption></figure>';
+      }
       return `<li class="council-item" id="council-artwork-${item.number}">
         <div class="council-item-head">
           <span class="council-num" aria-hidden="true">${item.number}</span>
           <div><h3>${title}</h3><p class="tour-stop-place">${esc(item.place)}</p></div>
         </div>
         ${item.note ? `<p class="tour-stop-note">${esc(item.note)}</p>` : ""}
+        ${photoHTML}
         ${action ? `<p class="tour-stop-action">${action}</p>` : ""}
       </li>`;
     }).join("");

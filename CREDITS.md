@@ -3343,3 +3343,10 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Leederville_hotel.jpg
 
+### Lake Monger (Galup): AMP Chambers and statue (lake-monger-galup)
+
+- AMP Chambers, at the corner of William Street and St George's Terrace, Perth, around 1929. The statue stands on the corner of the roof.
+- File: images/amp-chambers-perth-1929.jpg
+- Credit: Unknown photographer, State Library of Western Australia, via Wikimedia Commons.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:AMP_Chambers,_Perth.jpg

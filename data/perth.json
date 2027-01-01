@@ -236,6 +236,111 @@
           "title": "Lake Monger (Galup)",
           "place": "Galup (formerly Lake Monger), Perth",
           "hook": "Look at the 1833 town plan below. Just north of early Perth lay the Great Lakes District, a chain of lakes and swamps that included Lake Monger, Herdsman Lake and Lake Kingsford.",
+          "opening": {
+            "title": "The Galup Arts Project and the AMP statue",
+            "intro": "Choose a story below. You can read about the artists who tell Galup's history, or follow a statue from the middle of Perth to another lake.",
+            "panels": [
+              {
+                "id": "arts",
+                "tab": "Galup Arts Project",
+                "title": "The Galup Arts Project",
+                "intro": "Noongar theatre-maker Ian Wilkes and artist and filmmaker Poppy van Oorde-Grainger began the Galup Arts Project in 2017. Same Drum produces it.",
+                "steps": [
+                  {
+                    "date": "2021",
+                    "title": "A walking performance",
+                    "text": "For Perth Festival 2021, audiences walked around the lake in an interactive performance made especially for Galup, with Ian Wilkes as their guide."
+                  },
+                  {
+                    "date": "2022",
+                    "title": "Virtual reality",
+                    "text": "The Galup VR Experience launched at the WA Museum Boola Bardip. You wear a headset to join Ian Wilkes and his son at the lake while hearing about its history."
+                  },
+                  {
+                    "date": "On tour",
+                    "title": "Screenings away from the lake",
+                    "text": "The virtual reality artwork toured with Art on the Move in 2024 and 2025, and Same Drum still takes bookings for screenings."
+                  },
+                  {
+                    "date": "Now",
+                    "title": "Permanent artworks for Galup",
+                    "text": "Guided by Elders of the local Aboriginal people, the two artists are making permanent sound and visual artworks for the lake."
+                  }
+                ],
+                "links": [
+                  {
+                    "label": "Learn more at Same Drum",
+                    "url": "https://www.samedrum.com/galup"
+                  },
+                  {
+                    "label": "PerthNow, 6 July 2022",
+                    "url": "https://www.perthnow.com.au/local-news/perthnow-central/shining-light-on-an-invisible-truth-galup-in-the-spotlight-for-naidoc-week--c-7395882"
+                  },
+                  {
+                    "label": "WA Museum: Galup VR Experience",
+                    "url": "https://visit.museum.wa.gov.au/boolabardip/galup-vr-experience"
+                  },
+                  {
+                    "label": "Same Drum and ATOM study guide (PDF)",
+                    "url": "https://library.vincent.wa.gov.au/Profiles/library/Assets/ClientData/Local_History_Centre/Projects_/SG_Galup_VR_Experience_2023.pdf"
+                  }
+                ],
+                "image": {
+                  "src": "images/lake-monger-northern-shore-2021.jpg",
+                  "alt": "Lake Monger under a blue sky, with reeds in the foreground and the Perth city skyline across the water",
+                  "caption": "Lake Monger, now called Galup, seen from its northern shore in October 2021.",
+                  "credit": "Photograph: Calistemon, 7 October 2021, via Wikimedia Commons.",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_shore_of_Lake_Monger,_October_2021_01.jpg",
+                  "licence": "CC BY-SA 4.0"
+                }
+              },
+              {
+                "id": "statue",
+                "tab": "The AMP statue",
+                "title": "The AMP statue from William Street",
+                "intro": "Look at the roof in this photograph. That's Pietro Porcelli's 3.7-metre bronze statue of Eirene, the goddess of peace and plenty, with a man, a woman and a child beside her.",
+                "image": {
+                  "src": "images/amp-chambers-perth-1929.jpg",
+                  "alt": "Black and white photograph of the AMP Chambers building on a street corner, with a statue on top of its corner roof",
+                  "caption": "AMP Chambers, at the corner of William Street and St George's Terrace, Perth, around 1929. The statue stands on the corner of the roof.",
+                  "credit": "Unknown photographer, State Library of Western Australia, via Wikimedia Commons.",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMP_Chambers,_Perth.jpg",
+                  "licence": "Public domain"
+                },
+                "steps": [
+                  {
+                    "date": "1914",
+                    "title": "On top of AMP Chambers",
+                    "text": "Workers put the statue on the roof in October 1914."
+                  },
+                  {
+                    "date": "1972",
+                    "title": "Taken down and saved",
+                    "text": "The statue was removed on 19 March 1972, when the building was demolished. Collector Lew Whiteman bought it."
+                  },
+                  {
+                    "date": "After 1994",
+                    "title": "Moved to Floreat Waters",
+                    "text": "After Whiteman died, developers bought the statue at auction and placed it in a lake at Floreat Waters, on the western side of Herdsman Lake. Published accounts place it at Floreat Waters."
+                  }
+                ],
+                "note": {
+                  "title": "Oral history note: the reported move to Lake Monger",
+                  "text": "In a 2018 Town of Cambridge oral history interview, a local woman said she had been told that figures of a man, a woman and a couple of children from the AMP building on the corner of William Street had been moved onto a pedestal in Lake Monger. She looked for them on the day of the interview and couldn't find them. No independent record has confirmed that these figures were ever at Lake Monger."
+                },
+                "links": [
+                  {
+                    "label": "Museum of Perth: AMP Chambers",
+                    "url": "https://www.museumofperth.com.au/amp-chambers"
+                  },
+                  {
+                    "label": "Town of Cambridge oral history interview, 2018 (PDF)",
+                    "url": "https://purl.slwa.wa.gov.au/slwa_b6105277_2.pdf"
+                  }
+                ]
+              }
+            ]
+          },
           "more": [
             "For tens of thousands of years, the local Aboriginal people lived with these wetlands and moved with the six seasons. Here they found water, water birds, gilgies, turtles and plant foods.",
             "On 3 May 1830, soldiers and settlers under Captain Frederick Irwin pursued a group of the local Aboriginal people into the reeds at Galup. Irwin wrote that the reeds were seven or eight feet high and that shots were fired. The oral history of the local Aboriginal people tells that a lot of people were killed there.",

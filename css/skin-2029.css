@@ -621,3 +621,34 @@ body.has-top-bar a.back[href="#/"] { display: none; }
   /* Trim a little sky from the cover photo so the buttons stay above the fold on phones */
   .cover-photo-screen .cover-hero { min-height: min(72vh, 44rem); }
 }
+
+/* Interactive opening for a story */
+.story-opening { margin: 1.2rem 0 1.6rem; padding: 1rem; border: 1px solid #8d7540; border-radius: 16px; background: linear-gradient(180deg, #16294d 0%, #0e1e3c 40%); color: #f3efe4; }
+.story-opening h2 { margin: 0 0 .6rem; color: #f0cf86; font-size: 1.55rem; line-height: 1.15; }
+.story-opening h3 { margin: 1.1rem 0 .6rem; color: #f3efe4; font-size: 1.3rem; line-height: 1.2; }
+.story-opening p { line-height: 1.5; }
+.opening-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: 1rem; }
+.opening-tab { min-height: 48px; padding: .65rem .5rem; border: 1px solid #e3bd63; border-radius: 12px; background: #07122a; color: #f3efe4; font: inherit; font-weight: 600; cursor: pointer; }
+.opening-tab[aria-selected="true"] { background: #e3bd63; color: #07122a; }
+.opening-tab:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.opening-panel[hidden] { display: none; }
+.opening-panel .figure { margin: 1rem 0; border-radius: 10px; overflow: hidden; }
+.opening-panel .figure img { width: 100%; height: auto; display: block; }
+.opening-panel figcaption { padding: .65rem .7rem; }
+.opening-steps { list-style: none; margin: 1.1rem 0; padding: 0; }
+.opening-steps li { display: grid; grid-template-columns: 4.6rem minmax(0, 1fr); gap: .65rem; padding: .8rem 0; border-top: 1px solid #2a3f68; }
+.opening-steps li:last-child { border-bottom: 1px solid #2a3f68; }
+.opening-date { color: #f0cf86; font-weight: 700; font-size: .95rem; }
+.opening-steps strong { display: block; margin-bottom: .2rem; }
+.opening-steps p { margin: 0; }
+.opening-note { margin: 1rem 0; padding: .85rem 1rem; border-left: 5px solid #e3bd63; border-radius: 8px; background: #07122a; }
+.opening-note h4 { margin: 0 0 .45rem; color: #f0cf86; font-size: 1rem; }
+.opening-note p { margin: 0; font-size: .95rem; }
+.opening-sources { display: flex; flex-direction: column; gap: .55rem; margin-bottom: 0; overflow-wrap: anywhere; }
+.opening-sources > span { color: #b9c3d6; font-size: .9rem; }
+.opening-sources a { color: #f0cf86; }
+.story-opening .opening-sources a.opening-primary { display: block; text-align: center; padding: .7rem .8rem; border-radius: 999px; background: #e3bd63; color: #07122a; font-weight: 700; text-decoration: none; }
+@media (min-width: 700px) {
+ .story-opening { padding: 1.4rem; }
+ .opening-steps li { grid-template-columns: 6rem minmax(0, 1fr); }
+}

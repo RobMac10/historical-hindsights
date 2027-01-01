@@ -78,8 +78,8 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=98").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=98`).then((r) => r.json()))
+      fetch("data/map.json?v=99").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=99`).then((r) => r.json()))
     ]);
     mapData = map;
     loaded.forEach((region) => {
@@ -217,7 +217,7 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=98" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=99" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
 
@@ -597,6 +597,45 @@ function placeholderHTML(point, kind) {
     : `<div class="${wrap}"><div class="stereo static">${body}</div></div>`;
 }
 
+function openingHTML(opening) {
+  if (!opening) return '';
+  const tabs = opening.panels.map((panel, i) => '<button type="button" class="opening-tab" role="tab" id="opening-tab-' + esc(panel.id) + '" aria-controls="opening-panel-' + esc(panel.id) + '" aria-selected="' + (i === 0) + '" tabindex="' + (i === 0 ? '0' : '-1') + '">' + esc(panel.tab) + '</button>').join('');
+  const panels = opening.panels.map((panel, i) =>
+    '<section class="opening-panel" role="tabpanel" id="opening-panel-' + esc(panel.id) + '" aria-labelledby="opening-tab-' + esc(panel.id) + '"' + (i === 0 ? '' : ' hidden') + '>' +
+    '<h3>' + esc(panel.title) + '</h3><p>' + esc(panel.intro) + '</p>' +
+    (panel.image ? figureHTML(panel.image) : '') +
+    '<ol class="opening-steps">' + panel.steps.map(step => '<li><span class="opening-date">' + esc(step.date) + '</span><div><strong>' + esc(step.title) + '</strong><p>' + esc(step.text) + '</p></div></li>').join('') + '</ol>' +
+    (panel.note ? '<aside class="opening-note"><h4>' + esc(panel.note.title) + '</h4><p>' + esc(panel.note.text) + '</p></aside>' : '') +
+    '<div class="opening-sources"><span>Read more:</span>' + panel.links.map((link, j) => '<a href="' + esc(link.url) + '" target="_blank" rel="noopener noreferrer"' + (j === 0 ? ' class="opening-primary"' : '') + '>' + esc(link.label) + '</a>').join('') + '</div></section>'
+  ).join('');
+  return '<section class="story-opening" aria-labelledby="opening-title"><h2 id="opening-title">' + esc(opening.title) + '</h2><p class="opening-intro">' + esc(opening.intro) + '</p><div class="opening-tabs" role="tablist" aria-label="Choose a story">' + tabs + '</div>' + panels + '</section>';
+}
+
+function bindOpening() {
+  const tabs = [...app.querySelectorAll('.opening-tab')];
+  function select(tab, focus) {
+    tabs.forEach(t => {
+      const active = t === tab;
+      t.setAttribute('aria-selected', active ? 'true' : 'false');
+      t.tabIndex = active ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !active;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(tab, false));
+    tab.addEventListener('keydown', event => {
+      let next = null;
+      if (event.key === 'ArrowRight') next = (i + 1) % tabs.length;
+      if (event.key === 'ArrowLeft') next = (i - 1 + tabs.length) % tabs.length;
+      if (event.key === 'Home') next = 0;
+      if (event.key === 'End') next = tabs.length - 1;
+      if (next !== null) { event.preventDefault(); select(tabs[next], true); }
+    });
+  });
+}
+
+
 function renderStory(regionId, pointId) {
   const region = regions[regionId];
   const point = region && findPoint(region, pointId);
@@ -619,7 +658,7 @@ function renderStory(regionId, pointId) {
       <p class="eyebrow">${(point.folklore ? 'Folklore and legends' : 'Arty Facts')}</p>
       <h1>${esc(point.title)}</h1>
       <p class="when">${esc(point.dateLabel)}${point.place ? ` · ${esc(point.place)}` : ""}</p>
-      <p class="hook">${esc(point.hook)}</p>
+      ${openingHTML(point.opening)}<p class="hook">${esc(point.hook)}</p>
       ${doc}
       ${more ? `<div class="more"><h2>More</h2>${more}</div>` : ""}
       ${mapsButton(point)}
@@ -631,6 +670,7 @@ function renderStory(regionId, pointId) {
   document.getElementById("closeStory").addEventListener("click", () => {
     location.hash = `#/region/${regionId}`;
   });
+  if (point.opening) bindOpening();
   if (point.document) bindDocument(point.document);
   bindStoryExtras();
   window.scrollTo(0, 0);
@@ -804,6 +844,7 @@ function renderCredits() {
     regions[id].sections.forEach((section) => {
       section.points.forEach((point) => {
         add(point.image);
+        if (point.opening) (point.opening.panels || []).forEach((panel) => add(panel.image));
         if (point.document && point.document.image) add(point.document.image);
         (point.anecdotes || []).forEach((a) => (a.images || []).forEach(add));
       });

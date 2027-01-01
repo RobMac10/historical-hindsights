@@ -182,7 +182,6 @@ function addTopBar() {
 
 const renderPage = render;
 render = function () {
-  clearCouncilMaps();
   renderPage();
   addTopBar();
 };
@@ -1847,21 +1846,10 @@ function showSearchResults() {
 
 
 // Local council history in art: one list of public artworks, grouped by area.
-let councilMapObserver = null;
-let councilMaps = [];
-
-function clearCouncilMaps() {
-  if (councilMapObserver) councilMapObserver.disconnect();
-  councilMapObserver = null;
-  councilMaps.forEach((map) => map.remove());
-  councilMaps = [];
-}
-
 function renderTours() {
   if (!toursData) return renderHome();
   document.title = `${toursData.title} — Historical Hindsights`;
   const image = toursData.image;
-  const all = toursData.areas.flatMap((area) => area.items);
   const areas = toursData.areas.map((area) => {
     const items = area.items.map((item) => {
       const href = item.card ? `#/region/${esc(item.card.region)}/${esc(item.card.id)}` : "";
@@ -1875,7 +1863,6 @@ function renderTours() {
           <div><h3>${title}</h3><p class="tour-stop-place">${esc(item.place)}</p></div>
         </div>
         ${item.note ? `<p class="tour-stop-note">${esc(item.note)}</p>` : ""}
-        <div class="council-mini-map" id="council-map-${item.number}" role="region" aria-label="Map showing ${esc(item.title)}"></div>
         ${action ? `<p class="tour-stop-action">${action}</p>` : ""}
       </li>`;
     }).join("");
@@ -1897,44 +1884,4 @@ function renderTours() {
     ${areas}
     <p class="zoom-map-back"><a class="primary" href="#/">Back to contents</a></p>
   </div>`;
-
-  const draw = (el) => {
-    if (el.dataset.ready) return;
-    el.dataset.ready = "1";
-    const item = all.find((x) => el.id === `council-map-${x.number}`);
-    if (!item) return;
-    if (typeof L === "undefined") {
-      el.innerHTML = '<p class="real-map-fallback">The map needs an internet connection.</p>';
-      return;
-    }
-    const map = L.map(el, {
-      scrollWheelZoom: false,
-      dragging: false,
-      touchZoom: false,
-      doubleClickZoom: false,
-      keyboard: true,
-      worldCopyJump: false
-    }).setView([item.lat, item.lng], 15);
-    councilMaps.push(map);
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 18,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
-    }).addTo(map);
-    const icon = L.divIcon({ className: "tour-marker", html: `<span>${item.number}</span>`, iconSize: [32, 32], iconAnchor: [16, 16] });
-    L.marker([item.lat, item.lng], { icon, title: item.title, alt: item.title, keyboard: false }).addTo(map);
-  };
-  const els = [...app.querySelectorAll(".council-mini-map")];
-  if ("IntersectionObserver" in window) {
-    councilMapObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          councilMapObserver.unobserve(entry.target);
-          draw(entry.target);
-        }
-      });
-    }, { rootMargin: "200px 0px" });
-    els.forEach((el) => councilMapObserver.observe(el));
-  } else {
-    els.forEach(draw);
-  }
 }

@@ -78,8 +78,8 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=99").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=99`).then((r) => r.json()))
+      fetch("data/map.json?v=100").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=100`).then((r) => r.json()))
     ]);
     mapData = map;
     loaded.forEach((region) => {
@@ -217,7 +217,7 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=99" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=100" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
 
@@ -599,16 +599,35 @@ function placeholderHTML(point, kind) {
 
 function openingHTML(opening) {
   if (!opening) return '';
-  const tabs = opening.panels.map((panel, i) => '<button type="button" class="opening-tab" role="tab" id="opening-tab-' + esc(panel.id) + '" aria-controls="opening-panel-' + esc(panel.id) + '" aria-selected="' + (i === 0) + '" tabindex="' + (i === 0 ? '0' : '-1') + '">' + esc(panel.tab) + '</button>').join('');
+  const single = opening.panels.length === 1;
+  const tabs = single ? '' : '<div class="opening-tabs" role="tablist" aria-label="Choose a story">' + opening.panels.map((panel, i) => '<button type="button" class="opening-tab" role="tab" id="opening-tab-' + esc(panel.id) + '" aria-controls="opening-panel-' + esc(panel.id) + '" aria-selected="' + (i === 0) + '" tabindex="' + (i === 0 ? '0' : '-1') + '">' + esc(panel.tab) + '</button>').join('') + '</div>';
   const panels = opening.panels.map((panel, i) =>
-    '<section class="opening-panel" role="tabpanel" id="opening-panel-' + esc(panel.id) + '" aria-labelledby="opening-tab-' + esc(panel.id) + '"' + (i === 0 ? '' : ' hidden') + '>' +
-    '<h3>' + esc(panel.title) + '</h3><p>' + esc(panel.intro) + '</p>' +
+    '<section class="opening-panel" id="opening-panel-' + esc(panel.id) + '"' + (single ? '' : ' role="tabpanel" aria-labelledby="opening-tab-' + esc(panel.id) + '"') + (i === 0 ? '' : ' hidden') + '>' +
+    (single ? '' : '<h3>' + esc(panel.title) + '</h3>') + '<p>' + esc(panel.intro) + '</p>' +
     (panel.image ? figureHTML(panel.image) : '') +
     '<ol class="opening-steps">' + panel.steps.map(step => '<li><span class="opening-date">' + esc(step.date) + '</span><div><strong>' + esc(step.title) + '</strong><p>' + esc(step.text) + '</p></div></li>').join('') + '</ol>' +
     (panel.note ? '<aside class="opening-note"><h4>' + esc(panel.note.title) + '</h4><p>' + esc(panel.note.text) + '</p></aside>' : '') +
     '<div class="opening-sources"><span>Read more:</span>' + panel.links.map((link, j) => '<a href="' + esc(link.url) + '" target="_blank" rel="noopener noreferrer"' + (j === 0 ? ' class="opening-primary"' : '') + '>' + esc(link.label) + '</a>').join('') + '</div></section>'
   ).join('');
-  return '<section class="story-opening" aria-labelledby="opening-title"><h2 id="opening-title">' + esc(opening.title) + '</h2><p class="opening-intro">' + esc(opening.intro) + '</p><div class="opening-tabs" role="tablist" aria-label="Choose a story">' + tabs + '</div>' + panels + '</section>';
+  return '<section class="story-opening" aria-labelledby="opening-title"><h2 id="opening-title">' + esc(opening.title) + '</h2>' + (opening.intro ? '<p class="opening-intro">' + esc(opening.intro) + '</p>' : '') + tabs + panels + '</section>';
+}
+
+
+function storyGalleryHTML(gallery) {
+  if (!gallery) return '';
+  return '<section class="story-gallery"><h2>' + esc(gallery.title) + '</h2>' +
+    (gallery.intro ? '<p>' + esc(gallery.intro) + '</p>' : '') +
+    gallery.images.map(figureHTML).join('') + '</section>';
+}
+
+function relatedStoryHTML(related) {
+  if (!related) return '';
+  return '<p class="related-story">' + esc(related.before) + '<a href="' + esc(related.url) + '">' + esc(related.label) + '</a>' + esc(related.after || '') + '</p>';
+}
+
+function storyNoteHTML(note) {
+  if (!note) return '';
+  return '<aside class="opening-note story-note"><h2>' + esc(note.title) + '</h2><p>' + esc(note.text) + '</p></aside>';
 }
 
 function bindOpening() {
@@ -658,9 +677,11 @@ function renderStory(regionId, pointId) {
       <p class="eyebrow">${(point.folklore ? 'Folklore and legends' : 'Arty Facts')}</p>
       <h1>${esc(point.title)}</h1>
       <p class="when">${esc(point.dateLabel)}${point.place ? ` · ${esc(point.place)}` : ""}</p>
-      ${openingHTML(point.opening)}<p class="hook">${esc(point.hook)}</p>
+      ${openingHTML(point.opening)}${relatedStoryHTML(point.related)}<p class="hook">${esc(point.hook)}</p>
       ${doc}
       ${more ? `<div class="more"><h2>More</h2>${more}</div>` : ""}
+      ${storyGalleryHTML(point.gallery)}
+      ${storyNoteHTML(point.note)}
       ${mapsButton(point)}
       ${links ? `<h2>Sources</h2><ul class="sources">${links}</ul>` : ""}
       ${storyExtrasHTML(regionId, pointId, point)}
@@ -847,6 +868,7 @@ function renderCredits() {
         if (point.opening) (point.opening.panels || []).forEach((panel) => add(panel.image));
         if (point.document && point.document.image) add(point.document.image);
         (point.anecdotes || []).forEach((a) => (a.images || []).forEach(add));
+        if (point.gallery) (point.gallery.images || []).forEach(add);
       });
     });
   });

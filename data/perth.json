@@ -237,40 +237,47 @@
           "place": "Galup (formerly Lake Monger), Perth",
           "hook": "Look at the 1833 town plan below. Just north of early Perth lay the Great Lakes District, a chain of lakes and swamps that included Lake Monger, Herdsman Lake and Lake Kingsford.",
           "opening": {
-            "title": "The Galup Arts Project and the AMP statue",
-            "intro": "Choose a story below. You can read about the artists who tell Galup's history, or follow a statue from the middle of Perth to another lake.",
+            "title": "The Galup Arts Project",
             "panels": [
               {
                 "id": "arts",
-                "tab": "Galup Arts Project",
                 "title": "The Galup Arts Project",
-                "intro": "Noongar theatre-maker Ian Wilkes and artist and filmmaker Poppy van Oorde-Grainger began the Galup Arts Project in 2017. Same Drum produces it.",
+                "intro": "The Galup Arts Project told the history of Galup through theatre and art.",
                 "steps": [
+                  {
+                    "date": "2017",
+                    "title": "The project began",
+                    "text": "Noongar theatre-maker Ian Wilkes and artist and filmmaker Poppy van Oorde-Grainger began the Galup Arts Project, which Same Drum produced."
+                  },
                   {
                     "date": "2021",
                     "title": "A walking performance",
-                    "text": "For Perth Festival 2021, audiences walked around the lake in an interactive performance made especially for Galup, with Ian Wilkes as their guide."
+                    "text": "For Perth Festival, audiences walked around the lake in an interactive performance made for Galup, with Ian Wilkes as their guide."
                   },
                   {
                     "date": "2022",
                     "title": "Virtual reality",
-                    "text": "The Galup VR Experience launched at the WA Museum Boola Bardip. You wear a headset to join Ian Wilkes and his son at the lake while hearing about its history."
+                    "text": "The Galup VR Experience launched at the WA Museum Boola Bardip, where visitors wore headsets to join Ian Wilkes and his son at the lake and hear about its history."
                   },
                   {
-                    "date": "On tour",
-                    "title": "Screenings away from the lake",
-                    "text": "The virtual reality artwork toured with Art on the Move in 2024 and 2025, and Same Drum still takes bookings for screenings."
+                    "date": "2024–25",
+                    "title": "Tour of regional WA",
+                    "text": "The Galup VR Experience toured regional Western Australia with Art on the Move."
                   },
                   {
-                    "date": "Now",
+                    "date": "Plans",
                     "title": "Permanent artworks for Galup",
-                    "text": "Guided by Elders of the local Aboriginal people, the two artists are making permanent sound and visual artworks for the lake."
+                    "text": "Guided by Elders of the local Aboriginal people, the two artists planned permanent sound and visual artworks for the lake."
                   }
                 ],
                 "links": [
                   {
-                    "label": "Learn more at Same Drum",
+                    "label": "Find out more about the Galup Arts Project",
                     "url": "https://www.samedrum.com/galup"
+                  },
+                  {
+                    "label": "Learn more at Art on the Move",
+                    "url": "https://artonthemove.art/exhibition/galup-vr-experience/"
                   },
                   {
                     "label": "PerthNow, 6 July 2022",
@@ -293,51 +300,6 @@
                   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_shore_of_Lake_Monger,_October_2021_01.jpg",
                   "licence": "CC BY-SA 4.0"
                 }
-              },
-              {
-                "id": "statue",
-                "tab": "The AMP statue",
-                "title": "The AMP statue from William Street",
-                "intro": "Look at the roof in this photograph. That's Pietro Porcelli's 3.7-metre bronze statue of Eirene, the goddess of peace and plenty, with a man, a woman and a child beside her.",
-                "image": {
-                  "src": "images/amp-chambers-perth-1929.jpg",
-                  "alt": "Black and white photograph of the AMP Chambers building on a street corner, with a statue on top of its corner roof",
-                  "caption": "AMP Chambers, at the corner of William Street and St George's Terrace, Perth, around 1929. The statue stands on the corner of the roof.",
-                  "credit": "Unknown photographer, State Library of Western Australia, via Wikimedia Commons.",
-                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMP_Chambers,_Perth.jpg",
-                  "licence": "Public domain"
-                },
-                "steps": [
-                  {
-                    "date": "1914",
-                    "title": "On top of AMP Chambers",
-                    "text": "Workers put the statue on the roof in October 1914."
-                  },
-                  {
-                    "date": "1972",
-                    "title": "Taken down and saved",
-                    "text": "The statue was removed on 19 March 1972, when the building was demolished. Collector Lew Whiteman bought it."
-                  },
-                  {
-                    "date": "After 1994",
-                    "title": "Moved to Floreat Waters",
-                    "text": "After Whiteman died, developers bought the statue at auction and placed it in a lake at Floreat Waters, on the western side of Herdsman Lake. Published accounts place it at Floreat Waters."
-                  }
-                ],
-                "note": {
-                  "title": "Oral history note: the reported move to Lake Monger",
-                  "text": "In a 2018 Town of Cambridge oral history interview, a local woman said she had been told that figures of a man, a woman and a couple of children from the AMP building on the corner of William Street had been moved onto a pedestal in Lake Monger. She looked for them on the day of the interview and couldn't find them. No independent record has confirmed that these figures were ever at Lake Monger."
-                },
-                "links": [
-                  {
-                    "label": "Museum of Perth: AMP Chambers",
-                    "url": "https://www.museumofperth.com.au/amp-chambers"
-                  },
-                  {
-                    "label": "Town of Cambridge oral history interview, 2018 (PDF)",
-                    "url": "https://purl.slwa.wa.gov.au/slwa_b6105277_2.pdf"
-                  }
-                ]
               }
             ]
           },
@@ -443,7 +405,13 @@
                 }
               ]
             }
-          ]
+          ],
+          "related": {
+            "before": "A story told about Lake Monger leads to a statue from William Street: see ",
+            "label": "The AMP statue",
+            "after": ".",
+            "url": "#/region/perth/amp-statue"
+          }
         },
         {
           "id": "midgegooroo-yagan",
@@ -875,6 +843,77 @@
             }
           ],
           "mapsQuery": "Perth Mosque, 427 William Street, Northbridge WA"
+        },
+        {
+          "id": "amp-statue",
+          "sort": "1914-10-01",
+          "dateLabel": "October 1914",
+          "title": "The AMP statue: from William Street to Floreat Waters",
+          "place": "Site of AMP Chambers, 140 St Georges Terrace, Perth",
+          "hook": "Look at the top of this building. That's Pietro Porcelli's 3.7-metre bronze statue of Eirene, the goddess of peace and plenty.",
+          "more": [
+            "Eirene holds a palm branch for peace and a cornucopia for plenty. Beside her are a man, who represents Labour, and a woman and a child sheltered beneath her palm branch. Underneath is the AMP motto, \"Amicus certus in re incerta\".",
+            "In October 1914, four men put the statue on the roof of AMP Chambers, on the corner of William Street and St Georges Terrace. They left their names written on a piece of wood inside the statue.",
+            "AMP decided to demolish the building in 1972. Antique collector Clive Rutty saved the statue, which was taken down on 19 March 1972. He sold it to collector Lew Whiteman for $1,000. When AMP later asked to buy it back, Whiteman refused.",
+            "After Whiteman died in 1994, land developers Sherwood Overseas bought the statue at auction. They placed it in the middle of a lake at Floreat Waters, on the western side of Herdsman Lake, where you can see it today."
+          ],
+          "image": {
+            "src": "images/amp-chambers-perth-1929-large.jpg",
+            "alt": "Black and white photograph of the AMP Chambers building on a street corner, with a statue on top of its corner roof",
+            "caption": "AMP Chambers, at the corner of William Street and St George's Terrace, Perth, in 1929. The statue stands on the corner of the roof.",
+            "credit": "Unknown photographer, State Library of Western Australia, 004116D, slwa_b1968126_1.",
+            "sourceUrl": "https://purl.slwa.wa.gov.au/slwa_b1968126_1",
+            "licence": "Public domain"
+          },
+          "note": {
+            "title": "Oral history note: the reported move to Lake Monger",
+            "text": "In a 2018 Town of Cambridge oral history interview, a local woman said she had been told that figures of a man, a woman and a couple of children from the AMP building on the corner of William Street had been moved onto a pedestal in Lake Monger. She looked for them on the day of the interview and couldn't find them. No independent record has confirmed that these figures were ever at Lake Monger."
+          },
+          "gallery": {
+            "title": "Herdsman Lake beside Floreat Waters today",
+            "intro": "The statue stands in a lake at Floreat Waters, beside the western side of Herdsman Lake. Here are some views of neighbouring Herdsman Lake, photographed in 2021.",
+            "images": [
+              {
+                "src": "images/herdsman-lake-western-shore-city-2021.jpg",
+                "alt": "Reeds and water on the western shore of Herdsman Lake, with the Perth skyline in the distance",
+                "caption": "The western shore of Herdsman Lake, looking towards the Perth city skyline, 6 October 2021.",
+                "credit": "Photograph: Calistemon, 2021, via Wikimedia Commons.",
+                "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_shore_of_Herdsman_Lake,_October_2021_03.jpg",
+                "licence": "CC BY-SA 4.0"
+              },
+              {
+                "src": "images/herdsman-lake-western-shore-trees-2021.jpg",
+                "alt": "Grass and trees along the western shore of Herdsman Lake under a clear blue sky",
+                "caption": "Grass and trees on the western shore of Herdsman Lake, 6 October 2021.",
+                "credit": "Photograph: Calistemon, 2021, via Wikimedia Commons.",
+                "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_shore_of_Herdsman_Lake,_October_2021_02.jpg",
+                "licence": "CC BY-SA 4.0"
+              },
+              {
+                "src": "images/herdsman-lake-panorama-2021.jpg",
+                "alt": "Wide view across Herdsman Lake with trees along the far shore",
+                "caption": "A wide view across Herdsman Lake, 16 January 2021.",
+                "credit": "Photograph: Zen5iuZ, 2021, via Wikimedia Commons.",
+                "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herdsman_Lake_Panorama.jpg",
+                "licence": "CC BY-SA 4.0"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Museum of Perth: AMP Chambers",
+              "url": "https://www.museumofperth.com.au/amp-chambers"
+            },
+            {
+              "label": "Wikipedia: 140 St Georges Terrace",
+              "url": "https://en.wikipedia.org/wiki/140_St_Georges_Terrace"
+            },
+            {
+              "label": "Town of Cambridge oral history interview, 2018 (PDF)",
+              "url": "https://purl.slwa.wa.gov.au/slwa_b6105277_2.pdf"
+            }
+          ],
+          "mapsQuery": "140 St Georges Terrace, Perth, Western Australia"
         },
         {
           "id": "anzac-cottage",

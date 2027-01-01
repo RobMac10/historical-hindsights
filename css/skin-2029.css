@@ -652,3 +652,11 @@ body.has-top-bar a.back[href="#/"] { display: none; }
  .story-opening { padding: 1.4rem; }
  .opening-steps li { grid-template-columns: 6rem minmax(0, 1fr); }
 }
+
+/* Additional photographs and notes within a story */
+.story-gallery { margin: 1.6rem 0; }
+.story-gallery .figure { margin: 1rem 0; border-radius: 10px; overflow: hidden; }
+.related-story { margin: 0 0 1.3rem; line-height: 1.5; }
+.related-story a { color: var(--accent-dark); font-weight: 700; }
+.story-note h2 { margin: 0 0 .45rem; color: #f0cf86; font-size: 1.1rem; }
+.story-note { color: #f3efe4; margin-bottom: 1.3rem; }

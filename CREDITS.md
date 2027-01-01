@@ -3343,10 +3343,29 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Leederville_hotel.jpg
 
-### Lake Monger (Galup): AMP Chambers and statue (lake-monger-galup)
+### The AMP statue: from William Street to Floreat Waters (amp-statue)
 
-- AMP Chambers, at the corner of William Street and St George's Terrace, Perth, around 1929. The statue stands on the corner of the roof.
-- File: images/amp-chambers-perth-1929.jpg
-- Credit: Unknown photographer, State Library of Western Australia, via Wikimedia Commons.
+- AMP Chambers, at the corner of William Street and St George's Terrace, Perth, in 1929. The statue stands on the corner of the roof.
+- File: images/amp-chambers-perth-1929-large.jpg
+- Credit: Unknown photographer, State Library of Western Australia, 004116D, slwa_b1968126_1.
 - Licence: Public domain
-- Source: https://commons.wikimedia.org/wiki/File:AMP_Chambers,_Perth.jpg
+- Licence note: Published in 1929 and in the public domain in Australia. The State Library of Western Australia's webpage carries its general personal-use notice; the same photograph is listed as public domain on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:AMP_Chambers,_Perth.jpg). Resized for the web.
+- Source: https://purl.slwa.wa.gov.au/slwa_b1968126_1
+
+- The western shore of Herdsman Lake, looking towards the Perth city skyline, 6 October 2021.
+- File: images/herdsman-lake-western-shore-city-2021.jpg
+- Credit: Photograph: Calistemon, 2021, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Resized for the web, shared under the same licence.
+- Source: https://commons.wikimedia.org/wiki/File:Western_shore_of_Herdsman_Lake,_October_2021_03.jpg
+
+- Grass and trees on the western shore of Herdsman Lake, 6 October 2021.
+- File: images/herdsman-lake-western-shore-trees-2021.jpg
+- Credit: Photograph: Calistemon, 2021, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Resized for the web, shared under the same licence.
+- Source: https://commons.wikimedia.org/wiki/File:Western_shore_of_Herdsman_Lake,_October_2021_02.jpg
+
+- A wide view across Herdsman Lake, 16 January 2021.
+- File: images/herdsman-lake-panorama-2021.jpg
+- Credit: Photograph: Zen5iuZ, 2021, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Resized for the web, shared under the same licence.
+- Source: https://commons.wikimedia.org/wiki/File:Herdsman_Lake_Panorama.jpg

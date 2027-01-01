@@ -1243,6 +1243,7 @@
           "hook": "On 6 March 1931, unemployed people marched to the Treasury Building, right at the spot from which every distance to and from Perth is measured.",
           "more": [
             "This spot is called Point Zero. It is on the south-east corner of the Old Treasury, also known as the State Buildings, at St Georges Terrace and Cathedral Avenue, the site of Western Australia's first General Post Office. Since 1925, all distances to and from Perth have been measured from here, and a plaque marking this was laid in 1975.",
+            "So why is Point Zero at this corner? This was the site of the General Post Office, and in colonial Australia road distances were measured from post offices. The post office moved to its new building in Forrest Place in 1923, and in 1925 this corner was officially adopted as the starting point for measuring distances. This part of Perth was also the centre of government, with the courts, police station, Treasury and Lands Department nearby.",
             "A new marker was put in when the buildings were refurbished in 2015, and the photograph at the top of this story shows the marker in 2016. Engineering Heritage Australia reports that the marker shown on its website was removed about 2020 and has not been replaced. Cathedral Square's website still describes Point Zero as the marker at this corner.",
             "That day in 1931, a huge crowd of unemployed men filled St Georges Terrace, with onlookers lining the footpaths. They had marched from the Esplanade to the Treasury Building to put their case to Premier James Mitchell.",
             "The Great Depression hit Western Australia hard. By June 1930 the West Australian reported that an estimated 3,250 men were out of work between Midland Junction and Fremantle, and that was only part of the true number. There was no unemployment benefit as we know it today. Married men could apply for sustenance, and single men relied mostly on charity.",
@@ -1267,6 +1268,22 @@
             {
               "label": "Engineering Heritage Australia: Point Zero",
               "url": "https://heritage.engineersaustralia.org.au/wiki/Place:Point_Zero"
+            },
+            {
+              "label": "inHerit: Perth General Post Office, Forrest Place",
+              "url": "https://inherit.dplh.wa.gov.au/Public/Inventory/Details/3b8436fb-4a09-4eaa-8d86-5005e76db08a"
+            },
+            {
+              "label": "inHerit: Central Government Offices (State Buildings)",
+              "url": "https://inherit.dplh.wa.gov.au/Public/Inventory/Details/b7a8e0b2-316e-4a96-8d63-c0523c236bc2"
+            },
+            {
+              "label": "inHerit: Central Government Offices assessment",
+              "url": "https://inherit.dplh.wa.gov.au/Admin/api/file/7cd0b0ac-a63d-4ae5-b25f-92ef12d1bbeb"
+            },
+            {
+              "label": "Australian Heritage Commission: Communication by Post, Telephones and Telegraph (archived)",
+              "url": "https://web.archive.org/web/20110315162705/http:/www.environment.gov.au/heritage/ahc/publications/commission/books/linking-a-nation/chapter-7.html"
             },
             {
               "label": "Commons Library: The 1931 Perth Treasury Building Riot",

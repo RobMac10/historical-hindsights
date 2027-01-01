@@ -261,7 +261,7 @@ function renderHome() {
       ${searchBoxHTML()}
       <p class="map-note">Numbers follow the order of settlement. Region areas are approximate.</p>
     </div>
-    <ol class="region-list">${toursCard}${mapCard}${list}</ol>
+    <ol class="region-list">${mapCard}${list}${toursCard}</ol>
     <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/teaching">Ways of teaching</a> · <a href="#/didyouknow">Did You Know?</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
     <section class="about-app" aria-labelledby="about-app-h">
       <h2 id="about-app-h">About this app</h2>

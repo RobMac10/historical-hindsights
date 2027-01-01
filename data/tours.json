@@ -14,7 +14,7 @@
       "name": "Perth city",
       "items": [
         {
-          "title": "Percy Button in the Hay Street Mall",
+          "title": "Memory markers",
           "place": "Hay Street Mall, south side, east of London Court, Perth",
           "lat": -31.954692,
           "lng": 115.859498,
@@ -24,10 +24,10 @@
           },
           "number": 1,
           "thumbnail": {
-            "src": "images/tours/percy-button-statue-hay-street-2024.webp",
-            "original": "images/percy-button-statue-hay-street-2024.jpg",
-            "width": 481,
-            "height": 720
+            "src": "images/tours/memory-markers-stirling-gardens.webp",
+            "original": "images/memory-markers-stirling-gardens.jpg",
+            "width": 720,
+            "height": 595
           }
         },
         {
@@ -82,23 +82,6 @@
           }
         },
         {
-          "title": "Memory Markers at Stirling Gardens",
-          "place": "South-western entrance to Stirling Gardens, Barrack Street and The Esplanade, Perth",
-          "lat": -31.957016,
-          "lng": 115.859252,
-          "card": {
-            "region": "perth",
-            "id": "memory-markers"
-          },
-          "number": 5,
-          "thumbnail": {
-            "src": "images/tours/memory-markers-stirling-gardens.webp",
-            "original": "images/memory-markers-stirling-gardens.jpg",
-            "width": 720,
-            "height": 595
-          }
-        },
-        {
           "title": "The Talbot Hobbs Memorial",
           "place": "Supreme Court Gardens, beside Barrack Street, Perth",
           "lat": -31.95799,
@@ -107,7 +90,7 @@
             "region": "perth",
             "id": "talbot-hobbs-memorial"
           },
-          "number": 6,
+          "number": 5,
           "thumbnail": {
             "src": "images/tours/talbot-hobbs-memorial-perth-2012.webp",
             "original": "images/talbot-hobbs-memorial-perth-2012.jpg",
@@ -124,7 +107,7 @@
             "region": "perth",
             "id": "de-vlamingh-sundial"
           },
-          "number": 7,
+          "number": 6,
           "thumbnail": {
             "src": "images/tours/de-vlamingh-sundial-perth-2008.webp",
             "original": "images/de-vlamingh-sundial-perth-2008.jpg",
@@ -141,7 +124,7 @@
             "region": "perth",
             "id": "charles-court-statue"
           },
-          "number": 8,
+          "number": 7,
           "thumbnail": {
             "src": "images/tours/charles-court-statue-perth-2013.webp",
             "original": "images/charles-court-statue-perth-2013.jpg",
@@ -158,7 +141,7 @@
             "region": "perth",
             "id": "john-septimus-roe-statue"
           },
-          "number": 9,
+          "number": 8,
           "thumbnail": {
             "src": "images/tours/john-septimus-roe-statue-perth-2022.webp",
             "original": "images/john-septimus-roe-statue-perth-2022.jpg",
@@ -176,7 +159,7 @@
             "label": "WA Public Art Inventory: Heritage Map",
             "url": "https://www.wapublicartinventory.com/inventory/heritagemap"
           },
-          "number": 10,
+          "number": 9,
           "image": {
             "src": "images/tours/east-perth-bunbury-bridge-c1935.webp",
             "alt": "Aerial view of East Perth and the Swan River, with Bunbury Bridge on the left.",
@@ -207,7 +190,7 @@
             "label": "WA Public Art Inventory: Celebrating the Coolbaroo League",
             "url": "https://www.wapublicartinventory.com/inventory/celebrating-the-coolbaroo-league"
           },
-          "number": 11,
+          "number": 10,
           "image": {
             "src": "images/tours/weld-square-2018.webp",
             "alt": "Trees and paths in the central area of Weld Square.",
@@ -233,7 +216,7 @@
             "label": "WA Public Art Inventory: Vietnamese Monument of Gratitude",
             "url": "https://www.wapublicartinventory.com/inventory/vietnamese-monument-of-gratitude"
           },
-          "number": 12,
+          "number": 11,
           "image": {
             "src": "images/tours/south-vietnamese-refugee-boats-1975.webp",
             "alt": "Small boats carrying Vietnamese people across the water.",
@@ -263,7 +246,7 @@
             "region": "perth",
             "id": "age-shall-not-weary-them"
           },
-          "number": 13,
+          "number": 12,
           "thumbnail": {
             "src": "images/tours/age-shall-not-weary-them-subiaco-2020.webp",
             "original": "images/age-shall-not-weary-them-subiaco-2020.jpg",
@@ -281,7 +264,7 @@
             "label": "WA Public Art Inventory: An Gorta Mór",
             "url": "https://www.wapublicartinventory.com/inventory/an-gorta-mor"
           },
-          "number": 14,
+          "number": 13,
           "image": {
             "src": "images/tours/irish-famine-potato-blight-c1847.webp",
             "alt": "Painting of an Irish family gathered around a pile of damaged potatoes.",
@@ -306,7 +289,7 @@
             "region": "perth",
             "id": "lake-monger-galup"
           },
-          "number": 15,
+          "number": 14,
           "thumbnail": {
             "src": "images/tours/lake-monger-jetty-c1914.webp",
             "original": "images/lake-monger-jetty-c1914.jpg",
@@ -328,7 +311,7 @@
             "region": "perth",
             "id": "eliza-crawley-baths"
           },
-          "number": 16,
+          "number": 15,
           "thumbnail": {
             "src": "images/tours/eliza-matilda-bay-2011.webp",
             "original": "images/eliza-matilda-bay-2011.jpg",
@@ -346,7 +329,7 @@
             "label": "City of Nedlands: Trolley Poles, Tony Pankiw",
             "url": "https://www.nedlands.wa.gov.au/public-art/trolley-poles-tony-pankiw"
           },
-          "number": 17,
+          "number": 16,
           "image": {
             "src": "images/tours/perth-trolleybus-57-1951.webp",
             "alt": "A trolley bus numbered 57 on a city street, with poles reaching up to overhead wires.",
@@ -372,7 +355,7 @@
             "label": "City of Nedlands: Windows into the Past, Tony Pankiw",
             "url": "https://www.nedlands.wa.gov.au/public-art/windows-into-the-past-tony-pankiw"
           },
-          "number": 18,
+          "number": 17,
           "image": {
             "src": "images/tours/annie-dorrington-1901.webp",
             "alt": "A black and white portrait of a woman in profile, wearing a light dress.",
@@ -402,7 +385,7 @@
             "region": "fremantle",
             "id": "john-curtin-statue"
           },
-          "number": 19,
+          "number": 18,
           "thumbnail": {
             "src": "images/tours/john-curtin-statue-fremantle-2005.webp",
             "original": "images/john-curtin-statue-fremantle-2005.jpg",
@@ -419,7 +402,7 @@
             "region": "fremantle",
             "id": "marmion-memorial"
           },
-          "number": 20,
+          "number": 19,
           "thumbnail": {
             "src": "images/tours/marmion-memorial-fremantle-2025.webp",
             "original": "images/marmion-memorial-fremantle-2025.jpg",
@@ -436,7 +419,7 @@
             "region": "fremantle",
             "id": "pietro-porcelli-statue"
           },
-          "number": 21,
+          "number": 20,
           "thumbnail": {
             "src": "images/tours/pietro-porcelli-statue-fremantle.webp",
             "original": "images/pietro-porcelli-statue-fremantle.jpg",
@@ -453,7 +436,7 @@
             "region": "fremantle",
             "id": "hughie-edwards-statue"
           },
-          "number": 22,
+          "number": 21,
           "thumbnail": {
             "src": "images/tours/hughie-edwards-statue-fremantle.webp",
             "original": "images/hughie-edwards-statue-fremantle.jpg",
@@ -476,7 +459,7 @@
             "label": "WA Public Art Inventory: Como Jetty and Tram Artwork",
             "url": "https://www.wapublicartinventory.com/inventory/como-jetty-and-tram-artwork"
           },
-          "number": 23,
+          "number": 22,
           "image": {
             "src": "images/tours/south-perth-ferry-tram-2022.webp",
             "alt": "A cream and green tram displayed inside a glass shelter beside a road.",
@@ -502,7 +485,7 @@
             "label": "WA Public Art Inventory: Burswood Canal 1831–1845",
             "url": "https://www.wapublicartinventory.com/inventory/burswoodcanal"
           },
-          "number": 24,
+          "number": 23,
           "image": {
             "src": "images/tours/burswood-canal-1838-plan.webp",
             "alt": "Part of an 1838 plan showing the Swan River bend at Burswood and a canal marked across it.",
@@ -528,7 +511,7 @@
             "label": "WA Public Art Inventory: Art Deco Cinema Artworks Projectors",
             "url": "https://www.wapublicartinventory.com/inventory/art-deco-cinema-artworks-projectors"
           },
-          "number": 25,
+          "number": 24,
           "image": {
             "src": "images/tours/como-theatre-2025.webp",
             "alt": "A white curved cinema building with a balcony, photographed in bright sunlight.",
@@ -553,7 +536,7 @@
             "region": "perth",
             "id": "mary-durack-storyteller"
           },
-          "number": 26,
+          "number": 25,
           "thumbnail": {
             "src": "images/tours/mary-durack-storyteller-burswood.webp",
             "original": "images/mary-durack-storyteller-burswood.jpg",
@@ -576,7 +559,7 @@
             "label": "City of Wanneroo: Heritage sites",
             "url": "https://wanneroo.wa.gov.au/things-to-do/history-and-heritage/heritage-sites"
           },
-          "number": 27,
+          "number": 26,
           "image": {
             "src": "images/tours/buckingham-house-wanneroo-2026.webp",
             "alt": "A single-storey stone cottage with a lawn and a large tree beside it.",
@@ -607,7 +590,7 @@
             "label": "WA Public Art Inventory: Swagman",
             "url": "https://www.wapublicartinventory.com/inventory/theswagman"
           },
-          "number": 28,
+          "number": 27,
           "image": {
             "src": "images/tours/swagman-lindt-c1887.webp",
             "alt": "A black and white studio portrait of a man wearing a hat and carrying a pack on his back.",

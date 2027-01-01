@@ -3387,13 +3387,13 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Licence: CC BY-SA 4.0
 - Source: https://commons.wikimedia.org/wiki/File:Unidentified_Photographer_statue_at_the_Barracks_Arch,_Perth,_WA_2019_Oct_30_(7558).jpg
 
-### Percy Button in the Hay Street Mall (percy-buttons)
+### Memory markers (percy-buttons)
 
-- The statue of Percy Button in the Hay Street Mall, January 2024.
-- File: images/percy-button-statue-hay-street-2024.jpg
-- Credit: Photograph: Gnangarra, 31 January 2024, via Wikimedia Commons.
-- Licence: CC BY 2.5 AU
-- Source: https://commons.wikimedia.org/wiki/File:Perth_west_Jan2024_gn-26.jpg
+- Memory Markers at Stirling Gardens, January 2011.
+- File: images/memory-markers-stirling-gardens.jpg
+- Credit: Photograph: Moondyne, 27 January 2011, via Wikimedia Commons.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Pen_Nibs,_Stirling_Gardens,_Perth.jpg
 
 ### Eliza, diving into Matilda Bay (eliza-crawley-baths)
 
@@ -3455,7 +3455,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Open Database Licence (ODbL). https://www.openstreetmap.org/copyright
 - Source: https://www.openstreetmap.org/copyright
 
-### The Heritage Map of old East Perth (list entry 10)
+### The Heritage Map of old East Perth (list entry 9)
 
 - East Perth and Bunbury Bridge from the air, about 1935. This photograph does not show the granite heritage map.
 - File: images/tours/east-perth-bunbury-bridge-c1935.webp
@@ -3463,7 +3463,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:BunburyBridge_East_Perth_c.1935.jpg
 
-### Celebrating the Coolbaroo League (list entry 11)
+### Celebrating the Coolbaroo League (list entry 10)
 
 - The central area of Weld Square, Perth, in 2018. Weld Square was a meeting place for the local Aboriginal people, including those involved with the Coolbaroo League. The artwork is not shown.
 - File: images/tours/weld-square-2018.webp
@@ -3471,7 +3471,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Source: https://commons.wikimedia.org/wiki/File:Weld_Square_central_area.jpg
 
-### The Vietnamese Monument of Gratitude (list entry 12)
+### The Vietnamese Monument of Gratitude (list entry 11)
 
 - Boats carrying South Vietnamese refugees approach the American ship USS Durham in April 1975. This photograph does not show the monument in Highgate.
 - File: images/tours/south-vietnamese-refugee-boats-1975.webp
@@ -3479,7 +3479,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:South_Vietnamese_boats_of_refugee.jpg
 
-### An Gorta Mór, the Irish Famine memorial (list entry 14)
+### An Gorta Mór, the Irish Famine memorial (list entry 13)
 
 - Daniel MacDonald's painting of about 1847 showing an Irish family discovering that blight has damaged their potatoes. The Subiaco memorial is not shown.
 - File: images/tours/irish-famine-potato-blight-c1847.webp
@@ -3487,7 +3487,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:An_Irish_Peasant_Family_Discovering_the_Blight_of_their_Store_by_Daniel_MacDonald.jpg
 
-### The Trolley Pole Banners (list entry 17)
+### The Trolley Pole Banners (list entry 16)
 
 - Perth trolley bus number 57 in Wellington Street in 1951, when trolley buses still ran in Perth. This photograph does not show the Nedlands banners.
 - File: images/tours/perth-trolleybus-57-1951.webp
@@ -3495,7 +3495,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:Perth_trolleybus_number_57_-_1951.jpg
 
-### Windows into the Past (list entry 18)
+### Windows into the Past (list entry 17)
 
 - Portrait of the artist Annie Dorrington in 1901. This image does not show the sculpture in Annie Dorrington Park.
 - File: images/tours/annie-dorrington-1901.webp
@@ -3503,7 +3503,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:Annie_Dorrington.jpg
 
-### The Como Jetty and Tram Artwork (list entry 23)
+### The Como Jetty and Tram Artwork (list entry 22)
 
 - The preserved ferry tram on Mill Point Road, South Perth, in 2022. It ran between Como and Mends Street Jetty from 1922 to 1950. The artwork at Como is not shown.
 - File: images/tours/south-perth-ferry-tram-2022.webp
@@ -3511,7 +3511,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Source: https://commons.wikimedia.org/wiki/File:South_Perth_Ferry_Tram.jpg
 
-### The Burswood Canal mosaic (list entry 24)
+### The Burswood Canal mosaic (list entry 23)
 
 - An 1838 plan showing Burswood and the canal across it. This image does not show the mosaic.
 - File: images/tours/burswood-canal-1838-plan.webp
@@ -3519,7 +3519,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:Burswood_peninsula_-_being_a_part_of_the_1838_plan.jpg
 
-### The Art Deco Cinema Projectors (list entry 25)
+### The Art Deco Cinema Projectors (list entry 24)
 
 - The Art Deco Como Theatre on Preston Street, opened in 1938 and photographed in 2025. The projector sculptures are not shown.
 - File: images/tours/como-theatre-2025.webp
@@ -3527,7 +3527,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Source: https://commons.wikimedia.org/wiki/File:Cygnet_Revival_Cinema_20250222_-_GN_01.jpg
 
-### The Walls of Honour (list entry 27)
+### The Walls of Honour (list entry 26)
 
 - Buckingham House in Wanneroo, a limestone cottage built between 1880 and 1890, photographed in 2026. This photograph does not show the Walls of Honour.
 - File: images/tours/buckingham-house-wanneroo-2026.webp
@@ -3535,7 +3535,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Source: https://commons.wikimedia.org/wiki/File:Buckingham_House,_Wanneroo,_August_2026_01.jpg
 
-### The Swagman, or Pioneer's Rest (list entry 28)
+### The Swagman, or Pioneer's Rest (list entry 27)
 
 - Studio portrait of a swagman, taken about 1887. This photograph does not show the statue in Armadale.
 - File: images/tours/swagman-lindt-c1887.webp
@@ -3550,14 +3550,6 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Credit: Photograph: JarrahTree, 10 September 2019, via Wikimedia Commons.
 - Licence: CC BY 2.5 AU
 - Source: https://commons.wikimedia.org/wiki/File:Alex_Forrest_statue.jpg
-
-### Memory Markers at Stirling Gardens (memory-markers)
-
-- Memory Markers at Stirling Gardens, January 2011.
-- File: images/memory-markers-stirling-gardens.jpg
-- Credit: Photograph: Moondyne, 27 January 2011, via Wikimedia Commons.
-- Licence: CC BY-SA 3.0
-- Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Pen_Nibs,_Stirling_Gardens,_Perth.jpg
 
 ### The Talbot Hobbs Memorial (talbot-hobbs-memorial)
 

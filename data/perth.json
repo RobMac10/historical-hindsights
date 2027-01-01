@@ -2156,38 +2156,10 @@
           }
         },
         {
-          "id": "memory-markers",
-          "sort": "2006-01-01",
-          "dateLabel": "2006",
-          "title": "Memory Markers at Stirling Gardens",
-          "place": "South-western entrance to Stirling Gardens, Barrack Street and The Esplanade, Perth",
-          "hook": "Five tall steel shapes, each like a giant pen nib, stand on the lawn at the south-western entrance to Stirling Gardens.",
-          "more": [
-            "Anne Neil made Memory Markers in 2006, commissioned by the City of Perth Art Foundation. She worked with the landscape architects Blackwell and Associates and the heritage consultant Barbara Dundas.",
-            "The artwork was inspired by early written memories of Stirling Gardens. The shapes are based on the old ink dipping pen nib, which stands for the Victorian era when the gardens were first laid out in formal patterns.",
-            "In November 1898 The West Australian described the gardens as having well kept lawns and trim beds of flowers."
-          ],
-          "image": {
-            "src": "images/memory-markers-stirling-gardens.jpg",
-            "alt": "Five tall grey steel pen-nib shapes standing in a row on a lawn, with palm trees behind",
-            "caption": "Memory Markers at Stirling Gardens, January 2011.",
-            "credit": "Photograph: Moondyne, 27 January 2011, via Wikimedia Commons.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_-_Pen_Nibs,_Stirling_Gardens,_Perth.jpg",
-            "licence": "CC BY-SA 3.0"
-          },
-          "links": [
-            {
-              "label": "WA Public Art Inventory: Memory Markers",
-              "url": "https://www.wapublicartinventory.com/inventory/memorymarkers"
-            }
-          ],
-          "mapsQuery": "Memory Markers, Stirling Gardens, Perth WA"
-        },
-        {
           "id": "percy-buttons",
           "sort": "2006-10-12",
           "dateLabel": "2006",
-          "title": "Percy Button in the Hay Street Mall",
+          "title": "Memory markers",
           "place": "Hay Street Mall, south side, east of London Court, Perth",
           "hook": "A bronze acrobat stands on his hands in the Hay Street Mall. He is Percy Button, the street entertainer who turned somersaults here for spare change.",
           "more": [
@@ -2196,12 +2168,12 @@
             "People knew him for his grubbiness. In November 1929 the newspaper The Mirror dressed him in a long-tailed suit and asked readers to guess who the cleaned-up man was."
           ],
           "image": {
-            "src": "images/percy-button-statue-hay-street-2024.jpg",
-            "alt": "A bronze statue of a man doing a handstand on a paved mall, with a hat on the ground",
-            "caption": "The statue of Percy Button in the Hay Street Mall, January 2024.",
-            "credit": "Photograph: Gnangarra, 31 January 2024.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perth_west_Jan2024_gn-26.jpg",
-            "licence": "CC BY 2.5 AU"
+            "src": "images/memory-markers-stirling-gardens.jpg",
+            "alt": "Five tall grey steel pen-nib shapes standing in a row on a lawn, with palm trees behind",
+            "caption": "Memory Markers at Stirling Gardens, January 2011.",
+            "credit": "Photograph: Moondyne, 27 January 2011, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_-_Pen_Nibs,_Stirling_Gardens,_Perth.jpg",
+            "licence": "CC BY-SA 3.0"
           },
           "links": [
             {

@@ -1253,6 +1253,38 @@
       "title": "Our Time",
       "points": [
         {
+          "id": "pietro-porcelli-statue",
+          "sort": "1993-03-31",
+          "dateLabel": "31 March 1993",
+          "title": "Pietro Porcelli at work",
+          "place": "Kings Square, Fremantle",
+          "hook": "A bronze sculptor stands at a modelling stand outside St John's Church in Kings Square, shaping a head with his hands.",
+          "more": [
+            "The sculptor is Pietro Giacomo Porcelli, who was born in Bisceglie, Italy, in 1872 and died in Perth in 1943. Greg James made this statue, with Michelle Guyton and Norma McDonald, for the Pietro Porcelli Memorial Fund.",
+            "The Mayor of Fremantle, John Cattalini, unveiled it on 31 March 1993.",
+            "The plaque lists some of Porcelli's major works, including the Marmion Monument and the C. Y. O'Connor Monument in Fremantle, and the Alexander Forrest Monument in Perth."
+          ],
+          "image": {
+            "src": "images/pietro-porcelli-statue-fremantle.jpg",
+            "alt": "A bronze statue of a man in an apron working on a sculpted head on a stand, with a stone church behind",
+            "caption": "The Pietro Porcelli statue in Kings Square, Fremantle, December 2013.",
+            "credit": "Photograph: Orderinchaos, 4 December 2013, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porcelli_sculpture_Fremantle_1.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Pietro Porcelli Sculpture",
+              "url": "https://www.wapublicartinventory.com/inventory/bon-scott-statue-f3ebt"
+            },
+            {
+              "label": "Greg James Sculpture: commissions",
+              "url": "https://fremantlestuff.info/people/gregjames/commissions.html"
+            }
+          ],
+          "mapsQuery": "Pietro Porcelli statue, Kings Square, Fremantle WA"
+        },
+        {
           "id": "baudin-bust",
           "sort": "2001-07-05",
           "dateLabel": "5 July 2001",
@@ -1303,6 +1335,34 @@
             }
           ],
           "mapsQuery": "Southern Crossing statue, E Shed, Victoria Quay, Fremantle WA"
+        },
+        {
+          "id": "hughie-edwards-statue",
+          "sort": "2002-11-26",
+          "dateLabel": "26 November 2002",
+          "title": "The Hughie Edwards statue",
+          "place": "Kings Square, outside St John's Church, Fremantle",
+          "hook": "A bronze pilot in flying gear stands in Kings Square, Fremantle, with a stone shape like an aircraft wing behind him.",
+          "more": [
+            "Andrew Kay made the statue, which was dedicated on 26 November 2002. It remembers Air Commodore Sir Hughie Edwards, who was born in White Gum Valley and went to Fremantle Boys School.",
+            "In July 1941 he led a low-level daylight bombing raid on Bremen in Germany, and he was awarded the Victoria Cross for his gallantry and determination.",
+            "He was appointed Governor of Western Australia in 1974. The plaque on the stone behind him lists his war record and honours."
+          ],
+          "image": {
+            "src": "images/hughie-edwards-statue-fremantle.jpg",
+            "alt": "A bronze statue of a pilot in flying suit and helmet standing in front of a low stone wing shape",
+            "caption": "The Hughie Edwards statue in Kings Square, Fremantle, September 2007.",
+            "credit": "Photograph: Cygnis insignis, 10 September 2007, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Hughie_Edwards_in_Fremantle.jpg",
+            "licence": "Public domain"
+          },
+          "links": [
+            {
+              "label": "Monument Australia: Air Commodore Sir Hughie Idwal Edwards",
+              "url": "https://www.monumentaustralia.org/themes/people/military/display/60489-air-commodore-sir-hughie-idwal-edwards"
+            }
+          ],
+          "mapsQuery": "Hughie Edwards statue, Kings Square, Fremantle WA"
         },
         {
           "id": "john-curtin-statue",

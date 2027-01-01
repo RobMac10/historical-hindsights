@@ -788,6 +788,42 @@
           "mapsQuery": "Mundaring Weir, Mundaring WA"
         },
         {
+          "id": "alexander-forrest-statue",
+          "sort": "1903-08-28",
+          "dateLabel": "28 August 1903",
+          "title": "The Alexander Forrest statue",
+          "place": "Entrance to Stirling Gardens, corner of St Georges Terrace and Barrack Street, Perth",
+          "hook": "A bronze figure of Alexander Forrest stands on a tall stone pedestal at the entrance to Stirling Gardens, on the corner of St Georges Terrace and Barrack Street.",
+          "more": [
+            "Pietro Giacomo Porcelli made the statue, and Premier Walter James unveiled it on 28 August 1903. It first stood in the reserve at the corner of St Georges Terrace and Mount Street. In 1916 it was moved to its place at the entrance to Stirling Gardens.",
+            "The inscription says Forrest was the first explorer of the Kimberley district and represented that district in Parliament for 14 years. He was Mayor of Perth for six years, and the statue was put up by his friends.",
+            "The State Heritage Office describes it as the first public commemorative statue erected in Perth."
+          ],
+          "image": {
+            "src": "images/alexander-forrest-statue-stirling-gardens.jpg",
+            "alt": "A bronze statue of a man in explorer's clothes standing on a tall stone pedestal, against a blue sky",
+            "caption": "The Alexander Forrest statue at the entrance to Stirling Gardens, September 2019.",
+            "credit": "Photograph: JarrahTree, 10 September 2019, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alex_Forrest_statue.jpg",
+            "licence": "CC BY 2.5 AU"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Alexander Forrest Monument",
+              "url": "https://www.wapublicartinventory.com/inventory/alexander-forrest-monument"
+            },
+            {
+              "label": "inHerit: Alexander Forrest Statue",
+              "url": "https://inherit.dplh.wa.gov.au/public/inventory/details/18beaafc-dbfc-4906-ae75-8fce9106355a"
+            },
+            {
+              "label": "Monument Australia: Alexander Forrest",
+              "url": "https://www.monumentaustralia.org/themes/people/discovery/display/60967-alexander-forrest"
+            }
+          ],
+          "mapsQuery": "Alexander Forrest statue, Stirling Gardens, Perth WA"
+        },
+        {
           "id": "his-majestys",
           "sort": "1904-12-24",
           "dateLabel": "1904",
@@ -1173,6 +1209,42 @@
           "mapsQuery": "London Court, Perth WA"
         },
         {
+          "id": "talbot-hobbs-memorial",
+          "sort": "1940-01-01",
+          "dateLabel": "1940",
+          "title": "The Talbot Hobbs Memorial",
+          "place": "Supreme Court Gardens, beside Barrack Street, Perth",
+          "hook": "A bronze bust of Lieutenant-General Sir Talbot Hobbs, twice life size, stands on a tall fluted column among the palm trees of the Supreme Court Gardens.",
+          "more": [
+            "Hobbs was a leading architect in Perth as well as a soldier. He fought at Gallipoli and became one of Australia's leading commanders in the First World War.",
+            "After his death in 1938, a citizens' committee raised money and held a competition for a memorial. The winning design came from the architect Alex B. Winning, of Hobbs and Winning, and the sculptor Edward Kohler made the bust. The memorial was unveiled in 1940 on the Esplanade, near Riverside Drive.",
+            "In April 2014 the memorial was moved to the Supreme Court Gardens, beside Barrack Street, because its old site was being redeveloped for Elizabeth Quay. The photograph shows it on the Esplanade before the move."
+          ],
+          "image": {
+            "src": "images/talbot-hobbs-memorial-perth-2012.jpg",
+            "alt": "A bronze bust of a soldier in uniform on a tall stone column, standing on a round lawn in front of tall palm trees",
+            "caption": "The Talbot Hobbs Memorial on the Esplanade, April 2012, before it was moved to the Supreme Court Gardens.",
+            "credit": "Photograph: Orderinchaos, 29 April 2012, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_esplanade_talbot_hobbs_statue.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Memorial to Lieut. General Sir J. J. Talbot Hobbs",
+              "url": "https://www.wapublicartinventory.com/inventory/memorial-to-lieugeneral-sir-j-j-talbot-hobbs"
+            },
+            {
+              "label": "inHerit: Lieut. General Sir J.J. Talbot Hobbs Memorial",
+              "url": "https://inherit.dplh.wa.gov.au/Public/Inventory/PrintSingleRecord/0ff667a0-65bb-460b-b851-41704fa15529"
+            },
+            {
+              "label": "City of Perth committee minutes, 31 March 2015 (PDF)",
+              "url": "https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Council-Meetings/Agendas-and-minutes/2015/Finance-Committee/Finance-Administration-Committee-31-March-2015-Minutes.PDF"
+            }
+          ],
+          "mapsQuery": "Talbot Hobbs Memorial, Supreme Court Gardens, Perth WA"
+        },
+        {
           "id": "double-sunrise",
           "sort": "1943-06-29",
           "dateLabel": "29 June 1943",
@@ -1435,6 +1507,37 @@
           "noMap": true
         },
         {
+          "id": "john-septimus-roe-statue",
+          "sort": "1990-01-01",
+          "dateLabel": "1990",
+          "title": "The John Septimus Roe statue",
+          "place": "Corner of Adelaide Terrace and Victoria Avenue, Perth",
+          "hook": "A bronze John Septimus Roe stands on the footpath at the corner of Adelaide Terrace and Victoria Avenue, holding a rolled plan, with a map of early Perth set into the ground at his feet.",
+          "more": [
+            "Greg James made the statue in 1990. Roe was the first Surveyor-General of Western Australia.",
+            "The sites of Perth and Fremantle were chosen on his recommendation, and he laid out the towns. He served on the colony's Legislative and Executive Councils for nearly 40 years."
+          ],
+          "image": {
+            "src": "images/john-septimus-roe-statue-perth-2022.jpg",
+            "alt": "A bronze statue of a bearded man in a long coat holding a rolled plan, standing on a metal map set into the pavement",
+            "caption": "The John Septimus Roe statue at the corner of Adelaide Terrace and Victoria Avenue, March 2022.",
+            "credit": "Photograph: Calistemon, 27 March 2022, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Septimus_Roe_statue,_St_Georges_Terrace,_Perth,_March_2022_01.jpg",
+            "licence": "CC BY-SA 4.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: John Septimus Roe",
+              "url": "https://www.wapublicartinventory.com/inventory/john-septimus-roe"
+            },
+            {
+              "label": "Monument Australia: John Septimus Roe",
+              "url": "https://monumentaustralia.org/themes/people/government---colonial/display/93384-john-septimus-roe"
+            }
+          ],
+          "mapsQuery": "John Septimus Roe statue, Adelaide Terrace and Victoria Avenue, Perth WA"
+        },
+        {
           "id": "unidentified-photographer",
           "sort": "1996-01-01",
           "dateLabel": "1996",
@@ -1524,6 +1627,38 @@
       "id": "our",
       "title": "Our Time",
       "points": [
+        {
+          "id": "mary-durack-storyteller",
+          "sort": "1996-01-01",
+          "dateLabel": "1996",
+          "title": "The Storyteller: Mary Durack in Burswood Park",
+          "place": "Burswood Park, Burswood",
+          "hook": "In Burswood Park, a bronze Mary Durack sits on a curved bench under a parasol, reading to a little girl who is her younger self.",
+          "more": [
+            "Joan Walsh-Smith and Charles Smith designed the sculpture in 1996. It is one of the earliest sculptures in the park, which holds a trail of bronze figures of people from Western Australia's history.",
+            "The Burswood Park Board says the older Mary takes on the role of ancestor, passing on the history of Western Australia through her play The Swan River Saga, written in 1976.",
+            "Mary Durack grew up on her family's cattle stations in the Kimberley. She wrote Kings in Grass Castles about her family's history, and she was made a Dame in 1977."
+          ],
+          "image": {
+            "src": "images/mary-durack-storyteller-burswood.jpg",
+            "alt": "A bronze sculpture of a woman with a parasol sitting on a bench beside a young girl, with an open book between them",
+            "caption": "The Storyteller, the Mary Durack sculpture in Burswood Park, January 2011.",
+            "credit": "Photograph: Moondyne, 28 January 2011, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_-_Mary_Durack_storyteller,_Burswood,_Perth.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "Burswood Park Board: The Storyteller Sculpture",
+              "url": "https://burswoodpark.wa.gov.au/attractions/in-burswood-park/heritage-sculpture-trail/the-storyteller/"
+            },
+            {
+              "label": "Burswood Park Board: Heritage Sculpture Trail",
+              "url": "https://burswoodpark.wa.gov.au/attractions/in-burswood-park/heritage-sculpture-trail/"
+            }
+          ],
+          "mapsQuery": "Mary Durack statue, Burswood Park, Burswood WA"
+        },
         {
           "id": "looking-west",
           "sort": "2000-01-01",
@@ -1741,6 +1876,34 @@
           }
         },
         {
+          "id": "memory-markers",
+          "sort": "2006-01-01",
+          "dateLabel": "2006",
+          "title": "Memory Markers at Stirling Gardens",
+          "place": "South-western entrance to Stirling Gardens, Barrack Street and The Esplanade, Perth",
+          "hook": "Five tall steel shapes, each like a giant pen nib, stand on the lawn at the south-western entrance to Stirling Gardens.",
+          "more": [
+            "Anne Neil made Memory Markers in 2006, commissioned by the City of Perth Art Foundation. She worked with the landscape architects Blackwell and Associates and the heritage consultant Barbara Dundas.",
+            "The artwork was inspired by early written memories of Stirling Gardens. The shapes are based on the old ink dipping pen nib, which stands for the Victorian era when the gardens were first laid out in formal patterns.",
+            "In November 1898 The West Australian described the gardens as having well kept lawns and trim beds of flowers."
+          ],
+          "image": {
+            "src": "images/memory-markers-stirling-gardens.jpg",
+            "alt": "Five tall grey steel pen-nib shapes standing in a row on a lawn, with palm trees behind",
+            "caption": "Memory Markers at Stirling Gardens, January 2011.",
+            "credit": "Photograph: Moondyne, 27 January 2011, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_-_Pen_Nibs,_Stirling_Gardens,_Perth.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: Memory Markers",
+              "url": "https://www.wapublicartinventory.com/inventory/memorymarkers"
+            }
+          ],
+          "mapsQuery": "Memory Markers, Stirling Gardens, Perth WA"
+        },
+        {
           "id": "percy-buttons",
           "sort": "2006-10-12",
           "dateLabel": "2006",
@@ -1795,6 +1958,38 @@
             }
           ],
           "mapsQuery": "Eliza sculpture, Matilda Bay, Crawley WA"
+        },
+        {
+          "id": "de-vlamingh-sundial",
+          "sort": "2007-10-16",
+          "dateLabel": "16 October 2007",
+          "title": "The De Vlamingh Memorial Sundial",
+          "place": "Near the Narrows Interchange, west of Elizabeth Quay, Perth",
+          "hook": "A tall stainless steel sail rises from a round dial set into the ground, with a ring of dark bollards around it.",
+          "more": [
+            "Smith Sculptors, Joan Walsh-Smith and Charles Smith, made the sundial with Albert De Boer. It was installed in September 2007, and the Lord Mayor launched it on 16 October 2007. It marks the 400th anniversary of the first recorded European landing on the Western Australian coast.",
+            "The sundial tells the time in Perth and in the Netherlands at the same moment. Its steel carries engravings of an old world map and the trade routes of early Dutch traders, and the bollards around it tell the journeys of explorers such as Dirk Hartog and Willem de Vlamingh.",
+            "It first stood on the river foreshore west of Barrack Square. When that land was cleared for Elizabeth Quay, the sundial was moved to its present place near the Narrows. The photograph shows it at Barrack Square in 2008."
+          ],
+          "image": {
+            "src": "images/de-vlamingh-sundial-perth-2008.jpg",
+            "alt": "A large steel sail sculpture with a tall mast, standing in a circular paved dial on grass, surrounded by dark bollards",
+            "caption": "The De Vlamingh Memorial Sundial near Barrack Square, December 2008, before it was moved.",
+            "credit": "Photograph: Renier Maritz, 25 December 2008, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:DeVlaminghgedenk.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "WA Public Art Inventory: De Vlamingh Sundial Memorial",
+              "url": "https://www.wapublicartinventory.com/inventory/de-vlamingh-sundial-memorial"
+            },
+            {
+              "label": "City of Perth committee agenda, 12 May 2015 (PDF)",
+              "url": "https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Council-Meetings/Agendas-and-minutes/2015/Finance-Committee/Finance-Administration-Committee-12-May-2015-Agenda.PDF"
+            }
+          ],
+          "mapsQuery": "De Vlamingh Memorial Sundial, Perth WA"
         },
         {
           "id": "monument-migrants",
@@ -1855,6 +2050,38 @@
             }
           ],
           "mapsQuery": "Western Australian Museum Boola Bardip, 14 Francis Street, Perth WA"
+        },
+        {
+          "id": "charles-court-statue",
+          "sort": "2011-09-29",
+          "dateLabel": "29 September 2011",
+          "title": "The Sir Charles Court statue",
+          "place": "Corner of St Georges Terrace and Mount Street, Perth",
+          "hook": "A bronze Sir Charles Court walks down a set of wide stone steps on St Georges Terrace, near the corner of Mount Street.",
+          "more": [
+            "Tony Jones made the statue, which was unveiled on 29 September 2011, the day that would have been Sir Charles Court's 100th birthday.",
+            "Court was Premier of Western Australia. He was known for his regular walks down the hill from Parliament House to the city, and the statue shows him walking.",
+            "The State Government placed the statue near Parliament House to mark his part in developing the North West Shelf and the state's resource industries."
+          ],
+          "image": {
+            "src": "images/charles-court-statue-perth-2013.jpg",
+            "alt": "A bronze statue of a man in a suit walking down wide stone steps on a city footpath",
+            "caption": "The Sir Charles Court statue on St Georges Terrace, June 2013.",
+            "credit": "Photograph: Orderinchaos, 16 June 2013, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIC_perth_cbd_charles_court_statue.jpg",
+            "licence": "CC BY-SA 3.0"
+          },
+          "links": [
+            {
+              "label": "WA Government: Sir Charles Court statue unveiled in the city",
+              "url": "https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/Sir-Charles-Court-statue-unveiled-in-the-city-20110929"
+            },
+            {
+              "label": "WA Public Art Inventory: Sir Charles Court Memorial",
+              "url": "https://www.wapublicartinventory.com/inventory/sir-charles-court-memorial-figure-and-platform"
+            }
+          ],
+          "mapsQuery": "Sir Charles Court statue, St Georges Terrace and Mount Street, Perth WA"
         },
         {
           "id": "age-shall-not-weary-them",

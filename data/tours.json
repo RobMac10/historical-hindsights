@@ -45,6 +45,113 @@
             "id": "unidentified-photographer"
           },
           "number": 3
+        },
+        {
+          "title": "The Alexander Forrest statue",
+          "place": "Entrance to Stirling Gardens, corner of St Georges Terrace and Barrack Street, Perth",
+          "lat": -31.955925,
+          "lng": 115.859802,
+          "card": {
+            "region": "perth",
+            "id": "alexander-forrest-statue"
+          },
+          "number": 4
+        },
+        {
+          "title": "Memory Markers at Stirling Gardens",
+          "place": "South-western entrance to Stirling Gardens, Barrack Street and The Esplanade, Perth",
+          "lat": -31.957016,
+          "lng": 115.859252,
+          "card": {
+            "region": "perth",
+            "id": "memory-markers"
+          },
+          "number": 5
+        },
+        {
+          "title": "The Talbot Hobbs Memorial",
+          "place": "Supreme Court Gardens, beside Barrack Street, Perth",
+          "lat": -31.95799,
+          "lng": 115.858827,
+          "card": {
+            "region": "perth",
+            "id": "talbot-hobbs-memorial"
+          },
+          "number": 6
+        },
+        {
+          "title": "The De Vlamingh Memorial Sundial",
+          "place": "Near the Narrows Interchange, west of Elizabeth Quay, Perth",
+          "lat": -31.959484,
+          "lng": 115.850703,
+          "card": {
+            "region": "perth",
+            "id": "de-vlamingh-sundial"
+          },
+          "number": 7
+        },
+        {
+          "title": "The Sir Charles Court statue",
+          "place": "Corner of St Georges Terrace and Mount Street, Perth",
+          "lat": -31.953093,
+          "lng": 115.851184,
+          "card": {
+            "region": "perth",
+            "id": "charles-court-statue"
+          },
+          "number": 8
+        },
+        {
+          "title": "The John Septimus Roe statue",
+          "place": "Corner of Adelaide Terrace and Victoria Avenue, Perth",
+          "lat": -31.957575,
+          "lng": 115.865487,
+          "card": {
+            "region": "perth",
+            "id": "john-septimus-roe-statue"
+          },
+          "number": 9
+        },
+        {
+          "title": "The Heritage Map of old East Perth",
+          "place": "Corner of Royal Street and Regal Place, East Perth",
+          "lat": -31.95319,
+          "lng": 115.876622,
+          "note": "A granite map at the corner of Royal Street and Regal Place shows the old East Perth, with descriptions and other historical information. Malcolm McGregor made it in 2001 for the City of Perth.",
+          "link": {
+            "label": "WA Public Art Inventory: Heritage Map",
+            "url": "https://www.wapublicartinventory.com/inventory/heritagemap"
+          },
+          "number": 10
+        }
+      ]
+    },
+    {
+      "name": "North Perth and Highgate",
+      "items": [
+        {
+          "title": "Celebrating the Coolbaroo League",
+          "place": "Weld Square, corner of Newcastle Street and Beaufort Street, Perth",
+          "lat": -31.947292,
+          "lng": 115.864816,
+          "note": "A public artwork in Weld Square remembers the Coolbaroo League, which began in 1946, when Aboriginal people were not allowed into the central Perth city area. Weld Square, just outside that area, was a meeting place for the local Aboriginal people, including for Coolbaroo League activities. Sandra Hill and Jenny Dawson made the artwork, which the City of Vincent unveiled in 2016 during NAIDOC Week.",
+          "link": {
+            "label": "WA Public Art Inventory: Celebrating the Coolbaroo League",
+            "url": "https://www.wapublicartinventory.com/inventory/celebrating-the-coolbaroo-league"
+          },
+          "number": 11
+        },
+        {
+          "title": "The Vietnamese Monument of Gratitude",
+          "place": "Wade Street Reserve, corner of William Street and Wade Street, Highgate",
+          "lat": -31.942306,
+          "lng": 115.863655,
+          "note": "A tall wave of steel rises from the grass in Wade Street Reserve, with a small boat balanced at its top edge. Coral Lowry made the monument, and the Vietnamese Community in Australia (WA Chapter) raised the money for it and gave it to the City of Vincent in 2013. It remembers the Vietnamese refugees who left by boat after the Vietnam War, and it gives thanks to Australia for welcoming them.",
+          "link": {
+            "label": "WA Public Art Inventory: Vietnamese Monument of Gratitude",
+            "url": "https://www.wapublicartinventory.com/inventory/vietnamese-monument-of-gratitude"
+          },
+          "number": 12
         }
       ]
     },
@@ -60,7 +167,7 @@
             "region": "perth",
             "id": "age-shall-not-weary-them"
           },
-          "number": 4
+          "number": 13
         },
         {
           "title": "An Gorta Mór, the Irish Famine memorial",
@@ -72,7 +179,7 @@
             "label": "WA Public Art Inventory: An Gorta Mór",
             "url": "https://www.wapublicartinventory.com/inventory/an-gorta-mor"
           },
-          "number": 5
+          "number": 14
         },
         {
           "title": "Lake Monger (Galup)",
@@ -83,7 +190,7 @@
             "region": "perth",
             "id": "lake-monger-galup"
           },
-          "number": 6
+          "number": 15
         }
       ]
     },
@@ -99,7 +206,7 @@
             "region": "perth",
             "id": "eliza-crawley-baths"
           },
-          "number": 7
+          "number": 16
         },
         {
           "title": "The Trolley Pole Banners",
@@ -111,7 +218,7 @@
             "label": "City of Nedlands: Trolley Poles, Tony Pankiw",
             "url": "https://www.nedlands.wa.gov.au/public-art/trolley-poles-tony-pankiw"
           },
-          "number": 8
+          "number": 17
         },
         {
           "title": "Windows into the Past",
@@ -123,7 +230,7 @@
             "label": "City of Nedlands: Windows into the Past, Tony Pankiw",
             "url": "https://www.nedlands.wa.gov.au/public-art/windows-into-the-past-tony-pankiw"
           },
-          "number": 9
+          "number": 18
         }
       ]
     },
@@ -139,7 +246,7 @@
             "region": "fremantle",
             "id": "john-curtin-statue"
           },
-          "number": 10
+          "number": 19
         },
         {
           "title": "The Marmion Memorial",
@@ -150,7 +257,29 @@
             "region": "fremantle",
             "id": "marmion-memorial"
           },
-          "number": 11
+          "number": 20
+        },
+        {
+          "title": "Pietro Porcelli at work",
+          "place": "Kings Square, Fremantle",
+          "lat": -32.053358,
+          "lng": 115.748124,
+          "card": {
+            "region": "fremantle",
+            "id": "pietro-porcelli-statue"
+          },
+          "number": 21
+        },
+        {
+          "title": "The Hughie Edwards statue",
+          "place": "Kings Square, outside St John's Church, Fremantle",
+          "lat": -32.053631,
+          "lng": 115.7487,
+          "card": {
+            "region": "fremantle",
+            "id": "hughie-edwards-statue"
+          },
+          "number": 22
         }
       ]
     },
@@ -167,7 +296,7 @@
             "label": "WA Public Art Inventory: Como Jetty and Tram Artwork",
             "url": "https://www.wapublicartinventory.com/inventory/como-jetty-and-tram-artwork"
           },
-          "number": 12
+          "number": 23
         },
         {
           "title": "The Burswood Canal mosaic",
@@ -179,7 +308,64 @@
             "label": "WA Public Art Inventory: Burswood Canal 1831–1845",
             "url": "https://www.wapublicartinventory.com/inventory/burswoodcanal"
           },
-          "number": 13
+          "number": 24
+        },
+        {
+          "title": "The Art Deco Cinema Projectors",
+          "place": "Corner of Preston Street and Mary Street, Como",
+          "lat": -31.993788,
+          "lng": 115.857283,
+          "note": "Sculptures of old film projectors and film canisters stand near the corner of Preston Street and Mary Street, close to the old Como Theatre. Peter Dailey made them in 2003 for the City of South Perth. You can turn the film reels to see etchings of Como's past and present, including the river, the jetty and the trams.",
+          "link": {
+            "label": "WA Public Art Inventory: Art Deco Cinema Artworks Projectors",
+            "url": "https://www.wapublicartinventory.com/inventory/art-deco-cinema-artworks-projectors"
+          },
+          "number": 25
+        },
+        {
+          "title": "The Storyteller: Mary Durack in Burswood Park",
+          "place": "Burswood Park, Burswood",
+          "lat": -31.963128,
+          "lng": 115.891154,
+          "card": {
+            "region": "perth",
+            "id": "mary-durack-storyteller"
+          },
+          "number": 26
+        }
+      ]
+    },
+    {
+      "name": "Wanneroo",
+      "items": [
+        {
+          "title": "The Walls of Honour",
+          "place": "Bert Togno Park, Civic Drive, Wanneroo",
+          "lat": -31.751323,
+          "lng": 115.806903,
+          "note": "Three walls of rust-coloured steel, shaped like trees, stand in Bert Togno Park, with brass plaques naming local people. Judith Forrest made the Walls of Honour, which the City of Wanneroo says were created in 2003. The three sections honour the pioneers, the early settlers and the local Aboriginal people.",
+          "link": {
+            "label": "City of Wanneroo: Heritage sites",
+            "url": "https://wanneroo.wa.gov.au/things-to-do/history-and-heritage/heritage-sites"
+          },
+          "number": 27
+        }
+      ]
+    },
+    {
+      "name": "Armadale",
+      "items": [
+        {
+          "title": "The Swagman, or Pioneer's Rest",
+          "place": "Corner of Jull Street and Third Road, Armadale",
+          "lat": -32.152205,
+          "lng": 116.01494,
+          "note": "A bronze swagman from the 1890s sits at the corner of Jull Street and Third Road, drawing a Y shape in the sand. Owen Davies made the sculpture, also called Pioneer's Rest, for the Armadale Chamber of Commerce, and it was unveiled on 10 December 1994, the centenary of the Kelmscott Road Board. The swagman stands for the pioneers and tradespeople who helped Armadale grow, and the waterwheel beside him recalls the creeks and dams of the district.",
+          "link": {
+            "label": "WA Public Art Inventory: Swagman",
+            "url": "https://www.wapublicartinventory.com/inventory/theswagman"
+          },
+          "number": 28
         }
       ]
     }

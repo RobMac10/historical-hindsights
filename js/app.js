@@ -1882,7 +1882,7 @@ function renderTours() {
       <h1>${esc(toursData.title)}</h1>
     </header>
     <figure class="council-overview">
-      <img src="${esc(image.src)}?v=102" alt="${esc(image.alt)}" width="1080" height="1178">
+      <img src="${esc(image.src)}?v=102" alt="${esc(image.alt)}" width="1400" height="1558">
       <figcaption>${esc(image.caption)} The numbers match the list below.
         <span class="council-credit">© <a href="${esc(image.sourceUrl)}" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors</span>
       </figcaption>

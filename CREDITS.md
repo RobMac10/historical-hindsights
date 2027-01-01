@@ -3446,3 +3446,75 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Credit: Map data © OpenStreetMap contributors. Map rendered from OpenStreetMap tiles, with numbered markers added.
 - Licence: Open Database Licence (ODbL). https://www.openstreetmap.org/copyright
 - Source: https://www.openstreetmap.org/copyright
+
+### The Alexander Forrest statue (alexander-forrest-statue)
+
+- The Alexander Forrest statue at the entrance to Stirling Gardens, September 2019.
+- File: images/alexander-forrest-statue-stirling-gardens.jpg
+- Credit: Photograph: JarrahTree, 10 September 2019, via Wikimedia Commons.
+- Licence: CC BY 2.5 AU
+- Source: https://commons.wikimedia.org/wiki/File:Alex_Forrest_statue.jpg
+
+### Memory Markers at Stirling Gardens (memory-markers)
+
+- Memory Markers at Stirling Gardens, January 2011.
+- File: images/memory-markers-stirling-gardens.jpg
+- Credit: Photograph: Moondyne, 27 January 2011, via Wikimedia Commons.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Pen_Nibs,_Stirling_Gardens,_Perth.jpg
+
+### The Talbot Hobbs Memorial (talbot-hobbs-memorial)
+
+- The Talbot Hobbs Memorial on the Esplanade, April 2012, before it was moved to the Supreme Court Gardens.
+- File: images/talbot-hobbs-memorial-perth-2012.jpg
+- Credit: Photograph: Orderinchaos, 29 April 2012, via Wikimedia Commons.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OIC_esplanade_talbot_hobbs_statue.jpg
+
+### The De Vlamingh Memorial Sundial (de-vlamingh-sundial)
+
+- The De Vlamingh Memorial Sundial near Barrack Square, December 2008, before it was moved.
+- File: images/de-vlamingh-sundial-perth-2008.jpg
+- Credit: Photograph: Renier Maritz, 25 December 2008, via Wikimedia Commons.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:DeVlaminghgedenk.jpg
+
+### The Sir Charles Court statue (charles-court-statue)
+
+- The Sir Charles Court statue on St Georges Terrace, June 2013.
+- File: images/charles-court-statue-perth-2013.jpg
+- Credit: Photograph: Orderinchaos, 16 June 2013, via Wikimedia Commons.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:OIC_perth_cbd_charles_court_statue.jpg
+
+### The John Septimus Roe statue (john-septimus-roe-statue)
+
+- The John Septimus Roe statue at the corner of Adelaide Terrace and Victoria Avenue, March 2022.
+- File: images/john-septimus-roe-statue-perth-2022.jpg
+- Credit: Photograph: Calistemon, 27 March 2022, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:John_Septimus_Roe_statue,_St_Georges_Terrace,_Perth,_March_2022_01.jpg
+
+### Pietro Porcelli at work (pietro-porcelli-statue)
+
+- The Pietro Porcelli statue in Kings Square, Fremantle, December 2013.
+- File: images/pietro-porcelli-statue-fremantle.jpg
+- Credit: Photograph: Orderinchaos, 4 December 2013, via Wikimedia Commons.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Porcelli_sculpture_Fremantle_1.jpg
+
+### The Hughie Edwards statue (hughie-edwards-statue)
+
+- The Hughie Edwards statue in Kings Square, Fremantle, September 2007.
+- File: images/hughie-edwards-statue-fremantle.jpg
+- Credit: Photograph: Cygnis insignis, 10 September 2007, via Wikimedia Commons.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Statue_of_Hughie_Edwards_in_Fremantle.jpg
+
+### The Storyteller: Mary Durack in Burswood Park (mary-durack-storyteller)
+
+- The Storyteller, the Mary Durack sculpture in Burswood Park, January 2011.
+- File: images/mary-durack-storyteller-burswood.jpg
+- Credit: Photograph: Moondyne, 28 January 2011, via Wikimedia Commons.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Mary_Durack_storyteller,_Burswood,_Perth.jpg

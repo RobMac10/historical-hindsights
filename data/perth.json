@@ -1152,6 +1152,130 @@
           "mapsQuery": "State War Memorial, Kings Park, Perth WA"
         },
         {
+          "id": "chidley-point-depression-camps",
+          "sort": "1930-06-01",
+          "dateLabel": "1930s",
+          "title": "Depression camps and caves at Chidley Point",
+          "place": "Chidley Point, Mosman Park",
+          "hook": "Look at these limestone cliffs along the Swan River at Blackwall Reach, close to Chidley Point. In the Great Depression, families who had lost their homes made camps along the foreshore at Chidley Point, and some lived in the limestone caves near Hinemoa Rock.",
+          "more": [
+            "The Town of Mosman Park's heritage trail sign at Chidley Point tells what happened. Widespread unemployment forced many families into homelessness. These families built makeshift camps along the foreshore and in the limestone caves near Hinemoa Rock, living off the land until the men could get work. For some, this took several years, and camps remained there until the beginning of the Second World War.",
+            "A local history of Mosman Park tells a similar story. Some families lived rough near Billy Goat Farm, the old name for Minim Cove, and around Chidley Point. Living in tents or crude shelters, they caught fish and made do with whatever could be found nearby.",
+            "There was no government unemployment benefit then. Sustenance work was organised for able-bodied men who could not find work, and married men with children were given priority. In Mosman Park, men on sustenance work resurfaced many of the roads with limestone.",
+            "If you walk the Mosman Park Heritage Trail today, stop number 4 at Chidley Point is the sign that tells this story."
+          ],
+          "image": {
+            "src": "images/blackwall-reach-cliffs-2023.jpg",
+            "alt": "Limestone cliffs rising from a blue river, with trees on top and boats moored nearby",
+            "caption": "Limestone cliffs at Blackwall Reach on the Swan River, July 2023, close to Chidley Point.",
+            "credit": "Photograph: Sam Wilson, 16 July 2023, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackwall_Reach.jpg",
+            "licence": "CC BY-SA 2.0"
+          },
+          "related": {
+            "before": "Families also camped on the Canning River foreshore at Salter Point: see ",
+            "label": "The Depression camps on the Canning River foreshore",
+            "after": "."
+          },
+          "links": [
+            {
+              "label": "Town of Mosman Park: Chidley Point heritage trail sign (PDF)",
+              "url": "https://www.mosmanpark.wa.gov.au/wp-content/uploads/2021/02/SHP-MP-Sign-4-Chidley-Point-2014-J2.pdf"
+            },
+            {
+              "label": "HTAWA: Mosman Park past 100 years (PDF)",
+              "url": "http://htawa.net.au/WA-100-years/files/community/Mosman-Park-past-100-years-v1-e.pdf"
+            },
+            {
+              "label": "Town of Mosman Park: the Mosman Park Heritage Trail",
+              "url": "https://www.mosmanpark.wa.gov.au/live/my-community/local-heritage/the-mosman-park-heritage-trail/"
+            }
+          ],
+          "mapsQuery": "Chidley Point Reserve, Mosman Park WA"
+        },
+        {
+          "id": "canning-bridge-depression-camps",
+          "sort": "1930-12-01",
+          "dateLabel": "1930 to 1933",
+          "title": "The Depression camps on the Canning River foreshore",
+          "place": "Canning and Cloister foreshore, Salter Point",
+          "hook": "Look across the Canning River towards Salter Point, with Mount Henry in the middle and Canning Bridge on the left. In the early 1930s, families who had lost their homes camped among the paperbark trees on the Salter Point foreshore.",
+          "more": [
+            "The City of South Perth lists this place as the Depression Era Campsite, Canning Bridge (former), also known as the Canning Bridge Camps. It lies on the foreshore between Canning Bridge and Mount Henry, some distance from the bridge itself. The camps began in 1930, when unemployment was rising across Australia.",
+            "In December 1930 the Angwin family were forced out of their home in Victoria Park and camped on the South Perth foreshore. A Road Board employee encouraged them to move to the campsite near Canning Bridge, where other families were already living. Shirley Burns, who was five and a half when she moved there with her family of seven, later wrote about those years.",
+            "From 1930 to about 1933, 26 families, about 110 people, lived in the camps at different times, in tents and simple shacks. Lydia Angwin, a mother of six, worked hard for her own family and for others. She arranged for old flattened metal drums to be used as building materials, and organised donations of warm underwear for the men.",
+            "Help came from the community too. The local police supplied a tent, the Burnett Bakery gave day-old bread, and the Ugly Men's Association built several family huts. The Como Baptist Church, the Salvation Army and the St Vincent de Paul Society donated food and clothes. The South Perth Road Board later put in toilets and a running water tap.",
+            "In 1992, for the centenary of the City of South Perth, the city placed a South Perth Heritage Trail plaque at the site. It remembers the families who lived there and gives special recognition to Mrs Lydia Angwin, who \"worked untiringly to make politicians and charitable organizations aware of the needs of the homeless people\". The site is on the City of South Perth local heritage list."
+          ],
+          "image": {
+            "src": "images/salter-point-canning-river-2006.jpg",
+            "alt": "Wide view across a blue river towards a wooded point, with a bridge on the left and boats moored on the water",
+            "caption": "The Canning River at Salter Point, April 2006, with Canning Bridge on the left and Mount Henry in the middle. The Depression camps stood on the Salter Point foreshore between the bridge and Mount Henry.",
+            "credit": "Photograph: Ian Peters, April 2006, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salter_Point,_Western_Australia,_April_2006.JPG",
+            "licence": "CC BY-SA 3.0"
+          },
+          "related": {
+            "before": "Another riverside camp story from the Depression is at ",
+            "label": "Chidley Point in Mosman Park",
+            "after": "."
+          },
+          "links": [
+            {
+              "label": "City of South Perth: Depression Era Campsite, Canning Bridge (PDF)",
+              "url": "https://southperth.wa.gov.au/docs/default-source/4-develop/planning/heritage/precinct-13-salter-point/depression-era-campsite-(cat-b).pdf"
+            },
+            {
+              "label": "inHerit: Depression Era Campsite at Canning Bridge (fmr)",
+              "url": "https://inherit.dplh.wa.gov.au/public/inventory/details/ba56b041-eb7a-4b7b-8ea8-41a58fc93895"
+            }
+          ],
+          "mapsQuery": "Gentilli Way, Salter Point WA"
+        },
+        {
+          "id": "treasury-building-march-1931",
+          "sort": "1931-03-06",
+          "dateLabel": "6 March 1931",
+          "title": "The unemployed march to the Treasury Building",
+          "place": "St Georges Terrace, outside the Treasury Building, Perth",
+          "hook": "Look at this photograph from 1931. A huge crowd of unemployed men fills St Georges Terrace, with onlookers lining the footpaths. They have marched from the Esplanade to the Treasury Building to put their case to Premier James Mitchell.",
+          "more": [
+            "The Great Depression hit Western Australia hard. By June 1930 the West Australian reported that an estimated 3,250 men were out of work between Midland Junction and Fremantle, and that was only part of the true number. There was no unemployment benefit as we know it today. Married men could apply for sustenance, and single men relied mostly on charity.",
+            "To advertise the protest, someone chalked a notice on the base of the Alexander Forrest statue, outside what is now Stirling Gardens: \"Unemployed Demonstration, 1.30pm Friday, March 6, Police cordially invited\". Handbills headed \"Solidarity or Starvation\" called on the unemployed to \"Parade their poverty\".",
+            "On 6 March the unemployed gathered on the Esplanade. Between 2,000 and 3,000 people then marched to the Treasury Building to wait while a deputation put their demands to the Premier. They asked for three shilling meals a day instead of two sixpenny ones, for beds and rations for single men without homes, and for unemployed people new to Perth not to have to wait seven days for sustenance. They also asked that going to Blackboy camp be voluntary, and that nobody be forced to work for sustenance.",
+            "Police were waiting at the Treasury Building. Before long, police and protesters were fighting running battles along St Georges Terrace. Eight demonstrators were arrested. Later that month seven of the defendants were found guilty.",
+            "Mitchell dismissed the demand for three shilling meals a day as \"hopeless\". Six years later, on 29 July 1937, the same James Mitchell opened London Court, the mock Tudor arcade built with gold boom money in the middle of the Depression years."
+          ],
+          "image": {
+            "src": "images/unemployed-march-treasury-perth-1931.jpg",
+            "alt": "Black and white photograph of a large crowd of men in hats filling a wide city street, with old cars and buildings along the side",
+            "caption": "Unemployed men marching along St Georges Terrace to the Treasury Building to see Premier James Mitchell, 6 March 1931.",
+            "credit": "Unknown photographer, 1931, State Library of Western Australia, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unemployed_marching_to_see_Mitchell,_1931.jpg",
+            "licence": "Public domain"
+          },
+          "related": {
+            "before": "For the gold boom side of the story, see ",
+            "label": "London Court",
+            "after": ", which James Mitchell opened in 1937."
+          },
+          "links": [
+            {
+              "label": "Commons Library: The 1931 Perth Treasury Building Riot",
+              "url": "https://commonslibrary.org/the-1931-perth-treasury-building-riot-unemployed-workers-during-the-great-depression/"
+            },
+            {
+              "label": "Wikimedia Commons: Unemployed marching to see Mitchell, 1931",
+              "url": "https://commons.wikimedia.org/wiki/File:Unemployed_marching_to_see_Mitchell,_1931.jpg"
+            },
+            {
+              "label": "State Library of Western Australia: Unemployed march to Parliament House, July 1931",
+              "url": "https://purl.slwa.wa.gov.au/slwa_b1910398"
+            }
+          ],
+          "mapsQuery": "Old Treasury Buildings, St Georges Terrace, Perth WA"
+        },
+        {
           "id": "cowan",
           "sort": "1934-06-09",
           "dateLabel": "9 June 1934",

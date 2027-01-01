@@ -3524,3 +3524,29 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Credit: Photograph: Moondyne, 28 January 2011, via Wikimedia Commons.
 - Licence: CC BY-SA 3.0
 - Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Mary_Durack_storyteller,_Burswood,_Perth.jpg
+
+## Depression stories (preview)
+
+### The unemployed march to the Treasury Building (treasury-building-march-1931)
+
+- Unemployed men marching along St Georges Terrace to the Treasury Building to see Premier James Mitchell, 6 March 1931.
+- File: images/unemployed-march-treasury-perth-1931.jpg
+- Credit: Unknown photographer, 1931, State Library of Western Australia, via Wikimedia Commons.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Unemployed_marching_to_see_Mitchell,_1931.jpg
+
+### The Depression camps on the Canning River foreshore (canning-bridge-depression-camps)
+
+- The Canning River at Salter Point, April 2006, with Canning Bridge on the left and Mount Henry in the middle.
+- File: images/salter-point-canning-river-2006.jpg
+- Credit: Photograph: Ian Peters, April 2006, via Wikimedia Commons.
+- Licence: CC BY-SA 3.0
+- Source: https://commons.wikimedia.org/wiki/File:Salter_Point,_Western_Australia,_April_2006.JPG
+
+### Depression camps and caves at Chidley Point (chidley-point-depression-camps)
+
+- Limestone cliffs at Blackwall Reach on the Swan River, July 2023, close to Chidley Point.
+- File: images/blackwall-reach-cliffs-2023.jpg
+- Credit: Photograph: Sam Wilson, 16 July 2023, via Wikimedia Commons.
+- Licence: CC BY-SA 2.0
+- Source: https://commons.wikimedia.org/wiki/File:Blackwall_Reach.jpg

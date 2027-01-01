@@ -79,9 +79,9 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=100").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=100`).then((r) => r.json())),
-      fetch("data/tours.json?v=100").then((r) => (r.ok ? r.json() : null)).catch(() => null)
+      fetch("data/map.json?v=101").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=101`).then((r) => r.json())),
+      fetch("data/tours.json?v=101").then((r) => (r.ok ? r.json() : null)).catch(() => null)
     ]);
     toursData = loaded.pop() || null;
     mapData = map;
@@ -222,7 +222,7 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=100" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=101" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
   const toursCard = toursData ? `<li><a class="ready tours-card" href="#/tours">

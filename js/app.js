@@ -79,9 +79,9 @@ function esc(value) {
 async function boot() {
   try {
     const [map, ...loaded] = await Promise.all([
-      fetch("data/map.json?v=108").then((r) => r.json()),
-      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=108`).then((r) => r.json())),
-      fetch("data/tours.json?v=108").then((r) => (r.ok ? r.json() : null)).catch(() => null)
+      fetch("data/map.json?v=109").then((r) => r.json()),
+      ...REGION_ORDER.map((id) => fetch(`data/${id}.json?v=109`).then((r) => r.json())),
+      fetch("data/tours.json?v=109").then((r) => (r.ok ? r.json() : null)).catch(() => null)
     ]);
     toursData = loaded.pop() || null;
     mapData = map;
@@ -169,7 +169,7 @@ function addTopBar() {
   document.body.classList.remove("has-top-bar");
   const h = location.hash;
   if (!h || h === "#" || h === "#/cover" || isContentsView()) return;
-  if (app.textContent === "Loading the map.") return;
+  if (app.textContent === "Loading.") return;
   const bar = document.createElement("nav");
   bar.className = "top-bar";
   bar.setAttribute("aria-label", "Contents");
@@ -207,8 +207,6 @@ function render() {
 }
 
 function renderHome() {
-  const view = location.hash === "#/metro" ? "metro" : location.hash === "#/south" ? "south" : "all";
-  const zoomed = view !== "all";
   document.title = "Historical Hindsights: 2029 Bicentenary Edition";
   const list = REGION_ORDER.map((id) => {
     const region = regions[id];
@@ -221,12 +219,12 @@ function renderHome() {
     </a></li>`;
   }).join("");
   const mapCard = `<li><a class="ready has-photo map-card" href="#/zoommap">
-      <img class="region-thumb" src="images/zoom-map-card.jpg?v=108" alt="">
+      <img class="region-thumb" src="images/zoom-map-card.jpg?v=109" alt="">
       <span class="region-copy"><strong>Map</strong><small>Zoom in to towns and roads</small></span>
     </a></li>`;
   const councilCount = toursData ? toursData.areas.reduce((n, area) => n + area.items.length, 0) : 0;
   const toursCard = toursData ? `<li class="tours-card-item"><a class="ready has-photo tours-card" href="#/tours">
-      <img class="region-thumb" src="${esc(toursData.image.src)}?v=108" alt="">
+      <img class="region-thumb" src="${esc(toursData.image.src)}?v=109" alt="">
       <span class="region-copy"><strong>Local council history in art</strong><small>${councilCount} places in Perth and Fremantle to explore</small><small class="tours-card-credit">© OpenStreetMap contributors</small></span>
     </a></li>` : "";
 
@@ -250,16 +248,8 @@ function renderHome() {
       <p class="deck arty-facts-line">Arty Facts are the statues, murals, museums and buildings that hold each story.</p>
       <p class="classroom-cta"><a class="primary classroom-button" href="#/classroom">How to use me in the classroom</a> <a class="primary classroom-button" href="#/teaching">Ways of teaching</a> <a class="primary classroom-button funfacts-button" href="#/didyouknow">${FUNFACTS_ICON}<span>Did You Know?</span></a></p>
     </header>
-    <div class="map-block">
-      <div class="map-tools">
-        <button type="button" data-view="all" aria-pressed="${view === "all"}">All of WA</button>
-        <button type="button" data-view="south" aria-pressed="${view === "south"}">The south</button>
-        <button type="button" data-view="metro" aria-pressed="${view === "metro"}">Perth and Fremantle</button>
-      </div>
-      <div class="map-frame" id="mapFrame"></div>
-      <div class="region-panel" id="regionPanel" aria-live="polite"></div>
+    <div class="home-search">
       ${searchBoxHTML()}
-      <p class="map-note">Numbers follow the order of settlement. Region areas are approximate.</p>
     </div>
     <ol class="region-list">${mapCard}${list}${toursCard}</ol>
     <p class="fine"><a href="#/whole/books">Has books to read with kids</a> · <a href="#/teaching">Ways of teaching</a> · <a href="#/didyouknow">Did You Know?</a> · <a href="#/cover">Cover</a> · <a href="#/credits">Image credits</a></p>
@@ -273,16 +263,7 @@ function renderHome() {
     <a class="ghost" href="#/ending">Ending</a>
   </div>`;
 
-  drawMap(view);
-  bindMapPick();
-  showRegionPanel();
   bindSearch();
-  document.querySelectorAll(".map-tools button[data-view]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const v = btn.dataset.view;
-      location.hash = v === "all" ? "#/" : "#/" + v;
-    });
-  });
 }
 
 // The zoomable street map, on its own screen (opened from the Map card on the contents page).
@@ -1864,7 +1845,7 @@ function renderTours() {
       if (photo && photo.src) {
         const photoSrc = thumb ? thumb.src : photo.src;
         const dimensions = thumb ? ' width="' + esc(thumb.width) + '" height="' + esc(thumb.height) + '"' : "";
-        const img = '<img src="' + esc(photoSrc) + '?v=108" alt="' + esc(photo.alt || item.title) + '"' + dimensions + ' loading="lazy" decoding="async">';
+        const img = '<img src="' + esc(photoSrc) + '?v=109" alt="' + esc(photo.alt || item.title) + '"' + dimensions + ' loading="lazy" decoding="async">';
         const picture = href
           ? '<a class="council-photo-link" href="' + href + '" aria-label="Read the story: ' + esc(item.title) + '">' + img + '</a>'
           : img;
@@ -1894,7 +1875,7 @@ function renderTours() {
       <h1>${esc(toursData.title)}</h1>
     </header>
     <figure class="council-overview">
-      <img src="${esc(image.src)}?v=108" alt="${esc(image.alt)}" width="1400" height="1558">
+      <img src="${esc(image.src)}?v=109" alt="${esc(image.alt)}" width="1400" height="1558">
       <figcaption>${esc(image.caption)} The numbers match the list below.
         <span class="council-credit">© <a href="${esc(image.sourceUrl)}" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors</span>
       </figcaption>

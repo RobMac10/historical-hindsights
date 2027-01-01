@@ -583,7 +583,7 @@ body.has-top-bar a.back[href="#/"] { display: none; }
 .search-hit-region { color: #f0cf86; font-size: 0.9rem; font-weight: 600; }
 .search-hit-when { color: #b9c3d6; font-size: 0.88rem; }
 @media (min-width: 42rem) {
-  .map-block .search-wrap { width: min(100%, var(--max)); margin-left: auto; margin-right: auto; }
+  .home-search .search-wrap { width: min(100%, var(--max)); margin-left: auto; margin-right: auto; }
 }
 
 /* Dedication on the opening cover screen */

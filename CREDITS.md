@@ -3395,14 +3395,6 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Licence: CC BY-SA 3.0
 - Source: https://commons.wikimedia.org/wiki/File:Public_art_-_Pen_Nibs,_Stirling_Gardens,_Perth.jpg
 
-### Eliza, diving into Matilda Bay (eliza-crawley-baths)
-
-- Eliza in Matilda Bay, January 2011.
-- File: images/eliza-matilda-bay-2011.jpg
-- Credit: Photograph: Moondyne, 12 January 2011, via Wikimedia Commons.
-- Licence: CC BY-SA 3.0
-- Source: https://commons.wikimedia.org/wiki/File:Eliza_(artwork)_001.jpg
-
 ### Age Shall Not Weary Them (age-shall-not-weary-them)
 
 - Age Shall Not Weary Them on the steps of the Subiaco memorial, June 2020.
@@ -3487,7 +3479,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:An_Irish_Peasant_Family_Discovering_the_Blight_of_their_Store_by_Daniel_MacDonald.jpg
 
-### The Trolley Pole Banners (list entry 16)
+### The Trolley Pole Banners (list entry 15)
 
 - Perth trolley bus number 57 in Wellington Street in 1951, when trolley buses still ran in Perth. This photograph does not show the Nedlands banners.
 - File: images/tours/perth-trolleybus-57-1951.webp
@@ -3495,7 +3487,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:Perth_trolleybus_number_57_-_1951.jpg
 
-### Windows into the Past (list entry 17)
+### Windows into the Past (list entry 16)
 
 - Portrait of the artist Annie Dorrington in 1901. This image does not show the sculpture in Annie Dorrington Park.
 - File: images/tours/annie-dorrington-1901.webp
@@ -3503,7 +3495,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:Annie_Dorrington.jpg
 
-### The Como Jetty and Tram Artwork (list entry 22)
+### The Como Jetty and Tram Artwork (list entry 21)
 
 - The preserved ferry tram on Mill Point Road, South Perth, in 2022. It ran between Como and Mends Street Jetty from 1922 to 1950. The artwork at Como is not shown.
 - File: images/tours/south-perth-ferry-tram-2022.webp
@@ -3511,7 +3503,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Source: https://commons.wikimedia.org/wiki/File:South_Perth_Ferry_Tram.jpg
 
-### The Burswood Canal mosaic (list entry 23)
+### The Burswood Canal mosaic (list entry 22)
 
 - An 1838 plan showing Burswood and the canal across it. This image does not show the mosaic.
 - File: images/tours/burswood-canal-1838-plan.webp
@@ -3519,7 +3511,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: Public domain
 - Source: https://commons.wikimedia.org/wiki/File:Burswood_peninsula_-_being_a_part_of_the_1838_plan.jpg
 
-### The Art Deco Cinema Projectors (list entry 24)
+### The Art Deco Cinema Projectors (list entry 23)
 
 - The Art Deco Como Theatre on Preston Street, opened in 1938 and photographed in 2025. The projector sculptures are not shown.
 - File: images/tours/como-theatre-2025.webp
@@ -3527,7 +3519,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Source: https://commons.wikimedia.org/wiki/File:Cygnet_Revival_Cinema_20250222_-_GN_01.jpg
 
-### The Walls of Honour (list entry 26)
+### The Walls of Honour (list entry 25)
 
 - Buckingham House in Wanneroo, a limestone cottage built between 1880 and 1890, photographed in 2026. This photograph does not show the Walls of Honour.
 - File: images/tours/buckingham-house-wanneroo-2026.webp
@@ -3535,7 +3527,7 @@ The list uses resized copies of the story cards' photographs, stored in images/t
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Source: https://commons.wikimedia.org/wiki/File:Buckingham_House,_Wanneroo,_August_2026_01.jpg
 
-### The Swagman, or Pioneer's Rest (list entry 27)
+### The Swagman, or Pioneer's Rest (list entry 26)
 
 - Studio portrait of a swagman, taken about 1887. This photograph does not show the statue in Armadale.
 - File: images/tours/swagman-lindt-c1887.webp

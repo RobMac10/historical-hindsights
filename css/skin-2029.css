@@ -738,3 +738,27 @@ a.tour-stop-title { color: var(--accent); text-decoration: underline; text-under
   line-height: 1.25;
   text-shadow: none;
 }
+
+/* Prominent link within a story */
+a.primary.feature-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  width: 100%;
+  min-height: 56px;
+  box-sizing: border-box;
+  margin: 1rem 0 1.2rem;
+  padding: .8rem 1rem;
+  border-radius: 1rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+a.primary.feature-link:focus-visible {
+  outline: 3px solid #fffaf4;
+  outline-offset: 3px;
+}

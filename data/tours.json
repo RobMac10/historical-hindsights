@@ -15,9 +15,9 @@
       "items": [
         {
           "title": "Memory markers",
-          "place": "Hay Street Mall, south side, east of London Court, Perth",
-          "lat": -31.954692,
-          "lng": 115.859498,
+          "place": "South-western entrance to Stirling Gardens, Barrack Street and The Esplanade, Perth",
+          "lat": -31.957016,
+          "lng": 115.859252,
           "card": {
             "region": "perth",
             "id": "percy-buttons"
@@ -303,23 +303,6 @@
       "name": "Crawley, Nedlands and Mount Claremont",
       "items": [
         {
-          "title": "Eliza, diving into Matilda Bay",
-          "place": "Matilda Bay, off Mounts Bay Road, Crawley",
-          "lat": -31.972765,
-          "lng": 115.829178,
-          "card": {
-            "region": "perth",
-            "id": "eliza-crawley-baths"
-          },
-          "number": 15,
-          "thumbnail": {
-            "src": "images/tours/eliza-matilda-bay-2011.webp",
-            "original": "images/eliza-matilda-bay-2011.jpg",
-            "width": 720,
-            "height": 540
-          }
-        },
-        {
           "title": "The Trolley Pole Banners",
           "place": "Stirling Highway at Louise Street, Nedlands",
           "lat": -31.979673,
@@ -329,7 +312,7 @@
             "label": "City of Nedlands: Trolley Poles, Tony Pankiw",
             "url": "https://www.nedlands.wa.gov.au/public-art/trolley-poles-tony-pankiw"
           },
-          "number": 16,
+          "number": 15,
           "image": {
             "src": "images/tours/perth-trolleybus-57-1951.webp",
             "alt": "A trolley bus numbered 57 on a city street, with poles reaching up to overhead wires.",
@@ -355,7 +338,7 @@
             "label": "City of Nedlands: Windows into the Past, Tony Pankiw",
             "url": "https://www.nedlands.wa.gov.au/public-art/windows-into-the-past-tony-pankiw"
           },
-          "number": 17,
+          "number": 16,
           "image": {
             "src": "images/tours/annie-dorrington-1901.webp",
             "alt": "A black and white portrait of a woman in profile, wearing a light dress.",
@@ -385,7 +368,7 @@
             "region": "fremantle",
             "id": "john-curtin-statue"
           },
-          "number": 18,
+          "number": 17,
           "thumbnail": {
             "src": "images/tours/john-curtin-statue-fremantle-2005.webp",
             "original": "images/john-curtin-statue-fremantle-2005.jpg",
@@ -402,7 +385,7 @@
             "region": "fremantle",
             "id": "marmion-memorial"
           },
-          "number": 19,
+          "number": 18,
           "thumbnail": {
             "src": "images/tours/marmion-memorial-fremantle-2025.webp",
             "original": "images/marmion-memorial-fremantle-2025.jpg",
@@ -419,7 +402,7 @@
             "region": "fremantle",
             "id": "pietro-porcelli-statue"
           },
-          "number": 20,
+          "number": 19,
           "thumbnail": {
             "src": "images/tours/pietro-porcelli-statue-fremantle.webp",
             "original": "images/pietro-porcelli-statue-fremantle.jpg",
@@ -436,7 +419,7 @@
             "region": "fremantle",
             "id": "hughie-edwards-statue"
           },
-          "number": 21,
+          "number": 20,
           "thumbnail": {
             "src": "images/tours/hughie-edwards-statue-fremantle.webp",
             "original": "images/hughie-edwards-statue-fremantle.jpg",
@@ -459,7 +442,7 @@
             "label": "WA Public Art Inventory: Como Jetty and Tram Artwork",
             "url": "https://www.wapublicartinventory.com/inventory/como-jetty-and-tram-artwork"
           },
-          "number": 22,
+          "number": 21,
           "image": {
             "src": "images/tours/south-perth-ferry-tram-2022.webp",
             "alt": "A cream and green tram displayed inside a glass shelter beside a road.",
@@ -485,7 +468,7 @@
             "label": "WA Public Art Inventory: Burswood Canal 1831–1845",
             "url": "https://www.wapublicartinventory.com/inventory/burswoodcanal"
           },
-          "number": 23,
+          "number": 22,
           "image": {
             "src": "images/tours/burswood-canal-1838-plan.webp",
             "alt": "Part of an 1838 plan showing the Swan River bend at Burswood and a canal marked across it.",
@@ -511,7 +494,7 @@
             "label": "WA Public Art Inventory: Art Deco Cinema Artworks Projectors",
             "url": "https://www.wapublicartinventory.com/inventory/art-deco-cinema-artworks-projectors"
           },
-          "number": 24,
+          "number": 23,
           "image": {
             "src": "images/tours/como-theatre-2025.webp",
             "alt": "A white curved cinema building with a balcony, photographed in bright sunlight.",
@@ -536,7 +519,7 @@
             "region": "perth",
             "id": "mary-durack-storyteller"
           },
-          "number": 25,
+          "number": 24,
           "thumbnail": {
             "src": "images/tours/mary-durack-storyteller-burswood.webp",
             "original": "images/mary-durack-storyteller-burswood.jpg",
@@ -559,7 +542,7 @@
             "label": "City of Wanneroo: Heritage sites",
             "url": "https://wanneroo.wa.gov.au/things-to-do/history-and-heritage/heritage-sites"
           },
-          "number": 26,
+          "number": 25,
           "image": {
             "src": "images/tours/buckingham-house-wanneroo-2026.webp",
             "alt": "A single-storey stone cottage with a lawn and a large tree beside it.",
@@ -590,7 +573,7 @@
             "label": "WA Public Art Inventory: Swagman",
             "url": "https://www.wapublicartinventory.com/inventory/theswagman"
           },
-          "number": 27,
+          "number": 26,
           "image": {
             "src": "images/tours/swagman-lindt-c1887.webp",
             "alt": "A black and white studio portrait of a man wearing a hat and carrying a pack on his back.",

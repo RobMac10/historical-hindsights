@@ -2157,15 +2157,19 @@
         },
         {
           "id": "percy-buttons",
-          "sort": "2006-10-12",
+          "sort": "2006-01-01",
           "dateLabel": "2006",
           "title": "Memory markers",
-          "place": "Hay Street Mall, south side, east of London Court, Perth",
-          "hook": "A bronze acrobat stands on his hands in the Hay Street Mall. He is Percy Button, the street entertainer who turned somersaults here for spare change.",
+          "place": "South-western entrance to Stirling Gardens, Barrack Street and The Esplanade, Perth",
+          "hook": "Have you ever written with a pen that you had to dip into ink? At the south-western entrance to Stirling Gardens, where Barrack Street meets The Esplanade, you can see a sculpture by Anne Neil called Memory Markers.",
+          "featureLink": {
+            "label": "Scroll through Memory Markers on the WA Public Art Inventory",
+            "url": "https://www.wapublicartinventory.com/inventory/memorymarkers"
+          },
           "more": [
-            "Joan Walsh-Smith and Charles Smith made the sculpture in 2006 for the City of Perth. The Lord Mayor launched it on 12 October 2006.",
-            "Percy Button lived from 1892 to 1954. From the 1920s to the 1950s he performed outside the theatres that stood in what is now the mall: the Theatre Royal, the Ambassador and His Majesty's Theatre.",
-            "People knew him for his grubbiness. In November 1929 the newspaper The Mirror dressed him in a long-tailed suit and asked readers to guess who the cleaned-up man was."
+            "The shapes are based on the old ink-dipping pen nib. Memory Markers was inspired by early recorded memories of Stirling Gardens, and the pen nib stands for the Victorian era, when the gardens were first laid out in formal patterns.",
+            "In 2006, the City of Perth Art Foundation commissioned Anne Neil to design this sculpture for the entrance to the gardens. She worked with the landscape architects Blackwell & Associates and the heritage consultant Barbara Dundas.",
+            "Imagine visiting the gardens in the late nineteenth century. On 24 November 1898, The West Australian described them as having: “Well kept lawns, covered with soft spongy sward tempt the visitor to laze luxuriously on the couch spread so invitingly , while around him on every side are trim, well-kept beds of flowers, divine is shape, brilliant in bloom, delicious in perfume, and varying the more generally known forms with many that are rare and equally beautiful. Well laid out paths wind in and about the trees and lawns, and everywhere care, intelligence, skill and a remarkable capability for extracting every possible advantage out of a small means are apparent.”"
           ],
           "image": {
             "src": "images/memory-markers-stirling-gardens.jpg",
@@ -2175,41 +2179,8 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_art_-_Pen_Nibs,_Stirling_Gardens,_Perth.jpg",
             "licence": "CC BY-SA 3.0"
           },
-          "links": [
-            {
-              "label": "WA Public Art Inventory: Percy Buttons",
-              "url": "https://www.wapublicartinventory.com/inventory/percybuttons"
-            }
-          ],
-          "mapsQuery": "Percy Button statue, Hay Street Mall, Perth WA"
-        },
-        {
-          "id": "eliza-crawley-baths",
-          "sort": "2007-10-15",
-          "dateLabel": "2007",
-          "title": "Eliza, diving into Matilda Bay",
-          "place": "Matilda Bay, off Mounts Bay Road, Crawley",
-          "hook": "A bronze diver stands on a platform in the river at Matilda Bay, about 15 metres from the shore, arms raised and ready to dive.",
-          "more": [
-            "Tony Jones and Ben Jones made Eliza. The City of Perth commissioned the sculpture, and the Lord Mayor unveiled it on 15 October 2007.",
-            "Eliza remembers the Crawley Baths, a timber swimming place on this shore. The baths opened on 7 February 1914 and were the largest enclosed swimming water in the southern hemisphere. They were pulled down in 1964.",
-            "The statue is named after Mount Eliza, which James Stirling named for Eliza Darling, wife of the Governor of New South Wales."
-          ],
-          "image": {
-            "src": "images/eliza-matilda-bay-2011.jpg",
-            "alt": "A bronze figure of a diver standing on a post in the river, arms raised",
-            "caption": "Eliza in Matilda Bay, January 2011.",
-            "credit": "Photograph: Moondyne, 12 January 2011.",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eliza_(artwork)_001.jpg",
-            "licence": "CC BY-SA 3.0"
-          },
-          "links": [
-            {
-              "label": "WA Public Art Inventory: Eliza",
-              "url": "https://www.wapublicartinventory.com/inventory/eliza"
-            }
-          ],
-          "mapsQuery": "Eliza sculpture, Matilda Bay, Crawley WA"
+          "links": [],
+          "mapsQuery": "Stirling Gardens, Barrack Street and The Esplanade, Perth WA"
         },
         {
           "id": "de-vlamingh-sundial",

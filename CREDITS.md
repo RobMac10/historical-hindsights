@@ -3301,3 +3301,29 @@ Added for the card "The Hamelin Bay Wreck Trail" in the South West gallery.
 - Licence: CC BY-SA 3.0
 - Source: https://commons.wikimedia.org/wiki/File:Looking_east_on_the_trans_australia_line_from_cook.jpg
 
+### Lake Monger (Galup) (lake-monger-galup)
+
+- The jetty, promenade and pavilion at Lake Monger, about 1914.
+- File: images/lake-monger-jetty-c1914.jpg
+- Credit: Photograph: Louis Edward Shapcott, State Library of Western Australia, b1917791, via Wikimedia Commons.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Lake_Monger_jetty_promenade_and_pavilion_c._1914.jpg
+
+- The 1833 plan of Perth, with "fresh water swamps with rushy margins" marked north of the town.
+- File: images/perth-town-plan-1833.jpg
+- Credit: John Septimus Roe, Perth, in Discoveries in Western Australia, London: John Arrowsmith, 1833, via Wikimedia Commons.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Expanded_Town_plan_for_Perth,_completed_by_John_Septimus_Roe_in_1833.jpg
+
+- Trees on the wooded foreshore of Lake Monger, about 1914.
+- File: images/lake-monger-wooded-foreshore-c1914.jpg
+- Credit: Photograph: Louis Edward Shapcott, State Library of Western Australia, via Wikimedia Commons.
+- Licence: Public domain
+- Source: https://commons.wikimedia.org/wiki/File:Lake_Monger_wooded_foreshore_c._1914.jpg
+
+- View from the northern shore of Lake Monger towards the Perth city skyline, 7 October 2021.
+- File: images/lake-monger-northern-shore-2021.jpg
+- Credit: Photograph: Calistemon, 7 October 2021, via Wikimedia Commons.
+- Licence: CC BY-SA 4.0
+- Source: https://commons.wikimedia.org/wiki/File:Northern_shore_of_Lake_Monger,_October_2021_01.jpg
+

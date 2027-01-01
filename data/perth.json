@@ -230,6 +230,117 @@
           }
         },
         {
+          "id": "lake-monger-galup",
+          "sort": "1830-05-03",
+          "dateLabel": "3 May 1830",
+          "title": "Lake Monger (Galup)",
+          "place": "Galup (formerly Lake Monger), Perth",
+          "hook": "Look at the 1833 town plan below. Just north of early Perth lay the Great Lakes District, a chain of lakes and swamps that included Lake Monger, Herdsman Lake and Lake Kingsford.",
+          "more": [
+            "For tens of thousands of years, the local Aboriginal people lived with these wetlands and moved with the six seasons. Here they found water, water birds, gilgies, turtles and plant foods.",
+            "On 3 May 1830, soldiers and settlers under Captain Frederick Irwin pursued a group of the local Aboriginal people into the reeds at Galup. Irwin wrote that the reeds were seven or eight feet high and that shots were fired. The oral history of the local Aboriginal people tells that a lot of people were killed there.",
+            "Lake Monger became a public park in 1917. On 17 June 2025, following a proposal from the Town of Cambridge, Landgate renamed it Galup, which means \"where the home fires burn\"."
+          ],
+          "image": {
+            "src": "images/lake-monger-jetty-c1914.jpg",
+            "alt": "Black and white photograph of the wooden jetty and pavilion beside Lake Monger, with visitors along the shore, about 1914",
+            "caption": "The jetty, promenade and pavilion at Lake Monger, about 1914.",
+            "credit": "Photograph: Louis Edward Shapcott, State Library of Western Australia, b1917791, via Wikimedia Commons.",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Monger_jetty_promenade_and_pavilion_c._1914.jpg",
+            "licence": "Public domain"
+          },
+          "document": {
+            "title": "The 1833 plan and the lakes north of Perth",
+            "intro": "Find the words along the top of the plan, above the streets, then tap through to see what happened to these lakes.",
+            "image": {
+              "src": "images/perth-town-plan-1833.jpg",
+              "alt": "The 1833 plan of Perth showing streets beside the Swan River and freshwater swamps to the north",
+              "caption": "The 1833 plan of Perth, with \"fresh water swamps with rushy margins\" marked north of the town.",
+              "credit": "John Septimus Roe, Perth, in Discoveries in Western Australia, London: John Arrowsmith, 1833, via Wikimedia Commons.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Expanded_Town_plan_for_Perth,_completed_by_John_Septimus_Roe_in_1833.jpg",
+              "licence": "Public domain"
+            },
+            "steps": [
+              {
+                "kicker": "1833",
+                "text": "\"fresh water swamps with rushy margins\""
+              },
+              {
+                "kicker": "1833",
+                "text": "The town plan was drawn by Surveyor-General John Septimus Roe and the surveyor Alfred Hillman."
+              },
+              {
+                "kicker": "From the 1840s",
+                "text": "The central lakes were drained, and Chinese market gardeners grew much of Perth's vegetables there."
+              },
+              {
+                "kicker": "Today",
+                "text": "Perth Railway Station stands where Lake Kingsford once lay."
+              }
+            ],
+            "conclusion": "Lake Monger was never filled in."
+          },
+          "links": [
+            {
+              "label": "Western Australian Museum: Reimagining Perth's Lost Wetlands",
+              "url": "https://museum.wa.gov.au/explore/wetlands/"
+            },
+            {
+              "label": "Heritage Council of WA (inHerit): Lake Monger, place 08882",
+              "url": "https://inherit.dplh.wa.gov.au/public/inventory/details/3d9676f2-c0a6-4dd7-91b4-9c81d1c79149"
+            },
+            {
+              "label": "University of Newcastle: Colonial Frontier Massacres, Galup, Lake Monger",
+              "url": "https://c21ch.newcastle.edu.au/colonialmassacres/detail.php?r=885"
+            },
+            {
+              "label": "WA Government: Renaming of Lake Monger to Galup, 17 June 2025",
+              "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Renaming-of-Lake-Monger-to-Traditional-Noongar-Name-%27Galup%27-20250617"
+            },
+            {
+              "label": "City of Vincent Library, Local History Centre: Galup",
+              "url": "https://library.vincent.wa.gov.au/local-history-centre/watch/galup.aspx"
+            }
+          ],
+          "mapsQuery": "Galup, Lake Monger, Western Australia",
+          "anecdotes": [
+            {
+              "title": "Lake Monger's shoreline in 1914 and 2021",
+              "paragraphs": [
+                "Compare the trees along the shore in about 1914 with the view across the lake towards the city in 2021."
+              ],
+              "images": [
+                {
+                  "src": "images/lake-monger-wooded-foreshore-c1914.jpg",
+                  "alt": "Black and white photograph of trees on the foreshore of Lake Monger, about 1914",
+                  "caption": "Trees on the wooded foreshore of Lake Monger, about 1914.",
+                  "credit": "Photograph: Louis Edward Shapcott, State Library of Western Australia, via Wikimedia Commons.",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Monger_wooded_foreshore_c._1914.jpg",
+                  "licence": "Public domain"
+                },
+                {
+                  "src": "images/lake-monger-northern-shore-2021.jpg",
+                  "alt": "Lake Monger under a blue sky, with reeds in the foreground and the Perth city skyline across the water",
+                  "caption": "View from the northern shore of Lake Monger towards the Perth city skyline, 7 October 2021.",
+                  "credit": "Photograph: Calistemon, 7 October 2021, via Wikimedia Commons.",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_shore_of_Lake_Monger,_October_2021_01.jpg",
+                  "licence": "CC BY-SA 4.0"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "Heritage Council of WA (inHerit): Lake Monger, place 08882",
+                  "url": "https://inherit.dplh.wa.gov.au/public/inventory/details/3d9676f2-c0a6-4dd7-91b4-9c81d1c79149"
+                },
+                {
+                  "label": "City of Vincent Library, Local History Centre: Galup",
+                  "url": "https://library.vincent.wa.gov.au/local-history-centre/watch/galup.aspx"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "midgegooroo-yagan",
           "sort": "1833-05-22",
           "dateLabel": "May and July 1833",
